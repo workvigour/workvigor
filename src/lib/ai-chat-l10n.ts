@@ -39,7 +39,10 @@ export const AI_CHAT_EN: AiChatText = {
   error: "Sorry, I couldn't process that request.",
   networkError: 'Network error. Please try again.',
   hints: [
-    { label: 'Hi-vis for construction', prompt: 'What high-visibility workwear do you recommend for road construction?' },
+    {
+      label: 'Hi-vis for construction',
+      prompt: 'What high-visibility workwear do you recommend for road construction?',
+    },
     {
       label: 'Flame-resistant gear',
       prompt: 'I work around welding sparks. Which flame-resistant clothing should I wear?',

@@ -26,6 +26,15 @@ import { ldList, ldText } from '../lib/jsonld-l10n';
 
 const SITE = 'https://workvigor.com';
 
+// facts.json 的 certifications 为空数组时 TS 推断为 never[]，这里显式声明结构
+interface CertificationFact {
+  name: string;
+  body?: string;
+  since?: string | number;
+}
+
+const certifications = facts.certifications as CertificationFact[];
+
 // 稳定的 @id 锚点。@id 是实体身份的唯一凭据，一旦发布不要再改。
 export const ID = {
   org: `${SITE}/#organization`,
@@ -109,7 +118,7 @@ export function organizationNode(lang = 'en') {
     ].filter(Boolean),
 
     // 认证是工厂品牌最硬的信任信号，原来只在正文里写，没有机器可读版本
-    hasCredential: facts.certifications.map((c) => ({
+    hasCredential: certifications.map((c) => ({
       '@type': 'EducationalOccupationalCredential',
       credentialCategory: 'certification',
       name: c.name,

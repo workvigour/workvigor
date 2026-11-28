@@ -10,12 +10,7 @@ import path from 'node:path';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const DIST = path.join(ROOT, 'dist');
-const SITEMAPS = [
-  'sitemap-entity.xml',
-  'ai-sitemap.xml',
-  'knowledge-sitemap.xml',
-  'sitemap-products.xml',
-];
+const SITEMAPS = ['sitemap-entity.xml', 'ai-sitemap.xml', 'knowledge-sitemap.xml', 'sitemap-products.xml'];
 const EXCLUDE_EXACT = new Set(['/brand/', '/v2/']);
 const MOJIBAKE = /\uFFFD|u\{2014\}|镥|—\?/;
 

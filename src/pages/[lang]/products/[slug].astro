@@ -14,6 +14,7 @@ import Tldr from '~/components/common/Tldr.astro';
 import TrustBadges from '~/components/common/TrustBadges.astro';
 
 import { findRelatedProducts, getStaticPathsProduct, CATEGORY_SLUG_TO_URL } from '~/utils/products';
+import type { Product } from '~/types';
 import { findImage } from '~/utils/images';
 import { SITE } from 'astrowind:config';
 import { getCanonical, getPermalink } from '~/utils/permalinks';
@@ -24,11 +25,11 @@ import { languages, defaultLang } from '~/i18n/config';
 import { getUiForLang } from '~/i18n/generated/ui-all';
 
 export async function getStaticPaths() {
-  const paths: { params: { lang: string; slug: string }; props: Record<string, unknown> }[] = [];
+  const paths: { params: { lang: string; slug: string }; props: { product: Product } }[] = [];
   const allProducts = await getStaticPathsProduct();
   for (const lang of Object.keys(languages)) {
     for (const p of allProducts) {
-      paths.push({ params: { lang, slug: p.params.slug }, props: p.props });
+      paths.push({ params: { lang, slug: p.params.slug }, props: { product: p.props.product } });
     }
   }
   return paths;
@@ -55,7 +56,7 @@ const defaultTitle = product.categoryLabel
   ? `${product.title} — ${product.categoryLabel} | ${SITE.name}`
   : `${product.title} | ${SITE.name}`;
 const defaultDesc =
-  product.summary ?? product.description
+  (product.summary ?? product.description)
     ? `${product.summary ?? product.description} — Contact ${SITE.name} for sizing, specs, and ordering.`
     : `Explore the ${product.title} from ${SITE.name}. Contact us for sizing, specs, and ordering information.`;
 
@@ -311,7 +312,9 @@ const productExtraData: Record<string, unknown> = {
               <div class="flex flex-wrap gap-1.5">
                 {product.tags.map((tag) => (
                   <span class="px-2.5 py-1 bg-gray-100 dark:bg-slate-800 text-gray-500 dark:text-slate-400 text-xs rounded-md">
-                    {String((tag as { title?: string; slug?: string })?.title || (tag as { slug?: string })?.slug || tag || '').trim()}
+                    {String(
+                      (tag as { title?: string; slug?: string })?.title || (tag as { slug?: string })?.slug || tag || ''
+                    ).trim()}
                   </span>
                 ))}
               </div>
@@ -614,7 +617,7 @@ const productExtraData: Record<string, unknown> = {
               ))
             }
             <div class="flex items-start gap-2">
-              <span class="w-1.5 h-1.5 rounded-full bg-sky-500 mt-2 shrink-0" />
+              <span class="w-1.5 h-1.5 rounded-full bg-sky-500 mt-2 shrink-0"></span>
               <span class="text-sm text-gray-600 dark:text-slate-400">
                 20+ years of workwear manufacturing experience
               </span>

@@ -7,7 +7,11 @@ console.log('accessTokensUrl:', model.accessTokensUrl);
 console.log('commonConfig:', JSON.stringify(model.commonConfig).slice(0, 300));
 console.log('site:', JSON.stringify(model.site).slice(0, 500));
 // try fetching tokens
-const tokRes = await fetch(model.accessTokensUrl, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({}) });
+const tokRes = await fetch(model.accessTokensUrl, {
+  method: 'POST',
+  headers: { 'content-type': 'application/json' },
+  body: JSON.stringify({}),
+});
 console.log('tokens status:', tokRes.status);
 const tokBody = await tokRes.text();
 console.log('tokens body:', tokBody.slice(0, 800));

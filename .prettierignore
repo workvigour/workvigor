@@ -23,6 +23,8 @@ tools/l10n
 workers
 # vendor code
 vendor
+# raw Wix scrape records — immutable, never reformatted
+scripts/workvigor-scrape
 # build-generated files
 public/.well-known/entity.json
 public/llms-full.txt

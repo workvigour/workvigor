@@ -319,15 +319,7 @@ const productCollection = defineCollection({
     image: z.string().optional(),
     gallery: z.array(productImageSchema).optional(),
     category: z
-      .enum([
-        'men',
-        'women',
-        'high-visibility',
-        'flame-resistance',
-        'medical-wear',
-        'chefwear',
-        'accessories',
-      ])
+      .enum(['men', 'women', 'high-visibility', 'flame-resistance', 'medical-wear', 'chefwear', 'accessories'])
       .optional(),
     tags: z.array(z.string()).optional(),
     specs: z.array(productSpecSchema).optional(),

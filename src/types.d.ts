@@ -43,13 +43,7 @@ export interface Taxonomy {
 }
 
 export type ProductCategory =
-  | 'men'
-  | 'women'
-  | 'high-visibility'
-  | 'flame-resistance'
-  | 'medical-wear'
-  | 'chefwear'
-  | 'accessories';
+  'men' | 'women' | 'high-visibility' | 'flame-resistance' | 'medical-wear' | 'chefwear' | 'accessories';
 
 export interface ProductSpec {
   label: string;

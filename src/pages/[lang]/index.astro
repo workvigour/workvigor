@@ -96,12 +96,36 @@ const whyWorkvigor = [
 ];
 
 const industries = [
-  { icon: 'tabler:tools', title: 'Industrial & Manufacturing', desc: 'Work shirts, pants, overalls and FR for factory and floor crews.' },
-  { icon: 'tabler:hard-hat', title: 'Construction & Utilities', desc: 'Hi-vis and flame resistant garments for roadside and utility work.' },
-  { icon: 'tabler:stethoscope', title: 'Healthcare', desc: 'Scrubs, lab coats and clinical uniforms for hospitals and clinics.' },
-  { icon: 'tabler:chef-hat', title: 'Food Service & Hospitality', desc: 'Chefwear and kitchen uniforms for restaurants and hotels.' },
-  { icon: 'tabler:truck', title: 'Logistics & Warehousing', desc: 'Durable, visible workwear for warehouse and delivery teams.' },
-  { icon: 'tabler:flame', title: 'Energy & Petrochemical', desc: 'FR garments for oil, gas, welding and thermal-hazard work.' },
+  {
+    icon: 'tabler:tools',
+    title: 'Industrial & Manufacturing',
+    desc: 'Work shirts, pants, overalls and FR for factory and floor crews.',
+  },
+  {
+    icon: 'tabler:hard-hat',
+    title: 'Construction & Utilities',
+    desc: 'Hi-vis and flame resistant garments for roadside and utility work.',
+  },
+  {
+    icon: 'tabler:stethoscope',
+    title: 'Healthcare',
+    desc: 'Scrubs, lab coats and clinical uniforms for hospitals and clinics.',
+  },
+  {
+    icon: 'tabler:chef-hat',
+    title: 'Food Service & Hospitality',
+    desc: 'Chefwear and kitchen uniforms for restaurants and hotels.',
+  },
+  {
+    icon: 'tabler:truck',
+    title: 'Logistics & Warehousing',
+    desc: 'Durable, visible workwear for warehouse and delivery teams.',
+  },
+  {
+    icon: 'tabler:flame',
+    title: 'Energy & Petrochemical',
+    desc: 'FR garments for oil, gas, welding and thermal-hazard work.',
+  },
 ];
 
 const faqs = [
@@ -151,7 +175,7 @@ const metadata = {
 
   {/* Hero */}
   <section class="relative overflow-hidden bg-slate-950 text-white">
-    <div class="absolute inset-0 bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900" />
+    <div class="absolute inset-0 bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900"></div>
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 py-20 md:py-28">
       <div class="grid lg:grid-cols-2 gap-12 items-center">
         <div>
@@ -162,8 +186,8 @@ const metadata = {
             Workwear Built for the Job
           </h1>
           <p class="mt-6 text-lg md:text-xl text-slate-300 max-w-xl">
-            {SITE.name} designs and manufactures workwear for teams that work hard — men\u2019s and women\u2019s
-            workwear, high visibility, flame resistant, medical wear, chefwear and accessories.
+            {SITE.name} designs and manufactures workwear for teams that work hard — men\u2019s and women\u2019s workwear,
+            high visibility, flame resistant, medical wear, chefwear and accessories.
           </p>
           <div class="mt-8 flex flex-wrap gap-4">
             <a
@@ -185,22 +209,24 @@ const metadata = {
           </p>
         </div>
         <div class="grid grid-cols-2 gap-4">
-          {categoryCards.slice(0, 4).map((c) => (
-            <a href={c.href} class="group relative rounded-2xl overflow-hidden aspect-[4/5]">
-              <img
-                src={c.image}
-                alt={c.label}
-                class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300"
-                loading="eager"
-                fetchpriority="high"
-              />
-              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 to-transparent" />
-              <div class="absolute bottom-0 left-0 right-0 p-4">
-                <p class="text-sm font-semibold text-white">{c.label}</p>
-                <p class="text-xs text-slate-300">{c.blurb}</p>
-              </div>
-            </a>
-          ))}
+          {
+            categoryCards.slice(0, 4).map((c) => (
+              <a href={c.href} class="group relative rounded-2xl overflow-hidden aspect-[4/5]">
+                <img
+                  src={c.image}
+                  alt={c.label}
+                  class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300"
+                  loading="eager"
+                  fetchpriority="high"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 to-transparent" />
+                <div class="absolute bottom-0 left-0 right-0 p-4">
+                  <p class="text-sm font-semibold text-white">{c.label}</p>
+                  <p class="text-xs text-slate-300">{c.blurb}</p>
+                </div>
+              </a>
+            ))
+          }
         </div>
       </div>
     </div>
@@ -241,12 +267,22 @@ const metadata = {
     <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
       {
         categoryCards.map((c) => (
-          <a href={c.href} class="group bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-gray-200 dark:border-slate-700 hover:shadow-lg transition-shadow">
+          <a
+            href={c.href}
+            class="group bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-gray-200 dark:border-slate-700 hover:shadow-lg transition-shadow"
+          >
             <div class="aspect-[4/3] bg-gray-100 dark:bg-slate-700 overflow-hidden">
-              <img src={c.image} alt={c.label} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+              <img
+                src={c.image}
+                alt={c.label}
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                loading="lazy"
+              />
             </div>
             <div class="p-5">
-              <h3 class="font-semibold text-gray-900 dark:text-slate-100 group-hover:text-primary transition-colors">{c.label}</h3>
+              <h3 class="font-semibold text-gray-900 dark:text-slate-100 group-hover:text-primary transition-colors">
+                {c.label}
+              </h3>
               <p class="mt-1 text-sm text-gray-500 dark:text-slate-400">{c.blurb}</p>
             </div>
           </a>
@@ -265,8 +301,12 @@ const metadata = {
             {t('product.featured', 'Featured Workwear')}
           </h2>
         </div>
-        <a href={L('/products')} class="inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline">
-          {t('product.viewAll', 'View all')} {localizedProducts.length}
+        <a
+          href={L('/products')}
+          class="inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline"
+        >
+          {t('product.viewAll', 'View all')}
+          {localizedProducts.length}
           <Icon name="tabler:arrow-right" class="w-4 h-4" />
         </a>
       </div>
@@ -274,9 +314,17 @@ const metadata = {
         {
           featuredProducts.map((p) => (
             <div class="bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-gray-200 dark:border-slate-700 hover:shadow-lg transition-shadow">
-              <a href={L(`/products/${p.id}`)} class="block aspect-[4/5] bg-gray-100 dark:bg-slate-700 overflow-hidden group">
+              <a
+                href={L(`/products/${p.id}`)}
+                class="block aspect-[4/5] bg-gray-100 dark:bg-slate-700 overflow-hidden group"
+              >
                 {p.image ? (
-                  <img src={p.image} alt={p.name} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+                  <img
+                    src={p.image}
+                    alt={p.name}
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                    loading="lazy"
+                  />
                 ) : null}
               </a>
               <div class="p-5">
@@ -328,7 +376,9 @@ const metadata = {
     <div class="max-w-7xl mx-auto px-4 sm:px-6">
       <div class="text-center max-w-2xl mx-auto mb-10">
         <p class="text-sm font-semibold uppercase tracking-widest text-blue-400 mb-2">Industries</p>
-        <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-white">Built for the Industries That Keep Things Running</h2>
+        <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-white">
+          Built for the Industries That Keep Things Running
+        </h2>
       </div>
       <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {
@@ -377,7 +427,9 @@ const metadata = {
       </p>
       <div class="mt-8 flex gap-4 flex-wrap justify-center">
         <a href={L('/contact')} class="btn btn-primary">{t('nav.contact', 'Get in Touch')}</a>
-        <a href={L('/products')} class="btn btn-secondary dark:text-white">{t('product.viewAll', 'Browse the Catalog')}</a>
+        <a href={L('/products')} class="btn btn-secondary dark:text-white"
+          >{t('product.viewAll', 'Browse the Catalog')}</a
+        >
       </div>
     </div>
   </section>

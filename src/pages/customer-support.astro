@@ -56,7 +56,10 @@ const topics = [
             </div>
             <h2 class="font-semibold text-gray-900 dark:text-slate-100 text-lg">{topic.title}</h2>
             <p class="mt-2 text-sm text-gray-500 dark:text-slate-400">{topic.desc}</p>
-            <a href={topic.action.href} class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline">
+            <a
+              href={topic.action.href}
+              class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline"
+            >
               {topic.action.label}
               <Icon name="tabler:arrow-right" class="w-4 h-4" />
             </a>
@@ -73,9 +76,7 @@ const topics = [
         or call
         <a href="tel:+12792131111" class="text-primary font-semibold hover:underline">+1-279-213-1111</a>.
       </p>
-      <p class="mt-2 text-sm text-gray-400 dark:text-slate-500">
-        5067 Saddleback St, Montclair, CA 91763, USA
-      </p>
+      <p class="mt-2 text-sm text-gray-400 dark:text-slate-500">5067 Saddleback St, Montclair, CA 91763, USA</p>
       <a href="/contact" class="btn btn-primary mt-6">Contact Us</a>
     </div>
   </section>

@@ -102,12 +102,36 @@ const whyWorkvigor = [
 ];
 
 const industries = [
-  { icon: 'tabler:tools', title: 'Industrial & Manufacturing', desc: 'Work shirts, pants, overalls and FR for factory and floor crews.' },
-  { icon: 'tabler:hard-hat', title: 'Construction & Utilities', desc: 'Hi-vis and flame resistant garments for roadside and utility work.' },
-  { icon: 'tabler:stethoscope', title: 'Healthcare', desc: 'Scrubs, lab coats and clinical uniforms for hospitals and clinics.' },
-  { icon: 'tabler:chef-hat', title: 'Food Service & Hospitality', desc: 'Chefwear and kitchen uniforms for restaurants and hotels.' },
-  { icon: 'tabler:truck', title: 'Logistics & Warehousing', desc: 'Durable, visible workwear for warehouse and delivery teams.' },
-  { icon: 'tabler:flame', title: 'Energy & Petrochemical', desc: 'FR garments for oil, gas, welding and thermal-hazard work.' },
+  {
+    icon: 'tabler:tools',
+    title: 'Industrial & Manufacturing',
+    desc: 'Work shirts, pants, overalls and FR for factory and floor crews.',
+  },
+  {
+    icon: 'tabler:hard-hat',
+    title: 'Construction & Utilities',
+    desc: 'Hi-vis and flame resistant garments for roadside and utility work.',
+  },
+  {
+    icon: 'tabler:stethoscope',
+    title: 'Healthcare',
+    desc: 'Scrubs, lab coats and clinical uniforms for hospitals and clinics.',
+  },
+  {
+    icon: 'tabler:chef-hat',
+    title: 'Food Service & Hospitality',
+    desc: 'Chefwear and kitchen uniforms for restaurants and hotels.',
+  },
+  {
+    icon: 'tabler:truck',
+    title: 'Logistics & Warehousing',
+    desc: 'Durable, visible workwear for warehouse and delivery teams.',
+  },
+  {
+    icon: 'tabler:flame',
+    title: 'Energy & Petrochemical',
+    desc: 'FR garments for oil, gas, welding and thermal-hazard work.',
+  },
 ];
 
 const faqs = [
@@ -165,7 +189,7 @@ const categoryItemList = {
 
   {/* Hero */}
   <section class="relative overflow-hidden bg-slate-950 text-white">
-    <div class="absolute inset-0 bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900" />
+    <div class="absolute inset-0 bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900"></div>
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 py-20 md:py-28">
       <div class="grid lg:grid-cols-2 gap-12 items-center">
         <div>
@@ -176,8 +200,8 @@ const categoryItemList = {
             Workwear Built for the Job
           </h1>
           <p class="mt-6 text-lg md:text-xl text-slate-300 max-w-xl">
-            {SITE.name} designs and manufactures workwear for teams that work hard — men\u2019s and women\u2019s
-            workwear, high visibility, flame resistant, medical wear, chefwear and accessories.
+            {SITE.name} designs and manufactures workwear for teams that work hard — men\u2019s and women\u2019s workwear,
+            high visibility, flame resistant, medical wear, chefwear and accessories.
           </p>
           <div class="mt-8 flex flex-wrap gap-4">
             <a
@@ -199,22 +223,24 @@ const categoryItemList = {
           </p>
         </div>
         <div class="grid grid-cols-2 gap-4">
-          {categoryCards.slice(0, 4).map((c) => (
-            <a href={c.href} class="group relative rounded-2xl overflow-hidden aspect-[4/5]">
-              <img
-                src={c.image}
-                alt={c.label}
-                class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300"
-                loading="eager"
-                fetchpriority="high"
-              />
-              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 to-transparent" />
-              <div class="absolute bottom-0 left-0 right-0 p-4">
-                <p class="text-sm font-semibold text-white">{c.label}</p>
-                <p class="text-xs text-slate-300">{c.blurb}</p>
-              </div>
-            </a>
-          ))}
+          {
+            categoryCards.slice(0, 4).map((c) => (
+              <a href={c.href} class="group relative rounded-2xl overflow-hidden aspect-[4/5]">
+                <img
+                  src={c.image}
+                  alt={c.label}
+                  class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300"
+                  loading="eager"
+                  fetchpriority="high"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 to-transparent" />
+                <div class="absolute bottom-0 left-0 right-0 p-4">
+                  <p class="text-sm font-semibold text-white">{c.label}</p>
+                  <p class="text-xs text-slate-300">{c.blurb}</p>
+                </div>
+              </a>
+            ))
+          }
         </div>
       </div>
     </div>
@@ -226,10 +252,10 @@ const categoryItemList = {
       container: 'max-w-7xl mx-auto px-4 sm:px-6 py-12 md:py-16',
     }}
     stats={[
-      { name: 'Years of Experience', value: '20+' },
-      { name: 'Workwear Styles', value: `${products.length}` },
-      { name: 'Product Lines', value: '7' },
-      { name: 'Industries Served', value: '6+' },
+      { title: 'Years of Experience', amount: '20+' },
+      { title: 'Workwear Styles', amount: `${products.length}` },
+      { title: 'Product Lines', amount: '7' },
+      { title: 'Industries Served', amount: '6+' },
     ]}
   />
 
@@ -247,13 +273,23 @@ const categoryItemList = {
     <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
       {
         categoryCards.map((c) => (
-          <a href={c.href} class="group bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-gray-200 dark:border-slate-700 hover:shadow-lg transition-shadow">
+          <a
+            href={c.href}
+            class="group bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-gray-200 dark:border-slate-700 hover:shadow-lg transition-shadow"
+          >
             <div class="aspect-[4/3] bg-gray-100 dark:bg-slate-700 overflow-hidden">
-              <img src={c.image} alt={c.label} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+              <img
+                src={c.image}
+                alt={c.label}
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                loading="lazy"
+              />
             </div>
             <div class="p-5">
               <div class="flex items-center justify-between">
-                <h3 class="font-semibold text-gray-900 dark:text-slate-100 group-hover:text-primary transition-colors">{c.label}</h3>
+                <h3 class="font-semibold text-gray-900 dark:text-slate-100 group-hover:text-primary transition-colors">
+                  {c.label}
+                </h3>
                 <span class="text-xs font-medium text-gray-400 dark:text-slate-500">{c.count} styles</span>
               </div>
               <p class="mt-1 text-sm text-gray-500 dark:text-slate-400">{c.blurb}</p>
@@ -280,9 +316,7 @@ const categoryItemList = {
         </a>
       </div>
       <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-        {fallbackFeatured.map((p) => (
-          <ProductCard product={p} />
-        ))}
+        {fallbackFeatured.map((p) => <ProductCard product={p} />)}
       </div>
     </div>
   </section>
@@ -315,7 +349,9 @@ const categoryItemList = {
     <div class="max-w-7xl mx-auto px-4 sm:px-6">
       <div class="text-center max-w-2xl mx-auto mb-10">
         <p class="text-sm font-semibold uppercase tracking-widest text-blue-400 mb-2">Industries</p>
-        <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-white">Built for the Industries That Keep Things Running</h2>
+        <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-white">
+          Built for the Industries That Keep Things Running
+        </h2>
       </div>
       <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {
@@ -339,19 +375,23 @@ const categoryItemList = {
       tagline="FAQ"
       title="Frequently Asked Questions"
       subtitle="Questions about Workvigor workwear, sizing, customization and ordering."
-      items={faqs}
+      items={faqs.map((f) => ({ title: f.question, description: f.answer }))}
       columns={2}
     />
   </section>
 
   {/* CTA */}
   <CallToAction
-    actions={
+    actions={(
       <span class="flex gap-4 flex-wrap justify-center">
-        <a href="/contact" class="btn btn-primary">Get in Touch</a>
-        <a href="/products" class="btn btn-secondary dark:text-white">Browse the Catalog</a>
+        <a href="/contact" class="btn btn-primary">
+          Get in Touch
+        </a>
+        <a href="/products" class="btn btn-secondary dark:text-white">
+          Browse the Catalog
+        </a>
       </span>
-    }
+    )}
   >
     <Fragment slot="title">Ready to Outfit Your Team?</Fragment>
     <Fragment slot="subtitle">

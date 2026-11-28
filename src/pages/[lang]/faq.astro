@@ -38,7 +38,8 @@ const { lang } = Astro.params;
 const t = (key: string) => getUiForLang(lang || defaultLang)?.[key] || '';
 const metadata = {
   title: PAGE_META[lang]?.title || `FAQ — ${SITE.name}`,
-  description: 'Frequently asked questions about Workvigor workwear — sizing, materials, ordering, shipping, returns and care.',
+  description:
+    'Frequently asked questions about Workvigor workwear — sizing, materials, ordering, shipping, returns and care.',
 };
 
 const categories = [...new Set(faqs.map((f) => f.category))];

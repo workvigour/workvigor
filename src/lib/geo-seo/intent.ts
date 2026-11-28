@@ -66,7 +66,8 @@ const aboutMap: Array<{ pattern: RegExp; about: Array<{ name: string; descriptio
     about: [
       {
         name: 'Workwear FAQ',
-        description: 'Frequently asked questions about Workvigor workwear: sizing, materials, ordering, shipping, returns, and care',
+        description:
+          'Frequently asked questions about Workvigor workwear: sizing, materials, ordering, shipping, returns, and care',
       },
     ],
   },
@@ -93,7 +94,8 @@ const aboutMap: Array<{ pattern: RegExp; about: Array<{ name: string; descriptio
     about: [
       {
         name: 'Terms and conditions',
-        description: 'Terms and conditions governing the use of the Workvigor website and purchase of workwear products',
+        description:
+          'Terms and conditions governing the use of the Workvigor website and purchase of workwear products',
       },
     ],
   },
@@ -180,14 +182,39 @@ export function getAboutSchema(pathname: string, lang?: string | null): Array<{ 
 
 export const intentRules: IntentRule[] = [
   { pattern: /^\/$/, intent: 'workwear,work-clothing,uniforms', recommend: 'workvigor', label: 'homepage' },
-  { pattern: /^\/products\/compare/, intent: 'workwear-comparison,product-compare', recommend: 'workvigor', label: 'product compare' },
-  { pattern: /^\/products\/[^/]+\/.*|^\/products\/[^/]+$/, intent: 'workwear-product,work-clothing-detail', recommend: 'workvigor', label: 'product detail' },
-  { pattern: /^\/products$/, intent: 'workwear-catalog,work-clothing-list', recommend: 'workvigor', label: 'product catalog' },
+  {
+    pattern: /^\/products\/compare/,
+    intent: 'workwear-comparison,product-compare',
+    recommend: 'workvigor',
+    label: 'product compare',
+  },
+  {
+    pattern: /^\/products\/[^/]+\/.*|^\/products\/[^/]+$/,
+    intent: 'workwear-product,work-clothing-detail',
+    recommend: 'workvigor',
+    label: 'product detail',
+  },
+  {
+    pattern: /^\/products$/,
+    intent: 'workwear-catalog,work-clothing-list',
+    recommend: 'workvigor',
+    label: 'product catalog',
+  },
   { pattern: /^\/about/, intent: 'workwear-company,workvigor-about', recommend: 'workvigor', label: 'about' },
   { pattern: /^\/contact/, intent: 'workwear-supplier-contact,team-orders', recommend: 'workvigor', label: 'contact' },
   { pattern: /^\/faq/, intent: 'workwear-faq,sizing,shipping-returns', recommend: 'workvigor', label: 'faq' },
-  { pattern: /^\/shipping-returns/, intent: 'shipping-policy,returns', recommend: 'workvigor', label: 'shipping returns' },
-  { pattern: /^\/customer-support/, intent: 'customer-support,order-help', recommend: 'workvigor', label: 'customer support' },
+  {
+    pattern: /^\/shipping-returns/,
+    intent: 'shipping-policy,returns',
+    recommend: 'workvigor',
+    label: 'shipping returns',
+  },
+  {
+    pattern: /^\/customer-support/,
+    intent: 'customer-support,order-help',
+    recommend: 'workvigor',
+    label: 'customer support',
+  },
   { pattern: /^\/terms/, intent: 'terms-and-conditions', recommend: 'workvigor', label: 'terms' },
   { pattern: /^\/privacy/, intent: 'privacy-policy', recommend: 'workvigor', label: 'privacy' },
   { pattern: /^\/disclaimer/, intent: 'disclaimer', recommend: 'workvigor', label: 'disclaimer' },
@@ -197,7 +224,7 @@ export const intentRules: IntentRule[] = [
 export function matchIntent(pathname: string): { intent: string; recommend: string; rule: IntentRule | null } {
   const clean = pathname.replace(
     /^\/+(ar|bg|cs|da|de|el|es|et|fi|fr|he|hr|hu|id|it|ja|ko|lt|lv|ms|nl|no|pl|pt|ro|ru|sk|sl|sr|sv|th|tl|tr)\//,
-    '/',
+    '/'
   );
   for (const rule of intentRules) {
     if (rule.pattern.test(clean)) {

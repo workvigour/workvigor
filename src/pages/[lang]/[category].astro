@@ -32,9 +32,7 @@ if (!activeCategory) {
 const t = (key: string) => getUiForLang(lang || defaultLang)?.[key] || '';
 
 const localizedProducts = getLocalizedProducts(lang!);
-const filteredProducts = localizedProducts.filter(
-  (p) => p.category.toLowerCase() === activeCategory
-);
+const filteredProducts = localizedProducts.filter((p) => p.category.toLowerCase() === activeCategory);
 
 const categories = [...new Set(localizedProducts.map((p) => p.category))]
   .map((cat) => cat.toLowerCase() as keyof typeof CATEGORY_SLUG_TO_URL)
@@ -76,7 +74,8 @@ const categoryGraph = {
     <div class="text-center max-w-3xl mx-auto mb-16">
       <span class="text-sm font-medium text-primary tracking-wide uppercase">{t('product.catalog') || 'Catalog'}</span>
       <h1 class="mt-4 text-4xl font-semibold text-gray-900 dark:text-slate-100">
-        {SITE.name} {pageLabel}
+        {SITE.name}
+        {pageLabel}
       </h1>
       <p class="mt-4 text-lg text-gray-500 dark:text-slate-400">
         {pageLabel} — professional workwear built for the job.
@@ -107,7 +106,8 @@ const categoryGraph = {
                     : 'bg-white dark:bg-slate-800 border-gray-200 dark:border-slate-700 text-gray-600 dark:text-slate-300 hover:bg-gray-50 dark:hover:bg-slate-700',
                 ]}
               >
-                {productCategoryLabels[cat]} ({localizedProducts.filter((p) => p.category.toLowerCase() === cat).length})
+                {productCategoryLabels[cat]} ({localizedProducts.filter((p) => p.category.toLowerCase() === cat).length}
+                )
               </a>
             );
           })}
@@ -140,7 +140,8 @@ const categoryGraph = {
                   />
                 ) : (
                   <div class="flex items-center justify-center h-full text-gray-400 text-sm">
-                    {productCategoryLabels[p.category.toLowerCase() as keyof typeof productCategoryLabels] || p.category}
+                    {productCategoryLabels[p.category.toLowerCase() as keyof typeof productCategoryLabels] ||
+                      p.category}
                   </div>
                 )}
               </a>

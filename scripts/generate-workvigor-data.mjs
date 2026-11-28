@@ -6,7 +6,6 @@
 // Usage: node scripts/generate-workvigor-data.mjs [--no-images]
 import fs from 'node:fs';
 import path from 'node:path';
-import { execSync } from 'node:child_process';
 
 const ROOT = process.cwd();
 const DIR = path.join(ROOT, 'scripts', 'workvigor-scrape');
@@ -60,11 +59,17 @@ const firstSentence = (t) => {
 const catNames = (slug) => {
   const c = rawCategories.find((x) => x.slug === slug);
   if (!c) return new Set();
-  return new Set([...new Set((c.dom.items || []).map((i) => (i.name || '').trim()).filter(Boolean))].map(normalizeName));
+  return new Set(
+    [...new Set((c.dom.items || []).map((i) => (i.name || '').trim()).filter(Boolean))].map(normalizeName)
+  );
 };
 const chefSet = catNames('chefwear');
 const medicalSet = catNames('medical-wear');
-const frSet = new Set([...catNames('flame-resistance'), ...catNames('copy-of-electric-utility'), ...catNames('copy-of-chemical-splash')]);
+const frSet = new Set([
+  ...catNames('flame-resistance'),
+  ...catNames('copy-of-electric-utility'),
+  ...catNames('copy-of-chemical-splash'),
+]);
 const accSet = catNames('copy-of-accessories');
 
 const CATEGORY_LABELS = {
@@ -91,8 +96,10 @@ function assignCategory(name) {
   if (chefSet.has(n)) return 'chefwear';
   if (medicalSet.has(n)) return 'medical-wear';
   if (/hi[- ]?vis|high[- ]visibility|enhanced visibility|reflective/i.test(n)) return 'high-visibility';
-  if (frSet.has(n) || /\bFR\b|flame|arc rated|arc-rated|nomex|molten metal|welding|fire/i.test(n)) return 'flame-resistance';
-  if (accSet.has(n) || /hat|cap |cap$|beanie|bandana|balaclava|face covering|hard hat liner|gloves/i.test(n)) return 'accessories';
+  if (frSet.has(n) || /\bFR\b|flame|arc rated|arc-rated|nomex|molten metal|welding|fire/i.test(n))
+    return 'flame-resistance';
+  if (accSet.has(n) || /hat|cap |cap$|beanie|bandana|balaclava|face covering|hard hat liner|gloves/i.test(n))
+    return 'accessories';
   if (/women/i.test(n)) return 'women';
   if (/men/i.test(n)) return 'men';
   return 'accessories';
@@ -101,73 +108,148 @@ function assignCategory(name) {
 // ---------- per-category copy templates ----------
 const COPY = {
   men: {
-    problem: 'Work crews need durable, comfortable men\u2019s workwear that survives daily shifts, repeated washing and demanding job sites.',
+    problem:
+      'Work crews need durable, comfortable men\u2019s workwear that survives daily shifts, repeated washing and demanding job sites.',
     audience: 'Safety managers, procurement teams and distributors outfitting male industrial, trade and field crews.',
-    useCases: ['Daily industrial and trade work', 'Construction and field operations', 'Uniform programs for workforce teams'],
-    comparison: 'Compared with generic off-the-shelf workwear, Workvigor men\u2019s garments are purpose-built for professional use, with reinforced construction and fabrics selected for long service life.',
+    useCases: [
+      'Daily industrial and trade work',
+      'Construction and field operations',
+      'Uniform programs for workforce teams',
+    ],
+    comparison:
+      'Compared with generic off-the-shelf workwear, Workvigor men\u2019s garments are purpose-built for professional use, with reinforced construction and fabrics selected for long service life.',
     faq: [
-      { q: 'What sizes are available?', a: 'This style is produced in a range of standard sizes; contact us for the current size availability and size chart.' },
-      { q: 'Can this product be customized for our team?', a: 'Yes. Workvigor supports custom colors, logos and labeling for team and uniform orders. Contact us for details.' },
+      {
+        q: 'What sizes are available?',
+        a: 'This style is produced in a range of standard sizes; contact us for the current size availability and size chart.',
+      },
+      {
+        q: 'Can this product be customized for our team?',
+        a: 'Yes. Workvigor supports custom colors, logos and labeling for team and uniform orders. Contact us for details.',
+      },
     ],
   },
   women: {
-    problem: 'Women in industrial, medical and service roles need workwear with a real women\u2019s fit \u2014 not a smaller men\u2019s cut \u2014 without giving up durability or protection.',
-    audience: 'Safety managers, procurement teams and distributors outfitting women in industrial, service and professional roles.',
-    useCases: ['Women\u2019s-fit industrial workwear', 'Service and facility uniforms', 'Professional team apparel programs'],
-    comparison: 'Compared with unisex or men\u2019s-sized alternatives, Workvigor women\u2019s styles are patterned for a women\u2019s silhouette while keeping the same work-grade fabrics and construction.',
+    problem:
+      'Women in industrial, medical and service roles need workwear with a real women\u2019s fit \u2014 not a smaller men\u2019s cut \u2014 without giving up durability or protection.',
+    audience:
+      'Safety managers, procurement teams and distributors outfitting women in industrial, service and professional roles.',
+    useCases: [
+      'Women\u2019s-fit industrial workwear',
+      'Service and facility uniforms',
+      'Professional team apparel programs',
+    ],
+    comparison:
+      'Compared with unisex or men\u2019s-sized alternatives, Workvigor women\u2019s styles are patterned for a women\u2019s silhouette while keeping the same work-grade fabrics and construction.',
     faq: [
-      { q: 'What sizes are available?', a: 'This style is produced in a range of standard women\u2019s sizes; contact us for the current size availability and size chart.' },
-      { q: 'Can this product be customized for our team?', a: 'Yes. Workvigor supports custom colors, logos and labeling for team and uniform orders. Contact us for details.' },
+      {
+        q: 'What sizes are available?',
+        a: 'This style is produced in a range of standard women\u2019s sizes; contact us for the current size availability and size chart.',
+      },
+      {
+        q: 'Can this product be customized for our team?',
+        a: 'Yes. Workvigor supports custom colors, logos and labeling for team and uniform orders. Contact us for details.',
+      },
     ],
   },
   'high-visibility': {
-    problem: 'Crews working near traffic, heavy equipment or low-light operations need high visibility garments that keep workers seen, shift after shift.',
+    problem:
+      'Crews working near traffic, heavy equipment or low-light operations need high visibility garments that keep workers seen, shift after shift.',
     audience: 'Safety managers and procurement teams for road work, warehousing, logistics and utility crews.',
-    useCases: ['Roadside and traffic-adjacent work', 'Warehouse and logistics operations', 'Utility and infrastructure crews'],
-    comparison: 'Compared with standard workwear, high visibility styles use conspicuity materials and colorways so workers stay visible in daylight and low light.',
+    useCases: [
+      'Roadside and traffic-adjacent work',
+      'Warehouse and logistics operations',
+      'Utility and infrastructure crews',
+    ],
+    comparison:
+      'Compared with standard workwear, high visibility styles use conspicuity materials and colorways so workers stay visible in daylight and low light.',
     faq: [
-      { q: 'Is this garment suitable for roadside work?', a: 'This style is designed for high-visibility applications. Confirm the applicable standard and class for your worksite before ordering.' },
-      { q: 'What sizes are available?', a: 'Produced in a range of standard sizes; contact us for current size availability and decoration options.' },
+      {
+        q: 'Is this garment suitable for roadside work?',
+        a: 'This style is designed for high-visibility applications. Confirm the applicable standard and class for your worksite before ordering.',
+      },
+      {
+        q: 'What sizes are available?',
+        a: 'Produced in a range of standard sizes; contact us for current size availability and decoration options.',
+      },
     ],
   },
   'flame-resistance': {
-    problem: 'Workers exposed to flame, arc flash, molten metal or other thermal hazards need flame resistant garments that do not ignite and keep protection through the garment\u2019s life.',
-    audience: 'Safety managers and procurement teams for electric utility, oil and gas, welding, chemical and industrial operations.',
-    useCases: ['Electric utility and arc-flash exposure', 'Oil, gas and chemical operations', 'Welding and hot-work environments'],
-    comparison: 'Compared with non-FR workwear, flame resistant styles are made with FR fabrics that resist ignition and self-extinguish \u2014 protection that ordinary cotton or polyester cannot provide.',
+    problem:
+      'Workers exposed to flame, arc flash, molten metal or other thermal hazards need flame resistant garments that do not ignite and keep protection through the garment\u2019s life.',
+    audience:
+      'Safety managers and procurement teams for electric utility, oil and gas, welding, chemical and industrial operations.',
+    useCases: [
+      'Electric utility and arc-flash exposure',
+      'Oil, gas and chemical operations',
+      'Welding and hot-work environments',
+    ],
+    comparison:
+      'Compared with non-FR workwear, flame resistant styles are made with FR fabrics that resist ignition and self-extinguish \u2014 protection that ordinary cotton or polyester cannot provide.',
     faq: [
-      { q: 'Is this garment flame resistant?', a: 'Yes. This style is part of the Workvigor flame resistant line, built with FR fabrics for thermal-hazard environments.' },
-      { q: 'What sizes are available?', a: 'Produced in a range of standard sizes; contact us for current size availability and the applicable FR specifications.' },
+      {
+        q: 'Is this garment flame resistant?',
+        a: 'Yes. This style is part of the Workvigor flame resistant line, built with FR fabrics for thermal-hazard environments.',
+      },
+      {
+        q: 'What sizes are available?',
+        a: 'Produced in a range of standard sizes; contact us for current size availability and the applicable FR specifications.',
+      },
     ],
   },
   'medical-wear': {
-    problem: 'Medical, laboratory and nursing professionals need garments that stay professional through long shifts, frequent laundering and strict hygiene requirements.',
+    problem:
+      'Medical, laboratory and nursing professionals need garments that stay professional through long shifts, frequent laundering and strict hygiene requirements.',
     audience: 'Purchasing teams for hospitals, clinics, laboratories, dental practices and senior-care facilities.',
     useCases: ['Hospitals and clinics', 'Laboratory and research work', 'Nursing and care facilities'],
-    comparison: 'Compared with general-purpose uniforms, medical styles use fabrics selected for frequent laundering, comfort through long shifts and a professional appearance.',
+    comparison:
+      'Compared with general-purpose uniforms, medical styles use fabrics selected for frequent laundering, comfort through long shifts and a professional appearance.',
     faq: [
-      { q: 'Is this garment suitable for clinical use?', a: 'Yes. This style is part of the Workvigor medical wear line for clinical, lab and care environments.' },
-      { q: 'Can we order with our facility branding?', a: 'Yes. Workvigor supports custom colors, logos and labeling for facility and team orders.' },
+      {
+        q: 'Is this garment suitable for clinical use?',
+        a: 'Yes. This style is part of the Workvigor medical wear line for clinical, lab and care environments.',
+      },
+      {
+        q: 'Can we order with our facility branding?',
+        a: 'Yes. Workvigor supports custom colors, logos and labeling for facility and team orders.',
+      },
     ],
   },
   chefwear: {
-    problem: 'Kitchen and hospitality crews need chefwear that stands up to heat, stains and long service shifts while looking professional front-of-house.',
+    problem:
+      'Kitchen and hospitality crews need chefwear that stands up to heat, stains and long service shifts while looking professional front-of-house.',
     audience: 'Purchasing teams for restaurants, hotels, catering operations and commercial kitchens.',
     useCases: ['Restaurant and hotel kitchens', 'Catering and event service', 'Front-of-house culinary teams'],
-    comparison: 'Compared with generic kitchen apparel, Workvigor chefwear uses stain-resistant, easy-care fabrics and classic culinary styling built for commercial laundering.',
+    comparison:
+      'Compared with generic kitchen apparel, Workvigor chefwear uses stain-resistant, easy-care fabrics and classic culinary styling built for commercial laundering.',
     faq: [
-      { q: 'Is this garment suitable for commercial kitchens?', a: 'Yes. This style is part of the Workvigor chefwear line, built for the heat and wear of professional kitchens.' },
-      { q: 'Can we add our restaurant logo?', a: 'Yes. Workvigor supports custom colors, logos and labeling for restaurant and hospitality orders.' },
+      {
+        q: 'Is this garment suitable for commercial kitchens?',
+        a: 'Yes. This style is part of the Workvigor chefwear line, built for the heat and wear of professional kitchens.',
+      },
+      {
+        q: 'Can we add our restaurant logo?',
+        a: 'Yes. Workvigor supports custom colors, logos and labeling for restaurant and hospitality orders.',
+      },
     ],
   },
   accessories: {
-    problem: 'A complete workwear program needs the accessories \u2014 headwear, gloves, face coverings and support pieces \u2014 that keep crews protected and comfortable.',
-    audience: 'Safety managers, procurement teams and distributors completing workwear programs for industrial, service and outdoor crews.',
+    problem:
+      'A complete workwear program needs the accessories \u2014 headwear, gloves, face coverings and support pieces \u2014 that keep crews protected and comfortable.',
+    audience:
+      'Safety managers, procurement teams and distributors completing workwear programs for industrial, service and outdoor crews.',
     useCases: ['Completing team workwear programs', 'Seasonal and weather protection', 'Jobsite comfort and coverage'],
-    comparison: 'Compared with consumer accessories, Workvigor accessories are made for work environments, with work-grade materials and construction.',
+    comparison:
+      'Compared with consumer accessories, Workvigor accessories are made for work environments, with work-grade materials and construction.',
     faq: [
-      { q: 'What material is this accessory made from?', a: 'See the product description for material details, or contact us for specifications.' },
-      { q: 'Can we order accessories with our branding?', a: 'Yes. Workvigor supports custom colors and labeling for team orders.' },
+      {
+        q: 'What material is this accessory made from?',
+        a: 'See the product description for material details, or contact us for specifications.',
+      },
+      {
+        q: 'Can we order accessories with our branding?',
+        a: 'Yes. Workvigor supports custom colors and labeling for team orders.',
+      },
     ],
   },
 };
@@ -363,7 +445,10 @@ for (const c of catalog) {
   const label = CATEGORY_LABELS[c.category];
   const copy = COPY[c.category];
   const mainImg = c.localImages && c.localImages[0] ? c.localImages[0] : '/images/workvigor/products/default.webp';
-  const gallery = (c.localImages || []).slice(1).map((u) => `  - url: ${u}\n    alt: ${yamlStr(c.name)}`).join('\n');
+  const gallery = (c.localImages || [])
+    .slice(1)
+    .map((u) => `  - url: ${u}\n    alt: ${yamlStr(c.name)}`)
+    .join('\n');
   const bodyDesc = c.desc || '';
   const priceStr = c.price ? `$${c.price}` : 'Contact us';
   const mdx = `---
