@@ -182,7 +182,6 @@ All Workers must stay **under 3 MB** (uncompressed code + static assets). Load d
 | `seo-gate.yml`                | PR/push/cron   | Build-after SEO gate (`scripts/05_ci_gate.py`)                                                                                                       |
 | `r2-prune.yml`                | Manual         | R2 orphan prune (`plan` / `apply`)                                                                                                                   |
 | `r2-connect-domain.yml`       | Manual         | Attach `assets.workvigor.com` to the R2 bucket (`plan` / `apply` / `verify`)                                                                         |
-| `r2-cleanup-stray.yml`        | Manual         | Delete the stray duplicate bucket in a second account (`plan` / `apply`)                                                                             |
 | `cloudflare-www-redirect.yml` | Manual         | `www` → apex 301 ruleset                                                                                                                             |
 
 ### 4.0 One-time Cloudflare Provisioning Checklist
@@ -199,7 +198,7 @@ Fresh accounts hit three silent gaps during first bring-up (missing Pages projec
 | 6   | Pages project `workvigor`                                                                                                | Auto (`deploy.yml` "Ensure Pages project exists")           | —                                                                               |
 | 7   | Vectorize index `ai-index-v2` (1024-dim cosine)                                                                          | Auto (`deploy.yml` / `ai-index.yml`)                        | —                                                                               |
 
-Serving chain for static assets: page HTML uses `/images/...` → Pages Functions middleware (`functions/_middleware.ts`) 301s to `assets.workvigor.com/...` (step 2) → R2 public custom domain. Steps 2 and 4 must land in the **account that owns the `workvigor.com` zone** — a same-named resource in a second Cloudflare account is the silent failure mode this checklist exists for (the wrong account's dashboard happily shows "Active" while the authoritative nameservers have no record). Step 4 (Pages domain binding) remains a dashboard-only step.
+Serving chain for static assets: page HTML uses `/images/...` → Pages Functions middleware (`functions/_middleware.ts`) 301s to `assets.workvigor.com/...` (step 2) → R2 public custom domain. Steps 2 and 4 must land in the **account that owns the `workvigor.com` zone**. Do not trust the dashboard for step 2: during bring-up the R2 attach showed the custom domain as "Active" while the DNS record was never created, so `assets.workvigor.com` did not resolve and every image on the site was broken with no build failure — run **`r2-connect-domain.yml`** instead (attaches via the API, ensures the proxied CNAME, waits for SSL, probes the live URL). Step 4 (Pages domain binding) remains a dashboard-only step.
 
 ### 4.1 GitHub Repository Secrets
 
@@ -229,7 +228,6 @@ All secrets below must exist under **Settings → Secrets and variables → Acti
 | Secret                        | Used by                       | Notes                                                                                                                                                                                                                         |
 | ----------------------------- | ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `CLOUDFLARE_RULES_TOKEN`      | `cloudflare-www-redirect.yml` | Dedicated token with Single Redirects Edit + DNS Read; falls back to `CLOUDFLARE_API_TOKEN`                                                                                                                                   |
-| `CLOUDFLARE_STRAY_TOKEN`      | `r2-cleanup-stray.yml`        | Token created IN the stray (second) account with Workers R2 Storage Edit; falls back to `CLOUDFLARE_API_TOKEN` (works only when that token covers the stray account)                                                          |
 | `CONTACT_FROM_NAME`           | contact-worker                | Sender display name; defaults to "Workvigor Contact". **Not synced by deploy** — set via `wrangler secret put` if needed                                                                                                      |
 | `GITHUB_TOKEN` (admin-worker) | admin-worker GitHub CRUD      | Fine-grained PAT (contents r/w on `workvigour/workvigor`). **Not synced by deploy** — set via `wrangler secret put GITHUB_TOKEN -c workers/admin-worker/wrangler.toml`; used only as fallback when no cookie token is present |
 

@@ -60,7 +60,7 @@ const BUCKET = 'workvigor-assets';
 const API = 'https://api.cloudflare.com/client/v4';
 const NEWS_SITEMAP = 'https://workvigor.com/sitemap-news.xml';
 const TOKEN = process.env.CLOUDFLARE_API_TOKEN;
-const ACCOUNT_ID = process.env.CLOUDFLARE_ACCOUNT_ID || '2ac0f11c5362bbba3a7b34693dd56ba4';
+const ACCOUNT_ID = process.env.CLOUDFLARE_ACCOUNT_ID || '';
 
 /** Directories `fast-upload-r2.mjs` syncs, i.e. the only keys we may own. */
 const SYNCED = ['images', 'files', 'data'];
@@ -92,8 +92,8 @@ const prefixes = argv
   .filter(Boolean);
 const maxDelete = Number((argv.find((a) => a.startsWith('--max-delete=')) || '').split('=')[1] || 50);
 
-if (!TOKEN) {
-  console.error('[r2-prune] CLOUDFLARE_API_TOKEN is not set');
+if (!TOKEN || !ACCOUNT_ID) {
+  console.error('[r2-prune] CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID are both required');
   process.exit(1);
 }
 

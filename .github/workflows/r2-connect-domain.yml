@@ -4,11 +4,11 @@ name: R2 connect domain
 # custom domains API (scripts/r2-connect-domain.mjs).
 #
 # Why a workflow instead of the dashboard: R2 custom domains have no wrangler
-# command, and the dashboard flow depends on being logged into the exact
-# account that owns BOTH the zone and the bucket. During bring-up the domain
-# was connected in a second Cloudflare account (empty bucket, no live zone) —
-# it showed "Active" there while the authoritative nameservers had no record,
-# so every image on the site was broken with no build failure.
+# command, and the dashboard attach can report "Active" while it never created
+# the DNS record — during bring-up that silently broke every image on the site
+# (assets.workvigor.com did not resolve) with no build failure. The script
+# attaches via the API, ensures the proxied CNAME, waits for SSL and probes
+# the live URL instead of trusting the dashboard status.
 #
 # mode: plan = show state only, apply = attach + ensure DNS + wait for active,
 # verify = fail unless the domain is attached, active and serving.

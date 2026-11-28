@@ -5,12 +5,10 @@
  * Attach the assets custom domain to the workvigor-assets R2 bucket through
  * the R2 custom domains API, in the account CI deploys to.
  *
- * Why: R2 custom domains have no wrangler command, and the dashboard flow
- * depends on being logged into the exact account that owns BOTH the zone and
- * the bucket. That bit us during bring-up: the domain was connected in a
- * second Cloudflare account (empty bucket, no live zone), showed "Active" in
- * that account's dashboard, while the authoritative nameservers had no record
- * at all — every image on the site was broken with no build failure.
+ * Why: R2 custom domains have no wrangler command, and the dashboard attach
+ * can report "Active" while it never created the DNS record — during bring-up
+ * that silently broke every image on the site (assets.workvigor.com did not
+ * resolve) with no build failure.
  *
  * The script therefore never guesses: it resolves the zone by name, refuses to
  * continue unless the zone lives in CLOUDFLARE_ACCOUNT_ID, attaches the domain

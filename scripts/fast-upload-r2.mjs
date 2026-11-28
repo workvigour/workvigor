@@ -11,11 +11,16 @@ const ROOT = path.resolve(__dirname, '..');
 const PUBLIC_DIR = path.join(ROOT, 'public');
 const BUCKET = 'workvigor-assets';
 const API_TOKEN = process.env.CLOUDFLARE_API_TOKEN;
-const ACCOUNT_ID = process.env.CLOUDFLARE_ACCOUNT_ID || '2ac0f11c5362bbba3a7b34693dd56ba4';
+const ACCOUNT_ID = process.env.CLOUDFLARE_ACCOUNT_ID || '';
 const ASSET_BASE = process.env.ASSETS_BASE_URL || 'https://assets.workvigor.com';
 // Required only for the post-deploy edge-cache purge of data/*. If unset, the
 // purge step is skipped (deploy still succeeds, but stale data may be cached).
 const ZONE_ID = process.env.CLOUDFLARE_ZONE_ID;
+
+if (!API_TOKEN || !ACCOUNT_ID) {
+  console.error('[upload] CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID are both required.');
+  process.exit(1);
+}
 
 // Directories to sync. `force: true` means always re-upload (used for data/*.json
 // whose content changes on every build). The others are incremental: skipped
