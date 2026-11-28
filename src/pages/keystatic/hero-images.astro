@@ -12,10 +12,10 @@ const isDefault = locale === 'en';
 const file = siteFileForLocale('src/data/site/hero-images.yaml', locale);
 
 let images: string[] = [
-  '/images/workvigor/products/workstyleplus-men-hoodie-hi-vis-1.webp',
-  '/images/workvigor/products/workstyleplus-men-s-fr-knit-henley-1.webp',
-  '/images/workvigor/products/workstyleplus-women-pants-wwp1-1.webp',
-  '/images/workvigor/products/workstyleplus-unisex-classic-long-sleeve-chef-coats-1.webp',
+  '/images/workvigor/products/workvigor-men-hoodie-hi-vis-1.webp',
+  '/images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp',
+  '/images/workvigor/products/workvigor-women-pants-wwp1-1.webp',
+  '/images/workvigor/products/workvigor-unisex-classic-long-sleeve-chef-coats-1.webp',
 ];
 let sha = '';
 let loadError: string | null = null;
@@ -106,7 +106,7 @@ if (token) {
         >
         <p class="mt-2 text-xs text-gray-500">
           One image path per line. Relative to site root (e.g. <code class="font-mono"
-            >/images/workvigor/products/workstyleplus-men-hoodie-hi-vis-1.webp</code
+            >/images/workvigor/products/workvigor-men-hoodie-hi-vis-1.webp</code
           >).
         </p>
       </div>

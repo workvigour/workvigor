@@ -193,8 +193,8 @@ async function handleAdmin(request: Request, env: Env, path: string, admin: Admi
   const token = cookieToken || env.GITHUB_TOKEN || '';
   if (!token) return json({ error: 'GitHub token not configured' }, 500);
 
-  const owner = env.GITHUB_OWNER || 'workvigor';
-  const repo = env.GITHUB_REPO || 'official';
+  const owner = env.GITHUB_OWNER || 'workvigour';
+  const repo = env.GITHUB_REPO || 'workvigor';
   const api = `https://api.github.com/repos/${owner}/${repo}`;
 
   if (path === '/api/admin/pages' && request.method === 'POST') {

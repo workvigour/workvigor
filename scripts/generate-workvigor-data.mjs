@@ -25,9 +25,21 @@ const rawCategories = readJsonl('categories.jsonl');
 console.log(`products: ${rawProducts.length}, categories: ${rawCategories.length}`);
 
 // ---------- helpers ----------
+// Brand normalization: the Wix source used "WorkVigour" / "WorkStylePlus" /
+// "work-style-plus" spellings; the brand is uniformly "Workvigor" everywhere.
+const BRAND_TEXT_RE = /work[\s_-]*vigour|work[\s_-]*style[\s_-]*plus/gi;
+const normalizeText = (s) => String(s || '').replace(BRAND_TEXT_RE, 'Workvigor');
+
+const normalizeSlug = (s) =>
+  String(s || '')
+    .replace(/work-style-plus-/g, 'workvigor-')
+    .replace(/workstyleplus-/g, 'workvigor-')
+    .replace(/workstyleplus/g, 'workvigor-')
+    .replace(/workvigour/g, 'workvigor')
+    .replace(/--+/g, '-');
+
 const normalizeName = (n) =>
-  n
-    .replace(/WorkVigour/g, 'Workvigor')
+  normalizeText(n)
     .replace(/\s+/g, ' ')
     .replace(/\s*-\s*W([MHLPSC])(\d+)/g, '-W$1$2')
     .trim();
@@ -162,13 +174,16 @@ const COPY = {
 
 // ---------- build catalog ----------
 const catalog = rawProducts.map((p) => {
-  const name = normalizeName(p.dom.name || p.slug);
+  const rawSlug = p.slug;
+  const slug = normalizeSlug(p.slug);
+  const name = normalizeName(p.dom.name || slug);
   const category = assignCategory(name);
   const price = cleanPrice(p.dom.price);
-  const desc = (p.dom.descriptionText || '').trim();
+  const desc = normalizeText(p.dom.descriptionText || '').trim();
   const summary = firstSentence(desc) || `${name} from Workvigor.`;
   return {
-    slug: p.slug,
+    rawSlug,
+    slug,
     name,
     category,
     price,
@@ -176,9 +191,9 @@ const catalog = rawProducts.map((p) => {
     desc,
     summary,
     images: p.sitemapImages || [],
-    ogDesc: p.dom.ogDesc || null,
-    optionsText: p.dom.optionsText || null,
-    mainText: p.dom.mainText || null,
+    ogDesc: normalizeText(p.dom.ogDesc || '') || null,
+    optionsText: normalizeText(p.dom.optionsText || '') || null,
+    mainText: normalizeText(p.dom.mainText || '') || null,
   };
 });
 
@@ -187,6 +202,20 @@ for (const c of catalog) catCount[c.category] = (catCount[c.category] || 0) + 1;
 console.log('category distribution:', catCount);
 
 fs.writeFileSync(path.join(DIR, 'catalog.json'), JSON.stringify(catalog, null, 2));
+
+// ---------- rename existing images from raw (Wix) slugs to normalized slugs ----------
+let renamed = 0;
+for (const c of catalog) {
+  if (c.rawSlug === c.slug) continue;
+  for (let i = 1; i <= 30; i++) {
+    const from = path.join(IMG_DIR, `${c.rawSlug}-${i}.webp`);
+    if (fs.existsSync(from)) {
+      fs.renameSync(from, path.join(IMG_DIR, `${c.slug}-${i}.webp`));
+      renamed++;
+    }
+  }
+}
+console.log(`renamed ${renamed} existing image files to normalized slugs`);
 
 // ---------- download images ----------
 for (const c of catalog) {

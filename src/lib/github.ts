@@ -40,8 +40,8 @@ function getEnv(key: string, fallback: string): string {
   }
 }
 
-const REPO_OWNER = getEnv('GITHUB_OWNER', 'workvigor');
-const REPO_NAME = getEnv('GITHUB_REPO', 'official');
+const REPO_OWNER = getEnv('GITHUB_OWNER', 'workvigour');
+const REPO_NAME = getEnv('GITHUB_REPO', 'workvigor');
 const DEFAULT_BRANCH = 'main';
 const REQUEST_TIMEOUT_MS = 12000;
 const COMMIT_AUTHOR_NAME = 'Workvigor Admin';
