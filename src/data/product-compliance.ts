@@ -5,68 +5,36 @@ export interface ProductCompliance {
   warranty: string;
 }
 
-const complianceByCategory: Record<string, ProductCompliance> = {
-  sup: {
-    certs: [
-      { label: 'CE', standard: 'EN 6185-1:2018', body: 'TÜV Rheinland' },
-      { label: 'ISO 9001:2015', body: 'SGS' },
-      { label: 'UKCA', body: 'Intertek' },
-    ],
-    materialCompliance: ['REACH (EU)', 'RoHS (EU)', 'California Prop 65'],
-    testStandards: ['ASTM D751 (Tensile)', 'ASTM G154 (UV Aging)', 'ISO 4646 (Cold Crack)'],
-    warranty: '2 years against manufacturing defects',
-  },
-  rib: {
-    certs: [
-      { label: 'CE', standard: '2013/53/EU (RCD)', body: 'TÜV Rheinland' },
-      { label: 'ISO 9001:2015', body: 'SGS' },
-      { label: 'BSCI', body: 'Intertek' },
-      { label: 'UKCA', body: 'Intertek' },
-    ],
-    materialCompliance: ['REACH (EU)', 'RoHS (EU)', 'California Prop 65'],
-    testStandards: ['ISO 6185 (RIB Safety)', 'ASTM D751 (Seam Strength)', 'ISO 12217 (Stability)'],
-    warranty: '5 years against manufacturing defects',
-  },
-  inflatable: {
-    certs: [
-      { label: 'CE', standard: 'EN 6185-1:2018', body: 'TÜV Rheinland' },
-      { label: 'ISO 9001:2015', body: 'SGS' },
-      { label: 'UKCA', body: 'Intertek' },
-    ],
-    materialCompliance: ['REACH (EU)', 'RoHS (EU)', 'California Prop 65'],
-    testStandards: ['ASTM D751 (Tensile/Seam)', 'ASTM G154 (UV Aging)', 'ISO 4646 (Cold Crack)'],
-    warranty: '5 years against manufacturing defects',
-  },
-  accessory: {
-    certs: [
-      { label: 'CE', body: 'TÜV Rheinland' },
-      { label: 'ISO 9001:2015', body: 'SGS' },
-    ],
-    materialCompliance: ['REACH (EU)', 'RoHS (EU)'],
-    testStandards: ['Product-specific safety testing per EU directive'],
-    warranty: '2 years against manufacturing defects',
-  },
-  kayak: {
-    certs: [
-      { label: 'CE', standard: 'EN 6185-1:2018', body: 'TÜV Rheinland' },
-      { label: 'ISO 9001:2015', body: 'SGS' },
-      { label: 'UKCA', body: 'Intertek' },
-    ],
-    materialCompliance: ['REACH (EU)', 'RoHS (EU)', 'California Prop 65'],
-    testStandards: ['ASTM D751 (Tensile/Seam)', 'ASTM G154 (UV Aging)', 'ISO 4646 (Cold Crack)'],
-    warranty: '5 years against manufacturing defects',
-  },
+const BASE_COMPLIANCE: ProductCompliance = {
+  certs: [],
+  materialCompliance: [],
+  testStandards: [],
+  warranty: 'Manufacturer warranty against defects in materials and workmanship',
 };
 
-const defaultCompliance: ProductCompliance = {
-  certs: [
-    { label: 'CE', body: 'TÜV Rheinland' },
-    { label: 'ISO 9001:2015', body: 'SGS' },
-  ],
-  materialCompliance: ['REACH (EU)', 'RoHS (EU)'],
-  testStandards: ['Product-specific testing per applicable standards'],
-  warranty: 'Standard manufacturer warranty',
+const complianceByCategory: Record<string, ProductCompliance> = {
+  men: { ...BASE_COMPLIANCE },
+  women: { ...BASE_COMPLIANCE },
+  'high-visibility': {
+    ...BASE_COMPLIANCE,
+    testStandards: ['Conspicuity materials selected for daytime and low-light visibility'],
+  },
+  'flame-resistance': {
+    ...BASE_COMPLIANCE,
+    testStandards: ['Built with flame resistant (FR) fabrics for thermal-hazard environments'],
+  },
+  'medical-wear': {
+    ...BASE_COMPLIANCE,
+    testStandards: ['Fabrics selected for frequent commercial laundering and hygiene requirements'],
+  },
+  chefwear: {
+    ...BASE_COMPLIANCE,
+    testStandards: ['Easy-care, stain-resistant fabrics selected for commercial kitchen use'],
+  },
+  accessories: { ...BASE_COMPLIANCE },
 };
+
+const defaultCompliance: ProductCompliance = { ...BASE_COMPLIANCE };
 
 export function getProductCompliance(category?: string): ProductCompliance {
   if (!category) return defaultCompliance;
