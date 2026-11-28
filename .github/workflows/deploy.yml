@@ -63,6 +63,15 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
 
+      - name: Ensure Pages project exists
+        if: steps.guard.outputs.enabled == 'true'
+        # Idempotent: `project create` fails when the project already exists,
+        # which is expected on every run after the first successful create.
+        run: npx wrangler pages project create workvigor --production-branch main || echo "[pages] project 'workvigor' already exists — continuing"
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
       - name: Deploy Pages
         if: steps.guard.outputs.enabled == 'true'
         run: npx wrangler pages deploy dist/ --project-name workvigor
