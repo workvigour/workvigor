@@ -1,0 +1,108 @@
+name: R2 cleanup stray bucket
+
+# Deletes the stray duplicate R2 bucket (and its custom-domain binding) left in
+# a SECOND Cloudflare account during bring-up (scripts/r2-cleanup-stray.mjs).
+#
+# Why: the assets custom domain was first connected in the wrong account — an
+# empty twin bucket "workvigor-assets" whose dashboard shows a misleading
+# "Active" domain. The real binding lives in the CI account
+# (r2-connect-domain.yml); the stray twin only invites a future mis-click.
+#
+# Safety: the script refuses to run against the CI account
+# (CLOUDFLARE_ACCOUNT_ID), refuses non-empty buckets, and requires the bucket
+# name in the `confirm` input. A post-run assert re-checks that the live site
+# still serves the probe image (production untouched).
+#
+# Token: the deploy token works only when it covers the stray account too.
+# Otherwise create a token IN that account (My Profile → API Tokens → Create
+# Token → Custom: Account → Workers R2 Storage → Edit, scoped to it) and add it
+# as the CLOUDFLARE_STRAY_TOKEN repository secret; the workflow prefers it.
+
+on:
+  workflow_dispatch:
+    inputs:
+      account_id:
+        description: 'Stray account ID to clean up (NOT the CI account)'
+        type: string
+        default: '0fac92320c7b04d09bbd1efcf5316835'
+      bucket:
+        description: 'Stray bucket to delete'
+        type: string
+        default: 'workvigor-assets'
+      domain:
+        description: 'Custom domain to detach first'
+        type: string
+        default: 'assets.workvigor.com'
+      mode:
+        description: 'plan = show state only, apply = detach domain + delete the empty bucket'
+        type: choice
+        options:
+          - plan
+          - apply
+        default: plan
+      confirm:
+        description: 'Apply mode only: type the bucket name to confirm deletion'
+        type: string
+        default: ''
+
+permissions:
+  contents: read
+
+concurrency:
+  group: r2-cleanup-stray
+  cancel-in-progress: false
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Check for Cloudflare credentials
+        id: guard
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_STRAY_TOKEN || secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -n "$CLOUDFLARE_API_TOKEN" ] && [ -n "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "::error::CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID not set."
+          fi
+
+      - name: Cleanup stray bucket (${{ inputs.mode }})
+        if: steps.guard.outputs.enabled == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_STRAY_TOKEN || secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_STRAY_ACCOUNT_ID: ${{ inputs.account_id }}
+          CF_BUCKET: ${{ inputs.bucket }}
+          CF_DOMAIN: ${{ inputs.domain }}
+        run: |
+          node scripts/r2-cleanup-stray.mjs \
+            --${{ inputs.mode }} \
+            ${{ inputs.mode == 'apply' && format('--confirm={0}', inputs.confirm) || '' }}
+
+      # The stray bucket being gone is not proof production survived: require
+      # the live probe object again, straight through the serving chain.
+      - name: Assert the live site still serves images
+        if: steps.guard.outputs.enabled == 'true' && inputs.mode == 'apply'
+        run: |
+          probe='https://workvigor.com/images/workvigor/products/comfort-knit-t-shirt-1.webp'
+          for attempt in 1 2 3; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' -L --max-time 20 "$probe" || true)
+            echo "attempt $attempt: HTTP $code $probe"
+            if [ "$code" = "200" ]; then
+              echo "::notice::production image chain intact (HTTP 200)"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::the live image chain broke — investigate immediately"
+          exit 1

@@ -182,6 +182,7 @@ All Workers must stay **under 3 MB** (uncompressed code + static assets). Load d
 | `seo-gate.yml`                | PR/push/cron   | Build-after SEO gate (`scripts/05_ci_gate.py`)                                                                                                       |
 | `r2-prune.yml`                | Manual         | R2 orphan prune (`plan` / `apply`)                                                                                                                   |
 | `r2-connect-domain.yml`       | Manual         | Attach `assets.workvigor.com` to the R2 bucket (`plan` / `apply` / `verify`)                                                                         |
+| `r2-cleanup-stray.yml`        | Manual         | Delete the stray duplicate bucket in a second account (`plan` / `apply`)                                                                             |
 | `cloudflare-www-redirect.yml` | Manual         | `www` → apex 301 ruleset                                                                                                                             |
 
 ### 4.0 One-time Cloudflare Provisioning Checklist
@@ -228,6 +229,7 @@ All secrets below must exist under **Settings → Secrets and variables → Acti
 | Secret                        | Used by                       | Notes                                                                                                                                                                                                                         |
 | ----------------------------- | ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `CLOUDFLARE_RULES_TOKEN`      | `cloudflare-www-redirect.yml` | Dedicated token with Single Redirects Edit + DNS Read; falls back to `CLOUDFLARE_API_TOKEN`                                                                                                                                   |
+| `CLOUDFLARE_STRAY_TOKEN`      | `r2-cleanup-stray.yml`        | Token created IN the stray (second) account with Workers R2 Storage Edit; falls back to `CLOUDFLARE_API_TOKEN` (works only when that token covers the stray account)                                                          |
 | `CONTACT_FROM_NAME`           | contact-worker                | Sender display name; defaults to "Workvigor Contact". **Not synced by deploy** — set via `wrangler secret put` if needed                                                                                                      |
 | `GITHUB_TOKEN` (admin-worker) | admin-worker GitHub CRUD      | Fine-grained PAT (contents r/w on `workvigour/workvigor`). **Not synced by deploy** — set via `wrangler secret put GITHUB_TOKEN -c workers/admin-worker/wrangler.toml`; used only as fallback when no cookie token is present |
 
