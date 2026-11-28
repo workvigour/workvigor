@@ -183,6 +183,22 @@ All Workers must stay **under 3 MB** (uncompressed code + static assets). Load d
 | `r2-prune.yml`                | Manual         | R2 orphan prune (`plan` / `apply`)                                                                                                                   |
 | `cloudflare-www-redirect.yml` | Manual         | `www` → apex 301 ruleset                                                                                                                             |
 
+### 4.0 One-time Cloudflare Provisioning Checklist
+
+Fresh accounts hit three silent gaps during first bring-up (missing Pages project, unbound apex domain, unconnected R2 asset domain) — none of them fail the build, they only break the live site. Do the manual steps below **before** the first `deploy.yml` run with secrets enabled:
+
+| # | Step (dashboard)                                                                                                        | Automated?                                       | Symptom when skipped                                                            |
+| - | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ | ------------------------------------------------------------------------------- |
+| 1 | R2 → create bucket `workvigor-assets`                                                                                   | Manual                                           | R2 upload step fails                                                            |
+| 2 | R2 → `workvigor-assets` → Settings → **Public access → Connect domain `assets.workvigor.com`**                            | **Manual — no CLI/API hook in deploy.yml**       | `assets.workvigor.com` does not resolve → **every image on the site is broken** |
+| 3 | D1 → create database `workvigor-db`, copy its UUID into the `CF_PROD_D1_ID` secret (§4.1)                                | Manual                                           | Workers fail / D1 binding empty                                                 |
+| 4 | Workers & Pages → project `workvigor` → Settings → Domains & routes → bind **`workvigor.com`** (and `www.workvigor.com`) | **Manual** — project itself is auto-created below | `workvigor.com` does not serve the Pages project; `/api/*` routes never match    |
+| 5 | R2 bucket `workvigor-data`                                                                                               | Auto (`deploy.yml` creates it before worker deploys) | —                                                                               |
+| 6 | Pages project `workvigor`                                                                                                | Auto (`deploy.yml` "Ensure Pages project exists")  | —                                                                               |
+| 7 | Vectorize index `ai-index-v2` (1024-dim cosine)                                                                          | Auto (`deploy.yml` / `ai-index.yml`)               | —                                                                               |
+
+Serving chain for static assets: page HTML uses `/images/...` → Pages Functions middleware (`functions/_middleware.ts`) 301s to `assets.workvigor.com/...` (step 2) → R2 public custom domain. Steps 2 and 4 are the only ones a fresh account cannot bootstrap on its own.
+
 ### 4.1 GitHub Repository Secrets
 
 All secrets below must exist under **Settings → Secrets and variables → Actions**. `deploy.yml` skips its Cloudflare steps gracefully when a secret is missing; the build still succeeds but nothing is published.
