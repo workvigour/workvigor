@@ -1,6 +1,6 @@
 name: Prune stale RIB images from R2
 
-# Deletes R2 objects under images/aquafarer/products/rib/<model>/ that no longer
+# Deletes R2 objects under images/workvigor/products/rib/<model>/ that no longer
 # exist in the repo (old photos removed by the HF / Versa / DF420 replacement
 # batches). Manual only, dry-run by default.
 

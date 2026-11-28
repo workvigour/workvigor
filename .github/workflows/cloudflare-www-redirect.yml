@@ -1,6 +1,6 @@
 name: Cloudflare www → apex 301
 
-# Applies the `www.aquafarer.com -> aquafarer.com` 301 through the Cloudflare
+# Applies the `www.workvigor.com -> workvigor.com` 301 through the Cloudflare
 # Rulesets API (Redirect Rules / Single Redirects).
 #
 # Why a workflow instead of the dashboard: the rule becomes reviewable and
@@ -68,14 +68,14 @@ jobs:
         run: |
           for attempt in 1 2 3 4 5 6; do
             code=$(curl -s -o /dev/null -D /tmp/headers -w '%{http_code}' --max-time 20 \
-              'https://www.aquafarer.com/de/contact/?probe=1' || true)
+              'https://www.workvigor.com/de/contact/?probe=1' || true)
             location=$(grep -i '^location:' /tmp/headers 2>/dev/null | tr -d '\r' | awk '{print $2}')
             echo "attempt $attempt: HTTP $code -> ${location:-<no Location header>}"
-            if [ "$code" = "301" ] && [ "$location" = "https://aquafarer.com/de/contact/?probe=1" ]; then
+            if [ "$code" = "301" ] && [ "$location" = "https://workvigor.com/de/contact/?probe=1" ]; then
               echo "::notice::www -> apex 301 is live (path and query preserved)"
               exit 0
             fi
             sleep 10
           done
-          echo "::error::www.aquafarer.com did not answer 301 to https://aquafarer.com/de/contact/?probe=1"
+          echo "::error::www.workvigor.com did not answer 301 to https://workvigor.com/de/contact/?probe=1"
           exit 1

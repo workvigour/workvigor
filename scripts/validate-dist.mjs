@@ -82,8 +82,8 @@ function main() {
   let nonCanonical = 0;
   const nonCanonicalSamples = [];
   // A machine-translation pass once fused two image names with a caption, and the
-  // result (`.../factory/design discussaquafarer-...webp`) shipped on 36 pages
-  // because asset URLs live on assets.aquafarer.com and so were never resolved.
+  // result (`.../factory/design discussworkvigor-...webp`) shipped on 36 pages
+  // because asset URLs live on assets.workvigor.com and so were never resolved.
   // A URL with raw whitespace is never intentional: fail on the spot.
   let spacedAsset = 0;
   const spacedAssetSamples = [];
@@ -106,9 +106,9 @@ function main() {
   // `url(...)`, and quoted JSON/JSON-LD strings. Keystatic preview pages also show
   // asset paths as *text* inside <textarea>/<span>, and those are not requests.
   const checkAsset = (url, rel) => {
-    const pathname = url.replace(/^https?:\/\/assets\.aquafarer\.com/, '').split(/[?#]/)[0];
+    const pathname = url.replace(/^https?:\/\/assets\.workvigor\.com/, '').split(/[?#]/)[0];
     if (!/^\/(?:images|files)\//.test(pathname)) return;
-    // `images/aquafarer/categories/...` is a placeholder shown as text in the admin UI.
+    // `images/workvigor/categories/...` is a placeholder shown as text in the admin UI.
     if (pathname.includes('...')) return;
     if (assetExists(pathname.slice(1))) return;
     missingAsset++;
@@ -121,7 +121,7 @@ function main() {
     checked++;
     for (const m of html.matchAll(/(?:src|href)="([^"]*\s[^"]*)"/g)) {
       const url = m[1].trim();
-      if (!/^(?:https?:\/\/assets\.aquafarer\.com\/|\/(?:images|files)\/)/.test(url)) continue;
+      if (!/^(?:https?:\/\/assets\.workvigor\.com\/|\/(?:images|files)\/)/.test(url)) continue;
       spacedAsset++;
       if (spacedAssetSamples.length < 5) spacedAssetSamples.push(`${rel} — ${url.slice(0, 110)}`);
     }
@@ -130,7 +130,7 @@ function main() {
       for (const part of m[1].split(',')) checkAsset(part.trim().split(/\s+/)[0], rel);
     }
     for (const m of html.matchAll(/url\((["']?)([^"')]+)\1\)/g)) checkAsset(m[2].trim(), rel);
-    for (const m of html.matchAll(/"((?:https?:\/\/assets\.aquafarer\.com)?\/(?:images|files)\/[^"\\]+)"/g))
+    for (const m of html.matchAll(/"((?:https?:\/\/assets\.workvigor\.com)?\/(?:images|files)\/[^"\\]+)"/g))
       checkAsset(m[1], rel);
     for (const m of html.matchAll(/href="(\/[^"]*)"/g)) {
       const head = m[1].split('#')[0].split('?')[0];

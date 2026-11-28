@@ -63,8 +63,8 @@ const sanitizeText = (s) =>
  */
 const ANSWER_FIXES = {
   hu: {
-    'Aquafarer LLC (New Mexico, USA) is the global commercial entity that signs contracts, issues invoices, and provides after-sales support, while the Qingdao Manufacturing Hub produces and dispatches every order FOB Qingdao. This dual-hub structure keeps US-standard contracting and settlement, while preserving factory-direct pricing and full production transparency.':
-      'Az Aquafarer LLC (Új-Mexikó, USA) a globális kereskedelmi szervezet, amely szerződéseket ír alá, számlákat állít ki és értékesítés utáni támogatást nyújt, míg az Aquafarer Qingdao-i gyártóközpont minden megrendelést legyárt és FOB Qingdao feltételekkel szállít. Ez a kétközpontos felépítés megőrzi az amerikai szabvány szerinti szerződéskötést és elszámolást, miközben biztosítja a gyári közvetlen árazást és a teljes gyártási átláthatóságot.',
+    'workvigor LLC (New Mexico, USA) is the global commercial entity that signs contracts, issues invoices, and provides after-sales support, while the Qingdao Manufacturing Hub produces and dispatches every order FOB Qingdao. This dual-hub structure keeps US-standard contracting and settlement, while preserving factory-direct pricing and full production transparency.':
+      'Az workvigor LLC (Új-Mexikó, USA) a globális kereskedelmi szervezet, amely szerződéseket ír alá, számlákat állít ki és értékesítés utáni támogatást nyújt, míg az workvigor Qingdao-i gyártóközpont minden megrendelést legyárt és FOB Qingdao feltételekkel szállít. Ez a kétközpontos felépítés megőrzi az amerikai szabvány szerinti szerződéskötést és elszámolást, miközben biztosítja a gyári közvetlen árazást és a teljes gyártási átláthatóságot.',
   },
 };
 

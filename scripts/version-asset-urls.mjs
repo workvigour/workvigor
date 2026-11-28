@@ -1,9 +1,9 @@
 // Appends a content hash to every public image URL in the built HTML:
 //
-//   https://assets.aquafarer.com/images/products/rib/ap330/ap330-grey.webp
-// → https://assets.aquafarer.com/images/products/rib/ap330/ap330-grey.webp?v=8f3c1d0a92
+//   https://assets.workvigor.com/images/products/rib/ap330/ap330-grey.webp
+// → https://assets.workvigor.com/images/products/rib/ap330/ap330-grey.webp?v=8f3c1d0a92
 //
-// Why: assets.aquafarer.com (R2 custom domain) returns no Cache-Control header,
+// Why: assets.workvigor.com (R2 custom domain) returns no Cache-Control header,
 // so browsers fall back to heuristic caching and keep rendering the previous
 // bytes after an image is replaced in place. A content-addressed query string
 // gives every new image a new URL, so a deploy is visible immediately, while an
@@ -17,7 +17,7 @@ import path from 'node:path';
 const ROOT = path.resolve(import.meta.dirname, '..');
 const DIST = path.join(ROOT, 'dist');
 const REGISTRY_PATH = path.join(ROOT, 'src', 'data', 'site', 'image-dimensions.json');
-const ASSET_PREFIX = (process.env.ASSETS_BASE_URL || 'https://assets.aquafarer.com').replace(/\/+$/, '');
+const ASSET_PREFIX = (process.env.ASSETS_BASE_URL || 'https://assets.workvigor.com').replace(/\/+$/, '');
 
 if (!fs.existsSync(DIST)) {
   console.log('[asset-version] dist/ not found — skipping');

@@ -5,7 +5,7 @@
  * Declarative `www -> apex` 301 for the Cloudflare zone, applied through the
  * Rulesets API (Redirect Rules, phase `http_request_dynamic_redirect`).
  *
- * Why: www.aquafarer.com serves the Pages project directly, so the same pages
+ * Why: www.workvigor.com serves the Pages project directly, so the same pages
  * answer on two hostnames. That splits the edge cache (half the hit rate, twice
  * the origin load — www absorbed 8.5k of the 11.3k 504s) and duplicates every
  * URL for crawlers. A single 301 rule collapses www into the apex, keeping the
@@ -25,9 +25,9 @@
  *                         proxy check additionally uses "Zone > DNS > Read" and is
  *                         skipped when the token cannot read DNS records.
  *   CLOUDFLARE_ZONE_ID    optional. Resolved from CF_ZONE_NAME when unset.
- *   CF_ZONE_NAME          default `aquafarer.com`
- *   CF_APEX_HOST          default `aquafarer.com`
- *   CF_WWW_HOST           default `www.aquafarer.com`
+ *   CF_ZONE_NAME          default `workvigor.com`
+ *   CF_APEX_HOST          default `workvigor.com`
+ *   CF_WWW_HOST           default `www.workvigor.com`
  *
  * Single Redirects only run for hostnames that are proxied by Cloudflare, so the
  * script reports the www DNS record and warns when it is grey-clouded.
@@ -37,13 +37,13 @@ const API = 'https://api.cloudflare.com/client/v4';
 
 const TOKEN = (process.env.CLOUDFLARE_API_TOKEN || '').trim();
 const ZONE_ID_ENV = (process.env.CLOUDFLARE_ZONE_ID || '').trim();
-const ZONE_NAME = (process.env.CF_ZONE_NAME || 'aquafarer.com').trim();
-const APEX = (process.env.CF_APEX_HOST || 'aquafarer.com').trim();
-const WWW = (process.env.CF_WWW_HOST || 'www.aquafarer.com').trim();
+const ZONE_NAME = (process.env.CF_ZONE_NAME || 'workvigor.com').trim();
+const APEX = (process.env.CF_APEX_HOST || 'workvigor.com').trim();
+const WWW = (process.env.CF_WWW_HOST || 'www.workvigor.com').trim();
 
 const PHASE = 'http_request_dynamic_redirect';
 const RULE_REF = 'www_to_apex';
-const RULESET_NAME = 'Aquafarer redirects';
+const RULESET_NAME = 'workvigor redirects';
 
 const MODE = process.argv.includes('--apply') ? 'apply' : process.argv.includes('--verify') ? 'verify' : 'plan';
 

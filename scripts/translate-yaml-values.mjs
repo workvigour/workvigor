@@ -92,7 +92,7 @@ const shouldLocalize = (value) => {
   if (v.length < 2 || KEEP.has(v)) return false;
   if (!/[a-zA-Z]{2,}/.test(v)) return false;
   if (/^(https?:|\/|#|mailto:|tabler:)/.test(v)) return false;
-  if (v.includes('Aquafarer') && !ALLOW_BRAND) return false;
+  if (v.includes('workvigor') && !ALLOW_BRAND) return false;
   // Codes, acronyms and unit strings (`ISO 9001:2015`, `REACH & RoHS`, `15 PSI`).
   if (/^[A-Z0-9\s&/+,.'’()\-–—:°%]+$/.test(v)) return false;
   // Model numbers (`RIB680`, `SW260`).

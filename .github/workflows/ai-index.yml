@@ -70,7 +70,7 @@ jobs:
         run: |
           done="false"
           for i in $(seq 1 120); do
-            code=$(curl -sS -o /tmp/reindex.json -w '%{http_code}' -X POST "https://aquafarer.com/api/reindex" \
+            code=$(curl -sS -o /tmp/reindex.json -w '%{http_code}' -X POST "https://workvigor.com/api/reindex" \
               -H "Authorization: Bearer $REINDEX_TOKEN" \
               -H "Content-Type: application/json" -d '{}')
             echo "[reindex $i] HTTP $code $(cat /tmp/reindex.json)"
@@ -109,7 +109,7 @@ jobs:
             sleep 2
           done
           if [ "$done" != "true" ]; then
-            echo "::error::Rebuild did not finish within 120 calls — check ai/reindex-log.json in the aquafarer-data bucket."
+            echo "::error::Rebuild did not finish within 120 calls — check ai/reindex-log.json in the workvigor-data bucket."
             exit 1
           fi
         env:
@@ -118,9 +118,9 @@ jobs:
       - name: Smoke test /api/ask
         if: steps.guard.outputs.enabled == 'true'
         run: |
-          code=$(curl -sS -o /tmp/ask.json -w '%{http_code}' -X POST "https://aquafarer.com/api/ask" \
+          code=$(curl -sS -o /tmp/ask.json -w '%{http_code}' -X POST "https://workvigor.com/api/ask" \
             -H "Content-Type: application/json" \
-            -d '{"question":"What boats does Aquafarer manufacture?"}')
+            -d '{"question":"What boats does workvigor manufacture?"}')
           echo "[ask] HTTP $code: $(head -c 500 /tmp/ask.json)"
           if grep -qiE '4006|used up your daily free allocation|neurons' /tmp/ask.json; then
             echo "::notice::/api/ask unavailable — Workers AI daily neuron allocation is spent (Workers Free plan). The worker degrades to keyword answers once the quota-pause fix is deployed."

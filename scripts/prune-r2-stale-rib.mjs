@@ -1,8 +1,8 @@
-// Delete stale R2 objects under images/aquafarer/products/rib/.
+// Delete stale R2 objects under images/workvigor/products/rib/.
 //
 // Two ways a key becomes stale:
 //   1. Default sweep: the model folder still exists in
-//      public/images/aquafarer/products/rib/ but the file itself is gone from the
+//      public/images/workvigor/products/rib/ but the file itself is gone from the
 //      repo (old photos replaced by newer batches).
 //   2. Explicit request: the model folder was deleted from the repo entirely
 //      (discontinued product). Pass --models=<folder,...> to allow pruning
@@ -15,7 +15,7 @@
 //   node scripts/prune-r2-stale-rib.mjs --delete
 //   node scripts/prune-r2-stale-rib.mjs --models=ap330,vr260 --delete
 //   node scripts/prune-r2-stale-rib.mjs --models=ex7,ex9 --delete
-//   node scripts/prune-r2-stale-rib.mjs --extra=public/images/aquafarer/products/rib/foo.webp --delete
+//   node scripts/prune-r2-stale-rib.mjs --extra=public/images/workvigor/products/rib/foo.webp --delete
 //
 // --extra accepts repo-style paths (public/...) or bare R2 keys and always
 // deletes them, which covers root-level legacy files that have no model folder.
@@ -26,11 +26,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const ROOT = path.resolve('public/images/aquafarer/products/rib');
-const BUCKET = 'aquafarer-assets';
+const ROOT = path.resolve('public/images/workvigor/products/rib');
+const BUCKET = 'workvigor-assets';
 const ACCOUNT_ID = process.env.CLOUDFLARE_ACCOUNT_ID || '2ac0f11c5362bbba3a7b34693dd56ba4';
 const TOKEN = process.env.CLOUDFLARE_API_TOKEN;
-const PREFIX = 'images/aquafarer/products/rib/';
+const PREFIX = 'images/workvigor/products/rib/';
 const DELETE = process.argv.includes('--delete');
 const MODELS = (process.argv.find((a) => a.startsWith('--models='))?.slice(9) ?? '')
   .split(',')

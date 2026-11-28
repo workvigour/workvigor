@@ -56,9 +56,9 @@ import { globSync } from 'glob';
 const ROOT = path.resolve(import.meta.dirname, '..');
 const PUBLIC_DIR = path.join(ROOT, 'public');
 const DIST_DIR = path.join(ROOT, 'dist');
-const BUCKET = 'aquafarer-assets';
+const BUCKET = 'workvigor-assets';
 const API = 'https://api.cloudflare.com/client/v4';
-const NEWS_SITEMAP = 'https://aquafarer.com/sitemap-news.xml';
+const NEWS_SITEMAP = 'https://workvigor.com/sitemap-news.xml';
 const TOKEN = process.env.CLOUDFLARE_API_TOKEN;
 const ACCOUNT_ID = process.env.CLOUDFLARE_ACCOUNT_ID || '2ac0f11c5362bbba3a7b34693dd56ba4';
 

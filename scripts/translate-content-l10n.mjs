@@ -30,7 +30,7 @@ const PRESERVE_PATTERNS = [
   /\bdrop-stitch\b/g,
   /\bAirDeck\b/g,
   /\bKaBoat\b/g,
-  /\bAquafarer\b/g,
+  /\bworkvigor\b/g,
   /\bAQHB\b/g,
   /\bAQMT\b/g,
   /\bAQDRB\b/g,
@@ -138,7 +138,7 @@ async function translateText(text, lang, forceFetch = false) {
   }
 
   try {
-    const mmDe = process.env.MM_DE || 'translate@aquafarer.com';
+    const mmDe = process.env.MM_DE || 'translate@workvigor.com';
     const mUrl = `${MYMEMORY_URL}?q=${encodeURIComponent(preservedText)}&langpair=en|${lang}&de=${encodeURIComponent(mmDe)}`;
     const mRes = await fetch(mUrl, { signal: AbortSignal.timeout(15000) });
     if (mRes.status === 429) {

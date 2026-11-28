@@ -1,7 +1,7 @@
 /**
- * The facility's brand name — `Aquafarer Qingdao Manufacturing Hub` — survives the
+ * The facility's brand name — `workvigor Qingdao Manufacturing Hub` — survives the
  * machine-translation engines because they treat it as a proper noun. That leaves the
- * English name inside otherwise localized sentences (`… marka fabryczna Aquafarer
+ * English name inside otherwise localized sentences (`… marka fabryczna workvigor
  * Qingdao Manufacturing Hub`, `… mientras Qingdao Manufacturing Hub produce …`).
  *
  * The name is a *translatable* brand in this project: the `home.factory.tagline` UI key
@@ -23,141 +23,141 @@
 
 export const FACILITY_NAME = {
   ar: {
-    nom: 'مجمع تصنيع Aquafarer في تشينغداو',
-    bare: 'مجمع تصنيع Aquafarer في تشينغداو',
-    gen: 'مجمع تصنيع Aquafarer في تشينغداو',
+    nom: 'مجمع تصنيع workvigor في تشينغداو',
+    bare: 'مجمع تصنيع workvigor في تشينغداو',
+    gen: 'مجمع تصنيع workvigor في تشينغداو',
   },
   bg: {
-    nom: 'производственият център на Aquafarer в Циндао',
-    bare: 'производственият център на Aquafarer в Циндао',
-    gen: 'производствен център на Aquafarer в Циндао',
+    nom: 'производственият център на workvigor в Циндао',
+    bare: 'производственият център на workvigor в Циндао',
+    gen: 'производствен център на workvigor в Циндао',
   },
   cs: {
-    nom: 'výrobní centrum Aquafarer Qingdao',
-    bare: 'výrobní centrum Aquafarer Qingdao',
-    gen: 'výrobního centra Aquafarer Qingdao',
+    nom: 'výrobní centrum workvigor Qingdao',
+    bare: 'výrobní centrum workvigor Qingdao',
+    gen: 'výrobního centra workvigor Qingdao',
   },
   da: {
-    nom: 'Aquafarers produktionshub i Qingdao',
-    bare: 'Aquafarers produktionshub i Qingdao',
-    gen: 'Aquafarers produktionshub i Qingdao',
+    nom: 'workvigors produktionshub i Qingdao',
+    bare: 'workvigors produktionshub i Qingdao',
+    gen: 'workvigors produktionshub i Qingdao',
   },
   de: {
-    nom: 'das Fertigungszentrum Aquafarer Qingdao',
-    bare: 'Fertigungszentrum Aquafarer Qingdao',
-    gen: 'Fertigungszentrums Aquafarer Qingdao',
+    nom: 'das Fertigungszentrum workvigor Qingdao',
+    bare: 'Fertigungszentrum workvigor Qingdao',
+    gen: 'Fertigungszentrums workvigor Qingdao',
   },
   el: {
-    nom: 'το εργοστάσιο της Aquafarer στο Qingdao',
-    bare: 'εργοστάσιο της Aquafarer στο Qingdao',
-    gen: 'εργοστασίου της Aquafarer στο Qingdao',
+    nom: 'το εργοστάσιο της workvigor στο Qingdao',
+    bare: 'εργοστάσιο της workvigor στο Qingdao',
+    gen: 'εργοστασίου της workvigor στο Qingdao',
   },
   es: {
-    nom: 'el Centro de fabricación Aquafarer Qingdao',
-    bare: 'Centro de fabricación Aquafarer Qingdao',
-    gen: 'Centro de fabricación Aquafarer Qingdao',
+    nom: 'el Centro de fabricación workvigor Qingdao',
+    bare: 'Centro de fabricación workvigor Qingdao',
+    gen: 'Centro de fabricación workvigor Qingdao',
   },
   et: {
-    nom: 'Aquafarer Qingdao tootmiskeskus',
-    bare: 'Aquafarer Qingdao tootmiskeskus',
-    gen: 'Aquafarer Qingdao tootmiskeskuse',
+    nom: 'workvigor Qingdao tootmiskeskus',
+    bare: 'workvigor Qingdao tootmiskeskus',
+    gen: 'workvigor Qingdao tootmiskeskuse',
   },
   fi: {
-    nom: 'Aquafarerin Qingdaon tuotantokeskus',
-    bare: 'Aquafarerin Qingdaon tuotantokeskus',
-    gen: 'Aquafarerin Qingdaon tuotantokeskuksen',
+    nom: 'workvigorin Qingdaon tuotantokeskus',
+    bare: 'workvigorin Qingdaon tuotantokeskus',
+    gen: 'workvigorin Qingdaon tuotantokeskuksen',
   },
   fr: {
-    nom: 'le Pôle de fabrication Aquafarer Qingdao',
-    bare: 'Pôle de fabrication Aquafarer Qingdao',
-    gen: 'Pôle de fabrication Aquafarer Qingdao',
+    nom: 'le Pôle de fabrication workvigor Qingdao',
+    bare: 'Pôle de fabrication workvigor Qingdao',
+    gen: 'Pôle de fabrication workvigor Qingdao',
   },
   hr: {
-    nom: 'proizvodno središte Aquafarer Qingdao',
-    bare: 'proizvodno središte Aquafarer Qingdao',
-    gen: 'proizvodnog središta Aquafarer Qingdao',
+    nom: 'proizvodno središte workvigor Qingdao',
+    bare: 'proizvodno središte workvigor Qingdao',
+    gen: 'proizvodnog središta workvigor Qingdao',
   },
   hu: {
-    nom: 'az Aquafarer Qingdao-i gyártóközpont',
-    bare: 'Aquafarer Qingdao-i gyártóközpont',
-    gen: 'Aquafarer Qingdao-i gyártóközpont',
+    nom: 'az workvigor Qingdao-i gyártóközpont',
+    bare: 'workvigor Qingdao-i gyártóközpont',
+    gen: 'workvigor Qingdao-i gyártóközpont',
   },
   id: {
-    nom: 'Pusat Manufaktur Aquafarer Qingdao',
-    bare: 'Pusat Manufaktur Aquafarer Qingdao',
-    gen: 'Pusat Manufaktur Aquafarer Qingdao',
+    nom: 'Pusat Manufaktur workvigor Qingdao',
+    bare: 'Pusat Manufaktur workvigor Qingdao',
+    gen: 'Pusat Manufaktur workvigor Qingdao',
   },
   it: {
-    nom: 'lo stabilimento Aquafarer di Qingdao',
-    bare: 'stabilimento Aquafarer di Qingdao',
-    gen: 'stabilimento Aquafarer di Qingdao',
+    nom: 'lo stabilimento workvigor di Qingdao',
+    bare: 'stabilimento workvigor di Qingdao',
+    gen: 'stabilimento workvigor di Qingdao',
   },
   lt: {
-    nom: 'Aquafarer Qingdao gamybos centras',
-    bare: 'Aquafarer Qingdao gamybos centras',
-    gen: 'Aquafarer Qingdao gamybos centro',
+    nom: 'workvigor Qingdao gamybos centras',
+    bare: 'workvigor Qingdao gamybos centras',
+    gen: 'workvigor Qingdao gamybos centro',
   },
-  lv: { nom: 'Aquafarer Qingdao ražotne', bare: 'Aquafarer Qingdao ražotne', gen: 'Aquafarer Qingdao ražotnes' },
+  lv: { nom: 'workvigor Qingdao ražotne', bare: 'workvigor Qingdao ražotne', gen: 'workvigor Qingdao ražotnes' },
   ms: {
-    nom: 'Hab Pengilangan Aquafarer Qingdao',
-    bare: 'Hab Pengilangan Aquafarer Qingdao',
-    gen: 'Hab Pengilangan Aquafarer Qingdao',
+    nom: 'Hab Pengilangan workvigor Qingdao',
+    bare: 'Hab Pengilangan workvigor Qingdao',
+    gen: 'Hab Pengilangan workvigor Qingdao',
   },
   nl: {
-    nom: 'het productiecentrum van Aquafarer in Qingdao',
-    bare: 'productiehub van Aquafarer in Qingdao',
-    gen: 'productiecentrum van Aquafarer in Qingdao',
+    nom: 'het productiecentrum van workvigor in Qingdao',
+    bare: 'productiehub van workvigor in Qingdao',
+    gen: 'productiecentrum van workvigor in Qingdao',
   },
   no: {
-    nom: 'Aquafarers produksjonshub i Qingdao',
-    bare: 'Aquafarers produksjonshub i Qingdao',
-    gen: 'Aquafarers produksjonshub i Qingdao',
+    nom: 'workvigors produksjonshub i Qingdao',
+    bare: 'workvigors produksjonshub i Qingdao',
+    gen: 'workvigors produksjonshub i Qingdao',
   },
   pl: {
-    nom: 'centrum produkcyjne Aquafarer w Qingdao',
-    bare: 'centrum produkcyjne Aquafarer w Qingdao',
-    gen: 'centrum produkcyjnego Aquafarer w Qingdao',
+    nom: 'centrum produkcyjne workvigor w Qingdao',
+    bare: 'centrum produkcyjne workvigor w Qingdao',
+    gen: 'centrum produkcyjnego workvigor w Qingdao',
   },
   pt: {
-    nom: 'o Polo de Manufatura da Aquafarer em Qingdao',
-    bare: 'Polo de Manufatura da Aquafarer em Qingdao',
-    gen: 'Polo de Manufatura da Aquafarer em Qingdao',
+    nom: 'o Polo de Manufatura da workvigor em Qingdao',
+    bare: 'Polo de Manufatura da workvigor em Qingdao',
+    gen: 'Polo de Manufatura da workvigor em Qingdao',
   },
   ro: {
-    nom: 'centrul de producție Aquafarer din Qingdao',
-    bare: 'centrul de producție Aquafarer din Qingdao',
-    gen: 'centrului de producție Aquafarer din Qingdao',
+    nom: 'centrul de producție workvigor din Qingdao',
+    bare: 'centrul de producție workvigor din Qingdao',
+    gen: 'centrului de producție workvigor din Qingdao',
   },
   ru: {
-    nom: 'производственный центр Aquafarer в Циндао',
-    bare: 'производственный центр Aquafarer в Циндао',
-    gen: 'производственного центра Aquafarer в Циндао',
+    nom: 'производственный центр workvigor в Циндао',
+    bare: 'производственный центр workvigor в Циндао',
+    gen: 'производственного центра workvigor в Циндао',
   },
   sk: {
-    nom: 'výrobné centrum Aquafarer Qingdao',
-    bare: 'výrobné centrum Aquafarer Qingdao',
-    gen: 'výrobného centra Aquafarer Qingdao',
+    nom: 'výrobné centrum workvigor Qingdao',
+    bare: 'výrobné centrum workvigor Qingdao',
+    gen: 'výrobného centra workvigor Qingdao',
   },
   sl: {
-    nom: 'proizvodno središče Aquafarer Qingdao',
-    bare: 'proizvodno središče Aquafarer Qingdao',
-    gen: 'proizvodnega središča Aquafarer Qingdao',
+    nom: 'proizvodno središče workvigor Qingdao',
+    bare: 'proizvodno središče workvigor Qingdao',
+    gen: 'proizvodnega središča workvigor Qingdao',
   },
   sr: {
-    nom: 'proizvodni centar Aquafarer u Qingdaou',
-    bare: 'proizvodni centar Aquafarer u Qingdaou',
-    gen: 'proizvodnog centra Aquafarer u Qingdaou',
+    nom: 'proizvodni centar workvigor u Qingdaou',
+    bare: 'proizvodni centar workvigor u Qingdaou',
+    gen: 'proizvodnog centra workvigor u Qingdaou',
   },
   sv: {
-    nom: 'Aquafarers tillverkningshub i Qingdao',
-    bare: 'Aquafarers tillverkningshub i Qingdao',
-    gen: 'Aquafarers tillverkningshub i Qingdao',
+    nom: 'workvigors tillverkningshub i Qingdao',
+    bare: 'workvigors tillverkningshub i Qingdao',
+    gen: 'workvigors tillverkningshub i Qingdao',
   },
-  th: { nom: 'โรงงาน Aquafarer ใน Qingdao', bare: 'โรงงาน Aquafarer ใน Qingdao', gen: 'โรงงาน Aquafarer ใน Qingdao' },
+  th: { nom: 'โรงงาน workvigor ใน Qingdao', bare: 'โรงงาน workvigor ใน Qingdao', gen: 'โรงงาน workvigor ใน Qingdao' },
   tl: {
-    nom: 'ang Sentro ng Paggawa ng Aquafarer sa Qingdao',
-    bare: 'Sentro ng Paggawa ng Aquafarer sa Qingdao',
-    gen: 'Sentro ng Paggawa ng Aquafarer sa Qingdao',
+    nom: 'ang Sentro ng Paggawa ng workvigor sa Qingdao',
+    bare: 'Sentro ng Paggawa ng workvigor sa Qingdao',
+    gen: 'Sentro ng Paggawa ng workvigor sa Qingdao',
   },
 };
 
@@ -165,30 +165,30 @@ export const FACILITY_NAME = {
 const ARTICLE_FIXES = {
   it: [['del stabilimento', 'dello stabilimento']],
   hu: [
-    [' a Aquafarer Qingdao-i', ' az Aquafarer Qingdao-i'],
+    [' a workvigor Qingdao-i', ' az workvigor Qingdao-i'],
     ['az az ', 'az '],
   ],
   nl: [
     ['van de productiecentrum', 'van het productiecentrum'],
-    ['het productiehub van Aquafarer', 'de productiehub van Aquafarer'],
+    ['het productiehub van workvigor', 'de productiehub van workvigor'],
   ],
 };
 
 // The leading `[QK]` (not `K?ing`) matters: a bare `Qingdao Manufacturing Hub` would
 // otherwise match from the inner `ingdao` and leave a stray `Q` behind. The MT engine
 // also emits `Kingdao` now and then, which the same class covers.
-const NAME_RE = /(?:Aquafarer\s+)?[QK]ingdao\s+Manufacturing Hub/g;
+const NAME_RE = /(?:workvigor\s+)?[QK]ingdao\s+Manufacturing Hub/g;
 
 /**
  * Engine artefacts that show up next to the brand name. Bing drops the space in
- * `Aquafarer LLC` when the pair is masked as one token, and misspells the city as
+ * `workvigor LLC` when the pair is masked as one token, and misspells the city as
  * `Kingdao` in a few locales.
  */
 const ENGINE_FIXES = [
-  [/\bAquafarer(?=(?:LLC|Ltd|Inc|GmbH|SIA|Oy|AB)\b)/g, 'Aquafarer '],
+  [/\bworkvigor(?=(?:LLC|Ltd|Inc|GmbH|SIA|Oy|AB)\b)/g, 'workvigor '],
   // The engine misspells the city; no trailing boundary so inflections ("Kingdaoa") are caught.
   [/Kingdao/g, 'Qingdao'],
-  // The engine occasionally glues the next sentence on ("… gyártóbázissal.Aquafarer LLC …").
+  // The engine occasionally glues the next sentence on ("… gyártóbázissal.workvigor LLC …").
   [/([\p{Ll}])([.!?])(?=\p{Lu})/gu, '$1$2 '],
   [/ {2,}/g, ' '],
 ];

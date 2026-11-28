@@ -23,8 +23,8 @@ from __future__ import annotations
 import argparse, json, os, re, sys, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
 
-BASE = "https://aquafarer.com"
-UA = "Mozilla/5.0 (compatible; AquafarerPositioningCheck/1.0)"
+BASE = "https://workvigor.com"
+UA = "Mozilla/5.0 (compatible; workvigorPositioningCheck/1.0)"
 HERE = os.path.dirname(os.path.abspath(__file__))
 CFG = os.path.join(HERE, "..", "src", "config", "positioning.json")
 
@@ -240,7 +240,7 @@ def check_line_wording(cfg, pages):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--strict", action="store_true", help="有阻断问题时 exit 1")
-    ap.add_argument("--base", default="https://aquafarer.com", help="目标站点（本地预览/线上）")
+    ap.add_argument("--base", default="https://workvigor.com", help="目标站点（本地预览/线上）")
     a = ap.parse_args()
     global BASE
     BASE = a.base

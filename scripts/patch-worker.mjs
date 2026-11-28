@@ -22,7 +22,7 @@ try {
     stdio: ['pipe', 'pipe', 'pipe'],
   });
   const list = JSON.parse(output);
-  const ns = list.find((n) => n.title === 'multi-session') || list.find((n) => n.title === 'aquafarer-session');
+  const ns = list.find((n) => n.title === 'multi-session') || list.find((n) => n.title === 'workvigor-session');
   if (ns && existsSync(wranglerJson)) {
     const config = JSON.parse(readFileSync(wranglerJson, 'utf-8'));
     config.kv_namespaces = [{ binding: 'SESSION', id: ns.id }];

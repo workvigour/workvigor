@@ -17,7 +17,7 @@
  *
  * Both sides are derived, never hard-coded:
  *   - languages = every `dist/<lang>/index.html` directory
- *   - served    = zone routes for `aquafarer.com/<lang>/<endpoint>` in the worker
+ *   - served    = zone routes for `workvigor.com/<lang>/<endpoint>` in the worker
  *                 (plus any locale that ships that endpoint as a static file)
  * so adding a language, or moving one onto the worker, keeps the file correct.
  *
@@ -72,7 +72,7 @@ const languages = fs
 /** Locales the worker answers for `/<endpoint>`, read from its zone routes. */
 function servedLocales(endpoint) {
   const served = new Set();
-  const route = new RegExp(`aquafarer\\.com\\/([a-z]{2})\\/${endpoint.replace('.', '\\.')}`, 'g');
+  const route = new RegExp(`workvigor\\.com\\/([a-z]{2})\\/${endpoint.replace('.', '\\.')}`, 'g');
   for (const m of workerRoutes.matchAll(route)) served.add(m[1]);
   for (const lang of languages) {
     if (fs.existsSync(path.join(DIST, lang, endpoint))) served.add(lang);

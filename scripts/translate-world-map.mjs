@@ -55,7 +55,7 @@ const UI_EN = {
   title: 'Global Customer Map',
   countriesServed: 'Countries Served',
   subtitle:
-    'From resorts in the Maldives to SUP clubs in California — Aquafarer equipment powers water adventures in {total}+ countries across {n} continents.',
+    'From resorts in the Maldives to SUP clubs in California — workvigor equipment powers water adventures in {total}+ countries across {n} continents.',
   keyMarketsTitle: 'Key Markets by Region',
 };
 
