@@ -190,8 +190,8 @@ const resolveNofollow = (): boolean => {
 };
 
 // Avoid double-branding: if the title already contains the site name,
-// skip the template (e.g. "OARS Pump Set — Aquafarer" + "%s — Aquafarer"
-// would produce "OARS Pump Set — Aquafarer — Aquafarer").
+// skip the template (e.g. "Hi-Vis Hoodie — Workvigor" + "%s — Workvigor"
+// would produce "Hi-Vis Hoodie — Workvigor — Workvigor").
 const siteBrand = SITE?.name || 'Workvigor';
 const rawTitle = title || localeMeta?.title?.default || METADATA?.title?.default || '';
 const titleAlreadyBranded = rawTitle.includes(siteBrand);
@@ -240,7 +240,7 @@ const decision = decideIndexing(Astro.url.pathname, {
 });
 
 // 统一 title 长度：模板套用后超 65 字符处理（SERP ~600px 上限）。
-// 优先整段去掉品牌尾段（" — Aquafarer"），去掉后仍超长才截断 + "…"，
+// 优先整段去掉品牌尾段（" — Workvigor"），去掉后仍超长才截断 + "…"，
 // 避免长标题在结果页被截成残缺语义或半截品牌。
 const titleTemplateStr =
   ignoreTitleTemplate || titleAlreadyBranded ? '%s' : localeMeta?.title?.template || METADATA?.title?.template || '%s';

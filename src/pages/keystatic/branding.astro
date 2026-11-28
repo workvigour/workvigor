@@ -13,13 +13,13 @@ const file = siteFileForLocale('src/config.yaml', locale);
 getRepoInfo();
 
 let data: Record<string, any> = {
-  site_name: 'Aquafarer',
+  site_name: 'Workvigor',
   logo_image: '',
-  logo_alt: 'Aquafarer logo',
-  copyright: '© {year} Aquafarer · All rights reserved.',
-  phone: '+86 13305324192',
-  address: 'Economic Development Zone, Laixi, Qingdao, China, 266600',
-  email: 'info@aquafarer.com',
+  logo_alt: 'Workvigor logo',
+  copyright: '© {year} {site_name}. All Rights Reserved.',
+  phone: '+1-279-213-1111',
+  address: '5067 Saddleback St, Montclair, CA 91763, USA',
+  email: 'info@workvigor.com',
   whatsapp_number: '',
   whatsapp_default_message: 'Hello, I would like to inquire about your products.',
   contact_email_to: '',
@@ -28,8 +28,8 @@ let data: Record<string, any> = {
   contact_from_name: '',
   contact_resend_api_key: '',
   gmap_api_key: '',
-  map_latitude: '36.8861',
-  map_longitude: '120.5261',
+  map_latitude: '34.0853',
+  map_longitude: '-117.6885',
 };
 let fullConfigStr = '';
 let sha = '';
@@ -130,7 +130,7 @@ const year = new Date().getFullYear();
           type="text"
           name="site_name"
           value={data.site_name ?? ''}
-          placeholder="Aquafarer"
+          placeholder="Workvigor"
           class="w-full px-3 py-2 border border-gray-300 dark:border-gray-700 rounded-md bg-white dark:bg-gray-900 text-sm"
         />
         <p class="mt-1 text-xs text-gray-500">
@@ -158,7 +158,7 @@ const year = new Date().getFullYear();
           type="text"
           name="logo_alt"
           value={data.logo_alt ?? ''}
-          placeholder="Aquafarer logo"
+          placeholder="Workvigor logo"
           class="w-full px-3 py-2 border border-gray-300 dark:border-gray-700 rounded-md bg-white dark:bg-gray-900 text-sm"
         />
       </div>
@@ -222,7 +222,7 @@ const year = new Date().getFullYear();
             type="email"
             name="email"
             value={data.email ?? ''}
-            placeholder="info@aquafarer.com"
+            placeholder="info@workvigor.com"
             class="w-full px-3 py-2 border border-gray-300 dark:border-gray-700 rounded-md bg-white dark:bg-gray-900 text-sm font-mono"
           />
         </div>
@@ -311,7 +311,7 @@ const year = new Date().getFullYear();
             type="text"
             name="contact_from_name"
             value={data.contact_from_name ?? ''}
-            placeholder="Aquafarer Contact"
+            placeholder="Workvigor Contact"
             class="w-full px-3 py-2 border border-gray-300 dark:border-gray-700 rounded-md bg-white dark:bg-gray-900 text-sm"
           />
         </div>
@@ -491,8 +491,8 @@ const year = new Date().getFullYear();
           if (copyrightEl instanceof HTMLTextAreaElement && previewEl) {
             const name =
               siteNameEl instanceof HTMLInputElement
-                ? (siteNameEl.value || 'Aquafarer').trim() || 'Aquafarer'
-                : 'Aquafarer';
+                ? (siteNameEl.value || 'Workvigor').trim() || 'Workvigor'
+                : 'Workvigor';
             previewEl.textContent = (copyrightEl.value || '')
               .replace(/\\{year\\}/gi, String(year))
               .replace(/\\{site_name\\}/gi, name);

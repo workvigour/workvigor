@@ -1,7 +1,7 @@
 import { defaultLang } from './config';
 
 /**
- * Locales the `aquafarer-news` worker actually serves. It registers one route
+ * Locales the `workvigor-news` worker actually serves. It registers one route
  * per language (workers/news-worker/wrangler.toml) and only knows the UI
  * strings of these locales (LANGS in workers/shared/news-render.ts), so any
  * other locale would emit `/xx/news` for a path that no route answers and the

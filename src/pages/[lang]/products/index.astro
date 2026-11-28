@@ -18,8 +18,6 @@ import {
 import type { MetaData } from '~/types';
 import { languages, defaultLang } from '~/i18n/config';
 import { getUiForLang } from '~/i18n/generated/ui-all';
-import { localizeProductData, categoryLabels } from '~/lib/product-l10n';
-import { inflatableBoatCatalogPath } from '~/lib/catalogs';
 
 export async function getStaticPaths() {
   return Object.keys(languages).map((lang) => ({ params: { lang } }));
@@ -30,30 +28,16 @@ const t = (key: string) => getUiForLang(lang || defaultLang)?.[key] || '';
 
 const products = await getProducts();
 const categories = await getProductCategories();
-const rawCategory = (Astro.url?.searchParams?.get('category') ?? '') as
-  'rib' | 'inflatable' | 'accessory' | 'sup' | 'kayak' | 'service' | '';
-const activeCategory =
-  rawCategory === 'rib' ||
-  rawCategory === 'inflatable' ||
-  rawCategory === 'accessory' ||
-  rawCategory === 'sup' ||
-  rawCategory === 'kayak' ||
-  rawCategory === 'service'
-    ? rawCategory
-    : null;
-const filteredProducts = (activeCategory ? products.filter((p) => p.category === activeCategory) : products).map((p) =>
-  localizeProductData(p, lang || defaultLang)
-);
-const categoryTitles = categoryLabels(lang || defaultLang);
+const rawCategory = (Astro.url?.searchParams?.get('category') ?? '') as keyof typeof CATEGORY_SLUG_TO_URL | '';
+const activeCategory = rawCategory && CATEGORY_SLUG_TO_URL[rawCategory] ? rawCategory : null;
+const filteredProducts = activeCategory ? products.filter((p) => p.category === activeCategory) : products;
 const totalCount = products.length;
 const hidden = !isProductsEnabled() || !isProductsListEnabled();
 
 const metadata = merge(
   {
-    title: `${t('product.pageTitle')} | ${SITE.name}`,
-    description:
-      t('product.pageDesc') ||
-      `Browse the full ${SITE.name} product catalog — inflatable SUP boards, kayaks, dinghies, RIBs, and accessories. OEM/ODM available for bulk wholesale orders. Factory-direct pricing.`,
+    title: `Workwear Catalog — Men's, Women's, FR, Hi-Vis, Medical & Chefwear | ${SITE.name}`,
+    description: `Professional workwear from ${SITE.name} — men's and women's workwear, high visibility, flame resistant, medical wear, chefwear and accessories. 100+ styles from a 20+ year workwear manufacturer.`,
     robots: { index: !hidden, follow: true },
     openGraph: { type: 'website' },
   },
@@ -65,12 +49,14 @@ const metadata = merge(
   <section class="px-4 md:px-6 py-12 sm:py-16 lg:py-20 mx-auto max-w-6xl">
     <header class="mb-8 md:mb-12 text-center max-w-3xl mx-auto">
       <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-2">
-        {t('product.catalog')}
+        {t('product.catalog') || 'Catalog'}
       </p>
       <h1 class="text-4xl md:text-5xl font-bold leading-tighter tracking-tighter font-heading">
-        {t('product.pageTitle')}
+        {SITE.name} Workwear — {totalCount} Professional Styles
       </h1>
-      <p class="mt-3 md:mt-4 mx-auto text-xl text-gray-500 dark:text-slate-400 font-medium">{t('product.pageDesc')}</p>
+      <p class="mt-3 md:mt-4 mx-auto text-xl text-gray-500 dark:text-slate-400 font-medium">
+        Men's and women's workwear, FR, hi-vis, medical wear, chefwear and accessories — built for the job.
+      </p>
     </header>
 
     {
@@ -87,7 +73,7 @@ const metadata = merge(
               ]}
             >
               <Icon name="tabler:layout-grid" class="w-4 h-4" />
-              {t('product.viewAll')} ({totalCount})
+              {t('product.viewAll') || 'All'} ({totalCount})
             </a>
             {categories.map((c) => (
               <a
@@ -99,7 +85,7 @@ const metadata = merge(
                     : 'bg-white dark:bg-slate-800 border-gray-200 dark:border-slate-700 text-default dark:text-slate-200 hover:bg-gray-50 dark:hover:bg-slate-700',
                 ]}
               >
-                {categoryTitles[c.slug] || c.title} ({c.count})
+                {c.title} ({c.count})
               </a>
             ))}
           </div>
@@ -107,37 +93,13 @@ const metadata = merge(
       )
     }
 
-    <!-- Catalog Downloads -->
-    <WidgetWrapper containerClass="mb-10">
-      <div class="flex flex-wrap items-center justify-center gap-4">
-        <a
-          href="/catalogs/aquafarer-sup-catalog.pdf"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="inline-flex items-center gap-2 px-4 py-2 bg-sky-50 dark:bg-sky-900/30 border border-sky-200 dark:border-sky-800 text-sky-700 dark:text-sky-300 text-sm font-medium rounded-full hover:bg-sky-100 dark:hover:bg-sky-900/50 transition-colors"
-        >
-          <Icon name="tabler:download" class="w-4 h-4" />
-          {t('product.downloadSupCatalog')}
-        </a>
-        <a
-          href={inflatableBoatCatalogPath(lang)}
-          target="_blank"
-          rel="noopener noreferrer"
-          class="inline-flex items-center gap-2 px-4 py-2 bg-emerald-50 dark:bg-emerald-900/30 border border-emerald-200 dark:border-emerald-800 text-emerald-700 dark:text-emerald-300 text-sm font-medium rounded-full hover:bg-emerald-100 dark:hover:bg-emerald-900/50 transition-colors"
-        >
-          <Icon name="tabler:download" class="w-4 h-4" />
-          {t('product.downloadBoatCatalog')}
-        </a>
-      </div>
-    </WidgetWrapper>
-
     {
       filteredProducts.length === 0 ? (
         <div class="text-center py-16 text-muted dark:text-slate-400">
           <Icon name="tabler:package-off" class="w-12 h-12 mx-auto mb-4" />
-          <p class="text-lg">{t('product.noResults')}</p>
+          <p class="text-lg">{t('product.noResults') || 'No products found.'}</p>
           <a class="text-primary dark:text-blue-400 hover:underline mt-2 inline-block" href={`/${lang}/products`}>
-            {t('product.viewAll')}
+            {t('product.viewAll') || 'View all products'}
           </a>
         </div>
       ) : (
@@ -152,8 +114,14 @@ const metadata = merge(
 
   <section class="sr-only" data-ai-block="definition" aria-hidden="true">
     <p>
-      {t('product.pageDesc')} — {t('home.category.ribs')}, {t('home.category.inflatables')}, {t('home.category.sups')},
-      {t('home.category.accessories')}, {t('home.category.kayaks')}.
+      Workvigor workwear catalog: men's workwear (work shirts, pants, overalls, hoodies, jackets and outerwear),
+      women's workwear (work pants, shirts, hoodies, jeans and lab coats with a true women's fit), high visibility
+      garments (hi-vis vests, hoodies and outerwear for roadside and low-light work), flame resistant workwear
+      (FR shirts, henleys, jeans, overalls, lab coats and welding gear for electric utility and industrial thermal
+      hazards), medical wear (scrubs, lab coats and nursing uniforms for hospitals, clinics and labs), chefwear
+      (chef coats, cook shirts, pants, aprons and hats for professional kitchens), and workwear accessories
+      (headwear, gloves, socks and face coverings). 100+ styles from a workwear manufacturer with 20+ years of
+      industry experience.
     </p>
   </section>
 </Layout>

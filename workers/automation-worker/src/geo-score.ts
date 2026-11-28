@@ -46,7 +46,7 @@ export async function geoScore(env: Env): Promise<Response> {
       const maxScore = items.length;
 
       return {
-        url: `https://aquafarer.com${url}`,
+        url: `https://workvigor.com${url}`,
         llmsTxt: hasLlmsTxt,
         llmsFullTxt: hasLlmsFullTxt,
         entityJson: hasEntityJson,

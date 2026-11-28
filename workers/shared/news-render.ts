@@ -8,88 +8,88 @@ export const LANGS = ['en', 'fr', 'de', 'es', 'pt', 'ar', 'it', 'ru', 'pl', 'nl'
 export const NEWS_UI: Record<string, { title: string; subtitle: string }> = {
   en: {
     title: 'News',
-    subtitle: 'The latest from Aquafarer — product launches, company updates, guides, and stories from the water',
+    subtitle: 'The latest from Workvigor — product launches, company updates, and workwear guides',
   },
   fr: {
     title: 'Actualités',
     subtitle:
-      'Les dernières nouvelles de Aquafarer — lancements de produits, actualités, guides et histoires du terrain',
+      'Les dernières nouvelles de Workvigor — lancements de produits, actualités et guides de vêtements de travail',
   },
   de: {
     title: 'Neuigkeiten',
-    subtitle: 'Aktuelles von Aquafarer – Produkteinführungen, Unternehmensupdates, Ratgeber und Geschichten vom Wasser',
+    subtitle: 'Aktuelles von Workvigor – Produkteinführungen, Unternehmensupdates und Ratgeber zu Arbeitskleidung',
   },
   es: {
     title: 'Noticias',
-    subtitle: 'Las últimas novedades de Aquafarer — lanzamientos, actualizaciones, guías e historias del agua',
+    subtitle: 'Las últimas novedades de Workvigor — lanzamientos, actualizaciones y guías de ropa de trabajo',
   },
   pt: {
     title: 'Notícias',
     subtitle:
-      'O mais recente da Aquafarer — lançamentos de produtos, atualizações da empresa, guias e histórias do mar',
+      'O mais recente da Workvigor — lançamentos de produtos, atualizações e guias de vestuário de trabalho',
   },
   ar: {
     title: 'الأخبار',
-    subtitle: 'آخر المستجدات من Aquafarer — إطلاق المنتجات، تحديثات الشركة، الأدلة، وقصص من الماء',
+    subtitle: 'آخر المستجدات من Workvigor — إطلاق المنتجات، تحديثات الشركة، وأدلة ملابس العمل',
   },
   it: {
     title: 'Novità',
-    subtitle: 'Ultime notizie da Aquafarer – lanci prodotti, aggiornamenti aziendali, guide e storie dal mare',
+    subtitle: 'Ultime notizie da Workvigor – lanci prodotto, aggiornamenti aziendali e guide sul vestiario da lavoro',
   },
-  ja: { title: 'ニュース', subtitle: 'Aquafarerからの最新情報—製品発表、会社情報、ガイド、海のストーリー' },
-  ko: { title: '뉴스', subtitle: 'Aquafarer의 최신 소식—제품 출시, 회사 업데이트, 가이드 및 바다 이야기' },
+  ja: { title: 'ニュース', subtitle: 'Workvigorからの最新情報 — 製品発表、会社情報、作業服ガイド' },
+  ko: { title: '뉴스', subtitle: 'Workvigor의 최신 소식 — 제품 출시, 회사 업데이트, 작업복 가이드' },
   ru: {
     title: 'Новости',
-    subtitle: 'Последние новости Aquafarer — запуски продуктов, обновления компании, руководства и истории с воды',
+    subtitle: 'Последние новости Workvigor — запуски продуктов, обновления компании и руководства по рабочей одежде',
   },
   pl: {
     title: 'Aktualności',
-    subtitle: 'Najnowsze wiadomości od Aquafarer – premiery produktów, aktualizacje firmy, poradniki i historie z wody',
+    subtitle: 'Najnowsze wiadomości od Workvigor – premiery produktów, aktualizacje firmy i poradniki dotyczące odzieży roboczej',
   },
   nl: {
     title: 'Nieuws',
     subtitle:
-      'Het laatste nieuws van Aquafarer – productlanceringen, bedrijfsupdates, handleidingen en verhalen van het water',
+      'Het laatste nieuws van Workvigor – productlanceringen, bedrijfsupdates en gidsen over werkkleding',
   },
   sv: {
     title: 'Nyheter',
     subtitle:
-      'Senaste nyheterna från Aquafarer – produktlanseringar, företagsuppdateringar, guider och berättelser från vattnet',
+      'Senaste nyheterna från Workvigor – produktlanseringar, företagsuppdateringar och guider om arbetskläder',
   },
   no: {
     title: 'Nyheter',
     subtitle:
-      'Siste nytt fra Aquafarer – produktlanseringer, bedriftsoppdateringer, veiledninger og historier fra vannet',
+      'Siste nytt fra Workvigor – produktlanseringer, bedriftsoppdateringer og guider om arbeidsklær',
   },
   el: {
     title: 'Νέα',
     subtitle:
-      'Τα τελευταία νέα από την Aquafarer – κυκλοφορίες προϊόντων, εταιρικές ενημερώσεις, οδηγοί και ιστορίες από το νερό',
+      'Τα τελευταία νέα από την Workvigor – κυκλοφορίες προϊόντων, εταιρικές ενημερώσεις και οδηγοί για ρούχα εργασίας',
   },
   tr: {
     title: 'Haberler',
-    subtitle: "Aquafarer'dan en son haberler – ürün lansmanları, şirket güncellemeleri, rehberler ve sudan hikayeler",
+    subtitle: "Workvigor'dan en son haberler – ürün lansmanları, şirket güncellemeleri ve iş kıyafeti rehberleri",
   },
   fi: {
     title: 'Uutiset',
-    subtitle: 'Uusimmat Aquafarerilta — tuotelanseeraukset, yrityspäivitykset, oppaat ja tarinoita vesiltä',
+    subtitle: 'Uusimmat Workvigorilta — tuotelanseeraukset, yrityspäivitykset ja työpuku-oppaat',
   },
   cs: {
     title: 'Novinky',
-    subtitle: 'Nejnovější z Aquafarer — uvedení produktů, aktualizace společnosti, průvodci a příběhy z vody',
+    subtitle: 'Nejnovější ze Workvigor — uvedení produktů, aktualizace společnosti a průvodci pracovním oblečením',
   },
   da: {
     title: 'Nyheder',
-    subtitle: 'Det seneste fra Aquafarer — produktlanceringer, virksomhedsopdateringer, guides og historier fra vandet',
+    subtitle: 'Det seneste fra Workvigor — produktlanceringer, virksomhedsopdateringer og guides om arbejdstøj',
   },
   ro: {
     title: 'Noutăți',
     subtitle:
-      'Cele mai recente de la Aquafarer — lansări de produse, actualizări ale companiei, ghiduri și povești de pe apă',
+      'Cele mai recente de la Workvigor — lansări de produse, actualizări ale companiei și ghiduri de echipament de lucru',
   },
   th: {
     title: 'ข่าวสาร',
-    subtitle: 'ข่าวสารล่าสุดจาก Aquafarer — การเปิดตัวสินค้า อัปเดตบริษัท คำแนะนำ และเรื่องราวจากบนน้ำ',
+    subtitle: 'ข่าวสารล่าสุดจาก Workvigor — การเปิดตัวสินค้า อัปเดตบริษัท และคู่มือเสื้อผ้าทำงาน',
   },
 };
 

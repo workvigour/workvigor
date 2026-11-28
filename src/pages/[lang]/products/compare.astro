@@ -1,14 +1,11 @@
 ---
 export const prerender = true;
 
-import { languages, defaultLang } from '~/i18n/config';
-import { getUiForLang } from '~/i18n/generated/ui-all';
 import Layout from '~/layouts/PageLayout.astro';
 import { SITE } from 'astrowind:config';
 import { getProducts } from '~/utils/products';
-import { localizeProductData } from '~/lib/product-l10n';
-import { aiPageBlock } from '~/lib/ai-page-blocks';
-import { specValue } from '~/lib/product-specs-l10n';
+import { languages, defaultLang } from '~/i18n/config';
+import { getUiForLang } from '~/i18n/generated/ui-all';
 
 export async function getStaticPaths() {
   return Object.keys(languages).map((lang) => ({ params: { lang } }));
@@ -17,151 +14,24 @@ export async function getStaticPaths() {
 const { lang } = Astro.params;
 const t = (key: string) => getUiForLang(lang || defaultLang)?.[key] || '';
 
-const COLS: Record<string, Record<string, string>> = {
-  en: {
-    category: 'Category',
-    length: 'Length',
-    width: 'Width',
-    weight: 'Weight',
-    maxLoad: 'Max Load',
-    material: 'Material',
-    skill: 'Skill Level',
-    specification: 'Specification',
-  },
-  de: {
-    category: 'Kategorie',
-    length: 'Gesamtlänge',
-    width: 'Breite',
-    weight: 'Eigengewicht',
-    maxLoad: 'Max. Last',
-    material: 'Material',
-    skill: 'Könnensstufe',
-    specification: 'Spezifikation',
-  },
-  es: {
-    category: 'Categoría',
-    length: 'Eslora total',
-    width: 'Manga',
-    weight: 'Peso neto',
-    maxLoad: 'Carga máxima',
-    material: 'Material',
-    skill: 'Nivel de habilidad',
-    specification: 'Especificación',
-  },
-  fr: {
-    category: 'Catégorie',
-    length: 'Longueur hors tout',
-    width: 'Largeur',
-    weight: 'Poids net',
-    maxLoad: 'Charge max',
-    material: 'Matériau',
-    skill: 'Niveau de compétence',
-    specification: 'Spécification',
-  },
-  it: {
-    category: 'Categoria',
-    length: 'Lunghezza totale',
-    width: 'Larghezza',
-    weight: 'Peso netto',
-    maxLoad: 'Carico max',
-    material: 'Materiale',
-    skill: 'Livello di abilità',
-    specification: 'Specifica',
-  },
-};
-
-const COLS_LANG = COLS[lang || defaultLang] || {
-  // The curated blocks above only cover a few languages; the rest fall back to the
-  // localized column labels from the UI dictionary.
-  category: t('compare.category') || 'Category',
-  length: t('compare.length') || 'Length',
-  width: t('compare.width') || 'Width',
-  weight: t('compare.weight') || 'Weight',
-  maxLoad: t('compare.maxLoad') || 'Max Load',
-  material: t('compare.material') || 'Material',
-  skill: t('compare.skill') || 'Skill Level',
-  specification: t('compare.specification') || 'Specification',
-};
-
 const metadata = {
-  title: t('compare.productCompare') || `Product Comparison — ${SITE.name}`,
-  description:
-    t('compare.productCompare.desc') ||
-    'Compare Aquafarer inflatable SUPs, kayaks, dinghies, RIBs, and accessories side by side.',
+  title: `Product Comparison — ${SITE.name}`,
+  description: `Compare ${SITE.name} workwear side by side — men's, women's, high visibility, flame resistant, medical wear, chefwear and accessories.`,
 };
 
-const rawProducts = await getProducts();
-const products = rawProducts.map((p) => localizeProductData(p, lang || defaultLang));
-
-const comparisonRows = [
-  { label: COLS_LANG.category || 'Category', key: 'categoryLabel' as const, transform: (v: string) => v },
-  {
-    label: COLS_LANG.length || 'Length',
-    key: 'length' as const,
-    getter: (p: (typeof products)[number]) => {
-      const s = rawProducts
-        .find((r) => r.slug === p.slug)
-        ?.specs?.find((s) => s.label.toLowerCase().includes('length'));
-      return specValue(s?.value || '-', lang);
-    },
-  },
-  {
-    label: COLS_LANG.width || 'Width',
-    key: 'width' as const,
-    getter: (p: (typeof products)[number]) => {
-      const s = rawProducts.find((r) => r.slug === p.slug)?.specs?.find((s) => s.label.toLowerCase().includes('width'));
-      return specValue(s?.value || '-', lang);
-    },
-  },
-  {
-    label: COLS_LANG.weight || 'Weight',
-    key: 'weight' as const,
-    getter: (p: (typeof products)[number]) => {
-      const s = rawProducts
-        .find((r) => r.slug === p.slug)
-        ?.specs?.find((s) => s.label.toLowerCase().includes('weight'));
-      return specValue(s?.value || '-', lang);
-    },
-  },
-  {
-    label: COLS_LANG.maxLoad || 'Max Load',
-    key: 'maxLoad' as const,
-    getter: (p: (typeof products)[number]) => {
-      const s = rawProducts
-        .find((r) => r.slug === p.slug)
-        ?.specs?.find((s) => s.label.toLowerCase().includes('load') || s.label.toLowerCase().includes('capacity'));
-      return specValue(s?.value || '-', lang);
-    },
-  },
-  {
-    label: COLS_LANG.material || 'Material',
-    key: 'material' as const,
-    getter: (p: (typeof products)[number]) => {
-      const s = rawProducts
-        .find((r) => r.slug === p.slug)
-        ?.specs?.find((s) => s.label.toLowerCase().includes('material'));
-      return specValue(s?.value || 'PVC', lang);
-    },
-  },
-  {
-    label: COLS_LANG.skill || 'Skill Level',
-    key: 'skill' as const,
-    getter: (p: (typeof products)[number]) => p.skill || '-',
-  },
-];
+const products = await getProducts();
 ---
 
 <Layout metadata={metadata}>
   <section class="max-w-6xl mx-auto py-24 px-6">
-    <a href={`/${lang}/products`} class="text-sm text-sky-600 hover:text-sky-700"
+    <a href={`/${lang}/products`} class="text-sm text-primary hover:underline"
       >&larr; {t('nav.products') || 'Products'}</a
     >
-    <h1 class="mt-4 text-4xl font-semibold text-gray-900">{t('compare.productCompare') || 'Product Comparison'}</h1>
-    <p class="mt-4 text-lg text-gray-500">
-      {
-        t('compare.productCompare.desc') ||
-          'Compare all Aquafarer products side by side. Find the right board, boat, or accessory for your needs.'
-      }
+    <h1 class="mt-4 text-4xl font-semibold text-gray-900 dark:text-slate-100">
+      {t('compare.productCompare') || 'Product Comparison'}
+    </h1>
+    <p class="mt-4 text-lg text-gray-500 dark:text-slate-400">
+      Compare all {SITE.name} workwear styles side by side and find the right gear for your team.
     </p>
 
     <div class="mt-12 overflow-x-auto">
@@ -169,35 +39,47 @@ const comparisonRows = [
         <thead>
           <tr>
             <th
-              class="sticky left-0 bg-white z-10 px-4 py-3 text-left font-semibold text-gray-900 border-b-2 border-gray-200 min-w-[140px]"
-              >{COLS_LANG.specification || 'Specification'}</th
+              class="px-4 py-3 text-left font-semibold text-gray-900 dark:text-slate-100 border-b-2 border-gray-200 dark:border-slate-700"
+              >Product</th
             >
-            {
-              products.map((p) => (
-                <th class="px-4 py-3 text-center font-semibold text-gray-900 border-b-2 border-gray-200 min-w-[120px]">
-                  <div class="text-xs uppercase tracking-wider text-gray-500 mb-1">{p.categoryLabel}</div>
-                  <a href={`/${lang}/products/${p.slug}`} class="hover:text-sky-600">
-                    {p.title}
-                  </a>
-                </th>
-              ))
-            }
+            <th
+              class="px-4 py-3 text-left font-semibold text-gray-900 dark:text-slate-100 border-b-2 border-gray-200 dark:border-slate-700"
+              >Category</th
+            >
+            <th
+              class="px-4 py-3 text-left font-semibold text-gray-900 dark:text-slate-100 border-b-2 border-gray-200 dark:border-slate-700"
+              >Price</th
+            >
+            <th
+              class="px-4 py-3 text-left font-semibold text-gray-900 dark:text-slate-100 border-b-2 border-gray-200 dark:border-slate-700"
+              >Availability</th
+            >
+            <th
+              class="px-4 py-3 text-left font-semibold text-gray-900 dark:text-slate-100 border-b-2 border-gray-200 dark:border-slate-700"
+            ></th>
           </tr>
         </thead>
         <tbody>
           {
-            comparisonRows.map((row, i) => (
-              <tr class={i % 2 === 0 ? 'bg-gray-50' : 'bg-white'}>
-                <td
-                  class="sticky left-0 px-4 py-3 font-medium text-gray-700 border-b border-gray-200"
-                  style={i % 2 === 0 ? 'background:#f9fafb' : 'background:white'}
-                >
-                  {row.label}
+            products.map((p, i) => (
+              <tr class={i % 2 === 0 ? 'bg-gray-50 dark:bg-slate-800/40' : 'bg-white dark:bg-transparent'}>
+                <td class="px-4 py-3 font-medium text-gray-900 dark:text-slate-200 border-b border-gray-100 dark:border-slate-800">
+                  {p.title}
                 </td>
-                {products.map((p) => {
-                  const value = row.getter ? row.getter(p) : (p as any)[row.key];
-                  return <td class="px-4 py-3 text-center text-gray-600 border-b border-gray-200">{value || '-'}</td>;
-                })}
+                <td class="px-4 py-3 text-gray-600 dark:text-slate-400 border-b border-gray-100 dark:border-slate-800">
+                  {p.categoryLabel}
+                </td>
+                <td class="px-4 py-3 text-gray-600 dark:text-slate-400 border-b border-gray-100 dark:border-slate-800">
+                  {p.price?.amount ? `$${p.price.amount}` : 'Contact us'}
+                </td>
+                <td class="px-4 py-3 text-gray-600 dark:text-slate-400 border-b border-gray-100 dark:border-slate-800">
+                  {p.inStock === false ? 'Out of stock' : 'In stock'}
+                </td>
+                <td class="px-4 py-3 border-b border-gray-100 dark:border-slate-800">
+                  <a href={`/${lang}/products/${p.slug}`} class="text-primary hover:underline text-xs font-medium">
+                    {t('product.viewDetails') || 'View details'} →
+                  </a>
+                </td>
               </tr>
             ))
           }
@@ -205,24 +87,11 @@ const comparisonRows = [
       </table>
     </div>
 
-    <div class="mt-10 grid md:grid-cols-2 lg:grid-cols-4 gap-4">
-      {
-        products.map((p) => (
-          <a
-            href={`/${lang}/products/${p.slug}`}
-            class="block p-4 bg-white border border-gray-200 rounded-xl hover:shadow-md transition-shadow text-center"
-          >
-            <div class="text-xs uppercase tracking-wider text-sky-600 font-medium">{p.categoryLabel}</div>
-            <div class="mt-1 font-semibold text-gray-900">{p.title}</div>
-
-            <div class="mt-2 text-xs text-sky-600 hover:underline">{t('product.viewDetails') || 'View details →'}</div>
-          </a>
-        ))
-      }
-    </div>
-
     <section class="sr-only" data-ai-block="definition" aria-hidden="true">
-      <p>{aiPageBlock('products-compare', lang).summary}</p>
+      <p>
+        {SITE.name} product comparison covering {products.length} workwear products across 7 categories — men's
+        workwear, women's workwear, high visibility, flame resistance, medical wear, chefwear and accessories.
+      </p>
     </section>
   </section>
 </Layout>

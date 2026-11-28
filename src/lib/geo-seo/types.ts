@@ -1,4 +1,4 @@
-export const SITE_URL = 'https://aquafarer.com';
+export const SITE_URL = 'https://workvigor.com';
 
 export interface IntentRule {
   pattern: RegExp;

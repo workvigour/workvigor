@@ -15,7 +15,6 @@ import __pageData from '~/i18n/generated/pages/about.ts';
 import { localizePageTitle, localizePageDescription } from '~/i18n/page-title';
 import { languages } from '~/i18n/config';
 import { getUiForLang } from '~/i18n/generated/ui-all';
-import { pageString } from '~/lib/page-strings-l10n';
 import { inlineBold } from '~/utils/inline-md';
 
 export async function getStaticPaths() {
@@ -23,7 +22,6 @@ export async function getStaticPaths() {
 }
 
 const { lang } = Astro.params;
-const tr = (key: string) => pageString('about', key, lang);
 const t = (key: string) => getUiForLang(lang)?.[key] || '';
 setPageContentData(__pageData);
 const page = getPageContent(lang, 'about');
@@ -70,37 +68,6 @@ const metadata = {
   },
 };
 const crumbs = [{ name: t('nav.home') || 'Home', href: `/${lang}/` }, { name: 'About' }];
-
-const faqSchema = JSON.stringify({
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  mainEntity: [
-    {
-      '@type': 'Question',
-      name: tr('s10'),
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: tr('s01'),
-      },
-    },
-    {
-      '@type': 'Question',
-      name: tr('s02'),
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: tr('s03'),
-      },
-    },
-    {
-      '@type': 'Question',
-      name: tr('s04'),
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: tr('s05'),
-      },
-    },
-  ],
-});
 ---
 
 <Layout metadata={metadata} breadcrumbs={crumbs}>
@@ -124,7 +91,7 @@ const faqSchema = JSON.stringify({
       <div class="rounded-2xl overflow-hidden bg-gray-100 dark:bg-slate-800 aspect-[4/3]">
         <img
           src={origin.image || '/images/workvigor/products/workstyleplus-men-hoodie-hi-vis-1.webp'}
-          alt={origin.image_alt || tr('s06')}
+          alt={origin.image_alt || 'Workvigor high-visibility work hoodie'}
           class="w-full h-full object-cover"
           loading="lazy"
         />
@@ -227,7 +194,7 @@ const faqSchema = JSON.stringify({
       <div class="rounded-2xl overflow-hidden bg-gray-100 dark:bg-slate-800 aspect-[4/3] order-last md:order-first">
         <img
           src={design.image || '/images/workvigor/products/workstyleplus-men-s-fr-knit-henley-1.webp'}
-          alt={design.image_alt || tr('s07')}
+          alt={design.image_alt || 'Workvigor flame resistant knit henley'}
           class="w-full h-full object-cover"
           loading="lazy"
         />
@@ -258,8 +225,9 @@ const faqSchema = JSON.stringify({
   </section>
 
   <TrustBadges
-    title={t('about.trustBadgesTitle') || tr('s08')}
-    subtitle={t('about.trustBadgesSubtitle') || tr('s09')}
+    title={t('about.trustBadgesTitle') || 'Built to standards that matter'}
+    subtitle={t('about.trustBadgesSubtitle') ||
+      '100+ styles across seven categories, every order inspected before it ships, and support that replies within one business day.'}
   />
 
   <Features3
@@ -305,5 +273,4 @@ const faqSchema = JSON.stringify({
       }
     </div>
   </section>
-  <script is:inline type="application/ld+json" set:html={faqSchema} />
 </Layout>

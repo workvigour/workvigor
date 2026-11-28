@@ -6,7 +6,6 @@ interface Props {
   active:
     | 'dashboard'
     | 'posts'
-    | 'products'
     | 'pages'
     | 'navigation'
     | 'branding'
@@ -16,25 +15,14 @@ interface Props {
     | 'seo'
     | 'hero'
     | 'categories'
-    | 'tech'
     | 'trust'
-    | 'visuals'
-    | 'usecases'
-    | 'proofs'
     | 'faqs'
     | 'about'
     | 'testimonials'
-    | 'learning'
     | 'trust-bar'
-    | 'top-guides'
     | 'contact-form-text'
     | 'users'
-    | 'countries'
-    | 'content-v2'
-    | 'technology'
-    | 'case-use'
-    | 'research'
-    | 'evidence';
+    | 'countries';
   username?: string;
 }
 
@@ -57,16 +45,10 @@ const groups: TabGroup[] = [
     children: [
       { id: 'hero', href: '/keystatic/hero-images', label: 'Hero Images' },
       { id: 'categories', href: '/keystatic/categories', label: 'Categories' },
-      { id: 'tech', href: '/keystatic/tech-cards', label: 'Tech Cards' },
       { id: 'trust', href: '/keystatic/trust-badges', label: 'Trust Badges' },
       { id: 'trust-bar', href: '/keystatic/trust-bar', label: 'Trust Bar' },
-      { id: 'visuals', href: '/keystatic/product-visuals', label: 'Product Visuals' },
-      { id: 'usecases', href: '/keystatic/use-cases', label: 'Use Cases' },
-      { id: 'proofs', href: '/keystatic/proof-points', label: 'Proof Points' },
       { id: 'faqs', href: '/keystatic/faqs', label: 'FAQs' },
       { id: 'testimonials', href: '/keystatic/testimonials', label: 'Testimonials' },
-      { id: 'top-guides', href: '/keystatic/top-guides', label: 'Top Guides' },
-      { id: 'content-v2', href: '/keystatic/content-v2', label: 'Content v2' },
     ],
   },
   {
@@ -82,32 +64,12 @@ const groups: TabGroup[] = [
     ],
   },
   {
-    label: 'Products',
-    children: [{ id: 'products', href: '/keystatic/products', label: 'Products' }],
-  },
-  {
-    label: 'Technology',
-    children: [{ id: 'technology', href: '/keystatic/technology', label: 'Technology' }],
-  },
-  {
-    label: 'Case Uses',
-    children: [{ id: 'case-use', href: '/keystatic/case-use', label: 'Case Uses' }],
-  },
-  {
     label: 'Posts',
     children: [{ id: 'posts', href: '/keystatic/news', label: 'News (D1)' }],
   },
   {
     label: 'Pages',
     children: [{ id: 'pages', href: '/keystatic/pages', label: 'Page Sections' }],
-  },
-  {
-    label: 'Content',
-    children: [
-      { id: 'learning', href: '/keystatic/learning-center', label: 'Learning Center' },
-      { id: 'research', href: '/keystatic/research', label: 'Research' },
-      { id: 'evidence', href: '/keystatic/evidence', label: 'Evidence' },
-    ],
   },
   {
     label: 'Settings',
@@ -133,7 +95,7 @@ const activeLabel = activeGroup?.label ?? '';
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="robots" content="noindex, nofollow" />
-    <title>{title} — Aquafarer Admin</title>
+    <title>{title} — Workvigor Admin</title>
     <script is:inline>
       (function () {
         // better-auth session gate: redirect to /login when not authenticated.
@@ -165,7 +127,7 @@ const activeLabel = activeGroup?.label ?? '';
               ></path></svg
             >
           </button>
-          <a href="/keystatic" class="text-lg font-semibold tracking-tight">Aquafarer Admin</a>
+          <a href="/keystatic" class="text-lg font-semibold tracking-tight">Workvigor Admin</a>
           <span class="hidden sm:inline text-xs text-gray-400">/ GitHub-backed CMS</span>
         </div>
         <div class="flex items-center gap-3 text-sm">

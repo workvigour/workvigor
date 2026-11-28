@@ -17,8 +17,6 @@ import { SITE } from 'astrowind:config';
 import { getCanonical, getPermalink } from '~/utils/permalinks';
 import type { MetaData } from '~/types';
 import { products as productRecords } from '~/data/products';
-import { productBusinessData } from '~/data/product-business-data';
-import { getProductMentionsJsonLd } from '~/data/knowledge-graph';
 import { getProductCompliance } from '~/data/product-compliance';
 
 export const prerender = true;
@@ -78,12 +76,6 @@ const productCrumbs = [
 const specRows = product.specs ?? [];
 
 const productCompliance = getProductCompliance(product.category);
-const productMentions = rec ? getProductMentionsJsonLd(rec.id) : [];
-const businessAudience = productBusinessData[rec?.id || '']?.bestFor
-  ? productBusinessData[rec!.id].bestFor.map((b) =>
-      b === 'clubs' ? 'Water Sports Clubs' : b === 'resorts' ? 'Resorts & Hotels' : 'Water Brand Entrepreneurs'
-    )
-  : [];
 const specEntries: Array<{ name: string; value: string }> = [
   ...(rec?.ai_specs
     ? Object.entries(rec.ai_specs)
@@ -97,8 +89,6 @@ const specEntries: Array<{ name: string; value: string }> = [
   .slice(0, 16);
 
 const productExtraData: Record<string, unknown> = {
-  ...(productMentions.length > 0 ? { mentions: productMentions } : {}),
-  ...(businessAudience.length > 0 ? { audience: businessAudience } : {}),
   award: productCompliance.certs.map((c) => c.label),
   material: productCompliance.materialCompliance.join(', '),
   additionalProperty: specEntries.map((s) => ({ '@type': 'PropertyValue', name: s.name, value: s.value })),
@@ -468,59 +458,6 @@ const productExtraData: Record<string, unknown> = {
             <div class="mt-6 bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-700 rounded-xl p-5">
               <p class="text-sm font-semibold text-gray-900 dark:text-slate-100 mb-2">Designed for</p>
               <p class="text-sm text-gray-600 dark:text-slate-400 capitalize">{rec.audience}</p>
-            </div>
-          )}
-          {rec && productBusinessData[rec.id] && (
-            <div class="mt-4 bg-orange-50 dark:bg-orange-900/20 border border-orange-200 dark:border-orange-800 rounded-xl p-5">
-              <p class="text-sm font-semibold text-orange-800 dark:text-orange-300 mb-3">Best For Your Business</p>
-              <div class="flex flex-wrap gap-2 mb-3">
-                {productBusinessData[rec.id].bestFor.includes('clubs') && (
-                  <span class="inline-block text-xs font-medium bg-sky-100 dark:bg-sky-900/50 text-sky-700 dark:text-sky-300 px-3 py-1 rounded-full">
-                    Clubs
-                  </span>
-                )}
-                {productBusinessData[rec.id].bestFor.includes('resorts') && (
-                  <span class="inline-block text-xs font-medium bg-amber-100 dark:bg-amber-900/50 text-amber-700 dark:text-amber-300 px-3 py-1 rounded-full">
-                    Resorts
-                  </span>
-                )}
-                {productBusinessData[rec.id].bestFor.includes('entrepreneurs') && (
-                  <span class="inline-block text-xs font-medium bg-emerald-100 dark:bg-emerald-900/50 text-emerald-700 dark:text-emerald-300 px-3 py-1 rounded-full">
-                    Entrepreneurs
-                  </span>
-                )}
-              </div>
-              <p class="text-sm text-orange-700 dark:text-orange-400 leading-relaxed">
-                {productBusinessData[rec.id].recommendation}
-              </p>
-              <div class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-3">
-                <div class="bg-white/70 dark:bg-slate-800/70 rounded-lg p-3">
-                  <p class="text-xs font-semibold text-orange-700 dark:text-orange-400 uppercase tracking-wider mb-1">
-                    Use Case
-                  </p>
-                  <p class="text-sm text-gray-700 dark:text-slate-300">{productBusinessData[rec.id].useCase}</p>
-                </div>
-                <div class="bg-white/70 dark:bg-slate-800/70 rounded-lg p-3">
-                  <p class="text-xs font-semibold text-orange-700 dark:text-orange-400 uppercase tracking-wider mb-1">
-                    Operating Cost
-                  </p>
-                  <p class="text-sm text-gray-700 dark:text-slate-300">{productBusinessData[rec.id].operatingCost}</p>
-                </div>
-                <div class="bg-white/70 dark:bg-slate-800/70 rounded-lg p-3">
-                  <p class="text-xs font-semibold text-orange-700 dark:text-orange-400 uppercase tracking-wider mb-1">
-                    Expected Lifespan
-                  </p>
-                  <p class="text-sm text-gray-700 dark:text-slate-300">{productBusinessData[rec.id].lifespan}</p>
-                </div>
-                <div class="bg-white/70 dark:bg-slate-800/70 rounded-lg p-3">
-                  <p class="text-xs font-semibold text-orange-700 dark:text-orange-400 uppercase tracking-wider mb-1">
-                    Why Businesses Choose It
-                  </p>
-                  <p class="text-sm text-gray-700 dark:text-slate-300">
-                    {productBusinessData[rec.id].whyBusinessesChooseIt}
-                  </p>
-                </div>
-              </div>
             </div>
           )}
         </div>

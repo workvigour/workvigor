@@ -17,28 +17,24 @@ if (token) {
   }
 }
 
-let counts = { posts: 0, products: 0, pages: 0, nav: 0, technology: 0, caseUse: 0 };
+let counts = { posts: 0, products: 0, pages: 0, nav: 0 };
 if (token) {
   try {
     const client = new GitHubClient(token);
-    const [posts, products, pages, site, technology, caseUse] = await Promise.all([
+    const [posts, products, pages, site] = await Promise.all([
       client.listFiles('src/content/news/'),
       client.listFiles('src/content/products/'),
       client.listFiles('src/data/pages/'),
       client.listFiles('src/data/site/'),
-      client.listFiles('src/data/technology/').catch(() => []),
-      client.listFiles('src/data/case-use/').catch(() => []),
     ]);
     counts = {
       posts: posts.filter((f) => /\.(md|mdx)$/i.test(f.name)).length,
       products: products.filter((f) => /\.(md|mdx)$/i.test(f.name)).length,
       pages: pages.filter((f) => /\.(ya?ml)$/i.test(f.name)).length,
       nav: site.filter((f) => /\.(ya?ml)$/i.test(f.name)).length,
-      technology: technology.filter((f) => /\.(md|mdx)$/i.test(f.name)).length,
-      caseUse: caseUse.filter((f) => /\.(md|mdx)$/i.test(f.name)).length,
     };
   } catch {
-    counts = { posts: 0, products: 0, pages: 0, nav: 0, technology: 0, caseUse: 0 };
+    counts = { posts: 0, products: 0, pages: 0, nav: 0 };
   }
 }
 ---
@@ -127,144 +123,99 @@ if (token) {
     >
       <div class="text-sm uppercase tracking-wide text-gray-500">Posts</div>
       <div class="mt-2 text-3xl font-semibold">{counts.posts}</div>
-      <div class="mt-4 text-sm text-blue-600 dark:text-blue-400">Manage Posts ?/div></div>
-      <a
-        href="/keystatic/products"
-        class="block rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 p-6 hover:border-blue-400 transition"
-      >
-        <div class="text-sm uppercase tracking-wide text-gray-500">Products</div>
-        <div class="mt-2 text-3xl font-semibold">{counts.products}</div>
-        <div class="mt-4 text-sm text-blue-600 dark:text-blue-400">Manage Products ?/div></div>
-        <a
-          href="/keystatic/pages"
-          class="block rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 p-6 hover:border-blue-400 transition"
-        >
-          <div class="text-sm uppercase tracking-wide text-gray-500">Pages</div>
-          <div class="mt-2 text-3xl font-semibold">{counts.pages}</div>
-          <div class="mt-4 text-sm text-blue-600 dark:text-blue-400">Edit Page Content ?/div></div>
-          <a
-            href="/keystatic/navigation"
-            class="block rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 p-6 hover:border-blue-400 transition"
-          >
-            <div class="text-sm uppercase tracking-wide text-gray-500">Navigation / Footer</div>
-            <div class="mt-2 text-3xl font-semibold">{counts.nav}</div>
-            <div class="mt-4 text-sm text-blue-600 dark:text-blue-400">Edit Navigation & Social Links ?/div></div>
-            <a
-              href="/keystatic/languages"
-              class="block rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 p-6 hover:border-blue-400 transition"
-            >
-              <div class="text-sm uppercase tracking-wide text-gray-500">Languages</div>
-              <div class="mt-2 text-3xl font-semibold">6</div>
-              <div class="mt-4 text-sm text-blue-600 dark:text-blue-400">Manage Languages ?/div></div>
-              <a
-                href="/keystatic/branding"
-                class="block rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 p-6 hover:border-blue-400 transition"
-              >
-                <div class="text-sm uppercase tracking-wide text-gray-500">Branding / Logo</div>
-                <div class="mt-2 text-3xl font-semibold">&mdash;</div>
-                <div class="mt-4 text-sm text-blue-600 dark:text-blue-400">Site Name, Logo, Copyright ?/div></div>
-                <a
-                  href="/keystatic/inquiries"
-                  class="block rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 p-6 hover:border-blue-400 transition"
-                >
-                  <div class="text-sm uppercase tracking-wide text-gray-500">Submissions</div>
-                  <div class="mt-2 text-3xl font-semibold">D1</div>
-                  <div class="mt-4 text-sm text-blue-600 dark:text-blue-400">View D1 Submissions \u2192</div>
-                </a>
-                <a
-                  href="/keystatic/technology"
-                  class="block rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 p-6 hover:border-blue-400 transition"
-                >
-                  <div class="text-sm uppercase tracking-wide text-gray-500">Technology</div>
-                  <div class="mt-2 text-3xl font-semibold">{counts.technology}</div>
-                  <div class="mt-4 text-sm text-blue-600 dark:text-blue-400">Manage Technology Articles \u2192</div>
-                </a>
-                <a
-                  href="/keystatic/case-use"
-                  class="block rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 p-6 hover:border-blue-400 transition"
-                >
-                  <div class="text-sm uppercase tracking-wide text-gray-500">Case Uses</div>
-                  <div class="mt-2 text-3xl font-semibold">{counts.caseUse}</div>
-                  <div class="mt-4 text-sm text-blue-600 dark:text-blue-400">Manage Case Use Articles \u2192</div>
-                </a>
-                <a
-                  href="/keystatic/research"
-                  class="block rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 p-6 hover:border-blue-400 transition"
-                >
-                  <div class="text-sm uppercase tracking-wide text-gray-500">Research</div>
-                  <div class="mt-2 text-3xl font-semibold">\u2014</div>
-                  <div class="mt-4 text-sm text-blue-600 dark:text-blue-400">Edit Research Settings \u2192</div>
-                </a>
-                <a
-                  href="/keystatic/evidence"
-                  class="block rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 p-6 hover:border-blue-400 transition"
-                >
-                  <div class="text-sm uppercase tracking-wide text-gray-500">Evidence</div>
-                  <div class="mt-2 text-3xl font-semibold">\u2014</div>
-                  <div class="mt-4 text-sm text-blue-600 dark:text-blue-400">Edit Evidence Content \u2192</div>
-                </a>
-                <a
-                  href="/keystatic/link-refactor"
-                  class="block rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 p-6 hover:border-blue-400 transition"
-                >
-                  <div class="text-sm uppercase tracking-wide text-gray-500">Links</div>
-                  <div class="mt-2 text-3xl font-semibold">
-                    ?/div>
-                    <div class="mt-4 text-sm text-blue-600 dark:text-blue-400">
-                      Batch Rename URLs / Check Broken Links ?/div>
-                    </div>
-                    <a
-                      href="/keystatic/seo"
-                      class="block rounded-xl border border-yellow-200 dark:border-yellow-800 bg-yellow-50 dark:bg-yellow-950/30 p-6 hover:border-yellow-400 transition"
-                    >
-                      <div class="text-sm uppercase tracking-wide text-yellow-600 dark:text-yellow-400">
-                        SEO Settings
-                      </div>
-                      <div class="mt-2 text-3xl font-semibold">🔍</div>
-                      <div class="mt-4 text-sm text-yellow-600 dark:text-yellow-400">
-                        Site URL, Analytics, Tagline, Social Links, Org ?/div>
-                      </div>
-                    </a>
-
-                    <div
-                      class="mt-10 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 p-6"
-                    >
-                      <h2 class="text-base font-semibold">Usage</h2>
-                      <ul class="mt-3 text-sm text-gray-600 dark:text-gray-300 space-y-1 list-disc list-inside">
-                        <li>
-                          All changes are pushed via GitHub API to the <code class="font-mono">main</code> branch; Cloudflare
-                          auto-triggers rebuild
-                        </li>
-                        <li>Blog and product pages update immediately after deploy (typically 1-2 minutes)</li>
-                        <li>
-                          History & rollback: check the <a
-                            class="text-blue-600 hover:underline"
-                            href="https://github.com/{owner}/{repo}/commits/main/src/data"
-                            target="_blank"
-                            rel="noopener">commit history</a
-                          > in GitHub
-                        </li>
-                        <li>
-                          Per-locale builds: set <code class="font-mono">SITE_LOCALE</code> env var (see <code
-                            class="font-mono">src/data/site/languages.yaml</code
-                          >) to generate locale-specific output
-                        </li>
-                        <li>
-                          Multilingual content (<code class="font-mono">src/content/*/index.json</code>) can be edited
-                          directly in GitHub or via a local <code class="font-mono">npx keystatic dev</code> session
-                        </li>
-                      </ul>
-                    </div>
-                  </div>
-                </a></a
-              ></a
-            ></a
-          ></a
-        ></a
-      ></a
+      <div class="mt-4 text-sm text-blue-600 dark:text-blue-400">Manage Posts →</div>
+    </a>
+    <a
+      href="/keystatic/products"
+      class="block rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 p-6 hover:border-blue-400 transition"
     >
-  </div></AdminLayout
->
+      <div class="text-sm uppercase tracking-wide text-gray-500">Products</div>
+      <div class="mt-2 text-3xl font-semibold">{counts.products}</div>
+      <div class="mt-4 text-sm text-blue-600 dark:text-blue-400">Manage Products →</div>
+    </a>
+    <a
+      href="/keystatic/pages"
+      class="block rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 p-6 hover:border-blue-400 transition"
+    >
+      <div class="text-sm uppercase tracking-wide text-gray-500">Pages</div>
+      <div class="mt-2 text-3xl font-semibold">{counts.pages}</div>
+      <div class="mt-4 text-sm text-blue-600 dark:text-blue-400">Edit Page Content →</div>
+    </a>
+    <a
+      href="/keystatic/navigation"
+      class="block rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 p-6 hover:border-blue-400 transition"
+    >
+      <div class="text-sm uppercase tracking-wide text-gray-500">Navigation / Footer</div>
+      <div class="mt-2 text-3xl font-semibold">{counts.nav}</div>
+      <div class="mt-4 text-sm text-blue-600 dark:text-blue-400">Edit Navigation & Social Links →</div>
+    </a>
+    <a
+      href="/keystatic/languages"
+      class="block rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 p-6 hover:border-blue-400 transition"
+    >
+      <div class="text-sm uppercase tracking-wide text-gray-500">Languages</div>
+      <div class="mt-2 text-3xl font-semibold">34</div>
+      <div class="mt-4 text-sm text-blue-600 dark:text-blue-400">Manage Languages →</div>
+    </a>
+    <a
+      href="/keystatic/branding"
+      class="block rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 p-6 hover:border-blue-400 transition"
+    >
+      <div class="text-sm uppercase tracking-wide text-gray-500">Branding / Logo</div>
+      <div class="mt-2 text-3xl font-semibold">&mdash;</div>
+      <div class="mt-4 text-sm text-blue-600 dark:text-blue-400">Site Name, Logo, Copyright →</div>
+    </a>
+    <a
+      href="/keystatic/inquiries"
+      class="block rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 p-6 hover:border-blue-400 transition"
+    >
+      <div class="text-sm uppercase tracking-wide text-gray-500">Submissions</div>
+      <div class="mt-2 text-3xl font-semibold">D1</div>
+      <div class="mt-4 text-sm text-blue-600 dark:text-blue-400">View D1 Submissions →</div>
+    </a>
+    <a
+      href="/keystatic/link-refactor"
+      class="block rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 p-6 hover:border-blue-400 transition"
+    >
+      <div class="text-sm uppercase tracking-wide text-gray-500">Links</div>
+      <div class="mt-2 text-3xl font-semibold">→</div>
+      <div class="mt-4 text-sm text-blue-600 dark:text-blue-400">Batch Rename URLs / Check Broken Links →</div>
+    </a>
+    <a
+      href="/keystatic/seo"
+      class="block rounded-xl border border-yellow-200 dark:border-yellow-800 bg-yellow-50 dark:bg-yellow-950/30 p-6 hover:border-yellow-400 transition"
+    >
+      <div class="text-sm uppercase tracking-wide text-yellow-600 dark:text-yellow-400">SEO Settings</div>
+      <div class="mt-2 text-3xl font-semibold">🔍</div>
+      <div class="mt-4 text-sm text-yellow-600 dark:text-yellow-400">
+        Site URL, Analytics, Tagline, Social Links, Org →
+      </div>
+    </a>
+  </div>
+
+  <div class="mt-10 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 p-6">
+    <h2 class="text-base font-semibold">Usage</h2>
+    <ul class="mt-3 text-sm text-gray-600 dark:text-gray-300 space-y-1 list-disc list-inside">
+      <li>
+        All changes are pushed via GitHub API to the <code class="font-mono">main</code> branch; Cloudflare
+        auto-triggers rebuild
+      </li>
+      <li>Blog and product pages update immediately after deploy (typically 1-2 minutes)</li>
+      <li>
+        History & rollback: check the <a
+          class="text-blue-600 hover:underline"
+          href="https://github.com/{owner}/{repo}/commits/main/src/data"
+          target="_blank"
+          rel="noopener">commit history</a
+        > in GitHub
+      </li>
+      <li>
+        Multilingual content (<code class="font-mono">src/content/*/index.json</code>) can be edited
+        directly in GitHub or via a local <code class="font-mono">npx keystatic dev</code> session
+      </li>
+    </ul>
+  </div>
+</AdminLayout>
 
 <script is:inline>
   (function () {

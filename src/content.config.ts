@@ -434,43 +434,6 @@ const globalCollection = defineCollection({
   }),
 });
 
-const technologySchema = z.object({
-  publishDate: z.date().optional(),
-  draft: z.boolean().optional(),
-  title: z.string(),
-  summary: z.string().optional(),
-  description: z.string().optional(),
-  category: z.string().optional(),
-  tags: z.array(z.string()).optional(),
-  entityType: z.literal('technology').optional(),
-  entityRelations: z.array(entityRelationSchema).optional(),
-});
-
-const technologyCollection = defineCollection({
-  loader: glob({ pattern: ['*.md', '*.mdx'], base: 'src/data/technology' }),
-  schema: technologySchema,
-});
-
-const caseUseSchema = z.object({
-  publishDate: z.date().optional(),
-  draft: z.boolean().optional(),
-  title: z.string(),
-  summary: z.string().optional(),
-  description: z.string().optional(),
-  category: z.string().optional(),
-  environment: z.string().optional(),
-  skill: z.string().optional(),
-  products: z.array(z.string()).optional(),
-  tags: z.array(z.string()).optional(),
-  entityType: z.literal('case-use').optional(),
-  entityRelations: z.array(entityRelationSchema).optional(),
-});
-
-const caseUseCollection = defineCollection({
-  loader: glob({ pattern: ['*.md', '*.mdx'], base: 'src/data/case-use' }),
-  schema: caseUseSchema,
-});
-
 export const collections = {
   post: postCollection,
   product: productCollection,
@@ -480,6 +443,4 @@ export const collections = {
   news: newsCollection,
   navigation: navigationCollection,
   global: globalCollection,
-  technology: technologyCollection,
-  'case-use': caseUseCollection,
 };
