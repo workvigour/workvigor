@@ -17,16 +17,7 @@ const DIST = path.join(ROOT, 'dist');
 const PAGES = path.join(ROOT, 'src/data/pages');
 const OUT = path.join(ROOT, 'tools', '_work', 'endiff.json');
 const langs = ['fr', 'de', 'es', 'pt', 'ar', 'it', 'ru', 'pl', 'nl', 'sv', 'no', 'el', 'fi', 'da'];
-const EXPLICIT_COMPARE = new Set([
-  'aluminum-vs-fiberglass',
-  'aquafarer-vs-traditional-manufacturers',
-  'commercial-vs-recreational-rib',
-  'inflatable-vs-hardboard',
-  'pvc-vs-hypalon',
-  'rib-vs-dinghy',
-  'sup-vs-kayak',
-  'sup-vs-rib',
-]);
+const EXPLICIT_COMPARE = new Set();
 
 const decode = (s) =>
   String(s)

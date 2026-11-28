@@ -55,12 +55,7 @@ const NOISE_KEY =
   /(^|\.)(icon|href|link|url|src|alt|file|image|cta_href|amount|logo|video|photo|email|phone|whatsapp|sku|code|id|source|address|company|customer|color|badge|location|imageAlt|slug|premium|standard)(\[|\.|$)/;
 // Values that must stay byte-identical to EN in every language (brand names,
 // certification-class codes, product model names living under prose keys).
-const MACHINE_VALUES = new Set([
-  'Aquafarer Custom Lab',
-  'USCG Type III / Type V',
-  'CE / ISO / USCG Type III/V',
-  'RIB 600 Patrol (Twin Engine)',
-]);
+const MACHINE_VALUES = new Set();
 const isProse = (v) =>
   v.trim().length >= 20 &&
   /[a-z]{3}/.test(v) &&

@@ -2,9 +2,8 @@ name: SEO / GEO 闸门
 
 # 两层防护：
 #   1. PR 时跑构建后闸门（05_ci_gate.py）—— 拦住新增的空壳页、语言串台、箭头污染
-#   （注：04_verify_cloudflare_robots.py 与 01_audit_site.py 未入库，
+# （注：04_verify_cloudflare_robots.py 与 01_audit_site.py 未入库，
 #    对应定时任务一并移除；脚本恢复后再加回 cloudflare-robots / live-audit job。
-#    Aquafarer 时代的 07_positioning_check.py 品牌定位周检已随品牌切换移除，
 #    Workvigor 的实体事实源为 src/config/facts.json。）
 
 on:
