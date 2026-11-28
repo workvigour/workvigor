@@ -183,45 +183,30 @@ function collectPages() {
 
 const TYPE_BY_PREFIX = [
   ['/products/', 'product'],
-  ['/guides/', 'guide'],
-  ['/compare/', 'compare'],
-  ['/use-cases/', 'service'],
-  ['/v2/', 'article'],
+  ['/men', 'product'],
+  ['/women', 'product'],
+  ['/high-visibility', 'product'],
+  ['/flame-resistance', 'product'],
+  ['/medical-wear', 'product'],
+  ['/chefwear', 'product'],
+  ['/accessories', 'product'],
   ['/news/', 'article'],
-  ['/llms/', 'reference'],
-  ['/academy/', 'education'],
-  ['/learn/', 'guide'],
   ['/faq', 'support'],
-  ['/factory', 'service'],
   ['/about', 'brand'],
-  ['/randdcenter', 'technology'],
-  ['/technology', 'technology'],
-  ['/safety', 'safety'],
-  ['/media', 'media'],
-  ['/gallery', 'media'],
-  ['/solutions/', 'service'],
-  ['/oem-odm-manufacturer', 'service'],
-  ['/workvigor-story', 'brand'],
-  ['/marine-industry', 'industry'],
   ['/contact', 'service'],
-  ['/warranty', 'support'],
-  ['/custom', 'service'],
+  ['/shipping-returns', 'support'],
+  ['/customer-support', 'support'],
+  ['/terms', 'support'],
+  ['/privacy', 'support'],
+  ['/disclaimer', 'support'],
 ];
 
 const PRIORITY_BY_TYPE = {
   brand: '0.8',
   product: '0.8',
-  guide: '0.7',
-  compare: '0.7',
-  service: '0.6',
   article: '0.5',
-  education: '0.6',
+  service: '0.6',
   support: '0.5',
-  safety: '0.7',
-  technology: '0.7',
-  media: '0.5',
-  industry: '0.6',
-  reference: '0.3',
 };
 
 function classify(urlPath) {
@@ -253,35 +238,17 @@ function simpleXml(urls, changefreq, pages) {
 const AI_TOP_SECTIONS = [
   '/',
   '/about/',
-  '/about/workvigor/',
   '/products/',
   '/faq/',
-  '/academy/',
-  '/factory/',
-  '/technology/',
-  '/safety/',
   '/news/',
-  '/guides/',
-  '/compare/',
-  '/custom/',
-  '/media/',
   '/contact/',
-  '/size-guide/',
-  '/randdcenter/',
-  '/workvigor-story/',
-  '/gallery/',
-  '/warranty/',
-  '/quality/',
-  '/oem-odm-manufacturer/',
-  '/engineering-perfection/',
-  '/design-powerhouse/',
-  '/engineering-team/',
-  '/marine-industry/',
-  '/solutions/by-industry/',
-  '/solutions/by-use-case/',
-  '/use-cases/search-and-rescue/',
-  '/use-cases/disaster-relief/',
-  '/use-cases/commercial-workboats/',
+  '/men/',
+  '/women/',
+  '/high-visibility/',
+  '/flame-resistance/',
+  '/medical-wear/',
+  '/chefwear/',
+  '/accessories/',
 ];
 
 function main() {
@@ -302,15 +269,7 @@ function main() {
   writeFileSync(path.join(DIST, 'ai-sitemap.xml'), aiXml);
   writeFileSync(path.join(PUBLIC, 'ai-sitemap.xml'), aiXml);
 
-  const knowledge = pages.filter(
-    (p) =>
-      isEn(p) &&
-      (p.startsWith('/v2/') ||
-        p.startsWith('/guides/') ||
-        p.startsWith('/faq') ||
-        p.startsWith('/academy/') ||
-        p.startsWith('/learn/'))
-  );
+  const knowledge = pages.filter((p) => isEn(p) && p.startsWith('/faq'));
   const knowledgeXml = simpleXml(knowledge, 'monthly', pages);
   writeFileSync(path.join(DIST, 'knowledge-sitemap.xml'), knowledgeXml);
   writeFileSync(path.join(PUBLIC, 'knowledge-sitemap.xml'), knowledgeXml);
@@ -320,32 +279,12 @@ function main() {
   writeFileSync(path.join(DIST, 'sitemap-products.xml'), productsXml);
   writeFileSync(path.join(PUBLIC, 'sitemap-products.xml'), productsXml);
 
-  const community = pages.filter(
-    (p) => isEn(p) && ['/community/', '/gallery/', '/lifestyle/', '/journal/'].includes(p)
-  );
-  const communityXml = simpleXml(community, 'monthly', pages);
-  writeFileSync(path.join(DIST, 'sitemap-community.xml'), communityXml);
-  writeFileSync(path.join(PUBLIC, 'sitemap-community.xml'), communityXml);
-
-  const media = pages.filter((p) => isEn(p) && ['/media/', '/news/'].includes(p));
-  const mediaXml = simpleXml(media, 'monthly', pages);
-  writeFileSync(path.join(DIST, 'sitemap-media.xml'), mediaXml);
-  writeFileSync(path.join(PUBLIC, 'sitemap-media.xml'), mediaXml);
-
-  const learning = pages.filter((p) => isEn(p) && p.startsWith('/learn/'));
-  const learningXml = simpleXml(learning, 'monthly', pages);
-  writeFileSync(path.join(DIST, 'sitemap-learning.xml'), learningXml);
-  writeFileSync(path.join(PUBLIC, 'sitemap-learning.xml'), learningXml);
-
   // 单一 sitemap 入口（robots.txt 指向 sitemap-index.xml；gate 汇总时跳过 sitemapindex）
   const INDEX_FILES = [
     'sitemap-entity.xml',
     'ai-sitemap.xml',
     'knowledge-sitemap.xml',
     'sitemap-products.xml',
-    'sitemap-community.xml',
-    'sitemap-media.xml',
-    'sitemap-learning.xml',
   ];
   const indexXml =
     `<?xml version="1.0" encoding="UTF-8"?>\n` +
@@ -356,7 +295,7 @@ function main() {
   writeFileSync(path.join(PUBLIC, 'sitemap-index.xml'), indexXml);
 
   console.log(
-    `[sitemaps] entity=${pages.length} ai=${ai.length} knowledge=${knowledge.length} products=${products.length} community=${community.length} media=${media.length} learning=${learning.length}`
+    `[sitemaps] entity=${pages.length} ai=${ai.length} knowledge=${knowledge.length} products=${products.length}`
   );
 }
 

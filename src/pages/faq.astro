@@ -4,7 +4,6 @@ import { SITE } from 'astrowind:config';
 import JsonLd from '~/components/common/JsonLd.astro';
 import Tldr from '~/components/common/Tldr.astro';
 import { faqs } from '~/data/faq';
-import { guides } from '~/data/guides';
 import { defaultLang } from '~/i18n/config';
 import { getUiForLang } from '~/i18n/generated/ui-all';
 
@@ -46,21 +45,6 @@ const categories = [...new Set(faqs.map((f) => f.category))];
                 </summary>
                 <div class="px-6 pb-4 space-y-3">
                   <p class="text-gray-600 leading-relaxed">{item.answer}</p>
-                  {item.relatedGuides.length > 0 && (
-                    <div class="flex flex-wrap gap-2 text-sm">
-                      {item.relatedGuides.map((slug) => {
-                        const g = guides.find((gg) => gg.slug === slug);
-                        return g ? (
-                          <a
-                            href={`/guides/${slug}`}
-                            class="px-3 py-1 bg-sky-50 text-sky-700 rounded-full hover:bg-sky-100 transition-colors"
-                          >
-                            {g.title} →
-                          </a>
-                        ) : null;
-                      })}
-                    </div>
-                  )}
                 </div>
               </details>
             ))}

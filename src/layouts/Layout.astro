@@ -24,7 +24,7 @@ import type { MetaData as MetaDataType } from '~/types';
 import { getSeoSettings } from '~/utils/seo-settings';
 import langData from '~/data/site/languages.yaml';
 import { defaultLang, setLang } from '~/i18n/config';
-import { getLangFromUrl, removeLang, localizeUseCasePath } from '~/i18n/utils';
+import { getLangFromUrl, removeLang, localizePath } from '~/i18n/utils';
 import { isRootOnlyRoute as isRootOnlyRouteFn } from '~/i18n/root-only';
 import facts from '~/config/facts.json';
 // P1-D：只为完整本地化并毕业的语言背书（cs 2026-09-27、sv/da/el/no/ru 2026-09-28、nl/fi/pl/ar/pt 2026-09-28、ja 2026-09-29、bg/et/he/hr/hu/id/ko/lt/lv/ms/ro/sk/sl/sr/th/tl/tr 2026-10-19 毕业，清单见 TECH.md §16.4），其余语言整体 noindex（见 seo-suppress.json）
@@ -116,14 +116,14 @@ const isRootOnlyRoute = isRootOnlyRouteFn(pathWithoutLang);
             <link
               rel="alternate"
               hreflang={l.locale}
-              href={`${siteUrlTrimmed}${localizeUseCasePath(pathWithoutLang, l.locale)}`}
+              href={`${siteUrlTrimmed}${localizePath(pathWithoutLang, l.locale)}`}
             />
           ))
     }
     <link
       rel="alternate"
       hreflang="x-default"
-      href={`${siteUrlTrimmed}${localizeUseCasePath(pathWithoutLang, defaultLang)}`}
+      href={`${siteUrlTrimmed}${localizePath(pathWithoutLang, defaultLang)}`}
     />
 
     {

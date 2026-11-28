@@ -15,9 +15,6 @@ const SITEMAPS = [
   'ai-sitemap.xml',
   'knowledge-sitemap.xml',
   'sitemap-products.xml',
-  'sitemap-community.xml',
-  'sitemap-media.xml',
-  'sitemap-learning.xml',
 ];
 const EXCLUDE_EXACT = new Set(['/brand/', '/v2/']);
 const MOJIBAKE = /\uFFFD|u\{2014\}|镥|—\?/;
@@ -130,7 +127,7 @@ function main() {
       for (const part of m[1].split(',')) checkAsset(part.trim().split(/\s+/)[0], rel);
     }
     for (const m of html.matchAll(/url\((["']?)([^"')]+)\1\)/g)) checkAsset(m[2].trim(), rel);
-    for (const m of html.matchAll(/"((?:https?:\/\/assets\.workvigor\.com)?\/(?:images|files)\/[^"\\]+)"/g))
+    for (const m of html.matchAll(/"((?:https?:\/\/assets\.workvigor\.com)?\/(?:images|files)\/[^"\\\s]+)"/g))
       checkAsset(m[1], rel);
     for (const m of html.matchAll(/href="(\/[^"]*)"/g)) {
       const head = m[1].split('#')[0].split('?')[0];

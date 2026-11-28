@@ -138,7 +138,7 @@ export interface Props {
 const { type: typeProp, data, breadcrumbs, faqs, product, article, howto, image, video, service } = Astro.props;
 const type = typeProp || (data?.['@type'] as LdType) || 'WebSite';
 const siteUrl = String(SITE.site).replace(/\/+$/, '');
-const name = SITE_SETTINGS?.siteName || SITE?.name || 'Aquafarer';
+  const name = SITE_SETTINGS?.siteName || SITE?.name || 'Workvigor';
 const authorName = ldText(PAGE_TEXT.authorName, getLangFromUrl(Astro.url) || defaultLang);
 
 let schema: Record<string, unknown> = { '@context': 'https://schema.org' };

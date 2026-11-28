@@ -9,7 +9,7 @@ import { getHomePermalink } from '~/utils/permalinks';
 import { getAsset } from '~/utils/permalinks';
 import type { CallToAction } from '~/types';
 
-import { getLangFromUrl, removeLang, localizeUseCasePath } from '~/i18n/utils';
+import { getLangFromUrl, removeLang, localizePath } from '~/i18n/utils';
 import { localizeHref, entityForHref } from '~/i18n/routing';
 import langData from '~/data/site/languages.yaml';
 import { getUiForLang } from '~/i18n/generated/ui-all';
@@ -331,7 +331,7 @@ const a11y = (key: string, fallback: string): string => headerUi?.[key] || fallb
           (isRootOnlyRoute ? langs.filter((l) => l.locale === currentLocale) : langs).map((l) => (
             <li>
               <a
-                href={localizeUseCasePath(cleanPath, l.locale)}
+                href={localizePath(cleanPath, l.locale)}
                 data-locale={l.locale}
                 data-lang-code={l.code}
                 data-lang-name={l.name}

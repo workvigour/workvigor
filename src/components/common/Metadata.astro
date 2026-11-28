@@ -192,7 +192,7 @@ const resolveNofollow = (): boolean => {
 // Avoid double-branding: if the title already contains the site name,
 // skip the template (e.g. "OARS Pump Set — Aquafarer" + "%s — Aquafarer"
 // would produce "OARS Pump Set — Aquafarer — Aquafarer").
-const siteBrand = SITE?.name || 'Aquafarer';
+const siteBrand = SITE?.name || 'Workvigor';
 const rawTitle = title || localeMeta?.title?.default || METADATA?.title?.default || '';
 const titleAlreadyBranded = rawTitle.includes(siteBrand);
 
@@ -203,7 +203,7 @@ const siteDescription = localeMeta?.description || METADATA?.description || '';
 const rawDescription = description || siteDescription;
 const paddedDescription =
   rawDescription && rawDescription.length < 50
-    ? `${rawDescription.trim()} — ${siteDescription || 'Aquafarer'}`.trim()
+    ? `${rawDescription.trim()} — ${siteDescription || 'Workvigor'}`.trim()
     : rawDescription;
 
 // Astro renders attribute values by escaping & " < >; measure the escaped

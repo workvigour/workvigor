@@ -37,7 +37,6 @@ import { guideTitle, guideDescription } from '~/lib/guide-lookup';
 import { localizeGalleryAlt } from '~/lib/product-gallery-alt-l10n';
 import { productVocab } from '~/lib/product-desc-l10n';
 import { marked } from 'marked';
-import { guides } from '~/data/guides';
 import { getProductCompliance } from '~/data/product-compliance';
 import { languages, defaultLang } from '~/i18n/config';
 import { getUiForLang } from '~/i18n/generated/ui-all';
@@ -88,7 +87,6 @@ const gallery = await Promise.all(
 // Related products come back as raw EN records — localize them so the cards
 // render translated titles/summaries on non-EN pages.
 const related = (await findRelatedProducts(product, 3)).map((p) => localizeProductData(p, lang || defaultLang));
-const relatedGuides = rec ? guides.filter((g) => g.relatedProducts.includes(rec.id)).slice(0, 3) : [];
 const bizData = rec ? productBusinessData[rec.id] : undefined;
 const productRating = bizData
   ? (() => {
@@ -913,37 +911,6 @@ const productCompliance = localizeCompliance(getProductCompliance(product.catego
           <div class="grid md:grid-cols-3 gap-4">
             {related.map((p) => (
               <ProductCard product={p} showMeta={false} lang={lang} />
-            ))}
-          </div>
-        </div>
-      </section>
-    )
-  }
-
-  {/* Related Guides */}
-  {
-    relatedGuides.length > 0 && (
-      <section class="bg-gray-50/50 dark:bg-slate-900/50 border-b border-gray-100 dark:border-slate-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10 md:py-14">
-          <h2 class="text-xl md:text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-6">
-            {t('product.relatedGuides')}
-          </h2>
-          <div class="grid md:grid-cols-3 gap-4">
-            {relatedGuides.map((g) => (
-              <a
-                href={`/${lang}/guides/${g.slug}`}
-                class="block p-5 bg-white dark:bg-slate-800 rounded-xl border border-gray-200 dark:border-slate-700 hover:shadow-md transition-shadow"
-              >
-                <h3 class="text-sm font-semibold text-gray-900 dark:text-slate-200">
-                  {guideTitle(lang, g.slug, g.title)}
-                </h3>
-                <p class="mt-1 text-xs text-gray-500 dark:text-slate-400 line-clamp-2">
-                  {guideDescription(lang, g.slug, g.description)}
-                </p>
-                <span class="mt-2 inline-flex items-center gap-1 text-xs font-medium text-sky-600 dark:text-sky-400">
-                  {t('product.readGuide')}
-                </span>
-              </a>
             ))}
           </div>
         </div>

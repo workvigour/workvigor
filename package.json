@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "workvigor",
   "version": "1.0.0-beta.63",
   "description": "Workvigor static site, built with Astro and Tailwind CSS v4.",
@@ -10,9 +10,8 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "node scripts/geo-build.mjs && node scripts/generate-data-json.mjs && npx tsx scripts/generate-geo-files.ts && node scripts/_gen-uiall.cjs && node scripts/_gen-pages.cjs && node scripts/gen-icon-svgs.cjs && node scripts/generate-image-dimensions.mjs && astro build && node scripts/version-asset-urls.mjs && node scripts/mirror-root-en.mjs && node scripts/normalize-internal-links.mjs && node scripts/generate-fallback-redirects.mjs && node scripts/generate-sitemaps.mjs && node scripts/validate-dist.mjs && node scripts/fold-untranslated-canonical.mjs && node scripts/clean-public-assets.mjs && node scripts/generate-ai-corpus.mjs",
+    "build": "node scripts/generate-data-json.mjs && node scripts/_gen-uiall.cjs && node scripts/_gen-pages.cjs && node scripts/gen-icon-svgs.cjs && node scripts/generate-image-dimensions.mjs && astro build && node scripts/version-asset-urls.mjs && node scripts/mirror-root-en.mjs && node scripts/normalize-internal-links.mjs && node scripts/generate-fallback-redirects.mjs && node scripts/generate-sitemaps.mjs && node scripts/validate-dist.mjs && node scripts/fold-untranslated-canonical.mjs && node scripts/clean-public-assets.mjs && node scripts/generate-ai-corpus.mjs",
     "build:all": "npm run build",
-    "build:geo": "npx tsx scripts/generate-geo-files.ts",
     "build:r2": "node scripts/fast-upload-r2.mjs",
     "deploy": "npm run build && npx wrangler pages deploy dist/ --project-name workvigor",
     "deploy:all": "npm run build && npm run deploy:pages && npm run deploy:workers",
@@ -26,7 +25,6 @@
     "deploy:worker-automation": "npx wrangler deploy -c workers/automation-worker/wrangler.toml",
     "deploy:workers": "node scripts/deploy-workers.mjs",
     "seo:pipeline": "node scripts/seo-pipeline.mjs",
-    "geo:build": "node scripts/geo-build.mjs",
     "ai:corpus": "node scripts/generate-ai-corpus.mjs",
     "ai:seed": "node scripts/seed-vectorize.mjs",
     "preview": "astro preview",

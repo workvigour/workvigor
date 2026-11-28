@@ -6,10 +6,10 @@ export const prerender = true;
 export const GET: APIRoute = async () => {
   const siteUrl = String(SITE.site).replace(/\/+$/, '');
   const manifest = {
-    name: 'Aquafarer',
-    short_name: 'Aquafarer',
+    name: 'Workvigor',
+    short_name: 'Workvigor',
     description:
-      'Professional inflatable boats, SUPs, kayaks, and water sports equipment. Manufacturer-direct pricing with global shipping.',
+      'Professional workwear and uniforms — high visibility clothing, flame resistant workwear, medical wear and chef wear for men and women.',
     start_url: '/',
     display: 'standalone',
     background_color: '#ffffff',
@@ -19,7 +19,7 @@ export const GET: APIRoute = async () => {
       { src: '/favicon-512x512.png', sizes: '512x512', type: 'image/png' },
       { src: '/favicon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any maskable' },
     ],
-    categories: ['sports', 'outdoor', 'marine', 'shopping'],
+    categories: ['shopping', 'business', 'productivity'],
     lang: 'en',
     scope: '/',
     id: siteUrl,

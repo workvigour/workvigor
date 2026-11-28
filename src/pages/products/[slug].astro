@@ -17,7 +17,6 @@ import { SITE } from 'astrowind:config';
 import { getCanonical, getPermalink } from '~/utils/permalinks';
 import type { MetaData } from '~/types';
 import { products as productRecords } from '~/data/products';
-import { guides } from '~/data/guides';
 import { productBusinessData } from '~/data/product-business-data';
 import { getProductMentionsJsonLd } from '~/data/knowledge-graph';
 import { getProductCompliance } from '~/data/product-compliance';
@@ -39,7 +38,6 @@ const gallery = await Promise.all(
   }))
 );
 const related = await findRelatedProducts(product, 3);
-const relatedGuides = rec ? guides.filter((g) => g.relatedProducts.includes(rec.id)).slice(0, 3) : [];
 
 const defaultTitle = product.categoryLabel
   ? `${product.title} — ${product.categoryLabel} | ${SITE.name}`
@@ -739,33 +737,6 @@ const productExtraData: Record<string, unknown> = {
           <div class="grid md:grid-cols-3 gap-4">
             {related.map((p) => (
               <ProductCard product={p} showMeta={false} />
-            ))}
-          </div>
-        </div>
-      </section>
-    )
-  }
-
-  {/* Related Guides */}
-  {
-    relatedGuides.length > 0 && (
-      <section class="bg-gray-50/50 dark:bg-slate-900/50 border-b border-gray-100 dark:border-slate-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10 md:py-14">
-          <h2 class="text-xl md:text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-6">
-            Related Guides
-          </h2>
-          <div class="grid md:grid-cols-3 gap-4">
-            {relatedGuides.map((g) => (
-              <a
-                href={`/guides/${g.slug}`}
-                class="block p-5 bg-white dark:bg-slate-800 rounded-xl border border-gray-200 dark:border-slate-700 hover:shadow-md transition-shadow"
-              >
-                <h3 class="text-sm font-semibold text-gray-900 dark:text-slate-200">{g.title}</h3>
-                <p class="mt-1 text-xs text-gray-500 dark:text-slate-400 line-clamp-2">{g.description}</p>
-                <span class="mt-2 inline-flex items-center gap-1 text-xs font-medium text-sky-600 dark:text-sky-400">
-                  Read guide
-                </span>
-              </a>
             ))}
           </div>
         </div>
