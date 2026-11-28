@@ -1,0 +1,34 @@
+name = "aquafarer-ai"
+main = "index.ts"
+compatibility_date = "2026-07-08"
+compatibility_flags = ["nodejs_compat"]
+
+routes = [
+  { pattern = "aquafarer.com/api/chat*", zone_name = "aquafarer.com" },
+  { pattern = "aquafarer.com/api/ask*", zone_name = "aquafarer.com" },
+  { pattern = "aquafarer.com/api/search*", zone_name = "aquafarer.com" },
+  { pattern = "aquafarer.com/api/embed*", zone_name = "aquafarer.com" },
+  { pattern = "aquafarer.com/api/reindex*", zone_name = "aquafarer.com" },
+  { pattern = "aquafarer.com/api/ai/*", zone_name = "aquafarer.com" },
+]
+
+[triggers]
+crons = ["0 3 * * *"]
+
+[vars]
+SITE_ORIGIN = "https://aquafarer.com"
+# Locales that get vectors in Vectorize. Workers Free stores 5M dimensions total
+# (4,882 vectors at 1024 dims); en+de+es is 3,684 chunks ≈ 3.77M dims. Every other
+# locale answers from the keyword fallback. Widen only on Workers Paid.
+INDEX_LOCALES = "en,de,es"
+
+[ai]
+binding = "AI"
+
+[[vectorize]]
+binding = "VECTORIZE"
+index_name = "ai-index-v2"
+
+[[r2_buckets]]
+binding = "DATA_BUCKET"
+bucket_name = "aquafarer-data"

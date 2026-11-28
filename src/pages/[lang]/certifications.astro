@@ -1,0 +1,152 @@
+---
+export const prerender = true;
+
+import Hero from '~/components/widgets/Hero.astro';
+import Features3 from '~/components/widgets/Features3.astro';
+import Content from '~/components/widgets/Content.astro';
+import CallToAction from '~/components/widgets/CallToAction.astro';
+import Layout from '~/layouts/PageLayout.astro';
+import JsonLd from '~/components/common/JsonLd.astro';
+import Tldr from '~/components/common/Tldr.astro';
+import TrustBadges from '~/components/common/TrustBadges.astro';
+import { SITE } from 'astrowind:config';
+import { getPageContent, setPageContentData } from '~/i18n/page-content';
+import __pageData from '~/i18n/generated/pages/certifications.ts';
+import { localizePageTitle } from '~/i18n/page-title';
+import { languages } from '~/i18n/config';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+import { aiPageBlock } from '~/lib/ai-page-blocks';
+import { pageString } from '~/lib/page-strings-l10n';
+import { PAGE_TEXT } from '~/lib/jsonld-en';
+import { ldText } from '~/lib/jsonld-l10n';
+
+export async function getStaticPaths() {
+  return Object.keys(languages).map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const tr = (key: string) => pageString('certifications', key, lang);
+const t = (key: string) => getUiForLang(lang)?.[key] || '';
+setPageContentData(__pageData);
+const page = getPageContent(lang, 'certifications') || {};
+
+const hero = page.hero ?? {};
+const certifications = page.content_certifications ?? {};
+const factory = page.content_factory ?? {};
+const safety = page.content_safety ?? {};
+const cta = page.cta ?? {};
+
+const lh = (h: string) => (h ? `/${lang}${h}` : h);
+const ctaActions = cta.actions?.map((a: Record<string, string>) => ({ ...a, href: lh(a.href) }));
+
+const metadata = {
+  title: localizePageTitle(page, 'Certifications \u2014 ' + SITE.name + ' | Quality & Compliance Standards'),
+  description: tr('s11'),
+};
+const crumbs = [
+  { name: t('nav.home') || 'Home', href: '/' + lang + '/' },
+  { name: t('nav.certifications') || 'Certifications' },
+];
+
+const tldrBlock = aiPageBlock('certifications', lang);
+const tldrSummary = tldrBlock.summary;
+const tldrPoints = tldrBlock.points ?? [];
+
+const directAnswerHtml =
+  '<div class="direct-answer border-l-4 border-blue-600 bg-blue-50 dark:bg-slate-800/50 rounded-r-xl px-6 py-5 my-8"><p class="text-sm text-gray-700 dark:text-slate-300 leading-relaxed">' +
+  tldrSummary +
+  '</p></div>';
+
+const faqSchema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: tr('s01'),
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: tr('s02'),
+      },
+    },
+    {
+      '@type': 'Question',
+      name: tr('s03'),
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: tr('s04'),
+      },
+    },
+    {
+      '@type': 'Question',
+      name: tr('s05'),
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: tr('s06'),
+      },
+    },
+    {
+      '@type': 'Question',
+      name: tr('s07'),
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: tr('s08'),
+      },
+    },
+    {
+      '@type': 'Question',
+      name: tr('s09'),
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: tr('s10'),
+      },
+    },
+  ],
+});
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <Hero tagline={hero.tagline} image={hero.image} title={hero.title} subtitle={hero.subtitle} />
+  <Tldr summary={tldrSummary} points={tldrPoints} />
+  <div set:html={directAnswerHtml} />
+  <Features3
+    tagline={certifications.tagline}
+    title={certifications.title}
+    subtitle={certifications.subtitle}
+    columns={3}
+    items={certifications.items}
+  />
+  <Content
+    tagline={factory.tagline}
+    title={factory.title}
+    subtitle={factory.subtitle}
+    content={factory.list?.map((i: string) => (i ? '- ' + i : '')).join('\n')}
+  />
+  <Features3
+    tagline={safety.tagline}
+    title={safety.title}
+    subtitle={safety.subtitle}
+    columns={3}
+    items={safety.items}
+  />
+  <TrustBadges layout="grid" />
+  <CallToAction title={cta.title} subtitle={cta.subtitle} actions={ctaActions} />
+  <JsonLd
+    type="Service"
+    service={{
+      name: tr('s12'),
+      description: tr('s13'),
+      serviceType: tr('s14'),
+      areaServed: ['EU', 'UK', 'US', 'AU', ldText(PAGE_TEXT.global, lang)],
+      url: '/' + lang + '/certifications',
+      items: [
+        { name: ldText(PAGE_TEXT.certifications.items[0], lang), description: tr('s15') },
+        { name: 'ISO 9001:2015', description: tr('s16') },
+        { name: ldText(PAGE_TEXT.certifications.items[1], lang), description: tr('s17') },
+        { name: ldText(PAGE_TEXT.certifications.items[2], lang), description: tr('s18') },
+        { name: ldText(PAGE_TEXT.certifications.items[3], lang), description: tr('s19') },
+      ],
+    }}
+  />
+  <script is:inline type="application/ld+json" set:html={faqSchema} />
+</Layout>

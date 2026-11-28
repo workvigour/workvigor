@@ -1,0 +1,93 @@
+hero:
+  tagline: Kalite Güvencesi
+  title: Performans ve Kalite Testi
+  subtitle: Her Aquafarer şişme bot ve SUP, sevk edilmeden önce Ar-Ge Merkezimizde titiz performans ve kalite testlerinden geçer. Sekiz protokol, sıfır örnekleme — her birim doğrulanır.
+trust_bar:
+  items:
+    - value: 100%
+      label: Sevk öncesi test edilen birimler
+      sub: Sıfır örnekleme — her birim
+    - value: '8'
+      label: Test protokolleri
+      sub: Mekanik · Termal · UV · Aşınma
+    - value: ISO 9001
+      label: Kalite yönetimi sertifikalı
+      sub: TÜV Rheinland denetimli
+    - value: 1,200+
+      label: Projeler kalite onaylı
+      sub: 2012’den beri
+badges:
+  - name: CE 6185
+    body: TÜV Rheinland
+    url: /trust
+  - name: ISO 9001
+    body: TÜV Rheinland
+    url: /trust
+  - name: UKCA
+    body: Intertek
+    url: /trust
+  - name: BSCI
+    body: Amfori
+    url: /trust
+  - name: REACH
+    body: ECHA Uyumlu
+    url: /trust
+  - name: USCG
+    body: Tip III / Tip V
+    url: /trust
+testimonial:
+  quote: Aquafarer tarafından sağlanan belge ve izlenebilirlik seviyesi, kalite testleri için Çinli üreticilerden gördüğümüzü aşmaktadır. Her sevkiyat, standart referansları ve geçme/kalma verileri içeren tam bir test raporu ile birlikte gelir.
+  author: Marcus Hansen
+  title: Satın Alma Müdürü
+  company: Nordic Marine Supply
+  location: İsveç
+stats:
+  - value: 100%
+    label: Birimler basınç testinden geçmiştir
+  - value: '8'
+    label: Test protokolleri
+  - value: ISO 9001
+    label: Sertifikalı kalite yönetimi
+  - value: 3 Yıl
+    label: Sınırlı garanti
+tests:
+  - title: Basınç Testi
+    standard: ISO 6185-1 | Dahili Teknik AF-PT-001
+    description: Şişirilebilir odalar, önerilen çalışma sınırının 1,25 katına kadar basınçlandırılır ve 30 dakika boyunca tutulur. Basınç düşüşü, malzemelerin ve dikişlerin hava geçirmezliği ve yapısal bütünlüğünü doğrulamak için ölçülür.
+    image: https://assets.aquafarer.com/images/aquafarer/factory/aquafarer-pressure-testing.webp
+  - title: Etki Testi
+    standard: Dahili Teknik AF-IT-002
+    description: Ürünler, standart düşürme ağırlıkları ve sarkaç cihazlarından kontrollü darbelere maruz kalır. Bu yöntem, engeller, iskeleler ve enkazlarla çarpışmalara karşı delme direnci, yırtık yayılımı ve yapısal dayanıklılık değerlendirilir.
+    image: https://assets.aquafarer.com/images/aquafarer/factory/aquafarer-production-department.webp
+  - title: UV Direnç Testi
+    standard: ASTM G154 |ISO 4892-3
+    description: Malzeme örnekleri, hızlandırılmış hava koşulları odalarında UVA-340 lambalarına 1.000 saat boyunca maruz bırakılır. Dengeleyici paketlerini doğrulamak için renk değişimi (Delta E), parlak tutma ve çekme dayanımı kaybını UV ölçürüz.
+    image: https://assets.aquafarer.com/images/aquafarer/factory/aquafarer-uv-resistance-testing.webp
+  - title: Aşınmaya Dayanıklılık Testi
+    standard: ASTM D751 (Taber) |ISO 5470-1
+    description: Malzeme örnekleri, 500g/1.000g yük altında 1.000 döngü boyunca CS-10 aşındırıcı tekerleklere maruz bırakılır. Kütle kaybı ve görsel aşınma derecelendirmesi, kaplamanın kum, çakıl ve tekrar fırlatmaya karşı dayanıklılığını belirler.
+    image: https://assets.aquafarer.com/images/aquafarer/factory/aquafarer-pvc-material-testing.webp
+  - title: Düşük Sıcaklık Performans Testi
+    standard: Dahili Teknik Özellikler AF-LT-003 | MIL-STD-810G
+    description: Monte edilen ürünler ve malzeme kuponları 24 saat boyunca -20°C, -10°C ve 0°C sıcaklıklarında kondisyon yapılıyor ve ardından esnek testlerden geçiyor. Bunu PVC doğruluyoruz ve Hypalon çatlama veya delaminasyon olmadan esnek kalıyoruz.
+    image: https://assets.aquafarer.com/images/aquafarer/factory/aquafarer-factory-exterior.webp
+  - title: Kaldırma Kuvveti ve Yük Kapasitesi Testi
+    standard: ISO 6185-1 |ISO 12402
+    description: Ürünler, kontrollü bir havuzda 1,25x nominal kapasiteye kademeli olarak yüklenir. Serbest tahta, stabilite ve kendi kendini boşaltma performansı kaydedilir. Her modelin nominal kapasitesi matematiksel ve ampirik olarak doğrulanır.
+    image: https://assets.aquafarer.com/images/aquafarer/factory/aquafarer-stock-boat-inventory.webp
+  - title: Manevra Kabileti Testi
+    standard: Dahili Teknik Özellikler AF-MT-004
+    description: Su üzerindeki denemeler, dönüş yarıçapı, ivme, planlama süresi ve çeşitli yük koşullarında kürek/motor tepkisini ölçür. Gerçek dünya kullanım özellikleri tasarım hedefleri karşısında doğrulanır.
+    image: https://assets.aquafarer.com/images/aquafarer/products/sup-series/sup-dolphin-wave-1.webp
+  - title: Su Geçirmezlik Testi
+    standard: ISO 6185-1 §7.3 | Dahili Teknik Özellikler AF-WT-005
+    description: Monte edilen her ürün, tüm dikişler, vanalar ve bağlantı yerlerinde 0.5 bar sprey testinden geçirilir. 5 dakikalık basınçlı batma testi, kamre ve valf su geçirmezliğini doğrular. Gönderime öncesi sıfır sızıntı standardı.
+    image: https://assets.aquafarer.com/images/aquafarer/factory/aquafarer-production-department-2.webp
+testing_section:
+  tagline: Test Prosedürleri
+  title: Her Aşamada Titiz Testler
+commitment:
+  title: Bağlılığımız
+  body: Bu zorlu test prosedürleri sayesinde {SITE}, müşterilerimize şişme SUPs ve teknelerimizin sadece yüksek performanslı değil, aynı zamanda kalıcı olacak şekilde inşa edildiğine dair güvence sağlar — böylece su üzerinde sayısız keyifli ve güvenli macera yaşanır. Kalite laboratuvarımız üretimden bağımsız olarak çalışır ve doğrudan yönetime rapor verir.
+  cta: Test dokümantasyonu talep etme
+  cta_link: /contact

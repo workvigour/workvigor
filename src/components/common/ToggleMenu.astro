@@ -1,0 +1,35 @@
+---
+import { getLangFromUrl } from '~/i18n/utils';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+
+export interface Props {
+  label?: string;
+  class?: string;
+}
+
+const { label, class: className = 'flex flex-col h-12 w-12 rounded justify-center items-center cursor-pointer group' } =
+  Astro.props;
+
+// The accessible name is user-facing text, so it follows the page language unless the
+// caller passes an explicit label.
+const ui = getUiForLang(getLangFromUrl(Astro.url));
+const resolvedLabel = label || ui?.['a11y.toggleMenu'] || 'Toggle Menu';
+---
+
+<button type="button" class={className} aria-label={resolvedLabel} data-aw-toggle-menu>
+  <span class="sr-only">{resolvedLabel}</span>
+  <slot>
+    <span
+      aria-hidden="true"
+      class="h-0.5 w-6 my-1 rounded-full bg-black dark:bg-white transition ease transform duration-200 opacity-80 group-[.expanded]:rotate-45 group-[.expanded]:translate-y-2.5"
+    ></span>
+    <span
+      aria-hidden="true"
+      class="h-0.5 w-6 my-1 rounded-full bg-black dark:bg-white transition ease transform duration-200 opacity-80 group-[.expanded]:opacity-0"
+    ></span>
+    <span
+      aria-hidden="true"
+      class="h-0.5 w-6 my-1 rounded-full bg-black dark:bg-white transition ease transform duration-200 opacity-80 group-[.expanded]:-rotate-45 group-[.expanded]:-translate-y-2.5"
+    ></span>
+  </slot>
+</button>

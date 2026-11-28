@@ -1,0 +1,141 @@
+---
+import { products, type ProductRecord } from '~/data/products';
+import { localizeProductData } from '~/lib/product-l10n';
+import { productDesc, productVocab } from '~/lib/product-desc-l10n';
+import { pageString } from '~/lib/page-strings-l10n';
+
+export interface Props {
+  title: string;
+  subtitle: string;
+  productIds: string[];
+  specs: string[];
+  productLabel?: string;
+  descriptionLabel?: string;
+  specLabelOverrides?: Record<string, string>;
+  viewAllText?: string;
+  viewAllHref?: string;
+  /** Page language; drives the localized labels, `desc` and tag vocabulary. */
+  lang?: string;
+}
+
+const {
+  title,
+  subtitle,
+  productIds,
+  specs,
+  productLabel,
+  descriptionLabel,
+  specLabelOverrides = {},
+  viewAllText,
+  viewAllHref = '/products',
+  lang = 'en',
+} = Astro.props;
+
+const pt = (key: string) => pageString('productTable', key, lang);
+
+/**
+ * Raw `products.ts` records carry `name`/`desc`, while `localizeProductData` is typed
+ * against the content-entry shape (`slug`/`title`). The rows use both spellings, so the
+ * table works with an explicit intersection instead of casting at every call site.
+ */
+type LocalizableRow = {
+  slug: string;
+  title: string;
+  summary?: string;
+  category?: string;
+  categoryLabel?: string;
+  specs?: Array<{ label: string; value: string }>;
+  skill?: string;
+  metadata?: { title?: string; description?: string };
+};
+
+type CompareRow = ProductRecord & LocalizableRow;
+
+const filtered: CompareRow[] = products
+  .filter((p) => productIds.includes(p.id))
+  .map((p) => localizeProductData(p as unknown as CompareRow, lang));
+
+const specLabels: Record<string, string> = {
+  category: pt('type'),
+  skill: pt('skill'),
+  environment: pt('environment'),
+  water_condition: pt('waterCondition'),
+  use_case: pt('useCases'),
+  safety_level: pt('safetyLevel'),
+  ...specLabelOverrides,
+};
+
+const descOf = (p: CompareRow) => (productDesc(p.id, lang) ?? p.desc ?? '').slice(0, 80);
+
+const cellText = (p: CompareRow, spec: string): string => {
+  const raw = p as unknown as Record<string, unknown>;
+  if (spec === 'category') return p.categoryLabel || String(raw.category ?? '-');
+  /* `skill` is already localized by `localizeProductData`; the tag lists are not. */
+  if (spec === 'skill') return p.skill || '-';
+  const val = raw[spec];
+  if (Array.isArray(val)) return val.map((v) => productVocab(String(v), lang)).join(', ');
+  return val ? productVocab(String(val), lang) : '-';
+};
+---
+
+<section class="bg-white dark:bg-slate-950 border-b border-gray-100 dark:border-slate-800 py-16 md:py-20">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 dark:text-slate-100">{title}</h2>
+      <p class="mt-3 text-gray-600 dark:text-slate-400 max-w-2xl mx-auto">{subtitle}</p>
+    </div>
+    <div class="overflow-x-auto">
+      <table class="w-full text-sm">
+        <thead>
+          <tr class="border-b border-gray-200 dark:border-slate-700">
+            <th class="text-left py-3 px-4 font-semibold text-gray-900 dark:text-slate-100 w-36">
+              {productLabel ?? pt('product')}
+            </th>
+            {
+              filtered.map((p) => (
+                <th class="text-center py-3 px-4 font-semibold text-gray-900 dark:text-slate-100 min-w-[140px]">
+                  {p.title || p.name}
+                </th>
+              ))
+            }
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="border-b border-gray-100 dark:border-slate-800">
+            <td class="py-3 px-4 text-gray-500 text-xs font-medium uppercase tracking-wider">
+              {descriptionLabel ?? pt('description')}
+            </td>
+            {
+              filtered.map((p) => (
+                <td class="py-3 px-4 text-center text-xs text-gray-600 dark:text-slate-400">{descOf(p)}...</td>
+              ))
+            }
+          </tr>
+          {
+            specs.map((spec) => (
+              <tr class="border-b border-gray-100 dark:border-slate-800">
+                <td class="py-3 px-4 text-gray-500 text-xs font-medium uppercase tracking-wider">
+                  {specLabels[spec] || spec}
+                </td>
+                {filtered.map((p) => (
+                  <td class="py-3 px-4 text-center text-xs text-gray-700 dark:text-slate-300 capitalize">
+                    {cellText(p, spec)}
+                  </td>
+                ))}
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+    <div class="text-center mt-8">
+      <a
+        href={viewAllHref}
+        class="inline-flex items-center gap-2 text-sm font-semibold text-sky-600 dark:text-sky-400 hover:underline"
+      >
+        {viewAllText ?? pt('viewAll')}
+        <span aria-hidden="true">&rarr;</span>
+      </a>
+    </div>
+  </div>
+</section>

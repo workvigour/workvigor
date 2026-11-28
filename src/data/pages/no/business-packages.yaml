@@ -1,0 +1,82 @@
+hero:
+  tagline: Bedriftspakker
+  title: Klar til å distribuere Water Business<br />pakker for alle trinn
+  subtitle: Forhåndskonfigurerte utstyrspakker for vannsportklubber, feriesteder og merkevareoppstarter – med transparente priser, rask levering og fulle tilpasningsmuligheter.
+  image:
+    src: https://assets.aquafarer.com/images/aquafarer/use-cases/aquafarer-outdoor-adventure.webp
+    alt: Aquafarer forretningsutstyrspakker
+direct_answer: Aquafarer tilbyr tre forhåndskonfigurerte forretningspakker designet for vannsportoperatører på hvert trinn. Klubbstartpakken inkluderer 10 SUP-er med padleårer, pumper, reparasjonssett og sikkerhetsutstyr for nye klubber og skoler. Resort Premium Package forsyner 50–100 enheter med lagringssystemer, merkevarebygging og opplæringsguider for hoteller og gjestfrihetseiendommer. Merkelanseringspakken gir produktutvalg, tilpasset logodesign, pakking, produksjon og frakt for gründere som lanserer sitt eget vannsportmerke. Alle pakkene inkluderer fabrikkdirekte priser, CE-sertifisering og global logistikkstøtte.
+packages:
+  - id: club-starter
+    tag: Bestselger
+    name: Klubb startpakke
+    subtitle: Alt du trenger for å starte eller oppgradere padleklubben din
+    target: SUP-klubber, kajakkklubber, surfeskoler, treningssentre
+    price_label: Fra $4.800
+    line_items:
+      - item: 10 SUP-brett eller kajakker
+      - item: 10 matchende årer
+      - item: 10 høyeffektspumper
+      - item: 10 reparasjonssett
+      - item: 10 redningsvester med klubblogo
+      - item: Klubbmerking på brett
+      - item: Sikkerhetsskiltsett
+      - item: Veiledning for nybegynnere i pdf
+    cta_text: Få klubbpakke
+    cta_href: /contact
+  - id: resort-premium
+    tag: Premium
+    name: Resort Premium-pakke
+    subtitle: Komplett vannaktivitetsprogram for gjester for hoteller og feriesteder
+    target: Strandferiesteder, hoteller ved innsjøen, øko-feriesteder, yachtklubber
+    price_label: Tilpasset tilbud
+    line_items:
+      - item: 50–100 SUP-er, kajakker eller blandet flåte
+      - item: Full resort branding på alt utstyr
+      - item: Utleieårer og PFD-er
+      - item: Kommersielt oppbevaringsstativsystem
+      - item: Inflasjonsstasjon med industripumper
+      - item: Sikkerhetssystem (bøyer, skilt, redningstavle)
+      - item: Opplæringsprogram for ansatte
+      - item: Spillebok for inntektsstyring
+    cta_text: Få resortpakke
+    cta_href: /contact
+  - id: brand-launch
+    tag: Entreprenør
+    name: Merkelanseringspakke
+    subtitle: Gjør merkevareideen din til et sendt produkt — vanligvis på 60–90 dager
+    target: Amazon-selgere, influencere, regionale distributører
+    price_label: Fra $6500
+    line_items:
+      - item: Rådgivning om produktvalg
+      - item: Tilpasset logodesign på tavler
+      - item: Tilpasset fargetilpasning
+      - item: Merket detaljemballasje
+      - item: Heng brikker og bruksanvisning
+      - item: CE-sertifiseringsdokumentasjon
+      - item: Produksjonsprøver
+      - item: FOB Qingdao frakt
+    cta_text: Lanser mitt merke
+    cta_href: /contact
+faq:
+  title: Vanlige spørsmål om pakke
+  questions:
+    - q: Hva er minimum bestillingsantall for pakker?
+      a: Klubbstartpakke har minimum 10 enheter. Resort- og merkevarepakker er tilpasset dine behov med fleksible MOQs.
+    - q: Hvor lang tid tar leveringen?
+      a: Standard produksjon er 30–45 dager fra ordrebekreftelse. Fremskyndet produksjon er tilgjengelig mot en ekstra avgift.
+    - q: Kan jeg tilpasse utstyrets farger og merkevarebygging?
+      a: Ja. Alle pakkene inkluderer full tilpasning - bordfarger, logoutskrifter og emballasjedesign.
+    - q: Gir du ettersalgsstøtte?
+      a: Ja. Hver pakke inkluderer tilgang til våre online vedlikeholdsveiledninger, videoveiledninger og reservedelsbestillingssystem.
+cta:
+  title: Ikke sikker på hvilken pakke som passer?
+  subtitle: Svar på 3 raske spørsmål, og vi vil anbefale den perfekte pakken for din bedrift.
+  actions:
+    - variant: primary
+      text: Få anbefalt pakke
+      href: /contact
+    - text: Se løsninger etter målgruppe
+      href: /solutions
+    - text: Les suksesshistorier
+      href: /success-stories

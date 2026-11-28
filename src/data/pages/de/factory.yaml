@@ -1,0 +1,299 @@
+hero:
+  tagline: Fabrik
+  title: Fabrik & Fertigung
+  subtitle: 12.000 m² integrierte Fertigung – vom Rohmaterial bis zum fertigen Boot
+
+intro:
+  - Als Fabrikmarke des **Fertigungszentrums Aquafarer Qingdao** kontrolliert Aquafarer jede Produktionsstufe – vom Eingang der rohen PVC- und Glasfasermaterialien bis zur endgültigen Vorversandinspektion des fertigen Bootes. Unsere Fertigungsanlage in der Qingdao Economic Development Zone erstreckt sich über 12.000 Quadratmeter und beherbergt spezielle Werkstätten für PVC-Zuschnitt, Schlauchwärmeverbindung, Glasfaser-RIB-Rumpfproduktion, SUP-Digitaldruck, Endmontage und Qualitätsprüfung.
+  - Durch die Integration von Design, Technik, Prototyping, Fertigung und Prüfung unter einem Dach eliminieren wir die Ineffizienzen der Auftragsfertigung und behalten die direkte Kontrolle über Bauqualität, Materialauswahl und Liefertermine. Jedes Boot, das unsere Werkstatt verlässt, wird von unseren Leuten, auf unserer Ausrüstung, nach unseren Standards gebaut.
+
+stats:
+  - value: 12.000 m²
+    label: Fertigungsfläche
+  - value: 200-300
+    label: Facharbeiter
+  - value: 15.000
+    label: Jährlich produzierte Boote
+  - value: ISO 9001
+    label: Qualitätszertifiziert
+
+workshops_section:
+  tagline: Werkstätten
+  title: Fertigungswerkstätten
+  workshops:
+    - title: PVC-Zuschnitt & Materialvorbereitung
+      description: Automatische CNC-Schneidemaschinen bearbeiten PVC, Hypalon und Drop-Stitch-Gewebe mit submillimetergenauer Präzision. Computeroptimierte Verschachtelung minimiert Materialabfall und stellt sicher, dass jede Platte vor dem Schweißen ihre Maßvorgaben erfüllt.
+      image: https://assets.aquafarer.com/images/aquafarer/hero/production-dept.webp
+    - title: Schlauchschweißen & Heißsiegeln
+      description: Spezielle Schweißwerkstatt mit Heißsiegelmaschinen und HF-Dielektrikumspressen. Heißluftschweißgeräte verbinden und verschmelzen PVC-Schlauchkammern, während HF-Schweißungen hochfeste luftdichte Nähte erzeugen, die die ISO 9001-Anforderungen übertreffen.
+      image: https://assets.aquafarer.com/images/aquafarer/factory/aquafarer-production-department.webp
+    - title: RIB-Rumpfproduktion – Glasfaser
+      description: RIB-Bootsrümpfe werden mittels Handlaminier-Glasfaserformung mit Polyester- und Vinylesterharzsystemen hergestellt. Jede Schicht wird von Hand gerollt und vakuumverpackt für gleichbleibende Qualität. Die Gelcoat-Spritzkabine sorgt für eine hochglänzende, UV-beständige Marineoberfläche.
+      image: https://assets.aquafarer.com/images/aquafarer/factory/aquafarer-warehouse-storage.webp
+    - title: SUP-Druck & Dekoration
+      description: SUP-Boards werden mit Digitaldruck für Vollfarbgrafiken und Siebdruck für Logos und sich wiederholende Muster dekoriert. Digitaldrucker produzieren fotorealistische Deckdesigns, während Siebdruck haltbare, lebendige Markenzeichen liefert.
+      image: https://assets.aquafarer.com/images/aquafarer/products/sup-series/sup-medusa-glow-1.webp
+    - title: Endmontage & Rigging
+      description: Montagelinie, in der Glasfaser-Rümpfe und PVC-Schläuche verbunden, Motoren montiert, Lenkung und Steuerung angeschlossen und elektrische Systeme verdrahtet werden. Jedes Boot folgt einer 100-Punkte-Montagecheckliste, die vom Teamleiter abgezeichnet wird.
+      image: https://assets.aquafarer.com/images/aquafarer/hero/factory-gate.webp
+    - title: Qualitätsprüfung & Kontrolle
+      description: Jedes fertige Boot durchläuft vor dem Versand eine obligatorische Luftdichtheitsprüfung, Nahtschälprüfung und vollständige Systemkontrolle. Unser Qualitätslabor arbeitet unabhängig von der Produktion und berichtet direkt an das Management.
+      image: https://assets.aquafarer.com/images/aquafarer/factory/aquafarer-pressure-testing.webp
+
+equipment_section:
+  tagline: Ausrüstung
+  title: Wichtige Fertigungsausrüstung
+  view_full: Vollständige Ausrüstungsliste anzeigen →
+  view_full_link: /factory/equipment
+  items:
+    - name: Automatische PVC-Schneidemaschine
+      spec: CNC-gesteuert, 0,1 mm Genauigkeit
+    - name: Heißsiegelmaschine
+      spec: Heißluft, 200 °C–600 °C, für Schlauchverbindung
+    - name: HF-Dielektrikumsschweißpresse
+      spec: 15 kW, luftdichte Nahtschweißung
+    - name: Glasfaser-Handlaminierformen
+      spec: RIB-Rümpfe bis 6 m
+    - name: Digitaldrucker
+      spec: Vollfarb-SUP-Deckgrafiken
+    - name: Siebdruckmaschine
+      spec: Mehrfarbiger Logodruck
+
+qc_section:
+  tagline: Qualitätskontrolle
+  title: Prüf- & Qualitätssicherungsprozess
+  subtitle: Jedes Boot durchläuft vor dem Versand obligatorische Tests. Unser Qualitätslabor arbeitet unabhängig von der Produktion und berichtet direkt an das Management.
+  steps:
+    - step: '1'
+      title: Rohmaterialprüfung
+      desc: PVC, Hypalon und Drop-Stitch-Gewebe werden vor dem Produktionseinsatz einer Zugprüfung (ASTM D751), Weiterreißprüfung und UV-Beständigkeitsprüfung unterzogen.
+    - step: '2'
+      title: 48-Stunden-Luftdichtheitstest
+      desc: Jede Schlauchkammer wird auf 125 % des Nenndrucks aufgepumpt und 48 Stunden gehalten. Ein Druckabfall unter 5 % löst automatische Ablehnung und Nahtnachprüfung aus.
+    - step: '3'
+      title: Last- & Gleichgewichtsprüfung
+      desc: Fertige Boote werden bis zur maximalen Nennkapazität beladen und auf Stabilität, Freibord und Fahrverhalten geprüft. Jedes Schiff wird vor der Endkontrolle einem Wassertest unterzogen.
+
+oem_section:
+  tagline: OEM-Projekte
+  title: Marken- & OEM-Partnerschaftsfallstudien
+  subtitle: Vom Konzept bis zum Container – wie wir globalen Marken helfen, ihre Schlauchbootlinien zu starten und zu skalieren.
+  cases:
+    - challenge: Ein europäischer Outdoor-Händler benötigte eine Private-Label-SUP-Linie mit einzigartigen Deckgrafiken, umweltfreundlichem PVC und verkaufsfertiger Verpackung – alles innerhalb von 60 Tagen.
+      solution: Entwicklung kundenspezifischer digitaler Druckdateien, Beschaffung REACH-konformen PVCs und Komprimierung der Bemusterung von 3 Runden auf 1 durch Zusammenlegung des Designteams in unserer Qingdao-Fabrik.
+      result: 55 Tage von unterzeichneter Bestellung bis FOB. 2.400 Einheiten in 4 SKUs. Folgeauftrag vor Ankunft des ersten Containers.
+    - challenge: Ein US-Wassersport-Startup benötigte einen leistungsstarken Drop-Stitch-Kayak mit kundenspezifischer Rumpfform, Co-Branding-Verpackung und BSCI-Zertifizierung für den Einzelhandel.
+      solution: Anpassung einer bestehenden Drop-Stitch-Kayakform mit modifiziertem Rockerprofil, Entwicklung von Co-Branding-Verpackungsgrafiken und Bereitstellung vollständiger BSCI-Auditdokumentation.
+      result: Erfolgreich in 3 großen US-Outdoor-Ketten gelistet. 5.000+ Einheiten im ersten Jahr mit 98 % Durchverkaufsrate.
+    - challenge: Ein australischer Distributor benötigte eine CE-zertifizierte RIB-Palette mit kundenspezifischen Schlauchfarben, Hypalon-Upgrade-Option und Konformität mit dem australischen Standard AS 1799.
+      solution: Produktion von Vorserienmustern mit 4 Schlauchfarbvarianten, Beschaffung von CSM-Hypalon von einem japanischen Lieferanten und Koordination der AS-1799-Konformitätsprüfung durch Dritte.
+      result: 3-modellige RIB-Palette auf dem AU/NZ-Markt eingeführt. Gefolgt von einem Regierungsauftrag für 12 Patrouillen-RIBs.
+
+faq_section:
+  tagline: FAQ
+  title: B2B- & OEM-häufig gestellte Fragen
+  questions:
+    - q: Wie hoch ist die Mindestbestellmenge (MOQ) für OEM-aufblasbare SUP-Boards?
+      a: Die MOQ beginnt bei 5–10 Einheiten für Standard-OEM-Modelle. Kundenspezifische Formen und Private-Label-Projekte erfordern je nach Komplexität mindestens 200 Einheiten. Probebestellungen und Musterläufe sind für neue Marken erhältlich.
+    - q: Besitzt Aquafarer eine BSCI-Zertifizierung?
+      a: Ja. Unser Werk unterhält eine gültige BSCI-Social-Compliance-Zertifizierung (Prüfbericht auf Anfrage erhältlich). Wir besitzen auch ISO 9001:2015 für Qualitätsmanagement, und 64 unserer Modelle tragen die CE-Zertifizierung (TÜV Rheinland). REACH- und RoHS-Konformitätsdokumentation wird mit jeder OEM-Sendung bereitgestellt.
+    - q: Wie ist die typische Lieferzeit für einen OEM-Auftrag?
+      a: Die Standardlieferzeit beträgt 30–45 Tage ab bestätigter Bestellung und Anzahlung. Die Entwicklung kundenspezifischer Formen verlängert die Werkzeugvorbereitung um 15–20 Tage. Wir bieten Expressfertigung für dringende Bestellungen und saisonale Spitzen im Vor-Sommer-Fenster (Jan–Mär).
+    - q: Können Sie FOB Qingdao oder CIF zu unserem Hafen versenden?
+      a: Ja. Wir versenden FOB Qingdao, CIF zu großen globalen Häfen und DDP für qualifizierte Partner. Unser Logistikteam übernimmt Containerbuchung, Exportedokumentation und Zollabfertigung. Wir versenden in 50+ Länder in den Märkten EU, USA, AU und Asien.
+
+b2b_moq: 'Standard-Mindestbestellmenge (MOQ): 5–10 Einheiten pro Modell (SUP/Kayak/Drop-Stitch). RIB-MOQ: 2–5 Einheiten. Probebestellungen für neue Partnerschaften willkommen.'
+
+production_flow:
+  tagline: Produktionsablauf
+  title: Vom Material zum fertigen Boot
+  subtitle: Jedes Boot durchläuft 6 Produktionsstufen mit QC-Kontrollpunkten bei jedem Schritt. Keine Abkürzungen, keine übersprungenen Prüfungen.
+  stages:
+    - stage: '01'
+      title: Materialeingang & Eingangskontrolle
+      description: Alle eingehenden Materialien werden per Charge/Losnummer in unserem ERP-System erfasst. PVC-Gewebebahnen, Drop-Stitch-Kerne, Ventile, Klebstoffe und Beschläge werden unter Quarantäne gestellt, bis die QC sie freigibt.
+      qc_check: Zugfestigkeit (ASTM D751), Weiterreißfestigkeit (ISO 4674), Dickenmessung, Klebstoffviskosität, Sichtprüfung auf Mängel
+      qc_threshold: 100 % der Chargen geprüft. Ablehnung bei Zugfestigkeit < 90 % der Spezifikation, Weiterreißfestigkeit unter Mindestwert oder sichtbaren Mängeln
+      responsibility: Eingangs-QC-Team (3 Prüfer)
+    - stage: '02'
+      title: CNC-Zuschnitt & Materialvorbereitung
+      description: Computeroptimiertes Nesting legt die Zuschnitte auf dem PVC-Material an, um Verschnitt zu minimieren. Automatische CNC-Schneidanlagen halten eine Positionsgenauigkeit von 0,1 mm.
+      qc_check: Maßkontrolle gegen CAD-DXF-Dateien, Kantenqualitätsprüfung, Verifikation der Zuschnittanzahl
+      qc_threshold: Jede 20. Zuschnittfläche vermessen. Toleranz ±0,5 mm. Chargenablehnung bei >2 % außerhalb der Toleranz
+      responsibility: Leiter Zuschnittwerkstatt
+    - stage: '03'
+      title: Schweißen & Drop-Stitch-Verbindung
+      description: Drop-Stitch-Kerne werden mittels Heißlaminierung mit den äußeren PVC-Laminaten verbunden. Schlauchkammern werden HF- oder Heißluftgeschweißt. Schienenbänder werden dreischichtig fusioniert.
+      qc_check: Schältest alle 50 Einheiten (ASTM D751), Messung der Schweißnahtbreite, Prüfung der Heißluft-Temperaturprotokolle, Sichtprüfung der Nähte unter Gegenlicht
+      qc_threshold: Schälfestigkeit min. 8 N/cm. Toleranz der Schweißnahtbreite ±1 mm. Jede sichtbare Kanalbildung = Ablehnung
+      responsibility: Schweiß-QC (2 Prüfer pro Schicht)
+    - stage: '04'
+      title: Montage & Ausrüstung
+      description: 'Die Boote gehen zur Endmontage, wo alle Komponenten zusammengefügt werden: Rumpf + Schläuche, Ventile eingebaut, D-Ringe, Griffe, Finnenboxen und Anpassung der Tragetasche. Jede Einheit folgt einer 100-Punkte-Montageliste.'
+      qc_check: Abnahme per 100-Punkte-Checkliste für jede Einheit, Ventilfunktionstest (10 Öffnungs-/Schließzyklen), Drehmomentprüfung der Beschläge, Sichtprüfung
+      qc_threshold: 'Null-Fehler-Strategie bei sicherheitskritischen Teilen (Ventile, D-Ringe, Griffe). Geringfügige Optikmängel: AQL 2,5 (ISO 2859)'
+      responsibility: Montageleiter + Linien-QC
+    - stage: '05'
+      title: Druckprüfung & Qualitätssperre
+      description: Jede Kammer wird auf 1,25× Nenndruck aufgepumpt (in der Regel 20–25 PSI) und 24–48 Stunden gehalten. Drucksensoren protokollieren kontinuierlich. Kammern mit mehr als 5 % Druckabfall werden abgelehnt und zur Naht-Nachprüfung gegeben.
+      qc_check: 24h-Druckhalteprotokoll, Sensorkalibrierung täglich verifiziert, temperaturkompensierte Druckmessung, Naht-Nachtest nach Reparatur
+      qc_threshold: Max. 5 % Druckabfall über 24 h bei stabiler Temperatur. Jede Kammer darüber = 100 %-Nachtest der gesamten Produktionscharge
+      responsibility: Qualitätslabor (unabhängig von der Produktion, berichtet an die Geschäftsführung)
+    - stage: '06'
+      title: Endkontrolle & Verpackung
+      description: Abschließende visuelle und funktionelle Prüfung. Oberflächenmängel, Farbgleichmäßigkeit, Etiketten-/BIN-Verifikation, Verpackungsintegrität und Vollständigkeit des Zubehörs. Einheiten werden vakuumverpackt, kartoniert und für die Containerverladung palettiert.
+      qc_check: Vollständige Sichtprüfung, Zubehör-Checkliste je SKU, Verpackungs-Falltest (1 m, Stichprobe), Etiketten-/Barcode-Scan-Verifikation
+      qc_threshold: AQL 2,5 für wesentliche Mängel, AQL 4,0 für geringfügige. Null Toleranz bei Sicherheitsmängeln. 100 % der Einheiten visuell geprüft
+      responsibility: End-QC-Team (4 Prüfer) + Leiter Verpackung
+
+workforce:
+  tagline: Unser Team
+  title: Belegschaft & Expertise
+  engineers: 25+
+  engineers_detail: Ingenieure in F&E, Formenbau, Materiallabor und Produktionstechnik. Durchschnittlich über 7 Jahre Erfahrung in der Schlauchbootfertigung.
+  shift_pattern: 2 Schichten/Tag (07:00–15:30, 15:30–00:00). Optionale Nachtschicht für dringende Aufträge.
+  training: Monatliche QC-Schulungen, vierteljährliche Sicherheitsübungen, jährliche Beurteilung der Fähigkeiten. Neue Mitarbeiter absolvieren eine 40-stündige Einarbeitung, bevor sie an der Produktionslinie arbeiten.
+  departments:
+    - name: F&E & Technik
+      count: 25+
+      role: Produktdesign, Formenbau, Materiallabor
+    - name: Zuschnitt & Materialvorbereitung
+      count: 15
+      role: CNC-Zuschnitt, Zuschnittvorbereitung, Materialhandhabung
+    - name: Schweißen & Laminierung
+      count: 40
+      role: HF-Schweißen, Heißluftschweißen, Drop-Stitch-Verbindung
+    - name: RIB-Rumpf (GFK)
+      count: 30
+      role: Glasfaser-Laminierung, Gelcoat, Vakuumsackverfahren
+    - name: Montage & Ausrüstung
+      count: 35
+      role: Endmontage, Beschlagmontage, Systemprüfung
+    - name: Qualitätskontrolle
+      count: 12
+      role: Eingangs-QC, QC im Prozess, Endkontrolle, Labortests
+    - name: Logistik & Verpackung
+      count: 20
+      role: Verpackung, Containerverladung, Exportdokumentation
+    - name: Geschäftsführung & Verwaltung
+      count: 15
+      role: Vertrieb, Einkauf, Personal, Finanzen, Compliance
+
+material_traceability:
+  tagline: Rückverfolgbarkeit
+  title: Materialverfolgung & Chargenkontrolle
+  description: Jede Rohmaterialcharge erhält eine eindeutige Losnummer in unserem ERP-System. Von der Anlieferung über die Produktion bis zum Endprodukt verweist die Stückliste jedes Bootes auf die ursprüngliche Lieferantencharge. Dies ermöglicht eine vollständige Rückverfolgbarkeit für jede Qualitäts- oder Compliance-Anfrage.
+  system: Eigenentwickeltes ERP (internes System) + physische Chargen-Etiketten an jedem Fertigungsauftrag
+  coverage: 100 % der Produktionsmaterialien — PVC, Hypalon, Drop-Stitch-Gewebe, Klebstoffe, Ventile, Beschläge, Verpackung
+  records_retained: 10 Jahre (gemäß CE 2013/53/EU)
+  suppliers:
+    - material: Marine-PVC
+      source: Chinesische und koreanische Lieferanten
+      certified: ISO 9001, REACH, RoHS
+    - material: Hypalon (CSM)
+      source: Japanischer Lieferant
+      certified: ISO 9001, REACH
+    - material: Drop-Stitch-Gewebe
+      source: Eigene Weberei + externer Partner
+      certified: Interne QC + ISO 9001 des Lieferanten
+    - material: Ventile & Beschläge
+      source: Chinesische OEM-Lieferanten
+      certified: ISO 9001, Materialzertifikate je Charge
+
+qc_dashboard:
+  tagline: QC in Zahlen
+  title: Qualitätskontroll-Kennzahlen
+  subtitle: Echte Pass/Fail-Daten von unserer Produktionslinie. Unser Qualitätslabor arbeitet unabhängig von der Produktion und berichtet direkt an die Geschäftsführung.
+  stats:
+    - value: 100%
+      label: Einheiten druckgetestet
+      detail: Jedes Boot, jede Kammer, jede Charge
+    - value: <5%
+      label: Maximal zulässiger Druckabfall
+      detail: Über 24 h bei 1,25× Nenndruck
+    - value: AQL 2,5
+      label: Grenzwert wesentliche Mängel
+      detail: Nach ISO-2859-Stichprobenstandard
+    - value: 24–48h
+      label: Druckhaltezeit
+      detail: Je nach Produktkategorie
+    - value: 1,25×
+      label: Prüfdruck vs. Nenndruck
+      detail: Sicherheitsmarge für jede Kammer
+    - value: 0%
+      label: Toleranz bei Sicherheitsmängeln
+      detail: Ventile, D-Ringe, Nähte, Auftrieb
+
+process_cta:
+  title: Unseren Fertigungsprozess ansehen
+  desc: Verfolgen Sie ein Boot durch jede Produktionsstufe – vom Rohmaterial bis zum seenfertigen Fahrzeug.
+  label: Produktionsprozess anzeigen →
+  link: /factory/process
+intelligence_tagline: 'Das Werk auf einen Blick'
+intelligence_title: 'Entdecken Sie unsere Produktionsmöglichkeiten'
+
+intelligence_cards:
+  - title: 'Produktionskapazität'
+    icon: C
+    icon_bg: blue
+    desc: '12.000 m² Werk mit einer Jahresproduktion von 15.000 Booten: SUP (8.000+), RIB (2.000+), aufblasbare Beiboote (5.000+) und Sicherheitsausrüstung. 200–300 Mitarbeiter, 2 Schichten.'
+    metrics:
+      - label: 'MOQ'
+        value: 'SUP: 5–10 / RIB: 2–5'
+      - label: 'Lieferzeit'
+        value: '30–45 Tage'
+    link: /factory/capacity
+    link_label: 'Alle Kapazitätsdetails →'
+  - title: 'Qualitätslabor & Prüfung'
+    icon: Q
+    icon_bg: green
+    desc: 'Unabhängiges QC-Labor mit 4 Prüfphasen: Eingangsprüfung der Materialien (Zugfestigkeit, Riss, UV), 48 h Druckhaltung bei 1,25-fachem Nenndruck, Schälfestigkeitsprüfung der Nähte sowie Last-/Gleichgewichtskontrolle an jedem Boot.'
+    metrics:
+      - label: 'Laborausstattung'
+        value: 'Zugprüfmaschine, Klimakammer, Leckagetank'
+      - label: 'Standards'
+        value: 'ISO 9001, CE, AS 1799'
+    link: /factory/quality-lab
+    link_label: 'Labverfahren & Ausstattung →'
+  - title: 'OEM/ODM-Kompetenz'
+    icon: O
+    icon_bg: purple
+    desc: 'OEM/ODM-Services aus einer Hand: individuelle Formenkonstruktion, Private-Label-Verpackung, benutzerdefinierte Schlauchfarben, Decksgrafiken (Digital- und Siebdruck), Hypalon-Upgrade-Option und Dropshipping-Logistik.'
+    metrics:
+      - label: 'Zertifizierungen'
+        value: 'ISO 9001, BSCI, CE, REACH'
+      - label: 'Versand'
+        value: 'FOB, CIF, DDP in über 50 Länder'
+    link: /factory/oem-capability
+    link_label: 'Alle OEM-Services →'
+
+testing_section:
+  tagline: 'Qualitätskontrolle'
+  title: 'Prüf- und Qualitätssicherungsprozess'
+  description: 'Jedes Boot durchläuft vor dem Versand obligatorische Prüfungen. Unser Qualitätslabor arbeitet unabhängig von der Produktion und berichtet direkt an die Geschäftsleitung.'
+  steps:
+    - title: 'Prüfung der Rohmaterialien'
+      desc: 'PVC-, Hypalon- und Drop-Stitch-Gewebe durchlaufen Zugprüfungen, Weiterreißversuche und UV-Beständigkeitstests, bevor eine Charge in die Produktion geht.'
+    - title: '48-Stunden-Luftdrucktest'
+      desc: 'Jede Luftkammer wird auf 125 % des Nenndrucks aufgepumpt und 48 Stunden gehalten. Ein Druckverlust von mehr als 5 % führt zu automatischer Ablehnung und erneuter Nahtprüfung.'
+    - title: 'Last- und Gleichgewichtstests'
+      desc: 'Fertiggestellte Boote werden bis zur maximalen Nennlast beladen und auf Stabilität, Freibord und Fahreigenschaften geprüft. Jedes Boot wird vor der Endkontrolle im Wasser getestet.'
+
+case_studies:
+  tagline: 'OEM-Projekte'
+  title: 'Marken- & OEM-Partnerschaften: Fallstudien'
+  description: 'Vom Konzept zum Container — wie wir globalen Marken helfen, ihre Linien aufblasbarer Wasserfahrzeuge zu lancieren und zu skalieren.'
+  labels:
+    challenge: 'Herausforderung'
+    solution: 'Lösung'
+    result: 'Ergebnis'
+  cards:
+    - challenge: 'Ein europäischer Outdoor-Händler benötigte eine SUP-Eigenmarkenlinie mit einzigartigen Deck-Grafiken, umweltfreundlichem PVC und verkaufsfertiger Verpackung — alles in 60 Tagen.'
+      solution: 'Entwicklung individueller Digitaldruckdaten, Beschaffung REACH-konformen PVCs und Verdichtung der Bemusterung von 3 auf 1 Runde durch Co-Locating des Designteams in unserer Qingdao-Fabrik.'
+      result: '55 Tage von der signierten Bestellung bis FOB. 2.400 Einheiten in 4 SKUs. Wiederholbestellung noch vor Ankunft des ersten Containers.'
+    - challenge: 'Ein US-Wassersport-Startup benötigte ein leistungsstarkes Drop-Stitch-Kajak mit individueller Rumpfform, Co-Branding-Verpackung und BSCI-Zertifizierung für den Einzelhandel.'
+      solution: 'Anpassung des bestehenden Drop-Stitch-Kajak-Formkastens mit modifiziertem Rocker-Profil, Entwicklung der Co-Branding-Verpackung und Bereitstellung vollständiger BSCI-Audit-Dokumentation.'
+      result: 'Erfolgreich in 3 großen US-Outdoorketten gelistet. Über 5.000 Einheiten im ersten Jahr mit 98 % Abverkaufsrate.'
+    - challenge: 'Ein australischer Distributor benötigte eine CE-zertifizierte RIB-Serie mit individuellen Schlauchfarben, Hypalon-Upgrade-Option und Konformität mit dem australischen Standard AS 1799.'
+      solution: 'Herstellung von Vorserienmustern mit 4 Schlauchfarbvarianten, Beschaffung von CSM-Hypalon bei einem japanischen Lieferanten und Koordination unabhängiger AS-1799-Konformitätstests.'
+      result: 'RIB-Serie mit 3 Modellen im AU/NZ-Markt eingeführt. Anschließend Gewinn einer Regierungsausschreibung für 12 Patrouillen-RIBs.'

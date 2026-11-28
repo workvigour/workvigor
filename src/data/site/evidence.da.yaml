@@ -1,0 +1,186 @@
+badge: Bevis og resultater
+heading: Beviser
+description: Rigtige casestudier, certificeringer, testdata og implementeringsfotos, der demonstrerer vores produktionskapacitet og produktkvalitet.
+case_studies:
+  - id: retail-private-label
+    client: Europeisk udendørs detailforhandler
+    product: Private-label SUP-linje
+    industry: Detailhandel
+    challenge: Europæisk udendørs forhandler havde brug for en private-label SUP-linje med unik dækgrafik, miljøvenlig PVC og detailklar emballage - alt sammen leveret på 60 dage.
+    solution: Udviklede brugerdefinerede digitale printfiler, hentede REACH-kompatible PVC og komprimerede prøveudtagning fra 3 runder til 1 ved at samlokalisere designteamet på vores Qingdao-fabrik.
+    result: 55 dage fra underskrevet PO til FOB. 2.400 enheder fordelt på 4 SKU'er. Gentag ordre afgivet før den første container ankom.
+    image: https://assets.aquafarer.com/images/aquafarer/products/sup-series/sup-medusa-glow-1.webp
+    tags:
+      - OEM
+      - Detailhandel
+      - SUP
+    outcome_metrics:
+      - label: Ledetid
+        value: 55 dage
+      - label: Enheder
+        value: 2,400
+      - label: SKU'er
+        value: '4'
+  - id: startup-drop-stitch-kayak
+    client: US vandsportsstartup
+    product: Drop-Stitch Kajak
+    industry: Startup / Detailhandel
+    challenge: Opstart af vandsport i USA havde brug for en højtydende drop-stitch kajak med tilpasset skrogform, co-branded emballage og BSCI certificering til detailplacering.
+    solution: Tilpasset eksisterende drop-stitch kajakform med modificeret vippeprofil, udviklet co-branded emballagegrafik og leverede fuld BSCI revisionsdokumentation.
+    result: Opført med succes i 3 store amerikanske udendørskæder. 5.000+ enheder det første år med 98 % gennemsalgsrate.
+    image: https://assets.aquafarer.com/images/aquafarer/products/aquafarer-inflatable-boat.webp
+    tags:
+      - OEM
+      - Kajak
+      - BSCI
+    outcome_metrics:
+      - label: Detailkæder
+        value: '3'
+      - label: Første års enheder
+        value: 5,000+
+      - label: Gennemførsel
+        value: 98%
+  - id: australian-rib-distributor
+    client: Australsk distributør
+    product: CE-certificeret RIB-sortiment
+    industry: Marine / Regering
+    challenge: Australsk distributør krævede en CE-certificeret RIB serie med tilpassede rørfarver, Hypalon opgraderingsmulighed og overholdelse af australsk standard AS 1799.
+    solution: Producerede præproduktionsprøver med 4 rørfarvevarianter, hentet CSM Hypalon fra japansk leverandør og koordineret tredjeparts AS 1799-overensstemmelsestest.
+    result: 3-model RIB række lanceret på AU/NZ markedet. Følgende af regeringens udbudsvind for 12 patrulje RIBs.
+    image: https://assets.aquafarer.com/images/aquafarer/products/rib/ap330/ap330-grey.webp
+    tags:
+      - OEM
+      - RIB
+      - Hypalon
+      - Regering
+    outcome_metrics:
+      - label: Modeller lanceret
+        value: '3'
+      - label: Patruljebådskontrakt
+        value: 12 enheder
+      - label: Overholdelse
+        value: AS 1799
+  - id: caribbean-resort-fleet
+    client: Caribbean Luxury Resort Group
+    product: Resortflåde — RIBs, SUP, Kajakker
+    industry: Hospitality / Turisme
+    challenge: En 5-resorts gruppe havde brug for en samlet flåde af udlejningsvandsportsudstyr — RIB udbud, SUPs, og kajakker — med ensartet branding, UV-modstandsdygtige materialer til tropisk sol, og en 5-årig udskiftningsplan.
+    solution: Designede en skræddersyet 3-model flådepakke med UV-stabiliserede PVC, resort-brandede dæk grafik, og en faseinddelt leveringsplan. Leverede personaletræning og et dedikeret reservedelskit per resort.
+    result: 180 enheder leveret på tværs af 5 resorts. Gentaget ordre for 2 nye ejendomme. 40% reduktion i enhedsomkostninger sammenlignet med tidligere leverandører.
+    image: https://assets.aquafarer.com/images/aquafarer/hero/factory-gate.webp
+    tags:
+      - OEM
+      - SUP
+      - Kajak
+      - RIB
+      - Hospitality
+    outcome_metrics:
+      - label: Leverede enheder
+        value: 180
+      - label: Resorts
+        value: '5'
+      - label: Omkostningsreduktion
+        value: 40%
+  - id: southeast-asia-search-rescue
+    client: Sydøstasiatisk Maritim Agentur
+    product: Patrulje- & Rednings RIB Flåde
+    industry: Regering / Maritim Sikkerhed
+    challenge: En regeringsmaritim agentur havde brug for 20 patrulje- og rednings RIBs med brandresistent Hypalon stof, selvdrænende gulve, integrerede VHF/radio konsolmonteringer, og overholdelse af SOLAS Kapitel III redningsbådsstandarder.
+    solution: Fremstillede 20 RIBs med CSM Hypalon rør, marine-grade aluminiumsskrog, heavy-duty trækeøjer, og forudinstallerede navigationslyspakker. Fabriksinspektionsteam overvågede søprøver. Fuld SOLAS dokumentationspakke leveret.
+    result: Kontrakten leveret på 4 måneder. Flåden implementeret til grænsepatrulje, søredning, og katastroferespons på tværs af 3 regionale baser.
+    image: https://assets.aquafarer.com/images/aquafarer/products/rib/aquafarer-rib-600.webp
+    tags:
+      - OEM
+      - RIB
+      - Hypalon
+      - Regering
+      - SOLAS
+    outcome_metrics:
+      - label: Patrulje RIBs
+        value: '20'
+      - label: Levering
+        value: 4 måneder
+      - label: Baser
+        value: '3'
+  - id: european-dtc-ecommerce
+    client: Europeisk DTC vandsportsmærke
+    product: Mærket SUP + tilbehørslinje
+    industry: E-handel / Detailhandel
+    challenge: Et hurtigt voksende DTC vandsportsmærke havde brug for en komplet SUP pakke (board, pumpe, pagaj, leash, taske) med premium emballage designet til e-handelsopfyldelse — direkte til forbruger via DHL/FedEx uden skader.
+    solution: Udviklede en co-brandet produktlinje med brugerdefineret EPS-kerneformning, proprietær drop-stitch teknologi for højere tryk, og detailklar dobbeltvæggede bølgepapkasser med indsats polstring. Integreret QR-kode baseret ægtheds- og garantiregistrering.
+    result: 3-model SUP linje lanceret på 75 dage. 15.000+ enheder i de første 12 måneder. 4,8★ gennemsnitlig vurdering på 2.000+ anmeldelser. 0,3% beskadigelsesrate under transport.
+    image: https://assets.aquafarer.com/images/aquafarer/products/sup-series/sup-medusa-glow-1.webp
+    tags:
+      - OEM
+      - SUP
+      - DTC
+      - E-handel
+    outcome_metrics:
+      - label: Modeller
+        value: '3'
+      - label: Enheder
+        value: 15,000+
+      - label: Gennemsnitsvurdering
+        value: 4.8★
+      - label: Skaderate
+        value: 0.3%
+certifications:
+  - name: CE
+    body: Den Europæiske Union
+    desc: Produkter bærer CE certificering i henhold til gældende EU-direktiver — fritidsfartøjer i henhold til EN ISO 6185, personlige redningsveste i henhold til EN ISO 12402, hvor det er relevant.
+  - name: ISO 9001
+    body: SGS / BSI
+    desc: Kvalitetsstyringssystem certificeret til design, fremstilling og distribution af oppustelige vandfartøjer.
+  - name: BSCI
+    body: amfori
+    desc: Certificering af social overensstemmelse, der viser etisk produktion, fair arbejdsvilkår og arbejdssikkerhed.
+  - name: REACH
+    body: Den Europæiske Kemikalieagentur
+    desc: Alle materialer overholder REACH regler for kemikaliesikkerhed. Dokumentation leveres med hver forsendelse.
+  - name: RoHS
+    body: Den Europæiske Union
+    desc: Overholdelse af begrænsning af farlige stoffer på alle elektroniske og elektriske komponenter.
+  - name: AS 1799
+    body: Standards Australia
+    desc: Australsk standard for oppustelige både — testet og certificeret til kommerciel anvendelse i AU/NZ farvande.
+test_results:
+  - metric: Enheder Tryktestet
+    value: 100%
+    detail: Hver båd, hvert kammer, hver batch
+  - metric: Maksimalt trykfald
+    value: <5%
+    detail: Over 24 timer ved 1,25x nominelt tryk
+  - metric: Grænse for større defekt
+    value: AQL 2,5
+    detail: Per ISO 2859 prøveudtagningsstandard
+  - metric: Tryk Hold Varighed
+    value: 24-48h
+    detail: Afhængig af produktkategori
+  - metric: Test Tryk Margin
+    value: 1.25x
+    detail: Sikkerhedsmargin på hvert kammer
+  - metric: Sikkerhedsdefekt Tolerance
+    value: 0%
+    detail: Ventiler, D-ringe, sømme, opdrift
+spec_sheets:
+  - name: SUP Serie
+    href: /products#sup
+  - name: RIB Serie
+    href: /products#rib
+  - name: Kajak & Dinghy
+    href: /products#inflatable
+  - name: Redningsveste & Tilbehør
+    href: /products#accessories
+deployment_photos:
+  - image: https://assets.aquafarer.com/images/aquafarer/products/rib/aquafarer-rib-600.webp
+    caption: RIB patruljebåd udsendt til maritime redningsoperationer
+    context: Søg og redning
+  - image: https://assets.aquafarer.com/images/aquafarer/hero/factory-gate.webp
+    caption: SUP rundrejse langs en naturskøn kystlinje
+    context: Fritid
+  - image: https://assets.aquafarer.com/images/aquafarer/products/aquafarer-inflatable-boat-factory.webp
+    caption: Produktion af oppustelige både på vores fabrik i Qingdao
+    context: Fabrik
+  - image: https://assets.aquafarer.com/images/aquafarer/factory/aquafarer-stock-boat-inventory.webp
+    caption: Klar-til-afsendelse lager, der venter på containerindlæsning
+    context: Logistik

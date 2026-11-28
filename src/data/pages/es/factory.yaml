@@ -1,0 +1,299 @@
+hero:
+  tagline: Fábrica
+  title: Fábrica y fabricación
+  subtitle: 12.000 m² de fabricación integrada — de la materia prima al barco terminado
+
+intro:
+  - Como marca de fábrica del **Centro de fabricación Aquafarer Qingdao**, Aquafarer controla cada etapa de la producción — desde la llegada de las materias primas de PVC y fibra de vidrio hasta la inspección final previa a la entrega del barco terminado. Nuestra instalación de fabricación en la Zona de Desarrollo Económico de Qingdao abarca 12.000 metros cuadrados y alberga talleres dedicados al corte de PVC, el termosellado de tubos, la producción de cascos RIB de fibra de vidrio, la impresión digital de SUP, el ensamblaje final y las pruebas de calidad.
+  - Al integrar el diseño, la ingeniería, el prototipado, la fabricación y las pruebas bajo un mismo techo, eliminamos las ineficiencias de la fabricación por contrato y mantenemos un control directo sobre la calidad de construcción, la selección de materiales y los plazos de entrega. Cada barco que sale de nuestro taller es construido por nuestra gente, con nuestros equipos, según nuestros estándares.
+
+stats:
+  - value: 12,000 m2
+    label: Superficie de fabricación
+  - value: 200-300
+    label: Trabajadores cualificados
+  - value: 15,000
+    label: Barcos producidos anualmente
+  - value: ISO 9001
+    label: Calidad certificada
+
+workshops_section:
+  tagline: Talleres
+  title: Talleres de fabricación
+  workshops:
+    - title: Corte de PVC y preparación de materiales
+      description: Las máquinas de corte CNC automáticas procesan telas de PVC, Hypalon y drop-stitch con precisión submilimétrica. El anidado optimizado por computadora minimiza el desperdicio de material y garantiza que cada panel cumpla con sus especificaciones dimensionales antes de la soldadura.
+      image: https://assets.aquafarer.com/images/aquafarer/hero/production-dept.webp
+    - title: Soldadura y termosellado de tubos
+      description: 'Taller de soldadura dedicado con máquinas de sellado por calor y prensas dieléctricas de RF. Los selladores por aire caliente unen y fusionan las cámaras de tubo PVC, mientras que las soldaduras por RF producen costuras herméticas de alta resistencia que superan los requisitos ISO 9001.'
+      image: https://assets.aquafarer.com/images/aquafarer/factory/aquafarer-production-department.webp
+    - title: Producción de cascos RIB — fibra de vidrio
+      description: Los cascos de los botes RIB se producen mediante moldeo de fibra de vidrio con laminado manual, con sistemas de resina de poliéster y viniléster. Cada capa se enrolla a mano y se embolsa al vacío para lograr una calidad constante. La cabina de aplicación de gelcoat proporciona un acabado marino de alto brillo y resistente a los rayos UV.
+      image: https://assets.aquafarer.com/images/aquafarer/factory/aquafarer-warehouse-storage.webp
+    - title: Impresión y decoración de SUP
+      description: Las tablas de SUP se decoran mediante impresión digital para gráficos a todo color y serigrafía para logotipos y patrones repetitivos. Las impresoras digitales producen diseños de cubierta con calidad fotográfica, mientras que la serigrafía ofrece marcas de marca duraderas y vívidas.
+      image: https://assets.aquafarer.com/images/aquafarer/products/sup-series/sup-medusa-glow-1.webp
+    - title: Ensamblaje final y aparejado
+      description: Línea de ensamblaje donde se acoplan los cascos de fibra de vidrio y los tubos de PVC, se montan los motores, se conectan la dirección y los controles, y se cablean los sistemas eléctricos. Cada barco sigue una lista de verificación de ensamblaje de 100 puntos aprobada por el jefe de equipo.
+      image: https://assets.aquafarer.com/images/aquafarer/hero/factory-gate.webp
+    - title: Pruebas de calidad e inspección
+      description: Cada barco terminado se somete a pruebas obligatorias de retención de aire, verificación del pelado de costuras y una comprobación completa de sistemas antes del envío. Nuestro laboratorio de calidad opera de forma independiente de la producción y reporta directamente a la dirección.
+      image: https://assets.aquafarer.com/images/aquafarer/factory/aquafarer-pressure-testing.webp
+
+equipment_section:
+  tagline: Equipamiento
+  title: Equipamiento clave de fabricación
+  view_full: Ver lista completa de equipamiento →
+  view_full_link: /factory/equipment
+  items:
+    - name: Máquina de corte automático de PVC
+      spec: Controlada por CNC, precisión de 0,1 mm
+    - name: Máquina de termosellado
+      spec: Aire caliente, 200°C–600 °C, para unión de tubos
+    - name: Prensa de soldadura dieléctrica RF
+      spec: 15 kW, soldadura de costuras herméticas
+    - name: Moldes de laminado manual de fibra de vidrio
+      spec: Cascos RIB de hasta 6 m
+    - name: Impresora digital
+      spec: Gráficos de cubierta de SUP a todo color
+    - name: Máquina de serigrafía
+      spec: Impresión de logotipos multicolor
+
+qc_section:
+  tagline: Control de calidad
+  title: Proceso de pruebas y garantía de calidad
+  subtitle: Cada barco se somete a pruebas obligatorias antes del envío. Nuestro laboratorio de calidad opera de forma independiente de la producción y reporta directamente a la dirección.
+  steps:
+    - step: '1'
+      title: Inspección de materias primas
+      desc: Las telas de PVC, Hypalon y drop-stitch se someten a pruebas de tracción (ASTM D751), propagación de desgarros y verificación de resistencia a los rayos UV antes de que cualquier lote entre en producción.
+    - step: '2'
+      title: Prueba de retención de aire de 48 horas
+      desc: Cada cámara de tubo se infla al 125% de la presión nominal y se mantiene durante 48 horas. Una caída de presión superior al 5% activa el rechazo automático y la reinspección de las costuras.
+    - step: '3'
+      title: Prueba de carga y equilibrio
+      desc: Los barcos terminados se cargan hasta su capacidad nominal máxima y se prueban para verificar estabilidad, francobordo y manejo. Cada embarcación se prueba en el agua antes de la inspección final.
+
+oem_section:
+  tagline: Proyectos OEM
+  title: Estudios de caso de alianzas de marca y OEM
+  subtitle: Del concepto al contenedor — cómo ayudamos a las marcas globales a lanzar y escalar sus líneas de embarcaciones inflables.
+  cases:
+    - challenge: Un minorista de artículos de exterior europeo necesitaba una línea de SUP de marca privada con gráficos de cubierta únicos, PVC ecológico y embalaje listo para la venta minorista, todo entregado en 60 días.
+      solution: Desarrollamos archivos de impresión digital personalizados, obtuvimos PVC conforme a REACH y comprimimos el muestreo de 3 rondas a 1 al ubicar el equipo de diseño en nuestra fábrica de Qingdao.
+      result: 55 días desde el pedido firmado hasta el FOB. 2.400 unidades en 4 SKU. Pedido de repetición realizado antes de que llegara el primer contenedor.
+    - challenge: Una startup estadounidense de deportes acuáticos necesitaba un kayak drop-stitch de alto rendimiento con forma de casco personalizada, embalaje de marca compartida y certificación BSCI para su colocación minorista.
+      solution: Adaptamos un molde de kayak drop-stitch existente con un perfil de rocker modificado, desarrollamos la obra gráfica del embalaje de marca compartida y proporcionamos la documentación completa de la auditoría BSCI.
+      result: Listado con éxito en 3 grandes cadenas de exterior de EE. UU. Más de 5.000 unidades en el primer año con una tasa de venta del 98%.
+    - challenge: Un distribuidor australiano requería una gama de RIB con certificación CE con colores de tubo personalizados, opción de mejora a Hypalon y cumplimiento de la norma australiana AS 1799.
+      solution: Produjimos muestras de preproducción con 4 variantes de color de tubo, obtuvimos Hypalon CSM de un proveedor japonés y coordinamos las pruebas de cumplimiento de terceros de la AS 1799.
+      result: Gama de RIB de 3 modelos lanzada en el mercado AU/NZ. Seguida por la adjudicación de una licitación gubernamental de 12 RIB de patrulla.
+
+faq_section:
+  tagline: Preguntas frecuentes
+  title: Preguntas frecuentes B2B y OEM
+  questions:
+    - q: ¿Cuál es la cantidad mínima de pedido (MOQ) para tablas de SUP inflables OEM?
+      a: El MOQ comienza en 5–10 unidades para los modelos OEM estándar. Los moldes personalizados y los proyectos de marca privada requieren un mínimo de 200 unidades según la complejidad. Hay pedidos de prueba y series de muestra disponibles para el lanzamiento de nuevas marcas.
+    - q: ¿Aquafarer posee la certificación BSCI?
+      a: Sí. Nuestra fábrica mantiene una certificación válida de cumplimiento social BSCI (informe de auditoría disponible bajo solicitud). También contamos con la certificación ISO 9001:2015 de gestión de calidad, y 64 de nuestros modelos llevan la certificación CE (TÜV Rheinland). Documentación de cumplimiento de REACH y RoHS proporcionada con cada envío OEM.
+    - q: ¿Cuál es el plazo de entrega típico para un pedido OEM?
+      a: El plazo de entrega estándar es de 30 a 45 días desde el pedido confirmado y el depósito. El desarrollo de moldes personalizados añade de 15 a 20 días para el utillaje. Ofrecemos producción acelerada para pedidos urgentes y picos de temporada durante la ventana previa al verano (ene–mar).
+    - q: ¿Pueden enviar FOB Qingdao o CIF a nuestro puerto?
+      a: Sí. Enviamos FOB Qingdao, CIF a los principales puertos globales y DDP para socios cualificados. Nuestro equipo de logística gestiona la reserva de contenedores, la documentación de exportación y el despacho de aduanas. Enviamos a más de 50 países en los mercados de la UE, EE. UU., AU y Asia.
+
+b2b_moq: 'MOQ estándar: 5–10 unidades por modelo (SUP/kayak/drop-stitch). MOQ de RIB: 2–5 unidades. Se aceptan pedidos de prueba para nuevas alianzas.'
+
+production_flow:
+  tagline: Flujo de producción
+  title: Del material al barco terminado
+  subtitle: Cada barco pasa por 6 etapas de producción con puntos de control QC en cada paso. Sin atajos, sin inspecciones omitidas.
+  stages:
+    - stage: '01'
+      title: Recepción de material y QC de entrada
+      description: Todos los materiales entrantes se registran por número de lote en nuestro sistema ERP. Rollos de tela PVC, núcleos drop-stitch, válvulas, adhesivos y herrajes se ponen en cuarentena hasta la aprobación de QC.
+      qc_check: Resistencia a la tracción (ASTM D751), resistencia al desgarro (ISO 4674), medidor de espesor, viscosidad del adhesivo, escaneo visual de defectos
+      qc_threshold: 100 % de los lotes probados. Rechazo si tracción < 90 % de especificación, desgarro < mínimo de especificación o cualquier defecto visual
+      responsibility: Equipo de QC de entrada (3 inspectores)
+    - stage: '02'
+      title: Corte CNC y preparación de material
+      description: El anidado optimizado por computadora distribuye los paneles sobre el material PVC para minimizar el desperdicio. Las máquinas automáticas de corte CNC mantienen una precisión posicional de 0,1 mm.
+      qc_check: Control dimensional contra archivos CAD DXF, inspección de calidad de bordes, verificación del número de paneles
+      qc_threshold: Cada 20.º panel medido. Tolerancia ±0,5 mm. Rechazo del lote si >2 % fuera de tolerancia
+      responsibility: Jefe de taller de corte
+    - stage: '03'
+      title: Soldadura y unión drop-stitch
+      description: Los núcleos drop-stitch se unen a los laminados exteriores de PVC mediante laminación por calor. Las cámaras del tubo se sueldan por RF o aire caliente. Las bandas de riel se unen por fusión de tres capas.
+      qc_check: Prueba de pelado cada 50 unidades (ASTM D751), medición del ancho de soldadura, revisión del registro de temperatura de aire caliente, inspección visual de costuras con luz trasera
+      qc_threshold: Resistencia de pelado mín. 8 N/cm. Tolerancia del ancho de soldadura ±1 mm. Cualquier canalización visible = rechazo
+      responsibility: QC de soldadura (2 inspectores por turno)
+    - stage: '04'
+      title: Montaje y aparejado
+      description: 'Los barcos pasan al montaje final, donde se unen todos los componentes: casco + tubos, válvulas instaladas, anillas en D, asas, cajas de aletas y ajuste de bolsa de transporte. Cada unidad sigue una lista de montaje de 100 puntos.'
+      qc_check: Firma de lista de verificación de 100 puntos por unidad, prueba de función de válvula (10 ciclos de apertura/cierre), verificación de par de herrajes, inspección visual
+      qc_threshold: 'Política de cero defectos en elementos críticos para la seguridad (válvulas, anillas en D, asas). Cosméticos menores: AQL 2,5 (ISO 2859)'
+      responsibility: Jefe de montaje + QC de línea
+    - stage: '05'
+      title: Prueba de presión y retención de calidad
+      description: Cada cámara se infla a 1,25× la presión nominal (normalmente 20–25 PSI) y se mantiene durante 24–48 horas. Los sensores de presión registran de forma continua. Las cámaras con más del 5 % de caída de presión se rechazan y se envían a reinspección de costuras.
+      qc_check: Registro de retención de presión de 24 h, calibración de sensores verificada a diario, lectura de presión compensada por temperatura, repetición de prueba de costuras tras reparación
+      qc_threshold: Máx. 5 % de caída de presión en 24 h a temperatura estable. Cualquier cámara que lo supere = retest del 100 % del lote de producción completo
+      responsibility: Laboratorio de calidad (independiente de producción, informa directamente a la dirección)
+    - stage: '06'
+      title: Inspección final y embalaje
+      description: Inspección visual y funcional final. Defectos de superficie, consistencia de color, verificación de etiqueta/BIN, integridad del embalaje y completitud de accesorios. Las unidades se envasan al vacío, se encajan en cajas y se paletizan para carga en contenedor.
+      qc_check: Inspección visual completa, lista de accesorios por SKU, prueba de caída del embalaje (1 m, muestra aleatoria), verificación por escaneo de etiqueta/código de barras
+      qc_threshold: AQL 2,5 para defectos mayores, AQL 4,0 para menores. Tolerancia cero en defectos de seguridad. 100 % de las unidades inspeccionadas visualmente
+      responsibility: Equipo de QC final (4 inspectores) + jefe de embalaje
+
+workforce:
+  tagline: Nuestro equipo
+  title: Plantilla y experiencia
+  engineers: 25+
+  engineers_detail: Ingenieros de I+D, diseño de moldes, laboratorio de materiales e ingeniería de producción. Media de más de 7 años en fabricación de inflables.
+  shift_pattern: 2 turnos/día (07:00–15:30, 15:30–00:00). Turno nocturno opcional para pedidos urgentes.
+  training: Formación QC mensual, simulacros de seguridad trimestrales, evaluación anual de habilidades. Los nuevos empleados completan 40 horas de inducción antes de trabajar en la línea de producción.
+  departments:
+    - name: I+D e Ingeniería
+      count: 25+
+      role: Diseño de producto, ingeniería de moldes, laboratorio de materiales
+    - name: Corte y preparación de material
+      count: 15
+      role: Corte CNC, preparación de paneles, manejo de materiales
+    - name: Soldadura y laminación
+      count: 40
+      role: Soldadura RF, soldadura de aire caliente, unión drop-stitch
+    - name: Casco RIB (GRP)
+      count: 30
+      role: Laminado de fibra de vidrio, gelcoat, vacuum bagging
+    - name: Montaje y aparejado
+      count: 35
+      role: Montaje final, instalación de herrajes, verificación de sistemas
+    - name: Control de calidad
+      count: 12
+      role: QC de entrada, QC en proceso, inspección final, ensayos de laboratorio
+    - name: Logística y embalaje
+      count: 20
+      role: Embalaje, carga de contenedor, documentación de exportación
+    - name: Gestión y administración
+      count: 15
+      role: Ventas, compras, RR. HH., finanzas, cumplimiento
+
+material_traceability:
+  tagline: Trazabilidad
+  title: Seguimiento de materiales y control de lotes
+  description: Cada lote de materia prima recibe un número de lote único en nuestro sistema ERP. Desde la llegada, pasando por la producción hasta el producto terminado, la lista de materiales de cada barco remite al lote original del proveedor. Esto permite una trazabilidad ascendente completa ante cualquier consulta de calidad o cumplimiento.
+  system: ERP propio (sistema interno) + etiquetas físicas de lote en cada orden de trabajo
+  coverage: 100 % de los materiales de producción — PVC, Hypalon, tela drop-stitch, adhesivos, válvulas, herrajes, embalaje
+  records_retained: 10 años (según requisito CE 2013/53/EU)
+  suppliers:
+    - material: PVC de grado marino
+      source: Proveedores chinos y coreanos
+      certified: ISO 9001, REACH, RoHS
+    - material: Hypalon (CSM)
+      source: Proveedor japonés
+      certified: ISO 9001, REACH
+    - material: Tela drop-stitch
+      source: Tejido propio + socio externo
+      certified: QC interno + ISO 9001 del proveedor
+    - material: Válvulas y herrajes
+      source: Proveedores OEM chinos
+      certified: ISO 9001, certificados de material por lote
+
+qc_dashboard:
+  tagline: QC en cifras
+  title: Métricas de control de calidad
+  subtitle: Datos reales de aprobado/rechazado de nuestra línea de producción. Nuestro laboratorio de calidad opera con independencia de producción e informa directamente a la dirección.
+  stats:
+    - value: 100%
+      label: Unidades probadas a presión
+      detail: Cada barco, cada cámara, cada lote
+    - value: <5%
+      label: Caída de presión máxima permitida
+      detail: En 24 h a 1,25× la presión nominal
+    - value: AQL 2,5
+      label: Umbral de defectos mayores
+      detail: Según la norma de muestreo ISO 2859
+    - value: 24–48h
+      label: Duración de retención de presión
+      detail: Según la categoría de producto
+    - value: 1,25×
+      label: Presión de prueba vs. nominal
+      detail: Margen de seguridad en cada cámara
+    - value: 0%
+      label: Tolerancia en defectos de seguridad
+      detail: Válvulas, anillas en D, costuras, flotabilidad
+
+process_cta:
+  title: Conoce nuestro proceso de fabricación
+  desc: Sigue un barco a través de cada etapa de la producción — de la materia prima a la embarcación lista para navegar.
+  label: Ver proceso de producción →
+  link: /factory/process
+intelligence_tagline: 'La fábrica de un vistazo'
+intelligence_title: 'Descubra nuestras capacidades de fabricación'
+
+intelligence_cards:
+  - title: 'Capacidad de producción'
+    icon: C
+    icon_bg: blue
+    desc: 'Instalaciones de 12.000 m² que producen 15.000 embarcaciones al año: SUP (8.000+), RIB (2.000+), botes inflables (5.000+) y equipos de seguridad. 200-300 operarios, 2 turnos.'
+    metrics:
+      - label: 'MOQ'
+        value: 'SUP: 5–10 / RIB: 2–5'
+      - label: 'Plazo de entrega'
+        value: '30–45 días'
+    link: /factory/capacity
+    link_label: 'Todos los detalles de capacidad →'
+  - title: 'Laboratorio de calidad y ensayos'
+    icon: Q
+    icon_bg: green
+    desc: 'Laboratorio de control de calidad independiente con 4 etapas de ensayo: inspección de materias primas (tracción, desgarro, UV), mantenimiento de presión de 48 h a 1,25x la presión nominal, ensayo de pelado de costuras y verificación de carga/equilibrio en cada embarcación.'
+    metrics:
+      - label: 'Equipamiento del laboratorio'
+        value: 'Máquina de tracción, cámara de temperatura, tanque de fugas'
+      - label: 'Normas'
+        value: 'ISO 9001, CE, AS 1799'
+    link: /factory/quality-lab
+    link_label: 'Procedimientos y equipamiento del laboratorio →'
+  - title: 'Capacidad OEM/ODM'
+    icon: O
+    icon_bg: purple
+    desc: 'Servicios OEM/ODM integrales: diseño de moldes personalizados, embalaje de marca blanca, colores de tubos personalizados, gráficos de cubierta (impresión digital y serigrafía), opción de mejora a Hypalon y logística de dropshipping.'
+    metrics:
+      - label: 'Certificaciones'
+        value: 'ISO 9001, BSCI, CE, REACH'
+      - label: 'Envío'
+        value: 'FOB, CIF, DDP a más de 50 países'
+    link: /factory/oem-capability
+    link_label: 'Todos los servicios OEM →'
+
+testing_section:
+  tagline: 'Control de calidad'
+  title: 'Proceso de pruebas y aseguramiento de la calidad'
+  description: 'Cada embarcación se somete a pruebas obligatorias antes del envío. Nuestro laboratorio de calidad opera de forma independiente de la producción e informa directamente a la dirección.'
+  steps:
+    - title: 'Inspección de materias primas'
+      desc: 'Los tejidos de PVC, Hypalon y drop-stitch se someten a pruebas de tracción, de propagación de desgarro y de verificación de resistencia a los rayos UV antes de que cualquier lote entre en producción.'
+    - title: 'Prueba de retención de aire de 48 horas'
+      desc: 'Cada cámara del tubo se infla al 125 % de la presión nominal y se mantiene durante 48 horas. Una caída de presión superior al 5 % provoca el rechazo automático y la reinspección de las costuras.'
+    - title: 'Pruebas de carga y equilibrio'
+      desc: 'Las embarcaciones terminadas se cargan a su capacidad nominal máxima y se prueban en estabilidad, francobordo y manejo. Cada embarcación se prueba en el agua antes de la inspección final.'
+
+case_studies:
+  tagline: 'Proyectos OEM'
+  title: 'Estudios de casos de alianzas de marcas y OEM'
+  description: 'Del concepto al contenedor — cómo ayudamos a las marcas globales a lanzar y escalar sus líneas de embarcaciones inflables.'
+  labels:
+    challenge: 'Desafío'
+    solution: 'Solución'
+    result: 'Resultado'
+  cards:
+    - challenge: 'Un minorista europeo de artículos outdoor necesitaba una línea de SUP de marca propia con gráficos de cubierta únicos, PVC ecológico y embalaje listo para venta minorista, todo entregado en 60 días.'
+      solution: 'Desarrollamos archivos de impresión digital personalizados, adquirimos PVC conforme a REACH y redujimos el muestreo de 3 rondas a 1 ubicando al equipo de diseño en nuestra fábrica de Qingdao.'
+      result: '55 días desde el pedido firmado hasta FOB. 2.400 unidades en 4 SKU. Pedido repetido antes de la llegada del primer contenedor.'
+    - challenge: 'Una startup estadounidense de deportes acuáticos necesitaba un kayak drop-stitch de alto rendimiento con forma de casco personalizada, embalaje co-brandeado y certificación BSCI para su colocación en tiendas.'
+      solution: 'Adaptamos el molde existente de kayak drop-stitch con un perfil rocker modificado, desarrollamos el arte del embalaje co-brandeado y proporcionamos la documentación completa de auditoría BSCI.'
+      result: 'Listado con éxito en 3 grandes cadenas de outdoor de EE. UU. Más de 5.000 unidades el primer año con una tasa de venta del 98 %.'
+    - challenge: 'Un distribuidor australiano requería una gama de RIB certificada CE con colores de tubos personalizados, opción de actualización a Hypalon y cumplimiento de la norma australiana AS 1799.'
+      solution: 'Producimos muestras de preproducción con 4 variantes de color de tubos, adquirimos CSM Hypalon de un proveedor japonés y coordinamos pruebas de conformidad AS 1799 de terceros.'
+      result: 'Gama de 3 modelos de RIB lanzada en el mercado AU/NZ. Seguida de la adjudicación de una licitación gubernamental para 12 RIB de patrulla.'

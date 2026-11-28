@@ -1,0 +1,73 @@
+---
+export const prerender = true;
+
+import Features3 from '~/components/widgets/Features3.astro';
+import Hero from '~/components/widgets/Hero.astro';
+import Stats from '~/components/widgets/Stats.astro';
+import CallToAction from '~/components/widgets/CallToAction.astro';
+import Layout from '~/layouts/PageLayout.astro';
+import JsonLd from '~/components/common/JsonLd.astro';
+import { SITE } from 'astrowind:config';
+import { getPageContent, setPageContentData } from '~/i18n/page-content';
+import __pageData from '~/i18n/generated/pages/solutions.ts';
+import { localizePageTitle } from '~/i18n/page-title';
+import { pageMetaFromPage } from '~/lib/page-meta-l10n';
+import { languages } from '~/i18n/config';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+import { PAGE_TEXT } from '~/lib/jsonld-en';
+import { ldItems, ldText } from '~/lib/jsonld-l10n';
+
+export async function getStaticPaths() {
+  return Object.keys(languages).map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const t = (key: string) => getUiForLang(lang)?.[key] || '';
+setPageContentData(__pageData);
+const page = getPageContent(lang, 'solutions');
+
+const hero = page.hero ?? {};
+const stats = page.stats ?? {};
+const solutions = page.features3_solutions ?? {};
+const cta = page.cta ?? {};
+const lh = (h: string) => (h ? `/${lang}${h}` : h);
+const ctaActions = cta.actions?.map((a: any) => ({ ...a, href: lh(a.href) }));
+const localizedItems = solutions.items?.map((item: any) => ({
+  ...item,
+  link: item.link ? `/${lang}${item.link}` : item.link,
+}));
+
+const metadata = {
+  title: localizePageTitle(page, `Solutions for Clubs, Resorts & Industry — ${SITE.name} | Water Business Partner`),
+  description: pageMetaFromPage(
+    page,
+    lang,
+    'Water sports solutions for clubs, resorts, hospitality brands, and entrepreneurs. Purpose-built RIB boats and inflatable watercraft for diving, rescue, fishing, and marine tourism.'
+  ),
+};
+const crumbs = [{ name: t('nav.home') || 'Home', href: `/${lang}/` }, { name: t('nav.solutions') || 'Solutions' }];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <Hero tagline={hero.tagline} image={hero.image} title={hero.title} subtitle={hero.subtitle} />
+  <Stats title={stats.title} stats={stats.stats} />
+  <Features3
+    tagline={solutions.tagline}
+    title={solutions.title}
+    subtitle={solutions.subtitle}
+    columns={solutions.columns}
+    items={localizedItems}
+  />
+  <CallToAction title={cta.title} subtitle={cta.subtitle} actions={ctaActions} />
+  <JsonLd
+    type="Service"
+    service={{
+      name: ldText(PAGE_TEXT.solutions.name, lang),
+      description: ldText(PAGE_TEXT.solutions.description, lang),
+      serviceType: ldText(PAGE_TEXT.solutions.serviceType, lang),
+      areaServed: [ldText(PAGE_TEXT.global, lang)],
+      url: `/${lang}/solutions`,
+      items: ldItems(PAGE_TEXT.solutions.items, lang),
+    }}
+  />
+</Layout>

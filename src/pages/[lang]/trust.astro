@@ -1,0 +1,130 @@
+---
+export const prerender = true;
+
+import Features3 from '~/components/widgets/Features3.astro';
+import Hero from '~/components/widgets/Hero.astro';
+import Stats from '~/components/widgets/Stats.astro';
+import Steps2 from '~/components/widgets/Steps2.astro';
+import Testimonials from '~/components/widgets/Testimonials.astro';
+import FAQs from '~/components/widgets/FAQs.astro';
+import CallToAction from '~/components/widgets/CallToAction.astro';
+import Layout from '~/layouts/PageLayout.astro';
+import { SITE } from 'astrowind:config';
+import { getPageContent, setPageContentData } from '~/i18n/page-content';
+import __pageData from '~/i18n/generated/pages/trust.ts';
+import { localizePageTitle, localizePageDescription } from '~/i18n/page-title';
+import { languages } from '~/i18n/config';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+import { pageString } from '~/lib/page-strings-l10n';
+
+export async function getStaticPaths() {
+  return Object.keys(languages).map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const tr = (key: string) => pageString('trust', key, lang);
+const t = (key: string) => getUiForLang(lang)?.[key] || '';
+setPageContentData(__pageData);
+const page = getPageContent(lang, 'trust');
+
+const hero = page.hero ?? {};
+const stats = page.stats ?? {};
+const certs = page.features3_certifications ?? {};
+const lab = page.features3_lab ?? {};
+const testimonials = page.testimonials ?? {};
+const steps = page.steps2_manufacturing ?? {};
+const faqs = page.faqs ?? {};
+const cta = page.cta ?? {};
+
+const metadata = {
+  title: localizePageTitle(page, `Trust ${SITE.name} — Certifications, Quality & Global Standards`),
+  description: localizePageDescription(
+    page,
+    `${SITE.name} products are CE certified. Learn about our quality testing, material compliance, and the standards behind every product.`
+  ),
+};
+const crumbs = [{ name: t('nav.home') || 'Home', href: `/${lang}/` }, { name: 'Trust' }];
+
+const faqSchema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: tr('s01'),
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: tr('s02'),
+      },
+    },
+    {
+      '@type': 'Question',
+      name: tr('s03'),
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: tr('s04'),
+      },
+    },
+    {
+      '@type': 'Question',
+      name: tr('s05'),
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: tr('s06'),
+      },
+    },
+    {
+      '@type': 'Question',
+      name: tr('s07'),
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: tr('s08'),
+      },
+    },
+    {
+      '@type': 'Question',
+      name: tr('s09'),
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: tr('s10'),
+      },
+    },
+  ],
+});
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <Hero tagline={hero.tagline} image={hero.image} title={hero.title} subtitle={hero.subtitle} />
+
+  <Stats title={stats.title} stats={stats.stats} />
+
+  <Features3
+    title={certs.title}
+    subtitle={certs.subtitle}
+    columns={certs.columns}
+    isBeforeContent={certs.isBeforeContent}
+    items={certs.items}
+  />
+
+  <Features3
+    title={lab.title}
+    subtitle={lab.subtitle}
+    columns={lab.columns}
+    isBeforeContent={lab.isBeforeContent}
+    items={lab.items}
+  />
+
+  <Testimonials
+    tagline={testimonials.tagline}
+    title={testimonials.title}
+    subtitle={testimonials.subtitle}
+    testimonials={testimonials.items}
+  />
+
+  <Steps2 title={steps.title} subtitle={steps.subtitle} items={steps.items} />
+
+  <FAQs title={faqs.title} subtitle={faqs.subtitle} columns={faqs.columns} items={faqs.items} />
+
+  <CallToAction title={cta.title} subtitle={cta.subtitle} actions={cta.actions} />
+  <script is:inline type="application/ld+json" set:html={faqSchema} />
+</Layout>

@@ -1,0 +1,284 @@
+hero:
+  tagline: Tehdas
+  title: Tehdas ja tuotanto
+  subtitle: 12 000 m2 integroitua tuotantoa — raaka-aineesta valmiiseen veneeseen
+intro:
+  - Aquafarerin Qingdaon tuotantokeskuksen tehdasbrändinä Aquafarer hallitsee jokaista tuotannon vaihetta — raaka-PVC:n ja lasikuitumateriaalien saapumisesta valmiin veneen lopulliseen esitarkastukseen. Tuotantolaitoksemme Qingdaon talouskehitysalueella kattaa 12 000 neliömetriä ja sisältää erilliset työpajat PVC-leikkaukselle, putkien kuumasaumaukselle, lasikuituisten RIB-runkojen tuotannolle, SUP-digitaalipainatukselle, loppukokoonpanolle ja laaduntestaukselle.
+  - Yhdistämällä suunnittelun, insinöörityön, prototyyppauksen, valmistuksen ja testauksen saman katon alle eliminoimme sopimusvalmistuksen tehottomuudet ja säilytämme suoran hallinnan rakennuslaadussa, materiaalivalinnassa ja toimitusaikatauluissa. Jokainen työpajaltamme lähtevä vene on rakennettu meidän ihmistemme toimesta, meidän laitteillamme, meidän standardeillamme.
+stats:
+  - value: 12 000 m2
+    label: Tuotantopinta-ala
+  - value: 200-300
+    label: Ammattitaitoiset työntekijät
+  - value: 15 000
+    label: Veneitä valmistetaan vuosittain
+  - value: ISO 9001
+    label: Laatusertifioitu
+workshops_section:
+  tagline: Työpajat
+  title: Tuotantotyöpajat
+  workshops:
+    - title: PVC-leikkaus ja materiaalin valmistelu
+      description: Automaattiset CNC-leikkauskoneet käsittelevät PVC-, Hypalon- ja drop-stitch-kankaita alle millimetrin tarkkuudella. Tietokoneoptimoitu sijoittelu minimoi materiaalihukkaa ja varmistaa, että jokainen paneeli täyttää mittamäärittelynsä ennen hitsausta.
+      image: https://assets.aquafarer.com/images/aquafarer/hero/production-dept.webp
+    - title: Putkien hitsaus ja kuumasaumaus
+      description: Erillinen hitsaustyöpaja kuumasaumauskoneilla ja RF-dielektrisillä puristimilla. Kuumailmatiivistimet liimaavat ja sulattavat PVC-putkikammioita, kun taas RF-hitsaus tuottaa lujia, ilmatiiviitä saumoja, jotka ylittävät ISO 9001 -vaatimukset.
+      image: https://assets.aquafarer.com/images/aquafarer/factory/aquafarer-production-department.webp
+    - title: RIB-runkojen lasikuituvalmistus
+      description: RIB-veneiden rungot valmistetaan käsinlaminoimalla lasikuitua polyesteri- ja vinyyliesterihartsijärjestelmillä. Jokainen kerros käsitellään k?sin ja tyhjiöpussitetaan tasaisen laadun varmistamiseksi. Gelcoat-ruiskutuskoppi tuottaa korkeakiiltoisen, UV-kestävän meripinnan.
+      image: https://assets.aquafarer.com/images/aquafarer/factory/aquafarer-warehouse-storage.webp
+    - title: SUP-painatus ja koristelu
+      description: SUP-laudat koristellaan digitaalipainatuksella täysvärigrafiikoille ja silkkipainatuksella logoille ja toistuville kuvioille. Digitaalitulostimet tuottavat valokuvanlaatuisia kansikuvioita, kun taas silkkipainatus tuottaa kestäviä, kirkkaita brändimerkkejä.
+      image: https://assets.aquafarer.com/images/aquafarer/products/sup-series/sup-ocean-voyager-1.webp
+    - title: Loppukokoonpano ja varustelu
+      description: Kokoonpanolinja, jossa lasikuituiset rungot ja PVC-putket yhdistetään, moottorit asennetaan, ohjaus- ja hallintalaitteet kytketään ja sähköjärjestelmät johdotetaan. Jokainen vene noudattaa 100-pisteistä kokoonpanotarkistuslistaa, jonka tiiminvetäjä allekirjoittaa.
+      image: https://assets.aquafarer.com/images/aquafarer/hero/factory-gate.webp
+    - title: Laaduntestaus ja tarkastus
+      description: Jokainen valmis vene käy läpi pakollisen ilmanpysyvyystestauksen, sauman vetolujuuden varmistuksen ja täydellisen järjestelmätarkastuksen ennen lähetystä. Laatulaboratoriomme toimii riippumattomana tuotannosta ja raportoi suoraan johdolle.
+      image: https://assets.aquafarer.com/images/aquafarer/factory/aquafarer-pressure-testing.webp
+equipment_section:
+  tagline: Laitteet
+  title: Keskeiset tuotantolaitteet
+  view_full: Katso täydellinen laiteluettelo →
+  view_full_link: /factory/equipment
+  items:
+    - name: Automaattinen PVC-leikkauskone
+      spec: CNC-ohjattu, 0,1 mm tarkkuus
+    - name: Kuumasaumauskone
+      spec: Kuumailma, 200°C–600 °C, putkien liittämiseen
+    - name: RF-dielektrinen hitsauspuristin
+      spec: 15 kW, ilmatiivis saumahitsaus
+    - name: Lasikuituiset käsinlaminaattimuotit
+      spec: RIB-rungot enintään 6 m
+    - name: Digitaalitulostin
+      spec: Täysväriset SUP-kansigrafiikat
+    - name: Silkkipainokone
+      spec: Monivärinen logojen painatus
+qc_section:
+  tagline: Laadunvalvonta
+  title: Testaus- ja laadunvarmistusprosessi
+  subtitle: Jokainen vene käy läpi pakollisen testauksen ennen lähetystä. Laatulaboratoriomme toimii riippumattomana tuotannosta ja raportoi suoraan johdolle.
+  steps:
+    - step: '1'
+      title: Raaka-aineen tarkastus
+      desc: PVC-, Hypalon- ja drop-stitch-kankaat käyvät läpi vetolujuustestauksen (ASTM D751), repeämän leviämisen ja UV-kestävyyden varmistuksen ennen kuin mikään erä menee tuotantoon.
+    - step: '2'
+      title: 48 tunnin ilmanpysyvyystesti
+      desc: Jokainen putkikammio täytetään 125 %:iin nimellispaineesta ja pidetään 48 tuntia. Yli 5 %:n paineen lasku aiheuttaa automaattisen hylkäyksen ja sauman uudelleentarkastuksen.
+    - step: '3'
+      title: Kuorma- ja tasapainotestaus
+      desc: Valmiit veneet kuormitetaan enimmäiskantavuuteen ja testataan vakauden, vapaan laidan ja käsiteltävyyden osalta. Jokainen alus vesitestataan ennen lopullista tarkastusta.
+oem_section:
+  tagline: OEM-projektit
+  title: Brändi- ja OEM-kumppanuustapaustutkimukset
+  subtitle: Konseptista konttiin — kuinka autamme maailmanlaajuisia brändejä lanseeraamaan ja skaalaamaan kumiveneiden tuotelinjojaan.
+  cases:
+    - challenge: Eurooppalainen ulkoilukauppias tarvitsi oman etiketin SUP-tuotelinjan ainutlaatuisella kansigrafiikalla, ympäristöystävällisellä PVC:llä ja vähittäismyyntivalmiilla pakkauksella — kaikki toimitettuna 60 päivässä.
+      solution: Kehitimme r??t?l?idyt digitaalitulostustiedostot, hankimme REACH-yhteensopivan PVC:n ja tiivistimme näytteenoton 3 kierroksesta 1:een sijoittamalla suunnittelutiimin Qingdaon tehtaallemme.
+      result: 55 päiviä allekirjoitetusta ostotilauksesta FOB:hen. 2 400 yksikköä 4 tuotekoodilla. Uusintatilaus tehtiin ennen ensimmäisen kontin saapumista.
+    - challenge: Yhdysvaltalainen vesiliikuntastartup tarvitsi suorituskykyisen drop-stitch-kajakin r??t?l?idyllä rungon muodolla, yhteisbrändätyllä pakkauksella ja BSCI-sertifioinnilla vähittäismyyntiä varten.
+      solution: Mukautimme olemassa olevaa drop-stitch-kajakkimuottia modifioidulla keulanprofiililla, kehitimme yhteisbrändätyn pakkausgrafiikan ja toimitimme täydellisen BSCI-auditointidokumentaation.
+      result: Listattu onnistuneesti 3 suuressa yhdysvaltalaisessa ulkoiluketjussa. Yli 5 000 yksikköä ensimmäisenä vuonna 98 %:n myyntiläpäisyasteella.
+    - challenge: Australialainen jakelija tarvitsi CE-sertifioidun RIB-venemalliston r??t?l?idyillä putkiväreillä, Hypalon-päivitysvaihtoehdolla ja Australian standardin AS 1799 vaatimustenmukaisuudella.
+      solution: Tuotimme esituotantonäytteet 4 putkivärivaihtoehdolla, hankimme CSM-Hypalonin japanilaiselta toimittajalta ja koordinoimme kolmannen osapuolen AS 1799 -vaatimustenmukaisuustestauksen.
+      result: 3-mallin RIB-mallisto lanseerattiin AU/NZ-markkinoilla. Seurasi valtion tarjousvoitto 12 partio-RIB-veneestä.
+faq_section:
+  tagline: UKK
+  title: B2B- ja OEM-usein kysytyt kysymykset
+  questions:
+    - q: Mikä on vähimmäistilausmäärä (MOQ) OEM-kumisille SUP-laudoille?
+      a: MOQ alkaa 5–10 yksiköstä vakio-OEM-malleille. Räätälöidyt muotit ja oman etiketin projektit vaativat vähintään 200 yksikköä riippuen monimutkaisuudesta. Koetilaukset ja näyte-erät ovat saatavilla uusille brändilanseerauksille.
+    - q: Onko Aquafarerilla BSCI-sertifiointia
+      a: Kyllä. Tehtaallamme on voimassa oleva BSCI-sosiaalinen vaatimustenmukaisuussertifiointi (auditointiraportti saatavilla pyynnöstä). Meillä on myös ISO 9001:2015 laadunhallinnalle, ja 64 tuotemalliamme on CE-sertifioitu (TÜV Rheinland). REACH- ja RoHS-vaatimustenmukaisuusdokumentaatio toimitetaan jokaisen OEM-toimituksen mukana.
+    - q: Mikä on tyypillinen toimitusaika OEM-tilaukselle?
+      a: Vakiotoimitusaika on 30–45 päiviä vahvistetusta ostotilauksesta ja käsirahasta. Räätälöityjen muottien kehitys lisää 15–20 päiviä työkalujen valmistukseen. Tarjoamme nopeutettua tuotantoa kiireellisille tilauksille ja sesonkikiireille ennen kesään (tammi°Cmaaliskuu).
+    - q: Voitteko toimittaa FOB Qingdao tai CIF satamaamme?
+      a: Kyllä. Toimitamme FOB Qingdao, CIF tärkeimpiin maailmansatamiin ja DDP päteville kumppaneille. Logistiikkatiimimme hoitaa konttivarauksen, vientidokumentaation ja tulliselvityksen. Toimitamme yli 50 maahan EU:n, USA:n, AU:n ja Aasian markkinoilla.
+b2b_moq: 'Vakio-MOQ: 5–10 yksikköä per malli (SUP/kajakki/drop-stitch). RIB-MOQ: 2–5 yksikköä. Koetilaukset tervetulleita uusille kumppanuuksille.'
+process_cta:
+  title: Katso tuotantoprosessimme
+  desc: Seuraa venettä läpi jokaisen tuotannon vaiheen — raaka-aineesta merivalmiiksi alukseksi.
+  label: Katso tuotantoprosessi →
+  link: /factory/process
+intelligence_tagline: Tehdas lyhyesti
+intelligence_title: Tutustu tuotantomahdollisuuksiimme
+intelligence_cards:
+  - title: Tuotantokapasiteetti
+    icon: C
+    icon_bg: blue
+    desc: '12 000 m²:n tehdas, jossa valmistuu 15 000 venettä vuodessa: SUP-laudat (8 000+), RIB-veneet (2 000+), ilmapontoonit (5 000+) ja turvavarusteet. 200–300 työntekijää, 2 vuoroa.'
+    metrics:
+      - label: MOQ
+        value: 'SUP: 5–10 / RIB: 2–5'
+      - label: Toimitusaika
+        value: 30–45 päivää
+    link: /factory/capacity
+    link_label: Kapasiteetin tiedot →
+  - title: Laatulaboratorio ja testaus
+    icon: Q
+    icon_bg: green
+    desc: 'Riippumaton laadunvalvontalaboratorio, jossa 4 testausvaihetta: raaka-aineiden tarkastus (vetolujuus, repeämä, UV), 48 h painepito 1,25x nimellispaineessa, saumojen kuorintatesti sekä kuorman/tasapainon varmistus jokaisesta veneestä.'
+    metrics:
+      - label: Laboratorion laitteet
+        value: Vetotestilaite, lämpökaappi, vuotokammio
+      - label: Standardit
+        value: ISO 9001, CE, AS 1799
+    link: /factory/quality-lab
+    link_label: Laboratorion menetelmät ja laitteet →
+  - title: OEM/ODM-valmiudet
+    icon: O
+    icon_bg: purple
+    desc: 'Kattavat OEM/ODM-palvelut: räätälöityjen muottien suunnittelu, private label -pakkaukset, mukautetut putkien värit, kansigrafiikat (digitaali- ja silkkipaino), Hypalon-päivitysvaihtoehto sekä dropship-logistiikka.'
+    metrics:
+      - label: Sertifikaatit
+        value: ISO 9001, BSCI, CE, REACH
+      - label: Toimitus
+        value: FOB, CIF, DDP yli 50 maahan
+    link: /factory/oem-capability
+    link_label: Kaikki OEM-palvelut →
+testing_section:
+  tagline: Laadunvalvonta
+  title: Testaus- ja laadunvarmistusprosessi
+  description: Jokainen vene käy läpi pakolliset testit ennen toimitusta. Laadunvalvontalaboratiomme toimii tuotannosta riippumatta ja raportoi suoraan johdolle.
+  steps:
+    - title: Raaka-aineiden tarkastus
+      desc: PVC-, Hypalon- ja drop-stitch-kankaat läpäisevät vetotestit, repimistestit ja UV-kestävyyden varmistuksen ennen kuin erä siirtyy tuotantoon.
+    - title: 48 tunnin ilmanpidätystesti
+      desc: Jokainen putken kammio pumpataan 125 %:iin nimellispaineesta ja pidetään 48 tunnin ajan. Yli 5 %:n paineenlasku johtaa automaattiseen hylkäämiseen ja saumojen uudelleentarkastukseen.
+    - title: Kuormitus- ja tasapainotestit
+      desc: Valmiit veneet kuormitetaan enimmäiskapasiteettiin ja testataan vakauden, vapaan laidan ja käsiteltävyyden osalta. Jokainen alus vesitestataan ennen lopputarkastusta.
+case_studies:
+  tagline: OEM-projektit
+  title: Brändi- ja OEM-kumppanuuksien tapaustutkimukset
+  description: Konseptista konttiin — miten autamme globaaleja brändejä käynnistämään ja skaalaamaan täytettävien alusten tuotelinjojaan.
+  labels:
+    challenge: Haaste
+    solution: Ratkaisu
+    result: Tulos
+  cards:
+    - challenge: Eurooppalainen ulkoiluvälineitä myyvä vähittäiskauppias tarvitsi yksityisbrändätyn SUP-tuotelinjan ainutlaatuisilla kansigrafiikoilla, ympäristöystävällisellä PVC:llä ja myyntivalmiilla pakkauksilla — kaikki toimitettuna 60 päivässä.
+      solution: Kehitimme räätälöidyt digitaaliset painotiedostot, hankimme REACH-yhteensopivaa PVC:tä ja lyhensimme näytteistyön 3 kierroksesta yhteen sijoittamalla suunnittelutiimin Qingdaon tehtaallemme.
+      result: 55 päivää allekirjoitetusta tilauksesta FOB-toimitukseen. 2 400 yksikköä 4 SKU:n läpi. Uusintatilaus tehty ennen ensimmäisen kontin saapumista.
+    - challenge: Yhdysvaltalainen vesiurheilualan startup tarvitsi suorituskykyisen drop-stitch-kajakin räätälöidyllä runkomuodolla, yhteisbrändätyllä pakkauksella ja BSCI-sertifioinnilla vähittäismyyntiin.
+      solution: Muokkasimme olemassa olevaa drop-stitch-kajakin muottia muunnetulla rocker-profiililla, kehitimme yhteisbrändätyn pakkauksen grafiikan ja toimitimme täydellisen BSCI-auditointidokumentaation.
+      result: Listautuminen onnistuneesti kolmeen suureen yhdysvaltalaiseen outdoor-ketjuun. Yli 5 000 yksikköä ensimmäisenä vuonna 98 %:n myyntiasteella.
+    - challenge: Australialainen jakelija vaati CE-sertifioitua RIB-mallistoa räätälöidyillä putkien väreillä, Hypalon-päivitysvaihtoehdolla ja Australian standardin AS 1799 mukaisuudella.
+      solution: Valmistimme esituotantonäytteet neljällä putkivärivaihtoehdolla, hankimme CSM Hypalonia japanilaiselta toimittajalta ja koordinoimme kolmannen osapuolen suorittamat AS 1799 -vaatimustestaukset.
+      result: Kolmen mallin RIB-mallisto lanseerattiin AU/NZ-markkinoille. Sitä seurasi voitto julkisesta tarjouskilpailusta 12 partio-RIB:stä.
+production_flow:
+  tagline: Tuotantoprosessi
+  title: Materiaalista valmiiksi veneeksi
+  subtitle: Jokainen vene kulkee 6 tuotantovaiheen läpi, ja jokaisessa vaiheessa on QC-tarkastuspisteet. Ei oikoteitä, ei ohitettuja tarkastuksia.
+  stages:
+    - stage: '01'
+      title: Materiaalin vastaanotto ja saapuvan laadunvalvonta
+      description: Kaikki saapuvat materiaalit kirjataan eränumeroittain ERP-järjestelmäämme. PVC kangasrullat, pudotusommelsydämet, venttiilit, liimat ja laitteistot ovat karanteenissa QC:n allekirjoittamiseen asti.
+      qc_check: Vetolujuus (ASTM D751), repäisylujuus (ISO 4674), paksuusmittari, liiman viskositeetti, visuaalisen vian skannaus
+      qc_threshold: 100 % eristä testattu. Hylkää, jos vetolujuus < 90 % spesifikaatiosta, repeytys < spesifikaatiomin tai mikä tahansa visuaalinen vika
+      responsibility: Tuleva laadunvalvontatiimi (3 tarkastajaa)
+    - stage: '02'
+      title: CNC-leikkaus ja materiaalien valmistelu
+      description: Tietokoneella optimoitu sisäkkäisyys asettaa paneelit PVC varastolle jätteen minimoimiseksi. Automaattiset CNC-leikkauskoneet säilyttävät 0,1 mm:n paikannustarkkuuden.
+      qc_check: Mittojen tarkistus CAD DXF -tiedostoja vastaan, reunan laadun tarkastus, paneelien määrän tarkistus
+      qc_threshold: Joka 20. mittauspaneeli. Toleranssi ±0,5 mm. Hylkää erä, jos > 2 % toleranssin ulkopuolella
+      responsibility: Leikkauspajan johtaja
+    - stage: '03'
+      title: Hitsaus ja pudotuspistoliimaus
+      description: Drop-stitch-ytimet liimataan ulompiin PVC-laminaatteihin lämpölaminoinnilla. Putkikammiot ovat RF- tai kuumailmahitsattuja. Kiskon nauhat ovat kolmikerroksisia fuusioliitoksia.
+      qc_check: Kuorintatesti 50 yksikön välein (ASTM D751), hitsin leveyden mittaus, kuuman ilman lämpötilan lokin tarkistus, visuaalinen sauman tarkastus taustavalossa
+      qc_threshold: Kuorintalujuus min 8 N/cm. Hitsauksen leveyden toleranssi ±1 mm. Kaikki näkyvä kanavointi = hylkää
+      responsibility: Hitsaus QC (2 tarkastajaa per vuoro)
+    - stage: '04'
+      title: Kokoonpano ja varustelu
+      description: 'Veneet siirtyvät lopulliseen kokoonpanoon, jossa kaikki komponentit yhdistetään: runko + putket, venttiilit asennettu, D-renkaat, kahvat, evälaatikot ja kantolaukun kiinnitys. Jokainen yksikkö noudattaa 100 pisteen kokoonpanon tarkistuslistaa.'
+      qc_check: 100 pisteen tarkistuslista yksikköä kohti, venttiilin toimintatesti (10 auki/kiinni sykliä), laitteiston vääntömomentin tarkistus, silmämääräinen tarkastus
+      qc_threshold: 'Nollavikoja koskeva käytäntö turvallisuuden kannalta kriittisille kohteille (venttiilit, D-renkaat, kahvat). Pienet kosmeettiset tuotteet: AQL 2,5 (ISO 2859)'
+      responsibility: Kokoonpanoryhmän johto + linja QC
+    - stage: '05'
+      title: Painetestaus ja laadunvarmistus
+      description: Jokainen kammio täytetään 1,25-kertaiseen nimellispaineeseen (tyypillisesti 20–25 PSI) ja pidetään 24–48 tuntia. Paineanturit kirjautuvat jatkuvasti. Kammiot, joiden painehäviö ylittää 5 %, hylätään ja lähetetään sauman uudelleentarkastukseen.
+      qc_check: 24 tunnin paineenpitoloki, anturin kalibrointi tarkistettu päivittäin, lämpötilakompensoitu painelukema, sauman uusintatesti korjauksen jälkeen
+      qc_threshold: Max 5 % painehäviö 24 tunnin aikana vakaassa lämpötilassa. Tämän ylittävä kammio = 100 %:n uusintatesti koko tuotantoerästä
+      responsibility: Laatulaboratorio (tuotannosta riippumaton, raportoi johdolle)
+    - stage: '06'
+      title: Lopputarkastus ja pakkaus
+      description: Viimeinen visuaalinen ja toiminnallinen tarkastus. Pintaviat, värin yhtenäisyys, etiketin/BIN-tarkastus, pakkauksen eheys ja lisävarusteiden täydellisyys. Yksiköt on tyhjiöpakattu, laatikoitu ja lavattu konttien lastausta varten.
+      qc_check: Täydellinen visuaalinen tarkastus, tarvikkeiden tarkistuslista SKU-kohtaisesti, pakkauksen pudotustesti (1 m, satunnaisnäyte), etiketin/viivakoodin skannaustarkastus
+      qc_threshold: AQL 2,5 suurista vioista, AQL 4,0 vähäisistä vioista. Nollatoleranssi turvallisuusvirheille. 100 % yksiköistä silmämääräisesti tarkastettu
+      responsibility: Lopullinen laadunvalvontatiimi (4 tarkastajaa) + pakkausryhmän johto
+workforce:
+  tagline: Meidän Ihmiset
+  title: Työvoima & asiantuntemus
+  engineers: 25+
+  engineers_detail: T&K:n, muottien suunnittelun, materiaalilaboratorion ja tuotantotekniikan insinöörit. Keskimäärin 7+ vuotta puhallettavien laitteiden valmistuksessa.
+  shift_pattern: 2 vuoroa/päivä (07.00-15.30, 15.30-00.00). Valinnainen yövuoro kiireellisiin tilauksiin.
+  training: Kuukausittainen laadunvalvontakoulutus, neljännesvuosittaiset turvallisuusharjoitukset, vuosittainen taitojen arviointi. Uudet työntekijät suorittavat 40 tunnin perehdytyksen ennen tuotantolinjalla työskentelemistä.
+  departments:
+    - name: T&K ja suunnittelu
+      count: 25+
+      role: Tuotesuunnittelu, muottisuunnittelu, materiaalilaboratorio
+    - name: Leikkaus ja materiaalin valmistelu
+      count: 15
+      role: CNC-leikkaus, paneelien valmistelu, materiaalinkäsittely
+    - name: Hitsaus & laminointi
+      count: 40
+      role: RF-hitsaus, kuumailmahitsaus, drop-stitch-liimaus
+    - name: RIB-runko (FRP)
+      count: 30
+      role: Lasikuituasennus, gelcoat, tyhjiöpussitus
+    - name: Kokoonpano ja varustelu
+      count: 35
+      role: Loppukokoonpano, laitteiston asennus, järjestelmien tarkistus
+    - name: Laadunvalvonta
+      count: 12
+      role: Saapuva laadunvalvonta, prosessinaikainen laadunvalvonta, lopputarkastus, laboratoriotestaus
+    - name: Logistiikka ja pakkaus
+      count: 20
+      role: Pakkaus, kontin lastaus, vientiasiakirjat
+    - name: Johto ja hallinto
+      count: 15
+      role: Myynti, hankinnat, HR, rahoitus, vaatimustenmukaisuus
+material_traceability:
+  tagline: Jäljitettävyys
+  title: Materiaalin seuranta ja erän valvonta
+  description: Jokaiselle raaka-aineerälle on määritetty yksilöllinen eränumero ERP-järjestelmässämme. Jokaisen veneen materiaaliluettelo linkittyy takaisin alkuperäiseen toimittajaerään saapumisesta tuotantoon ja valmiiseen tuotteeseen. Tämä mahdollistaa täyden jäljitettävyyden kaikissa laatu- tai vaatimustenmukaisuuskyselyissä.
+  system: Mukautettu ERP (sisäinen järjestelmä) + fyysiset erätunnisteet jokaisessa työtilauksessa
+  coverage: 100 % tuotantomateriaaleista — PVC, Hypalon, drop-stitch-kangas, liimat, venttiilit, laitteistot, pakkaukset
+  records_retained: 10 vuotta (per CE 2013/53/EU vaatimus)
+  suppliers:
+    - material: Merikäyttöön soveltuva PVC
+      source: Kiinalaiset ja korealaiset toimittajat
+      certified: ISO 9001, REACH, RoHS
+    - material: Hypalon (CSM)
+      source: Japanilainen toimittaja
+      certified: ISO 9001, REACH
+    - material: Drop-stitch kangas
+      source: Oma kutomo + ulkoinen kumppani
+      certified: Sisäinen laadunvalvonta + toimittaja ISO 9001
+    - material: Venttiilit & tarvikkeet
+      source: Kiinalaiset OEM-toimittajat
+      certified: ISO 9001, materiaalisertifikaatit erää kohti
+qc_dashboard:
+  tagline: QC numeroiden mukaan
+  title: Laadunvalvontamittarit
+  subtitle: Todellinen hyväksyntä/hylätty data tuotantolinjaltamme. Laatulaboratoriomme toimii tuotannosta riippumatta ja raportoi suoraan johdolle.
+  stats:
+    - value: 100%
+      label: Yksiköt painetestattu
+      detail: Jokainen vene, jokainen kammio, jokainen erä
+    - value: <5%
+      label: Suurin sallittu painehäviö
+      detail: Yli 24 tuntia 1,25-kertaisella nimellispaineella
+    - value: AQL 2,5
+      label: Suurin vian kynnys
+      detail: Näytteenottostandardin ISO 2859 mukaan
+    - value: 24–48h
+      label: Paineen pitoaika
+      detail: Tuotekategorian mukaan
+    - value: 1,25×
+      label: Testipaine vs
+      detail: Turvamarginaali jokaisessa kammiossa
+    - value: 0%
+      label: Toleranssi turvallisuusvirheille
+      detail: Venttiilit, D-renkaat, saumat, kelluvuus
+

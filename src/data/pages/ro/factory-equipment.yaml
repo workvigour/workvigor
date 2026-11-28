@@ -1,0 +1,78 @@
+hero:
+  tagline: Echipamente
+  title: Echipamente și utilaje de producție
+  subtitle: Echipamente de calitate industrială pentru tăiere, sudură, imprimare și asamblare
+  back_label: Înapoi la fabrică
+  back_link: /factory
+categories:
+  - title: Tăiere și pregătirea materialului
+    items:
+      - name: Mașină automată de tăiere PVC
+        spec: CNC-controlat, 6,5 m × 2,5 m, precizie de 0,1 mm
+        desc: Mașină automată de tăiere controlată de calculator pentru PVC, Hypalon, și drop-stitch țesături. Software-ul de tip nesting optimizează utilizarea materialului până sub 5% deșeuri.
+      - name: Întinzător de materiale textile
+        spec: Lățime maximă de 3 m, alimentare cu control de tensiune
+        desc: Aplică țesătura în straturi simple sau multiple, cu tensiune controlată pentru a preveni deformarea înainte de tăiere.
+  - title: Sudură și lipire a tuburilor
+    items:
+      - name: Mașină de sigilare termică
+        spec: Sudură cu aer cald, variabil 200–600 °C, 0,5–5 m/min
+        desc: Mașină de etanșare termică cu aer cald pentru lipire, PVC sudură și Hypalon îmbinări de tuburi. Folosită pentru fixare, etanșare și fuziune a camerelor tuburilor și a îmbinărilor plutitoare.
+      - name: Presă RF dielectrică
+        spec: 15 kW, platen 2000 × 600 mm
+        desc: Presă de sudură cu frecvență radio pentru cusăturile longitudinale principale, îmbinări transom-tub și fabricarea cu camere mari.
+      - name: CNC-Sudor RF controlat
+        spec: 8 kW, tabelul XY 2500 × 1200 mm
+        desc: Sudură programabilă cu cusături curbate pentru geometrii complexe, embosare a logo-ului și patchwork de precizie.
+  - title: RIB Fabricarea carcasei
+    items:
+      - name: Matrițe manuale pentru fibra de sticlă
+        spec: Mai multe matrițe pentru RIB carene de până la 6 m LOA
+        desc: Turnare tradițională manuală din fibră de sticlă cu sisteme din poliester și rășină vinilesteră. Fiecare strat este rulat manual și aplicat în vid pentru o calitate și rezistență constantă a laminatului.
+      - name: Cabina de pulverizare Gelcoat
+        spec: Ventilație filtrată cu aer controlat la temperatură
+        desc: Aplicare Gelcoat pentru RIB carene. Oferă un UV finisaj lucios, rezistent, cu control precis al grosimii.
+      - name: CNC Freză (5 axe)
+        spec: 3 m × 2 m × 1 m înveliș, fus răcit cu apă
+        desc: Prelucrarea mecanică a inserțiilor pentru carenă, a matrițelor pentru consolă, a bazelor pentru scaune și a suporturilor personalizate.
+  - title: Imprimare & Decorare SUP
+    items:
+      - name: Imprimantă digitală
+        spec: Imprimare inkjet de înaltă rezoluție, lățime de imprimare de până la 2 m
+        desc: Imprimare digitală direct pe material pentru grafici complete de punte SUP în culori complete. Imprimă modele personalizate, degradări și imagini de calitate foto cu cerneală pe bază de apă rezistentă la UV.
+      - name: Mașină de serigrafie
+        spec: Reglare manuală și semi-automată, înregistrare pe mai multe culori
+        desc: Serigrafie pentru logo-uri pe placă SUP, mărci de brand și modele repetitive. Oferă imprimeuri durabile, opace, cu saturație vibrantă a culorii.
+  - title: Asamblare și Echipare
+    items:
+      - name: Cric pentru motor
+        spec: Capacitate 500 kg, bară de întindere reglabilă
+        desc: Montare sigură a motoarelor de exterior de la 2,5 la 60 CP.
+      - name: Cadru pentru macheta consolei
+        spec: Înălțime și unghi reglabil
+        desc: Pre-rigging al controlului direcției, accelerației și al panourilor de instrumente înainte de instalare.
+      - name: Cleste hidraulic pentru furtun
+        spec: Până la diametrul interior de 1", manometru digital
+        desc: Ansambluri de furtunuri pentru direcție hidraulică la lungime personalizată, cu racorduri sertizate.
+      - name: Panou pentru cabluri electrice
+        spec: 3 m × 1,5 m, diagrame electrice pre-imprimate
+        desc: Asamblarea și testarea cablurilor electrice complete în afara bărcilor.
+  - title: Testare și controlul calității
+    items:
+      - name: Tester universal de tracțiune
+        spec: 50 kN, conform ASTM D751
+        desc: Testarea forței de rupere, a alungirii la rupere și a propagării rupturii pentru loturile de materiale.
+      - name: Banc de testare a păstrării aerului
+        spec: Programabil, menținere presiune de 30 de minute
+        desc: Test automat de menținere presiune pentru fiecare cameră a tubului înainte de asamblare.
+      - name: Tester de decojire a cusăturilor
+        spec: Decojire motorizată 180° la 100 mm/min
+        desc: Testarea rezistenței la decojire a cusăturilor sudate și lipite conform ISO 6185.
+      - name: Cameră de îmbătrânire la Xenon-Arc
+        spec: Expunere de 2000 h
+        desc: Testarea rezistenței UV pentru schimbarea culorii și păstrarea rezistenței.
+cta:
+  title: Sunteți interesat de un tur al fabricii?
+  desc: Primim vizitatori la facilitățile noastre din Qingdao. Vedeți personal echipamentele și procesele noastre.
+  label: Programați o vizită →
+  link: /contact

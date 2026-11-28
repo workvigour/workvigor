@@ -1,0 +1,90 @@
+hero:
+  tagline: Tietokartta
+  title: Vesilläliikkumisen tietämys
+  subtitle: |
+    Jäsennelty tietopohja, joka kattaa kumilauta-SUP-teknologian,<br />
+    vesiturvallisuuden, veneilyn tekniikan ja seikkailusuunnittelun.
+  taglineSection: Tutki. Opi. Liiku luottavaisesti.
+clusters:
+  tagline: Tietoklusterit
+  title: Tutki aiheen mukaan
+  subtitle: Syväsukellukset teknologiaan, turvallisuuteen ja taitoihin jokaisen Aquafarer-tuotteen takana.
+  items:
+    - title: SUP-tietämys
+      description: Ensimmäisen laudan valinnasta edistyneisiin retkeilytekniikoihin — kaikki seisomamelonnasta.
+      icon: tabler:lifebuoy
+      topics:
+        - Kuinka valita ensimmäinen kumilauta SUP
+        - Paras SUP-koko aloittelijoille
+        - Kuinka vaikeaa seisomamelonta on?
+        - Kumilauta vs kova lauta vertailu
+        - SUP-turvallisuustarkistuslista
+    - title: Venetietämys
+      description: Tekniset oppaat kumiveneistä, RIBeistä, jollista ja kajakeista — tekniikka, materiaalit ja käyttö.
+      icon: tabler:sailboat
+      topics:
+        - Kumivenetyypit selitettynä
+        - PVC vs Hypalon vertailu
+        - RIB vs Jolla vertailu
+        - Drop-stitch -teknologian syväsukellus
+        - Merenkulun materiaalitieteen opas
+    - title: Turvallisuustietämys
+      description: Olennaista turvallisuustietoa jokaiselle melojalle — PFD-valinnasta säätilan lukemiseen ja itsensä pelastamiseen.
+      icon: tabler:shield
+      topics:
+        - SUP-turvallisuustarkistuslista
+        - Tarvitsetko pelastusliivejä?
+        - Merialueella melomisen turvallisuusopas
+        - Jokiturvallisuus kumikajakeille
+        - Sää- ja vesiolosuhteiden tiedostaminen
+    - title: Teknologia
+      description: Tekniikka Aquafarer-tuotteiden takana — materiaalit, valmistusmenetelmät ja laadun testaus.
+      icon: tabler:microscope
+      topics:
+        - Merilaatuinen PVC-teknologia
+        - Drop-stitch -ydin selitettynä
+        - Miksi PSI:llä on väliä kumilauta-SUPeille
+        - RF-hitsaus vs liimaus
+        - Laadun testaus ja sertifiointi
+    - title: Liiketoimintatieto
+      description: Kaupalliset oppaat vesiurheiluliiketoimintasi rakentamiseen ja laajentamiseen – vuokrauksesta omien merkkien brändäykseen.
+      icon: tabler:briefcase
+      topics:
+        - Kuinka aloittaa SUP vuokrayritys
+        - Lomakeskuksen vesiurheilukeskuksen rakentaminen
+        - Melalautakaluston mitoitus seuroille
+        - Puhallettava vs kova SUP kaupalliseen käyttöön
+        - Paras kajakkimateriaali vuokralaivastolle
+        - Omien merkkien vesibrändin perustaminen
+        - Lomakohteen vesiurheilutulostrategiat
+        - Kaupallisten laitteiden huoltoopas
+featured_guides:
+  tagline: Esitellyt oppaat
+  title: Suosituimmat tietolähteet
+  items:
+    - title: SUP-perusteet
+      href: /learn/sup
+    - title: Kumilauta vs kova lauta
+      href: /compare/inflatable-vs-hardboard
+    - title: Vesiturvallisuusopas
+      href: /learn/water-safety
+    - title: Materiaaliviite
+      href: /learn/materials
+    - title: SUP-koko-opas
+      href: /size-guide
+    - title: SUP Vuokrakustannusopas
+      href: /v2/cost-to-start-sup-rental-business
+    - title: Resortin vesiurheilukeskus
+      href: /v2/building-resort-water-sports-center
+    - title: Aloita vesibrändi
+      href: /v2/start-water-sports-brand-private-label
+cta:
+  title: Aloita tutkiminen
+  subtitle: Sukella tietopohjaamme ja hanki tarvitsemasi tiedot seuraavaa vesi seikkailuasi varten.
+  actions:
+    - variant: primary
+      text: Selaa kaikkia oppaita
+      href: /academy
+    - text: Tutki tietokarttaa
+      href: /knowledge
+

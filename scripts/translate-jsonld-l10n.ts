@@ -1,0 +1,235 @@
+#!/usr/bin/env tsx
+/**
+ * scripts/translate-jsonld-l10n.ts
+ *
+ * Translates the English source strings of the code-rendered JSON-LD blocks
+ * (`src/lib/jsonld-en.ts`: entity `@graph`, founder bio, `WebSite.about` rules) and
+ * emits `src/lib/jsonld-l10n-mt.ts`, which `ldText()` / `ldList()` read at render
+ * time with an English fallback.
+ *
+ * Usage:
+ *   npx tsx scripts/translate-jsonld-l10n.ts                     # all locales
+ *   npx tsx scripts/translate-jsonld-l10n.ts --langs=de,ja       # subset
+ *   npx tsx scripts/translate-jsonld-l10n.ts --dry-run           # no writes
+ *   npx tsx scripts/translate-jsonld-l10n.ts --emit-only         # rebuild the TS file
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import { execFileSync } from 'node:child_process';
+import { createEngine, fixTokenSpacing, PROTECTED_TERMS } from './lib/translate-lib.mjs';
+import { localizeFacilityName } from './lib/facility-name.mjs';
+import { jsonLdEnTexts } from '../src/lib/jsonld-en';
+
+const ROOT = path.resolve('.');
+const OUT_DIR = path.join(ROOT, '.cache', 'jsonld-l10n-out');
+const OUT_TS = path.join(ROOT, 'src/lib/jsonld-l10n-mt.ts');
+
+const LANGS_ALL = [
+  'de',
+  'pt',
+  'fr',
+  'es',
+  'it',
+  'ru',
+  'pl',
+  'ar',
+  'nl',
+  'sv',
+  'no',
+  'el',
+  'fi',
+  'da',
+  'ja',
+  'ko',
+  'th',
+  'tr',
+  'id',
+  'cs',
+  'hr',
+  'hu',
+  'ro',
+  'sk',
+  'bg',
+  'sl',
+  'sr',
+  'lt',
+  'lv',
+  'et',
+  'he',
+  'ms',
+  'tl',
+];
+
+const argOf = (n: string) => {
+  const a = process.argv.find((s) => s.startsWith(`--${n}=`));
+  return a ? a.slice(n.length + 3) : null;
+};
+const LANGS = (argOf('langs') || LANGS_ALL.join(','))
+  .split(',')
+  .map((s) => s.trim())
+  .filter(Boolean);
+const DRY_RUN = process.argv.includes('--dry-run');
+const EMIT_ONLY = process.argv.includes('--emit-only');
+const FORCE = process.argv.includes('--force');
+
+const DUP_RE = new RegExp(`\\b(${PROTECTED_TERMS.join('|')})\\b(\\s+)\\1\\b`, 'g');
+const clean = (s: string): string => {
+  let prev: string;
+  let out = s;
+  do {
+    prev = out;
+    out = out.replace(DUP_RE, '$1');
+  } while (out !== prev);
+  return out;
+};
+
+const ENTITIES: Record<string, string> = {
+  rarr: '→',
+  larr: '←',
+  uarr: '↑',
+  darr: '↓',
+  amp: '&',
+  nbsp: ' ',
+  quot: '"',
+  apos: "'",
+  lt: '<',
+  gt: '>',
+  mdash: '—',
+  ndash: '–',
+  hellip: '…',
+  times: '×',
+  deg: '°',
+};
+
+const escapeRe = (s: string): string => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+const unwrapTag = (inner: string, en: string): string => {
+  const token = inner.replace(/^\//, '').trim();
+  if (!token) return ' ';
+  const re = new RegExp(`(^|[^A-Za-z0-9])${escapeRe(token)}($|[^A-Za-z0-9])`);
+  return re.test(en) ? token : ' ';
+};
+
+const dedupeWords = (s: string): string => {
+  const words = s.split(' ');
+  const out: string[] = [];
+  for (const w of words) {
+    const prev = out[out.length - 1];
+    const eligible = /[\p{L}\p{N}]$/u.test(w);
+    if (prev && eligible && w.length > 3 && prev.toLowerCase() === w.toLowerCase()) continue;
+    out.push(w);
+  }
+  return out.join(' ');
+};
+
+const sanitizeValue = (value: string, en: string): string => {
+  if (!value) return '';
+  let out = value.replace(/<\/?translation>/gi, '');
+  out = out.replace(/<br\s*\/?>/gi, ' ');
+  out = out.replace(/<([^<>]{1,40})>/g, (_m, inner: string) => unwrapTag(inner, en));
+  out = out.replace(/&([a-zA-Z]+);/g, (m, name: string) => ENTITIES[name.toLowerCase()] ?? m);
+  out = out.replace(/&#(\d+);/g, (m, code: string) => String.fromCodePoint(Number(code)));
+  out = out.replace(/[ \t\r\n]+/g, ' ').trim();
+  return dedupeWords(out).trim();
+};
+
+function readLang(lang: string): Record<string, string> {
+  const f = path.join(OUT_DIR, `${lang}.json`);
+  if (!fs.existsSync(f)) return {};
+  try {
+    return JSON.parse(fs.readFileSync(f, 'utf8'));
+  } catch {
+    return {};
+  }
+}
+
+function writeLang(lang: string, value: Record<string, string>): void {
+  fs.mkdirSync(OUT_DIR, { recursive: true });
+  fs.writeFileSync(path.join(OUT_DIR, `${lang}.json`), JSON.stringify(value, null, 2), 'utf8');
+}
+
+function emit(langs: string[]): void {
+  const data: Record<string, Record<string, string>> = {};
+  if (fs.existsSync(OUT_DIR)) {
+    for (const f of fs.readdirSync(OUT_DIR)) {
+      if (!f.endsWith('.json')) continue;
+      const lang = f.replace(/\.json$/, '');
+      const raw = JSON.parse(fs.readFileSync(path.join(OUT_DIR, f), 'utf8')) as Record<string, string>;
+      /* The facility brand name is the one proper noun Bing leaves in English; the
+       * localized form lives in `scripts/lib/facility-name.mjs`. */
+      const mapped: Record<string, string> = {};
+      for (const [en, value] of Object.entries(raw)) mapped[en] = localizeFacilityName(value, lang, 'bare');
+      data[lang] = mapped;
+    }
+  }
+  const entries = Object.keys(data)
+    .sort((a, b) => LANGS_ALL.indexOf(a) - LANGS_ALL.indexOf(b))
+    .map((lang) => `  ${lang}: ${JSON.stringify(data[lang], null, 2).replace(/\n/g, '\n  ')},`);
+  const body = `// Generated by scripts/translate-jsonld-l10n.ts - do not edit by hand.
+// Machine translations for the JSON-LD English sources in \`jsonld-en.ts\`.
+export const JSONLD_L10N_MT: Record<string, Record<string, string>> = {
+${entries.join('\n')}
+};
+`;
+  fs.writeFileSync(OUT_TS, body, 'utf8');
+  try {
+    execFileSync(process.execPath, [path.join('node_modules', 'prettier', 'bin', 'prettier.cjs'), '--write', OUT_TS], {
+      stdio: 'ignore',
+    });
+  } catch {
+    console.warn('prettier skipped (run `npx prettier --write src/lib/jsonld-l10n-mt.ts`)');
+  }
+  console.log(`jsonld-l10n-mt.ts written: ${Object.keys(data).length} locales`);
+  for (const l of langs) if (!data[l]) console.warn(`  missing locale: ${l}`);
+}
+
+const CHUNK = 20;
+
+async function main(): Promise<void> {
+  const texts = jsonLdEnTexts();
+  console.log(`source strings=${texts.length} langs=${LANGS.length}`);
+
+  if (EMIT_ONLY) {
+    emit(LANGS);
+    return;
+  }
+
+  const cacheFile = path.join(ROOT, '.cache', `jsonld-l10n-cache-${LANGS[0]}-${LANGS.length}.json`);
+  const engine = createEngine({ cacheFile, log: console.log });
+  engine.load();
+  if (!DRY_RUN) {
+    await engine.refreshSession();
+    console.log('Bing session ok');
+  }
+
+  for (const lang of LANGS) {
+    const out: Record<string, string> = FORCE ? {} : readLang(lang);
+    const todo = texts.filter((t) => !out[t] || out[t] === t);
+    let api = 0;
+    for (let i = 0; i < todo.length; i += CHUNK) {
+      const slice = todo.slice(i, i + CHUNK);
+      const before = engine.stats.apiCalls;
+      const tr = await engine.translateBatch(slice, lang);
+      api += engine.stats.apiCalls - before;
+      slice.forEach((en, k) => {
+        const value = sanitizeValue(clean(fixTokenSpacing(tr[k] ?? '').trim()), en);
+        if (value) out[en] = value;
+      });
+      if (!DRY_RUN && i % 100 === 0) writeLang(lang, out);
+    }
+    if (!DRY_RUN) writeLang(lang, out);
+    console.log(`  ${lang}: ${todo.length} pending api=${api} total=${Object.keys(out).length}`);
+  }
+
+  engine.save();
+  if (DRY_RUN) {
+    console.log('dry-run: nothing written');
+    return;
+  }
+  emit(LANGS);
+}
+
+main().catch((e) => {
+  console.error('FATAL:', e);
+  process.exit(1);
+});

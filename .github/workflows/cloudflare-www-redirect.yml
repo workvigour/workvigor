@@ -1,0 +1,81 @@
+name: Cloudflare www → apex 301
+
+# Applies the `www.aquafarer.com -> aquafarer.com` 301 through the Cloudflare
+# Rulesets API (Redirect Rules / Single Redirects).
+#
+# Why a workflow instead of the dashboard: the rule becomes reviewable and
+# re-appliable, and the repo already holds CLOUDFLARE_API_TOKEN.
+#
+# The token needs `Zone > Single Redirect > Edit` (API: Dynamic URL Redirects
+# Write). Reading the www DNS record to confirm it is proxied additionally uses
+# `Zone > DNS > Read`; that check is skipped when the permission is missing.
+#
+# A dedicated `CLOUDFLARE_RULES_TOKEN` secret is used when present, so the broad
+# deploy token does not need to carry zone-ruleset permissions; otherwise the
+# step falls back to `CLOUDFLARE_API_TOKEN`.
+#
+# Single Redirects only run on hostnames proxied by Cloudflare — if www is a
+# grey-clouded record the script says so and the rule will never fire.
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'plan = show the diff only, apply = write the rule, verify = fail unless it is already live'
+        type: choice
+        options:
+          - plan
+          - apply
+          - verify
+        default: plan
+
+permissions:
+  contents: read
+
+jobs:
+  www-redirect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Check for Cloudflare credentials
+        id: guard
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_RULES_TOKEN || secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          if [ -n "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "::error::Neither CLOUDFLARE_RULES_TOKEN nor CLOUDFLARE_API_TOKEN is set."
+          fi
+
+      - name: www → apex 301 (${{ inputs.mode }})
+        if: steps.guard.outputs.enabled == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_RULES_TOKEN || secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ZONE_ID: ${{ secrets.CLOUDFLARE_ZONE_ID || '' }}
+        run: node scripts/cloudflare-www-redirect.mjs --${{ inputs.mode }}
+
+      # The API accepting the rule is not proof that it is serving: give the edge
+      # a few seconds, then require a 301 that keeps both path and query string.
+      - name: Assert the live response
+        if: steps.guard.outputs.enabled == 'true' && inputs.mode != 'plan'
+        run: |
+          for attempt in 1 2 3 4 5 6; do
+            code=$(curl -s -o /dev/null -D /tmp/headers -w '%{http_code}' --max-time 20 \
+              'https://www.aquafarer.com/de/contact/?probe=1' || true)
+            location=$(grep -i '^location:' /tmp/headers 2>/dev/null | tr -d '\r' | awk '{print $2}')
+            echo "attempt $attempt: HTTP $code -> ${location:-<no Location header>}"
+            if [ "$code" = "301" ] && [ "$location" = "https://aquafarer.com/de/contact/?probe=1" ]; then
+              echo "::notice::www -> apex 301 is live (path and query preserved)"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::www.aquafarer.com did not answer 301 to https://aquafarer.com/de/contact/?probe=1"
+          exit 1

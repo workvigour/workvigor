@@ -1,0 +1,284 @@
+hero:
+  tagline: Fabryka
+  title: Fabryka i Produkcja
+  subtitle: 12.000 m2 zintegrowanej produkcji — od surowca do gotowej łodzi
+intro:
+  - Jako marka fabryczna **centrum produkcyjnego Aquafarer w Qingdao**, Aquafarer kontroluje każdy etap produkcji — od przybycia surowych materiałów PVC i włókna szklanego do końcowej inspekcji przed dostawą gotowej łodzi. Nasz zakład produkcyjny w Strefie Rozwoju Gospodarczego Qingdao zajmuje 12.000 metrów kwadratowych i mieści dedykowane warsztaty do cięcia PVC, uszczelniania termicznego rur, produkcji kadłubów RIB z włókna szklanego, cyfrowego druku SUP, montażu końcowego i testów jakości.
+  - Integrując projektowanie, inżynierię, prototypowanie, produkcję i testowanie pod jednym dachem, eliminujemy nieefektywności produkcji kontraktowej i utrzymujemy bezpośrednią kontrolę nad jakością wykonania, doborem materiałów i terminami dostaw. Każda łódź opuszczająca nasz warsztat jest budowana przez naszych ludzi, na naszym sprzęcie, według naszych standardów.
+stats:
+  - value: 12.000 m2
+    label: Powierzchnia produkcyjna
+  - value: 200-300
+    label: Wykwalifikowani pracownicy
+  - value: 15
+    label: Łodzie produkowane rocznie
+  - value: ISO 9001
+    label: Certyfikat jakości
+workshops_section:
+  tagline: Warsztaty
+  title: Warsztaty Produkcyjne
+  workshops:
+    - title: Cięcie PVC i Przygotowanie Materiału
+      description: Automatyczne maszyny do cięcia CNC przetwarzają tkaniny PVC, Hypalon i drop-stitch z precyzją poniżej milimetra. Komputerowo zoptymalizowane układanie minimalizuje odpady materiałowe i zapewnia, że każdy panel spełnia swoją specyfikację wymiarową przed spawaniem.
+      image: https://assets.aquafarer.com/images/aquafarer/hero/production-dept.webp
+    - title: Spawanie Rur i Uszczelnianie Termiczne
+      description: Dedykowany warsztat spawalniczy z maszynami do uszczelniania termicznego i prasami dielektrycznymi RF. Nagrzewnice gorącego powietrza łączą i stapiają komory rur PVC, podczas gdy zgrzewy RF wytwarzają wysokowytrzymałe, szczelne szwy przekraczające wymagania ISO 9001.
+      image: https://assets.aquafarer.com/images/aquafarer/factory/aquafarer-production-department.webp
+    - title: Produkcja Kadłubów RIB — Włókno Szklane
+      description: Kadłuby łodzi RIB są produkowane przy użyciu ręcznego formowania z włókna szklanego z systemami żywic poliestrowych i winyloestrowych. Każda warstwa jest ręcznie wałkowana i pakowana próżniowo dla zapewnienia stałej jakości. Kabina natryskowa żelkotu zapewnia wysokopołyskowe, odporne na UV wykończenie morskie.
+      image: https://assets.aquafarer.com/images/aquafarer/factory/aquafarer-warehouse-storage.webp
+    - title: Druk SUP i Dekoracja
+      description: Deski SUP są dekorowane przy użyciu druku cyfrowego do pełnokolorowych grafik i sitodruku do logo i powtarzalnych wzorów. Drukarki cyfrowe tworzą projekty pokładów w jakości fotograficznej, podczas gdy sitodruk zapewnia trwałe, żywe oznaczenia marki.
+      image: https://assets.aquafarer.com/images/aquafarer/products/sup-series/sup-medusa-glow-1.webp
+    - title: Montaż Końcowy i Olinowanie
+      description: Linia montażowa, na której łączone są kadłuby z włókna szklanego i rury PVC, montowane są silniki, podłączane są układy kierownicze i sterownicze, a instalacje elektryczne są okablowane. Każda łódź przechodzi 100-punktową listę kontrolną montażu podpisaną przez lidera zespołu.
+      image: https://assets.aquafarer.com/images/aquafarer/hero/factory-gate.webp
+    - title: Testy Jakości i Inspekcja
+      description: Każda ukończona łódź przechodzi obowiązkowy test retencji powietrza, weryfikację wytrzymałości szwów i pełną kontrolę systemów przed wysyłką. Nasze laboratorium jakości działa niezależnie od produkcji i raportuje bezpośrednio do kierownictwa.
+      image: https://assets.aquafarer.com/images/aquafarer/factory/aquafarer-pressure-testing.webp
+equipment_section:
+  tagline: Sprzęt
+  title: Kluczowy Sprzęt Produkcyjny
+  view_full: Zobacz pełną listę sprzętu →
+  view_full_link: /factory/equipment
+  items:
+    - name: Automatyczna Maszyna do Cięcia PVC
+      spec: Sterowana CNC, dokładność 0,1 mm
+    - name: Maszyna do Uszczelniania Termicznego
+      spec: Gorące powietrze, 200°C–600 °C, do łączenia rur
+    - name: Prasa Zgrzewająca Dielektryczna RF
+      spec: 15 kW, spawanie szczelnych szwów
+    - name: Formy do Ręcznego Formowania z Włókna Szklanego
+      spec: Kadłuby RIB do 6 m
+    - name: Drukarka Cyfrowa
+      spec: Pełnokolorowe grafiki pokładów SUP
+    - name: Maszyna do Sitodruku
+      spec: Wielokolorowy druk logo
+qc_section:
+  tagline: Kontrola Jakości
+  title: Proces Testowania i Zapewnienia Jakości
+  subtitle: Każda łódź przechodzi obowiązkowe testy przed wysyłką. Nasze laboratorium jakości działa niezależnie od produkcji i raportuje bezpośrednio do kierownictwa.
+  steps:
+    - step: '1'
+      title: Inspekcja Surowców
+      desc: Tkaniny PVC, Hypalon i drop-stitch przechodzą test wytrzymałości na rozciąganie (ASTM D751), propagację pęknięcia i weryfikację odporności na UV, zanim jakakolwiek partia wejdzie do produkcji.
+    - step: '2'
+      title: 48-godzinny Test Retencji Powietrza
+      desc: Każda komora rury jest nadmuchiwana do 125% ciśnienia nominalnego i utrzymywana przez 48 godzin. Spadek ciśnienia powyżej 5% powoduje automatyczne odrzucenie i ponowną inspekcję szwu.
+    - step: '3'
+      title: Test Obciążenia i Równowagi
+      desc: Ukończone łodzie są obciążane do maksymalnej ładowności nominalnej i testowane pod kątem stabilności, wolnej burty i prowadzenia. Każda jednostka jest testowana na wodzie przed końcową inspekcją.
+oem_section:
+  tagline: Projekty OEM
+  title: Studia Przypadków Partnerstw Marki i OEM
+  subtitle: Od koncepcji do kontenera — jak pomagamy globalnym markom uruchamiać i skalować linie łodzi nadmuchiwanych.
+  cases:
+    - challenge: Europejski sprzedawca detaliczny outdoor potrzebował linii SUP pod własną marką z unikalnymi grafikami pokładu, ekologicznym PVC i opakowaniem gotowym do sprzedaży — wszystko dostarczone w 60 dni.
+      solution: Opracowaliśmy niestandardowe pliki druku cyfrowego, pozyskaliśmy PVC zgodne z REACH i skompresowaliśmy proces próbkowania z 3 rund do 1, umieszczając zespół projektowy w naszej fabryce w Qingdao.
+      result: 55 dni od podpisania zamówienia do FOB. 2.400 jednostek w 4 SKU. Zamówienie powtórzone przed przybyciem pierwszego kontenera.
+    - challenge: Amerykański startup sportów wodnych potrzebował wysokowydajnego kajaka drop-stitch z niestandardowym kształtem kadłuba, wspólnym brandingiem opakowania i certyfikatem BSCI do umieszczenia w sprzedaży detalicznej.
+      solution: Dostosowaliśmy istniejącą formę kajaka drop-stitch ze zmodyfikowanym profilem rocker, opracowaliśmy grafikę opakowania ze wspólnym brandingiem i zapewniliśmy pełną dokumentację audytu BSCI.
+      result: Z powodzeniem wprowadzony do 3 głównych amerykańskich sieci outdoor. Ponad 5.000 jednostek w pierwszym roku z 98% wskaźnikiem sprzedaży.
+    - challenge: Australijski dystrybutor potrzebował certyfikowanej CE gamy RIB z niestandardowymi kolorami rur, opcją modernizacji do Hypalon i zgodnością z australijską normą AS 1799.
+      solution: Wyprodukowaliśmy próbki przedprodukcyjne z 4 wariantami kolorów rur, pozyskaliśmy CSM Hypalon od japońskiego dostawcy i skoordynowaliśmy testy zgodności z AS 1799 przez stronę trzecią.
+      result: Gama 3 modeli RIB wprowadzona na rynek AU/NZ. Następnie wygrany przetarg rządowy na 12 RIB-ów patrolowych.
+faq_section:
+  tagline: FAQ
+  title: Często Zadawane Pytania B2B i OEM
+  questions:
+    - q: Jaka jest minimalna ilość zamówienia (MOQ) dla OEM nadmuchiwanych desek SUP?
+      a: MOQ zaczyna się od 5–10 sztuk dla standardowych modeli OEM. Niestandardowe formy i projekty pod własną marką wymagają minimum 200 sztuk, w zależności od złożoności. Zamówienia próbne i serie wzorcowe są dostępne dla nowych marek.
+    - q: Czy Aquafarer posiada certyfikat BSCI?
+      a: Tak. Nasza fabryka utrzymuje ważny certyfikat zgodności społecznej BSCI (raport z audytu dostępny na żądanie). Posiadamy również ISO 9001:2015 do zarządzania jakością, a 64 naszych modeli posiada certyfikat CE (TÜV Rheinland). Dokumentacja zgodności REACH i RoHS jest dostarczana z każdą przesyłką OEM.
+    - q: Jaki jest typowy czas realizacji zamówienia OEM?
+      a: Standardowy czas realizacji to 30–45 dni od potwierdzonego zamówienia i zaliczki. Rozwój niestandardowej formy dodaje 15–20 dni na oprzyrządowanie. Oferujemy przyspieszoną produkcję dla pilnych zamówień i sezonowych szczytów w okresie przedletnim (sty–mar).
+    - q: Czy możecie wysłać FOB Qingdao lub CIF do naszego portu?
+      a: Tak. Wysyłamy FOB Qingdao, CIF do głównych portów świata oraz DDP dla kwalifikowanych partnerów. Nasz zespół logistyczny zarządza rezerwacją kontenerów, dokumentacją eksportową i odprawą celną. Wysyłamy do ponad 50 krajów na rynkach UE, USA, AU i Azji.
+b2b_moq: 'Standardowe MOQ: 5–10 sztuk na model (SUP/kajak/drop-stitch). MOQ RIB: 2–5 sztuk. Zamówienia próbne mile widziane dla nowych partnerstw.'
+process_cta:
+  title: Zobacz nasz proces produkcyjny
+  desc: Śledź łódź przez każdy etap produkcji — od surowca do jednostki gotowej do wypłynięcia.
+  label: Zobacz proces produkcji →
+  link: /factory/process
+intelligence_tagline: Fabryka w skrócie
+intelligence_title: Poznaj nasze możliwości produkcyjne
+intelligence_cards:
+  - title: Zdolności produkcyjne
+    icon: C
+    icon_bg: blue
+    desc: 'Zakład o powierzchni 12 000 m² produkujący 15 000 łodzi rocznie: SUP (8 000+), RIB (2 000+), łodzie dmuchane (5 000+) i sprzęt bezpieczeństwa. 200–300 pracowników, 2 zmiany.'
+    metrics:
+      - label: MOQ
+        value: 'SUP: 5–10 / RIB: 2–5'
+      - label: Czas realizacji
+        value: 30–45 dni
+    link: /factory/capacity
+    link_label: Szczegóły możliwości produkcyjnych →
+  - title: Laboratorium jakości i badań
+    icon: Q
+    icon_bg: green
+    desc: 'Niezależne laboratorium kontroli jakości z 4 etapami badań: kontrola surowców (rozciąganie, rozdzieranie, UV), 48 h testu ciśnieniowego przy 1,25x ciśnienia nominalnego, badanie odporności szwów na odrywanie oraz weryfikacja obciążenia/wyważenia każdej łodzi.'
+    metrics:
+      - label: Wyposażenie laboratorium
+        value: Maszyna wytrzymałościowa, komora temperaturowa, zbiornik szczelności
+      - label: Normy
+        value: ISO 9001, CE, AS 1799
+    link: /factory/quality-lab
+    link_label: Procedury i wyposażenie laboratorium →
+  - title: Możliwości OEM/ODM
+    icon: O
+    icon_bg: purple
+    desc: 'Kompleksowe usługi OEM/ODM: projektowanie niestandardowych form, opakowania private label, niestandardowe kolory pontonów, grafiki na pokładzie (druk cyfrowy i sitodruk), opcja Hypalon oraz logistyka dropshipping.'
+    metrics:
+      - label: Certyfikaty
+        value: ISO 9001, BSCI, CE, REACH
+      - label: Wysyłka
+        value: FOB, CIF, DDP do ponad 50 krajów
+    link: /factory/oem-capability
+    link_label: Wszystkie usługi OEM →
+testing_section:
+  tagline: Kontrola jakości
+  title: Proces testowania i zapewnienia jakości
+  description: Każda łódź przechodzi obowiązkowe testy przed wysyłką. Nasze laboratorium jakości działa niezależnie od produkcji i raportuje bezpośrednio do zarządu.
+  steps:
+    - title: Kontrola surowców
+      desc: Tkaniny PVC, Hypalon i drop-stitch przechodzą badania wytrzymałości na rozciąganie, testy propagacji rozdarcia oraz weryfikację odporności na UV, zanim partia trafi do produkcji.
+    - title: 48-godzinny test szczelności powietrza
+      desc: Każda komora balonu jest pompowana do 125 % ciśnienia nominalnego i utrzymywana przez 48 godzin. Spadek ciśnienia powyżej 5 % powoduje automatyczne odrzucenie i ponowną kontrolę szwów.
+    - title: Testy obciążenia i balansu
+      desc: Gotowe łodzie są obciążane do maksymalnej ładowności nominalnej i testowane pod kątem stabilności, wysokości wolnej burty i prowadzenia. Każda jednostka przechodzi próbę wodną przed końcową inspekcją.
+case_studies:
+  tagline: Projekty OEM
+  title: Case studies partnerstw z markami i OEM
+  description: Od koncepcji do kontenera — jak pomagamy globalnym markom wypuszczać i skalować ich linie łodzi pneumatycznych.
+  labels:
+    challenge: Wyzwanie
+    solution: Rozwiązanie
+    result: Wynik
+  cards:
+    - challenge: Europejski sprzedawca artykułów outdoorowych potrzebował linii SUP pod własną marką z unikalną grafiką pokładu, ekologicznym PVC i opakowaniem gotowym do sprzedaży — wszystko dostarczone w 60 dni.
+      solution: Opracowaliśmy niestandardowe pliki druku cyfrowego, pozyskaliśmy PVC zgodne z REACH i skróciliśmy próbkowanie z 3 rund do 1, lokując zespół projektowy w naszej fabryce w Qingdao.
+      result: 55 dni od podpisanego zamówienia do FOB. 2 400 sztuk w 4 SKU. Ponowne zamówienie złożone przed przybyciem pierwszego kontenera.
+    - challenge: Amerykański startup sportów wodnych potrzebował wydajnego kajaka drop-stitch z niestandardowym kształtem kadłuba, opakowaniem cobranded i certyfikacją BSCI do placementu w handlu detalicznym.
+      solution: Zmodyfikowaliśmy istniejącą formę kajaka drop-stitch o zmieniony profil rocker, opracowaliśmy projekt opakowania cobranded i dostarczyliśmy pełną dokumentację audytu BSCI.
+      result: Pomyślne wprowadzenie w 3 największych amerykańskich sieciach outdoorowych. Ponad 5 000 sztuk w pierwszym roku ze wskaźnikiem sprzedaży 98 %.
+    - challenge: Australijski dystrybutor wymagał certyfikowanej CE linii RIB z niestandardowymi kolorami balonów, opcją modernizacji do Hypalonu i zgodnością z normą australijską AS 1799.
+      solution: Wyprodukowaliśmy próbki przedprodukccyjne w 4 wariantach kolorów balonów, pozyskaliśmy CSM Hypalon od japońskiego dostawcy i skoordynowaliśmy badania zgodności AS 1799 wykonywane przez stronę trzecią.
+      result: Linia 3 modeli RIB wdrożona na rynek AU/NZ. Następnie wygrana w przetargu rządowym na 12 RIB-ów patrolowych.
+production_flow:
+  tagline: Proces produkcyjny
+  title: Od materiału do gotowej łodzi
+  subtitle: Każda łódź przechodzi przez 6 etapów produkcji z punktami kontrolnymi kontroli jakości na każdym kroku. Żadnych skrótów, żadnych pominiętych inspekcji.
+  stages:
+    - stage: '01'
+      title: Odbiór materiałów i przychodząca kontrola jakości
+      description: Wszystkie przychodzące materiały są rejestrowane według numeru partii/partii w naszym systemie ERP. PVC rolek tkaniny, rdzeni do ściegu kropelkowego, zaworów, klejów i sprzętu poddaje się kwarantannie do czasu podpisania kontroli jakości.
+      qc_check: Wytrzymałość na rozciąganie (ASTM D751), odporność na rozdarcie (ISO 4674), miernik grubości, lepkość kleju, skanowanie wad wizualnych
+      qc_threshold: Przetestowano 100% partii. Odrzucić, jeśli rozciąganie < 90% specyfikacji, rozdarcie < minimalna specyfikacja lub jakakolwiek wada wizualna
+      responsibility: Przychodzący zespół ds. kontroli jakości (3 inspektorów)
+    - stage: '02'
+      title: Cięcie CNC i przygotowanie materiału
+      description: Zoptymalizowane komputerowo zagnieżdżanie układa panele na magazynie PVC, aby zminimalizować ilość odpadów. Automatyczne maszyny do cięcia CNC utrzymują dokładność pozycjonowania na poziomie 0,1 mm.
+      qc_check: Kontrola wymiarowa z plikami CAD DXF, kontrola jakości krawędzi, weryfikacja liczby paneli
+      qc_threshold: Mierzono co 20. panel. Tolerancja ±0,5 mm. Odrzucić partię, jeśli >2% poza tolerancją
+      responsibility: Prowadzenie warsztatu cięcia
+    - stage: '03'
+      title: Spawanie i łączenie metodą drop-stitch
+      description: Rdzenie typu drop-stitch są łączone z zewnętrznymi laminatami PVC za pomocą laminowania na gorąco. Komory rurowe są spawane metodą RF lub gorącym powietrzem. Taśmy szynowe są klejone trójwarstwowo.
+      qc_check: Test odrywania co 50 jednostek (ASTM D751), pomiar szerokości spoiny, przegląd dziennika temperatury gorącego powietrza, wizualna kontrola szwu pod światło
+      qc_threshold: Wytrzymałość na odrywanie min. 8 N/cm. Tolerancja szerokości spoiny ±1 mm. Wszelkie widoczne channelingi = odrzucenie
+      responsibility: Kontrola jakości spawania (2 inspektorów na zmianę)
+    - stage: '04'
+      title: Montaż i wyposażenie
+      description: 'Łodzie przechodzą do końcowego montażu, podczas którego wszystkie elementy są łączone: kadłub + rury, zainstalowane zawory, pierścienie typu D, uchwyty, skrzynki na stateczniki i mocowania torby transportowej. Każda jednostka podlega 100-punktowej liście kontrolnej montażu.'
+      qc_check: Podpisanie 100-punktowej listy kontrolnej na jednostkę, test działania zaworu (10 cykli otwierania/zamykania), weryfikacja momentu obrotowego sprzętu, kontrola wizualna
+      qc_threshold: 'Polityka zerowej defektów w przypadku elementów krytycznych dla bezpieczeństwa (zawory, pierścienie typu D, uchwyty). Drobne zmiany kosmetyczne: AQL 2,5 (ISO 2859)'
+      responsibility: Lider zespołu montażowego + linia kontroli jakości
+    - stage: '05'
+      title: Próba ciśnieniowa i utrzymanie jakości
+      description: Każdą komorę napompowuje się do ciśnienia znamionowego 1,25 × (zwykle 20–25 PSI) i trzyma przez 24–48 godzin. Czujniki ciśnienia rejestrują się w sposób ciągły. Komory przekraczające 5% spadek ciśnienia są odrzucane i wysyłane do ponownej kontroli szwu.
+      qc_check: 24-godzinny dziennik utrzymywania ciśnienia, codzienna weryfikacja kalibracji czujnika, odczyt ciśnienia z kompensacją temperatury, ponowny test szwu po naprawie
+      qc_threshold: Maksymalny spadek ciśnienia 5% w ciągu 24 godzin przy stabilnej temp. Każda komora przekraczająca tę wartość = 100% ponownego badania całej partii produkcyjnej
+      responsibility: Laboratorium Jakości (niezależne od produkcji, raporty dla kierownictwa)
+    - stage: '06'
+      title: Kontrola końcowa i pakowanie
+      description: Końcowa kontrola wizualna i funkcjonalna. Wady powierzchni, zgodność kolorów, weryfikacja etykiety/BIN, integralność opakowania i kompletność akcesoriów. Jednostki są pakowane próżniowo, pudła i paletyzowane do załadunku w kontenerach.
+      qc_check: Pełna kontrola wizualna, lista kontrolna akcesoriów według SKU, test upadku opakowania (1 m, próbka losowa), weryfikacja skanu etykiety/kodu kreskowego
+      qc_threshold: AQL 2,5 dla poważnych wad, AQL 4,0 dla mniejszych. Zero tolerancji dla wad bezpieczeństwa. 100% jednostek podlega kontroli wizualnej
+      responsibility: Końcowy zespół ds. kontroli jakości (4 inspektorów) + lider zespołu pakującego
+workforce:
+  tagline: Nasi ludzie
+  title: Siła robocza i wiedza specjalistyczna
+  engineers: 25+
+  engineers_detail: Inżynierowie zajmujący się badaniami i rozwojem, projektowaniem form, laboratorium materiałowym i inżynierią produkcji. Średnio ponad 7 lat w produkcji nadmuchiwanych produktów.
+  shift_pattern: 2 zmiany/dzień (07:00–15:30, 15:30–00:00). Opcjonalna zmiana nocna w przypadku pilnych zamówień.
+  training: Comiesięczne szkolenie QC, kwartalne ćwiczenia bezpieczeństwa, roczna ocena umiejętności. Nowi pracownicy przechodzą 40-godzinne szkolenie wstępne przed rozpoczęciem pracy na linii produkcyjnej.
+  departments:
+    - name: B+R i inżynieria
+      count: 25+
+      role: Projektowanie produktu, inżynieria form, laboratorium materiałowe
+    - name: Cięcie i przygotowanie materiału
+      count: 15
+      role: Cięcie CNC, przygotowanie panelu, obsługa materiału
+    - name: Spawanie i laminowanie
+      count: 40
+      role: Zgrzewanie RF, zgrzewanie gorącym powietrzem, klejenie metodą drop-stitch
+    - name: Kadłub RIB (FRP)
+      count: 30
+      role: Układ włókna szklanego, żelkot, pakowanie próżniowe
+    - name: Montaż i wyposażenie
+      count: 35
+      role: Montaż końcowy, instalacja sprzętu, sprawdzenie systemów
+    - name: Kontrola jakości
+      count: 12
+      role: Kontrola przychodząca, kontrola jakości w trakcie procesu, kontrola końcowa, testy laboratoryjne
+    - name: Logistyka i pakowanie
+      count: 20
+      role: Pakowanie, załadunek kontenerów, dokumentacja eksportowa
+    - name: Zarząd i administracja
+      count: 15
+      role: Sprzedaż, zakupy, HR, finanse, compliance
+material_traceability:
+  tagline: Identyfikowalność
+  title: Śledzenie materiałów i kontrola partii
+  description: Każdej partii surowca przypisany jest unikalny numer partii w naszym systemie ERP. Od przybycia, poprzez produkcję, aż do gotowego produktu, zestawienie materiałów każdej łodzi odnosi się do oryginalnej partii dostawcy. Umożliwia to pełną identyfikowalność na etapie poprzedzającym w przypadku wszelkich zapytań dotyczących jakości lub zgodności.
+  system: Niestandardowy ERP (system wewnętrzny) + fizyczne znaczniki partii na każdym zleceniu pracy
+  coverage: 100% materiałów produkcyjnych — PVC, Hypalon, tkanina drop-stitch, kleje, zawory, okucia, opakowania
+  records_retained: 10 lat (zgodnie z wymogami CE 2013/53/UE)
+  suppliers:
+    - material: PVC klasy morskiej
+      source: Chińscy i koreańscy dostawcy
+      certified: ISO 9001, REACH, RoHS
+    - material: Hypalon (CSM)
+      source: Japoński dostawca
+      certified: ISO 9001, REACH
+    - material: Tkanina drop-stitch
+      source: Własna tkalnia + partner zewnętrzny
+      certified: Wewnętrzna kontrola jakości + dostawca ISO 9001
+    - material: Zawory i okucia
+      source: Chińscy dostawcy OEM
+      certified: ISO 9001, certyfikaty materiałowe na partię
+qc_dashboard:
+  tagline: Kontrola jakości w liczbach
+  title: Wskaźniki kontroli jakości
+  subtitle: Prawdziwe dane pozytywne/negatywne z naszej linii produkcyjnej. Nasze laboratorium jakości działa niezależnie od produkcji i podlega bezpośrednio kierownictwu.
+  stats:
+    - value: 100%
+      label: Urządzenia przetestowane ciśnieniowo
+      detail: Każda łódź, każda komora, każda partia
+    - value: <5%
+      label: Maksymalny dopuszczalny spadek ciśnienia
+      detail: Ponad 24 godziny przy ciśnieniu znamionowym 1,25×
+    - value: AQL 2,5
+      label: Główny próg defektu
+      detail: Według standardu próbkowania ISO 2859
+    - value: 24–48h
+      label: Czas utrzymywania ciśnienia
+      detail: W zależności od kategorii produktu
+    - value: 1,25×
+      label: Ciśnienie próbne vs. znamionowe
+      detail: Margines bezpieczeństwa w każdej komorze
+    - value: 0%
+      label: Tolerancja dla wad bezpieczeństwa
+      detail: Zawory, D-ringi, szwy, wyporność
+

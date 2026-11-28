@@ -1,0 +1,90 @@
+hero:
+  tagline: Graf wiedzy
+  title: Wiedza o eksploracji wody
+  subtitle: |
+    Ustrukturyzowana baza wiedzy obejmująca technologię nadmuchiwanych SUP,<br />
+    bezpieczeństwo wodne, inżynierię łodzi i planowanie przygód.
+  taglineSection: Odkrywaj. Ucz się. Ruszaj z pewnością.
+clusters:
+  tagline: Klastry wiedzy
+  title: Odkrywaj według tematu
+  subtitle: Dogłębne spojrzenie na technologię, bezpieczeństwo i umiejętności stojące za każdym produktem Aquafarer.
+  items:
+    - title: Wiedza o SUP
+      description: Od wyboru pierwszej deski po zaawansowane techniki turystyczne — wszystko o wiosłowaniu na stojąco.
+      icon: tabler:lifebuoy
+      topics:
+        - Jak wybrać pierwszy nadmuchiwany SUP
+        - Najlepszy rozmiar SUP dla początkujących
+        - Jak trudne jest wiosłowanie na stojąco?
+        - Porównanie nadmuchiwanego i sztywnego SUP
+        - Lista kontrolna bezpieczeństwa SUP
+    - title: Wiedza o łodziach
+      description: Poradniki techniczne dotyczące łodzi nadmuchiwanych, RIB, pontonów i kajaków — inżynieria, materiały i obsługa.
+      icon: tabler:sailboat
+      topics:
+        - Wyjaśnienie typów łodzi nadmuchiwanych
+        - Porównanie PVC vs Hypalon
+        - Porównanie RIB vs ponton
+        - Dogłębna analiza technologii drop-stitch
+        - Przewodnik po morskiej nauce o materiałach
+    - title: Wiedza o bezpieczeństwie
+      description: Niezbędna wiedza o bezpieczeństwie dla każdego wioślarza — od wyboru kamizelki ratunkowej po odczytywanie pogody i techniki samoratownicze.
+      icon: tabler:shield
+      topics:
+        - Lista kontrolna bezpieczeństwa SUP
+        - Czy potrzebujesz kamizelki ratunkowej?
+        - Przewodnik bezpieczeństwa wiosłowania oceanicznego
+        - Bezpieczeństwo rzeczne dla nadmuchiwanych kajaków
+        - Świadomość pogody i warunków wodnych
+    - title: Technologia
+      description: Inżynieria stojąca za produktami Aquafarer — materiały, metody konstrukcyjne i testowanie jakości.
+      icon: tabler:microscope
+      topics:
+        - Technologia PVC klasy morskiej
+        - Wyjaśnienie rdzenia drop-stitch
+        - Dlaczego PSI ma znaczenie dla nadmuchiwanych SUP
+        - Zgrzewanie RF vs łączenie klejowe
+        - Testowanie jakości i certyfikacja
+    - title: Wiedza Biznesowa
+      description: Komercyjne przewodniki dotyczące budowania i skalowania Twojej firmy zajmującej się sportami wodnymi — od wynajmu po budowanie marki własnej.
+      icon: tabler:briefcase
+      topics:
+        - Jak rozpocząć działalność związaną z wynajmem SUP
+        - Budowa uzdrowiskowego centrum sportów wodnych
+        - Rozmiar floty desek wiosłowych dla klubów
+        - Nadmuchiwane vs twarde SUP do użytku komercyjnego
+        - Najlepszy materiał na kajaki dla flot wynajmujących
+        - Założenie własnej marki wody pod marką własną
+        - Strategie przychodów ze sportów wodnych w kurortach
+        - Przewodnik konserwacji sprzętu komercyjnego
+featured_guides:
+  tagline: Polecane przewodniki
+  title: Najpopularniejsze zasoby wiedzy
+  items:
+    - title: Podstawy SUP
+      href: /learn/sup
+    - title: Nadmuchiwany vs sztywny SUP
+      href: /compare/inflatable-vs-hardboard
+    - title: Przewodnik bezpieczeństwa wodnego
+      href: /learn/water-safety
+    - title: Referencje materiałowe
+      href: /learn/materials
+    - title: Przewodnik rozmiarów SUP
+      href: /size-guide
+    - title: SUP Przewodnik po kosztach wynajmu
+      href: /v2/cost-to-start-sup-rental-business
+    - title: Ośrodek Sportów Wodnych Centrum
+      href: /v2/building-resort-water-sports-center
+    - title: Załóż Markę Wody
+      href: /v2/start-water-sports-brand-private-label
+cta:
+  title: Rozpocznij odkrywanie
+  subtitle: Zanurz się w naszej bazie wiedzy i zdobądź informacje potrzebne do następnej wodnej przygody.
+  actions:
+    - variant: primary
+      text: Przeglądaj wszystkie przewodniki
+      href: /academy
+    - text: Odkryj graf wiedzy
+      href: /knowledge
+

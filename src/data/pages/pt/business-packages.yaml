@@ -1,0 +1,82 @@
+hero:
+  tagline: Pacotes Empresariais
+  title: Pacotes de negócios de água prontos para implantação para todas as etapas
+  subtitle: Pacotes de equipamentos pré-configurados para clubes de esportes aquáticos, resorts e startups de marcas — com preços transparentes, entrega rápida e opções completas de personalização.
+  image:
+    src: https://assets.aquafarer.com/images/aquafarer/use-cases/aquafarer-outdoor-adventure.webp
+    alt: Pacotes de equipamentos empresariais Aquafarer
+direct_answer: Aquafarer oferece três pacotes empresariais pré-configurados projetados para operadores de esportes aquáticos em todas as fases. O Pacote Club Starter inclui 10 SUPs com remos, bombas, kits de reparo e equipamentos de segurança para clubes e escolas emergentes. O Pacote Resort Premium fornece de 50 a 100 unidades com sistemas de armazenamento, branding e guias de treinamento para hotéis e propriedades hoteleiras. O Pacote de Lançamento de Marca oferece seleção de produtos, design de logotipo personalizado, embalagem, produção e envio para empreendedores que lançam sua própria marca de esportes aquáticos. Todos os pacotes incluem preços direto da fábrica, certificação CE e suporte logístico global.
+packages:
+  - id: club-starter
+    tag: Mais vendido
+    name: Pacote inicial do clube
+    subtitle: Tudo que você precisa para lançar ou atualizar seu clube de paddle
+    target: Clubes de SUP, clubes de caiaque, escolas de surf, centros de treinamento
+    price_label: A partir de US$ 4.800
+    line_items:
+      - item: 10 pranchas SUP ou caiaques
+      - item: 10 pás correspondentes
+      - item: 10 bombas de alto rendimento
+      - item: 10 kits de reparo
+      - item: 10 coletes salva-vidas com logotipo do clube
+      - item: Marca do clube nos conselhos
+      - item: Conjunto de sinalização de segurança
+      - item: Guia de aula para iniciantes em PDF
+    cta_text: Obter Pacote do Clube
+    cta_href: /contact
+  - id: resort-premium
+    tag: Premium
+    name: Pacote Resort Premium
+    subtitle: Programa completo de atividades aquáticas para hóspedes de hotéis e resorts
+    target: Resorts de praia, hotéis à beira de lagos, resorts ecológicos, clubes náuticos
+    price_label: Orçamento personalizado
+    line_items:
+      - item: 50–100 SUPs, caiaques ou frota mista
+      - item: Marca completa do resort em todos os equipamentos
+      - item: Pás e PFDs para aluguel
+      - item: Sistema de rack de armazenamento comercial
+      - item: Estação de inflação com bombas industriais
+      - item: Sistema de segurança (bóias, sinalização, placa de resgate)
+      - item: Programa de treinamento de pessoal
+      - item: Manual de gerenciamento de receita
+    cta_text: Obter Pacote do Resort
+    cta_href: /contact
+  - id: brand-launch
+    tag: Empreendedor
+    name: Pacote de lançamento de marca
+    subtitle: Transforme a ideia da sua marca em um produto enviado — normalmente em 60–90 dias
+    target: Vendedores, influenciadores e distribuidores regionais da Amazon
+    price_label: A partir de US$ 6.500
+    line_items:
+      - item: Consulta de seleção de produtos
+      - item: Design de logotipo personalizado em painéis
+      - item: Correspondência de cores personalizada
+      - item: Embalagem de varejo de marca
+      - item: Pendure etiquetas e manual de instruções
+      - item: Documentação de certificação CE
+      - item: Amostras de produção
+      - item: Envio FOB Qingdao
+    cta_text: Lançar Minha Marca
+    cta_href: /contact
+faq:
+  title: Perguntas frequentes sobre pacotes
+  questions:
+    - q: Qual é a quantidade mínima de pedido para pacotes?
+      a: O Pacote Club Starter tem no mínimo 10 unidades. Os pacotes Resort e Brand são personalizados de acordo com suas necessidades com MOQs flexíveis.
+    - q: Quanto tempo leva a entrega?
+      a: A produção padrão leva de 30 a 45 dias a partir da confirmação do pedido. A produção acelerada está disponível por uma taxa adicional.
+    - q: Posso personalizar as cores e a marca do equipamento?
+      a: Sim. Todos os pacotes incluem personalização total – cores do cartão, impressão de logotipo e design de embalagem.
+    - q: Você fornece suporte pós-venda?
+      a: Sim. Cada pacote inclui acesso aos nossos guias de manutenção on-line, tutoriais em vídeo e sistema de pedido de peças de reposição.
+cta:
+  title: Não tem certeza de qual pacote se encaixa?
+  subtitle: Responda a três perguntas rápidas e recomendaremos o pacote perfeito para o seu negócio.
+  actions:
+    - variant: primary
+      text: Obtenha o pacote recomendado
+      href: /contact
+    - text: Ver soluções por público
+      href: /solutions
+    - text: Leia histórias de sucesso
+      href: /success-stories

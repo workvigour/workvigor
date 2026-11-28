@@ -1,0 +1,227 @@
+hero:
+  tagline: Tehnilised joonised ja CAD
+  title: RIB & Täispuhutav paat<br />Tehnilised joonised ja CAD allalaadimised
+  subtitle: Planeerimistaseme GA joonised, mõõtmelehed ja tekikavad projekti hindamiseks ja spetsifikatsiooni koostamiseks. Juurdepääs tehnilistele joonistele sobival tasemel — avalikest PDF-failidest kuni projektitaseme STEP-failideni.
+  image:
+    src: https://assets.aquafarer.com/images/aquafarer/hero/production-dept.webp
+    alt: RIB paadi tehnilised joonised ja CAD allalaadimised
+direct_answer: Aquafarer pakub hanget taseme tehnilisi jooniseid RIB paatidele ja täispuhutavatele veesõidukitele — sealhulgas üldised paigutus (GA) PDF-id, mõõtmelehed ja tekikavade joonised. Kõrgema detailsusega vormingud (DXF/DWG, STEP/IGES) on saadaval kvalifitseeritud päringu või projektitaotluse alusel.
+stats:
+  - value: GA PDF
+    label: Tasuta allalaadimine
+    detail: Üldine paigutus mudeli kaupa
+  - value: DXF/DWG
+    label: Kerge vormi juurdepääs
+    detail: Planeerimistaseme 2D CAD
+  - value: STEP/IGES
+    label: Projektitaotlus
+    detail: 3D mudel integreerimiseks
+  - value: NDA Ainult
+    label: Struktuurijoonised
+    detail: Kere lamineerimine, vormiandmed
+content_tiers:
+  tagline: Allalaadimise tasemed
+  title: Neli juurdepääsutaset<br />— Õige detail õigel etapil
+  subtitle: Pakume hanget taseme jooniseid, mitte tootmistaseme faile. Iga tase vastab erinevale projekti etapile.
+  items:
+    - title: Tase 1 — Avalik PDF
+      description: Üldine paigutus (GA), 4-vaatel mõõtmed ja tekikava PDF-formaadis. Saadaval tasuta allalaadimiseks. Piisav projektiplaneerimiseks, ruumijaotuseks ja esmaseks spetsifikatsiooni ülevaatamiseks.
+      icon: tabler:file-type-pdf
+    - title: Tase 2 — Kerge vorm DXF/DWG
+      description: 2D CAD failid (DXF või DWG) planeerimistaseme paigutuse integreerimiseks. Nõuab lühikest kvalifikatsioonivormi (ettevõtte nimi, projekti tüüp, kavandatav kasutus). Ei sisalda struktuuri- ega tootmisteavet.
+      icon: tabler:file-code
+    - title: Tase 3 — Projektitaotlus STEP/IGES
+      description: 3D mudelifailid (STEP või IGES) süsteemide integreerimiseks, sisustuse disainiks või laevade arhitektuuri koordineerimiseks. Nõuab projektitaotlust koos ulatuse, ajakava ja ostusooviga. Allub kinnitamisele.
+      icon: tabler:cube
+    - title: Tase 4 — NDA Inseneritehniline
+      description: Kere struktuurijoonised, lamineerimise ajakavade, torude lõikamise laiendused ja vormiandmed. Saadaval ainult NDA kinnitatud tellimuste alusel. Need on tootmistaseme failid — mitte avalikuks jagamiseks.
+      icon: tabler:lock
+content_included:
+  tagline: Mis on kaasatud
+  title: Joonistamise sisu<br />Mudeli kohta
+  subtitle: Igal mudelil on standardne jooniste pakett, mis sisaldab olulist planeerimisteavet B2B ostjate ja projektinseneride jaoks.
+  items:
+    - title: Üldpaigutus (GA)
+      description: Külgvaade, ülaltvaade ja ristlõige, mis näitavad kere kuju, toru asukohta, konsooli paigutust, istekohti, kütusesüsteemi ja peamisi mõõtmeid (pikkus, laius, toru diameeter, kere nurk). Muudatuste staatus ja autoriõigus on märgitud pealkirja jaotises.
+      icon: tabler:layout
+    - title: 4-vaate mõõtmete joonis
+      description: Külg-, ees-, taga- ja pealevaated koos üldmõõtudega transpordiplaanimiseks (kõrgus haagisel, laius konteineri jaoks, kaal tõstmiseks). Sisaldab töö- ja transpordikonfiguratsioone.
+      icon: tabler:ruler-2
+    - title: Tekiplaan ja seadmete plaan
+      description: Ülaltvaade tekile, näidates konsooli alust, istmete asukohti, D-rõnga asukohti, navigatsioonituled, pumpa pääsukohta, aku/kütuse sektsiooni ja seadmete kinnituskohad. Piiratud täpsus patenteeritud liideste osas.
+      icon: tabler:map
+    - title: Transpordi ja pakendi joonis
+      description: Konteineri laadimisplaan, aluse mõõtmed, kaalujagunemine ja tõstevõtme positsioonid logistika planeerimiseks. Hõlmab standard- ja eritellimuspakendite valikuid.
+      icon: tabler:truck
+content_protection:
+  tagline: IP kaitse
+  title: Mida me ei jaga<br />& Miks
+  subtitle: Meie insenertehniliste intellektuaalomandi kaitsmine tagab, et saame jätkata teadus- ja arendustegevusse investeerimist, samal ajal pakkudes ostjatele kõike, mida nad projektide planeerimiseks vajavad.
+  items:
+    - title: Hulli hallituse südamiku andmed
+      description: Pistik- ja vormigeomeetria, CNC tööriistaradade ja laminaadimallide kasutamine on omandiõigusega tootmisressursid. Neid ei jagata ühegi juurdepääsutsooni jaoks väljaspool kinnitatud NDA lepinguid.
+      icon: tabler:ban
+    - title: Torude lõikamise laiendused
+      description: Torukanga tasapinna lõikamise failid on tootmistasemel andmed. Saadaval ainult NDA alusel kinnitatud tootmistellimustega ja jagatakse ainult lepingupoolega.
+      icon: tabler:ban
+    - title: Struktuuriarvutused
+      description: Üksikasjalik pingete analüüs, FEA tulemused ja laminaadi ajakavad on vastavust mõjutavad dokumendid, mida jagatakse ainult Teatatud Organitega ja NDA-piiratud klientidega vastavushindamise protsessi käigus.
+      icon: tabler:ban
+    - title: Konkurentide sõelumine
+      description: Me jätame endale õiguse keelduda CAD-i juurdepääsutaotlustest, mis tunduvad tulevat konkurentidelt, projektitaustata tudengitelt või osapooltelt, kellel puudub seaduslik hankimise eesmärk.
+      icon: tabler:shield
+content_models:
+  tagline: Saadaval mudelid
+  title: Tehniline joonis<br />Saadavus mudeli järgi
+  subtitle: GA PDF-i allalaadimised on saadaval meie peamiste RIB ja kummipaadimudelite jaoks. Võtke meiega ühendust konkreetsete mudelijooniste saamiseks, mida loetelus ei ole.
+  items:
+    - title: AF580 RIB
+      description: 5,8 m RIB, GRP sügav-V kere, Hypalon või PVC torud, keskkonsool. GA, mõõtmed, tekikava ja transportimisplaan on saadaval. Disainikategooria C.
+      icon: tabler:sailboat
+    - title: AF520 RIB
+      description: 5,2 m RIB, GRP mõõdukas-V kere, Hypalon või PVC torud, külg- või keskkonsool. GA ja mõõtmed saadaval. Disaini kategooria C.
+      icon: tabler:sailboat
+    - title: AF430 RIB
+      description: 4,3 m RIB, GRP kere, PVC torud, roolivardaga või konsooliga. GA ja mõõtmed saadaval. Disaini kategooria C/D.
+      icon: tabler:sailboat
+    - title: AF380 Täispuhutav Paat
+      description: 3,8 m täispuhutav kiik, alumiiniumist põrand, PVC torud. GA ja pakendamismõõtmed saadaval. EN ISO 6185 nõuetele vastav.
+      icon: tabler:sailboat
+    - title: AF320 Täispuhutav Paat
+      description: 3,2 m täispuhutav paat, õhupõrandal, PVC torud. GA ja pakendamismõõtmed saadaval. EN ISO 6185 nõuetele vastav.
+      icon: tabler:sailboat
+content_downloads:
+  tagline: Allalaadimiskeskus
+  title: CAD Allalaadimised<br />Mudeli ja taseme järgi
+  subtitle: Valige mudel ja juurdepääsutasem, et taotleda tehnilisi jooniseid. GA PDF-id ja DXF/DWG paketid on tasuta — allalaadimislink saadetakse e-posti teel pärast lühikest kvalifikatsioonivormi täitmist; STEP failid vajavad projekti heakskiitu.
+  models:
+    - name: AF580 RIB
+      length: 5.8 m
+      category: RIB
+      downloads:
+        - tier: Tase 1 — PDF
+          format: PDF
+          file: Aquafarer_RIB_AF580_General-Arrangement_Rev-A.pdf
+          size: ~1,2 MB
+          access: form
+          url: /technical-drawings#cad-form
+        - tier: Tase 1 — PDF
+          format: PDF
+          file: Aquafarer_RIB_AF580_4-View-Dimensions_Rev-A.pdf
+          size: ~0,8 MB
+          access: form
+          url: /technical-drawings#cad-form
+        - tier: Tase 2 — DXF
+          format: DXF
+          file: Aquafarer_RIB_AF580_2D-Planning-Pack_Rev-A.dxf
+          size: ~3,5 MB
+          access: form
+          url: /technical-drawings#cad-form
+        - tier: Tase 3 — STEP
+          format: STEP
+          file: Aquafarer_RIB_AF580_3D-Model_Rev-A.step
+          size: ~15 MB
+          access: project
+          url: /request-quotation
+    - name: AF520 RIB
+      length: 5.2 m
+      category: RIB
+      downloads:
+        - tier: Tase 1 — PDF
+          format: PDF
+          file: Aquafarer_RIB_AF520_General-Arrangement_Rev-A.pdf
+          size: ~1,0 MB
+          access: form
+          url: /technical-drawings#cad-form
+        - tier: Tase 1 — PDF
+          format: PDF
+          file: Aquafarer_RIB_AF520_4-View-Dimensions_Rev-A.pdf
+          size: ~0,7 MB
+          access: form
+          url: /technical-drawings#cad-form
+        - tier: Tase 2 — DXF
+          format: DXF
+          file: Aquafarer_RIB_AF520_2D-Planning-Pack_Rev-A.dxf
+          size: ~3,0 MB
+          access: form
+          url: /technical-drawings#cad-form
+    - name: AF430 RIB
+      length: 4.3 m
+      category: RIB
+      downloads:
+        - tier: Tase 1 — PDF
+          format: PDF
+          file: Aquafarer_RIB_AF430_General-Arrangement_Rev-A.pdf
+          size: ~0,9 MB
+          access: form
+          url: /technical-drawings#cad-form
+        - tier: Tase 1 — PDF
+          format: PDF
+          file: Aquafarer_RIB_AF430_4-View-Dimensions_Rev-A.pdf
+          size: ~0,6 MB
+          access: form
+          url: /technical-drawings#cad-form
+    - name: AF380 Täispuhutav
+      length: 3.8 m
+      category: Täispuhutav paat
+      downloads:
+        - tier: Tase 1 — PDF
+          format: PDF
+          file: Aquafarer_IB_AF380_General-Arrangement_Rev-A.pdf
+          size: ~0,8 MB
+          access: form
+          url: /technical-drawings#cad-form
+        - tier: Tase 1 — PDF
+          format: PDF
+          file: Aquafarer_IB_AF380_Packed-Dimensions_Rev-A.pdf
+          size: ~0,5 MB
+          access: form
+          url: /technical-drawings#cad-form
+    - name: AF320 täispuhutav
+      length: 3.2 m
+      category: Täispuhutav paat
+      downloads:
+        - tier: Tase 1 — PDF
+          format: PDF
+          file: Aquafarer_IB_AF320_General-Arrangement_Rev-A.pdf
+          size: ~0,7 MB
+          access: form
+          url: /technical-drawings#cad-form
+content_version_control:
+  tagline: Versioonihaldus
+  title: Joonistusversioon<br />Juhtimine
+  subtitle: Iga joonis järgib kontrollitud parandussüsteemi. Alati kontrolli, et sul on praegune versioon olemas, enne kui kasutad jooniseid projekti planeerimiseks.
+  items:
+    - title: Revisjoni jälgimine
+      description: Iga joonis sisaldab paranduskoodi (Rev-A, Rev-B, Rev-C), väljastamise kuupäeva, viimast ülevaatamise kuupäeva, kohaldatavat mudelit/konfiguratsiooni, ühikuid, faili suurust ja vormingut. Allalaadimiseks on saadaval ainult "Current" versioon.
+      icon: tabler:git-branch
+    - title: Joonise staatuse teade
+      description: Kõik avalikud joonised on märgitud "Ainult esialgne paigutus — mitte ehituseks, sertifitseerimiseks ega tootmiseks. Mõõtmed alluvad lõplikule spetsifikatsioonile ja tellimuse kinnitamisele." See kaitseb mõlemat poolt valesti rakendamise eest.
+      icon: tabler:alert-circle
+    - title: Uuenduste teavitused
+      description: Kui mudeli spetsifikatsioon muutub, uuendatakse joonise versiooni ja varasemad versioonid märgitakse "Asendatud". Registreeritud kasutajad, kes laadisid alla DXF/DWG pakid, saavad olulistest uuendustest e-posti teel teate.
+      icon: tabler:bell
+faq:
+  title: Tehnilised joonised — korduma kippuvad küsimused
+  questions:
+    - q: Kas GA PDF-id on tõesti tasuta?
+      a: Jah. Meie peamiste mudelite üldised PDF-failid on tasuta saadaval — täida allolev lühike kvalifikatsioonivorm ja allalaadimislink toimetatakse e-posti teel ühe tööpäeva jooksul. Need sisaldavad planeerimistasandi infot, mis on piisav projekti hindamiseks, ruumide eraldamiseks ja esialgseks spetsifikatsioonide ülevaatamiseks.
+    - q: Kuidas ma pääsen ligi DXF/DWG failidele?
+      a: Täida allalaadimise lehel lühike kvalifitseerimisvorm oma ettevõtte nime, projektitüübi ja kavandatud kasutusega. Heakskiidetud taotlused saavad allalaadimislingi e-posti teel ühe tööpäeva jooksul.
+    - q: Kas ma saan STEP/IGES 3D mudeleid?
+      a: STEP või IGES 3D mudelifailid on kättesaadavad meie projekti taotlusprotsessi kaudu. Esitage oma projekti ulatus, integratsiooninõuded, ajakava ja ostukavatsus. Heakskiidu korral — tavaliselt 3–5 tööpäeva jooksul.
+    - q: Miks piirate juurdepääsu detailsematele failidele?
+      a: Kere geomeetria, vormi andmed ja konstruktsiooniarvutused esindavad aastaid investeeringuid teadus- ja arendustegevusse ning on tootmise põhiintellektuaalomand. Pakume kõike, mis on vajalik hankeplaneerimiseks ja projektide integreerimiseks, kaitstes samal ajal oma võimet jätkata investeerimist uute toodete arendusse.
+    - q: Kas joonistel on tootmise detailid?
+      a: Ei. Avalikud ja kergekujulised joonised sisaldavad hanketasandi infot planeerimiseks ja spetsifikatsiooniks. Tootmistasandi detailid (lamineerimisgraafikud, tööriistarajad, lõikelaiendused) jagatakse ainult NDA kinnitatud tellimuste all.
+    - q: Kas joonised on saadaval kohandatud või poolkohandatud RIB konfiguratsioonide jaoks?
+      a: Kohandatud projektijoonised koostatakse OEM/ODM arendusprotsessi osana. Kui hindate kohandatud RIB projekti, võtke meiega ühendust oma nõuetega ning pakume projektispetsiifilisi üldjooniseid ettepaneku osana.
+cta:
+  title: Kas vajad oma projekti jaoks tehnilisi RIB jooniseid?
+  subtitle: Taotle mudelipõhiseid GA jooniseid, mõõtmelehti või CAD-faile oma hindamis- ja integreerimistöödeks.
+  actions:
+    - variant: primary
+      text: Küsi tehnilisi jooniseid
+      href: /contact
+    - text: Vaade OEM/ODM Teenused
+      href: /oem-odm-rib-boats

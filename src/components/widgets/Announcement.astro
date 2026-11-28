@@ -1,0 +1,36 @@
+---
+import { getLangFromUrl, localizePath } from '~/i18n/utils';
+import { defaultLang } from '~/i18n/config';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+
+const { messages = [] } = Astro.props as { messages?: { tag?: string; text?: string; href?: string }[] };
+const lang = getLangFromUrl(Astro.url) || defaultLang;
+const t = (key: string) => getUiForLang(lang)?.[key] || '';
+const defaultMessages = [
+  {
+    tag: 'NEW',
+    text: t('announcement.welcome') || 'Welcome to Aquafarer',
+    href: localizePath('/', lang),
+  },
+];
+const items = messages.length ? messages : defaultMessages;
+const signIn = t('nav.signIn') || 'Sign In';
+---
+
+<div class="text-sm bg-sky-700 text-slate-300 flex items-center px-3 md:px-6 py-1">
+  <div class="flex-1 flex gap-4 overflow-hidden">
+    {
+      items.map((m: { href?: string; tag?: string; text?: string }) => (
+        <a href={m.href} class="hover:underline font-medium inline-flex items-center gap-1.5">
+          <span class="bg-white/20 text-slate-100 font-semibold px-1.5 py-0.5 text-[10px] inline-block uppercase tracking-wider">
+            {m.tag}
+          </span>
+          <span>{m.text}</span>
+        </a>
+      ))
+    }
+  </div>
+  <div class="flex items-center gap-3 text-[11px]">
+    <a href="/login" class="hover:text-white transition-colors">{signIn}</a>
+  </div>
+</div>

@@ -1,0 +1,82 @@
+hero:
+  tagline: Pacchetti aziendali
+  title: Pacchetti per il settore idrico<br />pronti all'implementazione per ogni fase
+  subtitle: Pacchetti di attrezzature preconfigurati per club di sport acquatici, resort e startup di marchi, con prezzi trasparenti, consegna rapida e opzioni di personalizzazione completa.
+  image:
+    src: https://assets.aquafarer.com/images/aquafarer/use-cases/aquafarer-outdoor-adventure.webp
+    alt: Pacchetti di attrezzature aziendali Aquafarer
+direct_answer: Aquafarer offre tre pacchetti business preconfigurati pensati per gli operatori degli sport acquatici in ogni fase. Il pacchetto Club Starter comprende 10 SUP con pagaie, pompe, kit di riparazione e attrezzatura di sicurezza per club e scuole emergenti. Il pacchetto Resort Premium fornisce 50-100 unità con sistemi di stoccaggio, branding e guide di formazione per hotel e proprietà ricettive. Il pacchetto di lancio del marchio fornisce la selezione del prodotto, la progettazione del logo personalizzato, l'imballaggio, la produzione e la spedizione per gli imprenditori che lanciano la propria etichetta per gli sport acquatici. Tutti i pacchetti includono prezzi diretti in fabbrica, certificazione CE e supporto logistico globale.
+packages:
+  - id: club-starter
+    tag: Più venduto
+    name: Pacchetto iniziale del club
+    subtitle: Tutto ciò di cui hai bisogno per lanciare o aggiornare il tuo paddle club
+    target: Club SUP, club kayak, scuole di surf, centri di formazione
+    price_label: A partire da $ 4.800
+    line_items:
+      - item: 10 tavole SUP o kayak
+      - item: 10 paddle abbinati
+      - item: 10 pompe ad alto rendimento
+      - item: 10 kit di riparazione
+      - item: 10 giubbotti di salvataggio con logo del club
+      - item: Marchio del club sui tabelloni
+      - item: Insieme della segnaletica di sicurezza
+      - item: Guida alle lezioni per principianti PDF
+    cta_text: Ottieni Pacchetto Club
+    cta_href: /contact
+  - id: resort-premium
+    tag: Premium
+    name: Pacchetto Resort Premium
+    subtitle: Programma completo di attività acquatiche per gli ospiti di hotel e resort
+    target: Stabilimenti balneari, hotel sul lago, eco resort, yacht club
+    price_label: Preventivo personalizzato
+    line_items:
+      - item: 50-100 SUP, kayak o flotta mista
+      - item: Marchio completo del resort su tutte le attrezzature
+      - item: Pagaie e PFD a noleggio
+      - item: Sistema di scaffalature di stoccaggio commerciale
+      - item: Stazione di gonfiaggio con pompe industriali
+      - item: Sistema di sicurezza (boe, segnaletica, tavola di salvataggio)
+      - item: Programma di formazione del personale
+      - item: Manuale di gestione delle entrate
+    cta_text: Ottieni Pacchetto Resort
+    cta_href: /contact
+  - id: brand-launch
+    tag: Imprenditore
+    name: Pacchetto lancio marchio
+    subtitle: Trasforma la tua idea di brand in un prodotto spedito — in genere in 60–90 giorni
+    target: Venditori Amazon, influencer, distributori regionali
+    price_label: A partire da $ 6.500
+    line_items:
+      - item: Consulenza sulla scelta del prodotto
+      - item: Progettazione logo personalizzato sulle tavole
+      - item: Abbinamento colori personalizzato
+      - item: Confezione per la vendita al dettaglio con marchio
+      - item: Cartellini e manuale di istruzioni
+      - item: Documentazione di certificazione CE
+      - item: Campioni di produzione
+      - item: Spedizione FOB Qingdao
+    cta_text: Lancia Il Mio Marchio
+    cta_href: /contact
+faq:
+  title: Domande frequenti sul pacchetto
+  questions:
+    - q: Qual è la quantità minima d'ordine per i pacchetti?
+      a: Il pacchetto Club Starter prevede un minimo di 10 unità. I pacchetti Resort e Brand sono personalizzati in base alle tue esigenze con MOQ flessibili.
+    - q: Quanto tempo richiede la consegna?
+      a: La produzione standard è di 30–45 giorni dalla conferma dell'ordine. La produzione accelerata è disponibile a un costo aggiuntivo.
+    - q: Posso personalizzare i colori e il marchio dell'attrezzatura?
+      a: 'SÌ. Tutti i pacchetti includono la personalizzazione completa: colori del cartone, stampe del logo e design della confezione.'
+    - q: Fornite supporto post-vendita?
+      a: SÌ. Ogni pacchetto include l'accesso alle nostre guide di manutenzione online, tutorial video e sistema di ordinazione dei pezzi di ricambio.
+cta:
+  title: Non sei sicuro di quale pacchetto sia adatto?
+  subtitle: Rispondi a 3 veloci domande e ti consiglieremo il pacchetto perfetto per la tua attività.
+  actions:
+    - variant: primary
+      text: Ottieni il pacchetto consigliato
+      href: /contact
+    - text: Visualizza le soluzioni per pubblico
+      href: /solutions
+    - text: Leggi storie di successo
+      href: /success-stories

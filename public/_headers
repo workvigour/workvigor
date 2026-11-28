@@ -1,0 +1,42 @@
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/images/*
+  Cache-Control: public, max-age=31536000, immutable
+  CDN-Cache-Control: public, max-age=31536000
+
+/files/*
+  Cache-Control: public, max-age=31536000, immutable
+  CDN-Cache-Control: public, max-age=31536000
+
+/favicon/*
+/favicon.ico
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.xml
+  Cache-Control: public, max-age=3600
+
+/*.txt
+  Cache-Control: public, max-age=3600
+
+# Internal dashboards + CMS: reachable for the team, but never indexed and
+# never followed from search results. /internal/* is also excluded from the
+# sitemaps (src/config/sitemap-exclude.json) and marked noindex in HTML.
+/internal/*
+  X-Robots-Tag: noindex, nofollow
+
+/keystatic/*
+  X-Robots-Tag: noindex, nofollow
+
+/admin/*
+  X-Robots-Tag: noindex, nofollow
+
+/contact/*
+  Cache-Control: public, max-age=0, s-maxage=0
+
+/search/*
+  Cache-Control: public, max-age=0, s-maxage=300
+
+/*
+  Cache-Control: public, max-age=0, s-maxage=3600
+  CDN-Cache-Control: public, max-age=3600

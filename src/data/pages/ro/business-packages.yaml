@@ -1,0 +1,82 @@
+hero:
+  tagline: Pachete de afaceri
+  title: Afacere de apă gata de lansare<br />Pachete pentru fiecare etapă
+  subtitle: Pachete de echipamente preconfigurate pentru cluburi de sporturi nautice, stațiuni și startup-uri de brand — cu prețuri transparente, livrare rapidă și opțiuni complete de personalizare.
+  image:
+    src: https://assets.aquafarer.com/images/aquafarer/use-cases/aquafarer-outdoor-adventure.webp
+    alt: Aquafarer pachete de echipamente pentru afaceri
+direct_answer: Aquafarer oferă trei pachete de afaceri preconfigurate, concepute pentru operatorii de sporturi acvatice în fiecare etapă. Pachetul Club Starter include 10 SUPs cu vâsle, pompe, kituri de reparații și echipamente de siguranță pentru cluburi și școli în dezvoltare. Pachetul Resort Premium furnizează 50–100 de unități cu sisteme de depozitare, branding și ghiduri de instruire pentru hoteluri și proprietăți de ospitalitate. Pachetul Brand Launch oferă selecție de produse, design personalizat de logo, ambalare, producție și expediere pentru antreprenorii care lansează propriul lor brand de sporturi acvatice. Toate pachetele includ prețuri directe de la fabrică, certificare CE și suport logistic global.
+packages:
+  - id: club-starter
+    tag: Cel mai bine vândut
+    name: Pachet de pornire pentru club
+    subtitle: Tot ce ai nevoie pentru a lansa sau a moderniza clubul tău de paddle
+    target: SUP cluburi, cluburi de caiac, școli de surfing, centre de antrenament
+    price_label: De la 4.800 $
+    line_items:
+      - item: 10 plăci sau caiace
+      - item: 10 palete potrivite
+      - item: 10 pompe cu randament ridicat
+      - item: 10 truse de reparat
+      - item: 10 veste de salvare cu logo-ul clubului
+      - item: Brandingul clubului pe panouri
+      - item: Set de semnalizare de siguranță
+      - item: Ghid PDF pentru lecția de începători
+    cta_text: Obțineți pachetul clubului
+    cta_href: /contact
+  - id: resort-premium
+    tag: Premium
+    name: Pachet Premium la Stațiune
+    subtitle: Program complet de activități acvatice pentru oaspeți pentru hoteluri și resorturi
+    target: Stațiuni la plajă, hoteluri pe malul lacului, stațiuni eco, cluburi de iahturi
+    price_label: Citat personalizat
+    line_items:
+      - item: 50–100 SUPs, caiace sau flotă mixtă
+      - item: Branding complet al stațiunii pe toate echipamentele
+      - item: Vâsle și veste de salvare pentru închiriere
+      - item: Sistem de rafturi pentru depozitare comercială
+      - item: Stație de umflare cu pompe industriale
+      - item: Sistem de siguranță (plute, semne, placă de salvare)
+      - item: Program de instruire pentru personal
+      - item: Manual de management al veniturilor
+    cta_text: Obțineți pachetul de stațiune
+    cta_href: /contact
+  - id: brand-launch
+    tag: Întreprinzător
+    name: Pachet de lansare a brandului
+    subtitle: Transformă ideea brandului tău într-un produs livrat — de obicei în 60–90 de zile
+    target: Vânzători Amazon, influenceri, distribuitori regionali
+    price_label: De la 6.500 $
+    line_items:
+      - item: Consultanță pentru selecția produselor
+      - item: Design personalizat de logo pe panouri
+      - item: Potrivire personalizată a culorii
+      - item: Ambalaj de retail cu marcă
+      - item: Etichete și manual de instrucțiuni
+      - item: documentație de certificare CE
+      - item: Mostre de producție
+      - item: FOB transport maritim Qingdao
+    cta_text: Lansează Brandul Meu
+    cta_href: /contact
+faq:
+  title: Întrebări frecvente despre pachet
+  questions:
+    - q: Care este cantitatea minimă comandată pentru pachete?
+      a: Pachetul de început pentru club are un minim de 10 unități. Pachetele Resort și Brand sunt personalizate în funcție de nevoile dumneavoastră, cu MOQs flexibil.
+    - q: Cât durează livrarea?
+      a: Producția standard durează 30–45 de zile de la confirmarea comenzii. Producția rapidă este disponibilă contra unei taxe suplimentare.
+    - q: Pot să personalizez culorile și brandul echipamentului?
+      a: Da. Toate pachetele includ personalizare completă — culorile plăcii, imprimeurile cu logo și designul ambalajului.
+    - q: Oferiți suport post-vânzare?
+      a: Da. Fiecare pachet include acces la ghidurile noastre de întreținere online, tutoriale video și sistemul de comandă a pieselor de schimb.
+cta:
+  title: Nu ești sigur care pachet se potrivește?
+  subtitle: Răspundeți la 3 întrebări rapide și vă vom recomanda pachetul perfect pentru afacerea dumneavoastră.
+  actions:
+    - variant: primary
+      text: Obțineți pachetul recomandat
+      href: /contact
+    - text: Vizualizați soluțiile după public
+      href: /solutions
+    - text: Citește povești de succes
+      href: /success-stories

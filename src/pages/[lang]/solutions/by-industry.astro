@@ -1,0 +1,301 @@
+---
+export const prerender = true;
+
+import Layout from '~/layouts/PageLayout.astro';
+import { SITE } from 'astrowind:config';
+import { languages, defaultLang } from '~/i18n/config';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+
+export async function getStaticPaths() {
+  return Object.keys(languages).map((lang) => ({ params: { lang } }));
+}
+import ExperienceLayer from '~/components/content/ExperienceLayer.astro';
+import RelatedPages from '~/components/content/RelatedPages.astro';
+import { pageString } from '~/lib/page-strings-l10n';
+
+const { lang } = Astro.params;
+const tr = (key: string) => pageString('solutions-by-industry', key, lang);
+const t = (key: string) => getUiForLang(lang || defaultLang)?.[key] || '';
+
+const metadata = {
+  title: `${t('solutionsByIndustry.title') || tr('s01')} | ${SITE.name}`,
+  description: t('solutionsByIndustry.desc') || tr('s02'),
+  ignoreTitleTemplate: true,
+};
+
+const crumbs = [
+  { name: t('nav.home') || 'Home', href: `/${lang}/` },
+  { name: t('solutionsByIndustry.title') || tr('s03') },
+];
+
+const industries = [
+  {
+    name: t('solutionsByIndustry.sar.name') || 'Search & Rescue',
+    color: tr('s04'),
+    border: 'border-red-200',
+    icon: 'M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L3.34 16.5c-.77.833.192 2.5 1.732 2.5z',
+    description: t('solutionsByIndustry.sar.desc') || tr('s05'),
+    craft: [
+      t('solutionsByIndustry.sar.craft1') || tr('s06'),
+      t('solutionsByIndustry.sar.craft2') || tr('s07'),
+      t('solutionsByIndustry.sar.craft3') || tr('s08'),
+    ],
+    certs: [t('solutionsByIndustry.sar.cert1') || tr('s09'), t('solutionsByIndustry.sar.cert2') || tr('s10')],
+    link: `/${lang}/search-rescue-operations`,
+  },
+  {
+    name: t('solutionsByIndustry.disaster.name') || tr('s11'),
+    color: tr('s12'),
+    border: 'border-amber-200',
+    icon: 'M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 12.5V17a2 2 0 01-2 2H6a2 2 0 01-2-2V9a2 2 0 012-2h3.5a2 2 0 012 2v.5M15 12.5V17a2 2 0 01-2 2H6',
+    description: t('solutionsByIndustry.disaster.desc') || tr('s13'),
+    craft: [
+      t('solutionsByIndustry.disaster.craft1') || tr('s14'),
+      t('solutionsByIndustry.disaster.craft2') || tr('s15'),
+      t('solutionsByIndustry.disaster.craft3') || tr('s16'),
+    ],
+    certs: [
+      t('solutionsByIndustry.disaster.cert1') || 'CE certified',
+      t('solutionsByIndustry.disaster.cert2') || tr('s17'),
+    ],
+    link: `/${lang}/disaster-relief-humanitarian-aid`,
+  },
+  {
+    name: t('solutionsByIndustry.commercial.name') || tr('s18'),
+    color: tr('s19'),
+    border: 'border-sky-200',
+    icon: 'M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z',
+    description: t('solutionsByIndustry.commercial.desc') || tr('s20'),
+    craft: [
+      t('solutionsByIndustry.commercial.craft1') || tr('s21'),
+      t('solutionsByIndustry.commercial.craft2') || tr('s22'),
+      t('solutionsByIndustry.commercial.craft3') || 'Passenger tenders',
+      t('solutionsByIndustry.commercial.craft4') || tr('s23'),
+    ],
+    certs: [t('solutionsByIndustry.commercial.cert1') || 'CE commercial craft'],
+    link: `/${lang}/commercial-workboats`,
+  },
+  {
+    name: t('solutionsByIndustry.defense.name') || tr('s24'),
+    color: tr('s25'),
+    border: 'border-gray-200',
+    icon: 'M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4',
+    description: t('solutionsByIndustry.defense.desc') || tr('s26'),
+    craft: [
+      t('solutionsByIndustry.defense.craft1') || 'Military-spec RIBs',
+      t('solutionsByIndustry.defense.craft2') || tr('s27'),
+      t('solutionsByIndustry.defense.craft3') || tr('s28'),
+    ],
+    certs: [
+      t('solutionsByIndustry.defense.cert1') || tr('s29'),
+      t('solutionsByIndustry.defense.cert2') || tr('s30'),
+      t('solutionsByIndustry.defense.cert3') || tr('s31'),
+    ],
+    link: `/${lang}/oem-odm-manufacturer`,
+  },
+  {
+    name: t('solutionsByIndustry.hospitality.name') || tr('s32'),
+    color: tr('s33'),
+    border: 'border-teal-200',
+    icon: 'M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7',
+    description: t('solutionsByIndustry.hospitality.desc') || tr('s34'),
+    craft: [
+      t('solutionsByIndustry.hospitality.craft1') || tr('s35'),
+      t('solutionsByIndustry.hospitality.craft2') || 'Hotel beach tenders',
+      t('solutionsByIndustry.hospitality.craft3') || 'Guided tour kayaks',
+      t('solutionsByIndustry.hospitality.craft4') || 'Kids watercraft',
+    ],
+    certs: [
+      t('solutionsByIndustry.hospitality.cert1') || tr('s36'),
+      t('solutionsByIndustry.hospitality.cert2') || tr('s37'),
+    ],
+    link: `/${lang}/products`,
+  },
+  {
+    name: t('solutionsByIndustry.fishing.name') || tr('s38'),
+    color: tr('s39'),
+    border: 'border-cyan-200',
+    icon: 'M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197',
+    description: t('solutionsByIndustry.fishing.desc') || tr('s40'),
+    craft: [
+      t('solutionsByIndustry.fishing.craft1') || tr('s41'),
+      t('solutionsByIndustry.fishing.craft2') || tr('s42'),
+      t('solutionsByIndustry.fishing.craft3') || tr('s43'),
+    ],
+    certs: [
+      t('solutionsByIndustry.fishing.cert1') || 'CE recreational',
+      t('solutionsByIndustry.fishing.cert2') || tr('s44'),
+    ],
+    link: `/${lang}/products`,
+  },
+];
+
+const faqSchema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: tr('s45'),
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: tr('s46'),
+      },
+    },
+    {
+      '@type': 'Question',
+      name: tr('s47'),
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: tr('s48'),
+      },
+    },
+    {
+      '@type': 'Question',
+      name: tr('s49'),
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: tr('s50'),
+      },
+    },
+  ],
+});
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <section class="max-w-6xl mx-auto py-24 px-6">
+    <h1 class="mt-4 text-4xl font-semibold text-gray-900">
+      {t('solutionsByIndustry.title') || tr('s03')}
+    </h1>
+    <p class="mt-4 text-lg text-gray-500">
+      {t('solutionsByIndustry.desc') || tr('s51')}
+    </p>
+
+    <div class="mt-16 space-y-8">
+      {
+        industries.map((ind) => (
+          <div
+            class={`bg-gradient-to-br ${ind.color} rounded-2xl border ${ind.border} p-8 hover:shadow-md transition-shadow`}
+          >
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-white/80 flex items-center justify-center flex-shrink-0">
+                <svg
+                  class="w-6 h-6 text-gray-700"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d={ind.icon} />
+                </svg>
+              </div>
+              <div class="flex-1">
+                <h2 class="text-xl font-semibold text-gray-900">{ind.name}</h2>
+                <p class="mt-2 text-sm text-gray-600">{ind.description}</p>
+                <div class="mt-4">
+                  <span class="text-xs font-medium text-gray-500 uppercase tracking-wide">
+                    {t('solutionsByIndustry.recommendedCraft') || 'Recommended Craft'}
+                  </span>
+                  <ul class="mt-2 space-y-1">
+                    {ind.craft.map((c) => (
+                      <li class="flex items-center gap-2 text-sm text-gray-600">
+                        <span class="w-1.5 h-1.5 rounded-full bg-gray-400 flex-shrink-0" />
+                        {c}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                <div class="mt-3 flex items-center gap-4">
+                  <span class="text-xs text-gray-400">{ind.certs.join(' · ')}</span>
+                </div>
+                <a
+                  href={ind.link}
+                  class="mt-4 inline-flex text-sm font-medium text-sky-600 hover:text-sky-700 hover:underline"
+                >
+                  {t('solutionsByIndustry.learnMore') || 'Learn more'} →
+                </a>
+              </div>
+            </div>
+          </div>
+        ))
+      }
+    </div>
+
+    <section class="mt-16 bg-gray-50 rounded-2xl p-8 border border-gray-200 text-center">
+      <h2 class="text-2xl font-semibold text-gray-900">
+        {t('solutionsByIndustry.ctaTitle') || tr('s52')}
+      </h2>
+      <p class="mt-4 text-gray-500">
+        {t('solutionsByIndustry.ctaDesc') || tr('s53')}
+      </p>
+      <div class="mt-6 flex justify-center gap-4">
+        <a
+          href={`/${lang}/oem-odm-manufacturer`}
+          class="px-8 py-4 bg-gray-900 text-white rounded-full font-semibold hover:bg-gray-800 transition"
+          >{t('solutionsByIndustry.ctaBtn') || 'OEM/ODM Services'}</a
+        >
+        <a
+          href={`/${lang}/contact`}
+          class="px-8 py-4 border border-gray-200 text-gray-700 rounded-full font-semibold hover:border-gray-400 transition"
+          >{t('solutionsByIndustry.contactBtn') || 'Contact Us'}</a
+        >
+      </div>
+    </section>
+  </section>
+
+  <ExperienceLayer
+    title={t('solutionsByIndustry.expTitle') || tr('s54')}
+    subtitle={t('solutionsByIndustry.expSub') || tr('s55')}
+    stories={[
+      {
+        quote: t('solutionsByIndustry.story1.quote') || tr('s56'),
+        narrative: t('solutionsByIndustry.story1.narrative') || tr('s57'),
+        context: t('solutionsByIndustry.story1.context') || tr('s58'),
+        source: t('solutionsByIndustry.story1.source') || tr('s59'),
+      },
+      {
+        quote: t('solutionsByIndustry.story2.quote') || tr('s60'),
+        narrative: t('solutionsByIndustry.story2.narrative') || tr('s61'),
+        context: t('solutionsByIndustry.story2.context') || tr('s62'),
+        source: t('solutionsByIndustry.story2.source') || tr('s63'),
+      },
+    ]}
+  />
+  <RelatedPages
+    title={t('solutionsByIndustry.relatedTitle') || 'Explore More'}
+    subtitle={t('solutionsByIndustry.relatedSub') || tr('s64')}
+    links={[
+      {
+        title: t('solutionsByIndustry.rel1') || tr('s65'),
+        description: t('solutionsByIndustry.rel1desc') || tr('s66'),
+        href: `/${lang}/solutions/by-use-case`,
+        label: t('solutionsByIndustry.rel1label') || 'Decision Tool',
+      },
+      {
+        title: t('solutionsByIndustry.rel2') || tr('s67'),
+        description: t('solutionsByIndustry.rel2desc') || tr('s68'),
+        href: `/${lang}/commercial-workboats`,
+        label: t('solutionsByIndustry.rel2label') || 'Workboats',
+      },
+      {
+        title: t('solutionsByIndustry.rel3') || tr('s69'),
+        description: t('solutionsByIndustry.rel3desc') || tr('s70'),
+        href: `/${lang}/oem-odm-manufacturer`,
+        label: t('solutionsByIndustry.rel3label') || 'OEM',
+      },
+      {
+        title: t('solutionsByIndustry.rel4') || tr('s71'),
+        description: t('solutionsByIndustry.rel4desc') || tr('s72'),
+        href: `/${lang}/engineering-perfection`,
+        label: t('solutionsByIndustry.rel4label') || 'Philosophy',
+      },
+    ]}
+  />
+
+  <section class="sr-only" data-ai-block="definition" aria-hidden="true">
+    <p>
+      {t('solutionsByIndustry.aiBlock') || tr('s73')}
+    </p>
+  </section>
+  <script is:inline type="application/ld+json" set:html={faqSchema} />
+</Layout>

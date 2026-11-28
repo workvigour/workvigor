@@ -1,0 +1,82 @@
+hero:
+  tagline: Mga Pakete ng Negosyo
+  title: Handang I-deploy na Negosyo ng Tubig<br />Mga Pakete Para sa Bawat Yugto
+  subtitle: Mga pre-configured na pakete ng kagamitan para sa mga klub ng water sports, mga resort, at mga bagong tatak — may malinaw na presyo, mabilis na paghahatid, at kompletong mga opsyon sa pagpapasadya.
+  image:
+    src: https://assets.aquafarer.com/images/aquafarer/use-cases/aquafarer-outdoor-adventure.webp
+    alt: Aquafarer mga pakete ng kagamitan sa negosyo
+direct_answer: Aquafarer ay nag-aalok ng tatlong pre-configured na package ng negosyo na idinisenyo para sa mga operator ng water sports sa bawat yugto. Kasama sa Pangunahin na Pakete ng Klab ang 10 SUPs na may paddles, pumps, repair kits, at safety gear para sa mga umuusbong na club at paaralan. Ang Premium na Pakete ng Resort ay nag-aalok ng 50–100 yunit na may storage systems, branding, at training guides para sa mga hotel at hospitality properties. Ang Pakete ng Paglulunsad ng Brand ay nagbibigay ng pagpili ng produkto, custom na disenyo ng logo, packaging, produksyon, at pagpapadala para sa mga negosyanteng naglulunsad ng kanilang sariling water sports label. Lahat ng mga package ay kasama ang presyong diretso mula sa pabrika, CE na sertipikasyon, at suporta sa global logistics.
+packages:
+  - id: club-starter
+    tag: Pinakamabenta
+    name: Pangunahin na Pakete ng Klab
+    subtitle: Lahat ng kailangan mo para ilunsad o i-upgrade ang iyong paddle club
+    target: SUP mga club, mga club ng kayak, mga paaralan ng surf, mga sentro ng pagsasanay
+    price_label: Mula sa $4,800
+    line_items:
+      - item: 10 SUP boards o kayaks
+      - item: 10 magkatugmang pala
+      - item: 10 mataas na output na bomba
+      - item: 10 kit sa pagkukumpuni
+      - item: 10 life vest na may logo ng club
+      - item: Pagba-brand ng club sa mga board
+      - item: Set ng mga palatandaan ng kaligtasan
+      - item: Gabay sa aralin para sa mga baguhan PDF
+    cta_text: Kunin ang Package ng Klab
+    cta_href: /contact
+  - id: resort-premium
+    tag: Premyum
+    name: Premium na Pakete ng Resort
+    subtitle: Kumpletong programa ng mga aktibidad sa tubig para sa mga panauhin sa mga hotel at resort
+    target: Mga resort sa tabing-dagat, mga hotel sa tabi ng lawa, mga eco resort, mga yacht club
+    price_label: Pasadyang Pahayag
+    line_items:
+      - item: 50–100 SUPs, mga kayak, o halo-halong fleet
+      - item: Buong branding ng resort sa lahat ng kagamitan
+      - item: Mga paddle at PFD na pang-upa
+      - item: Komersyal na sistema ng istante ng imbakan
+      - item: Istasyon ng inflasyon na may mga pambansang bomba
+      - item: Sistema ng kaligtasan (mga plawta, karatula, lupon sa pagliligtas)
+      - item: Programa sa pagsasanay ng kawani
+      - item: Playbook sa Pamamahala ng Kita
+    cta_text: Kumuha ng Resort Package
+    cta_href: /contact
+  - id: brand-launch
+    tag: Negosyante
+    name: Pakete ng Paglulunsad ng Brand
+    subtitle: I-turn ang iyong ideya ng brand sa isang produkto na maipapadala — karaniwang sa loob ng 60–90 araw
+    target: Mga nagbebenta sa Amazon, mga influencer, mga regional distributor
+    price_label: Mula sa $6,500
+    line_items:
+      - item: Konsultasyon sa pagpili ng produkto
+      - item: Custom logo design sa mga board
+      - item: Custom na pagtatapat ng kulay
+      - item: May-brand na retail packaging
+      - item: Hang tags at instruction manual
+      - item: Dokumentasyon ng sertipikasyong CE
+      - item: Mga sample ng produksyon
+      - item: Pagpapadala nang FOB Qingdao
+    cta_text: I-Launch ang Aking Brand
+    cta_href: /contact
+faq:
+  title: Mga Madalas Itanong tungkol sa Package
+  questions:
+    - q: Ano ang minimum na order para sa mga package?
+      a: Ang Pangunahin na Pakete ng Klab ay may minimum na 10 units. Ang Resort at Brand packages ay ini-customize ayon sa iyong pangangailangan na may flexible na MOQs.
+    - q: Gaano katagal ang delivery?
+      a: Ang karaniwang produksyon ay 30–45 araw mula sa kumpirmasyon ng order. Ang pinabilis na produksyon ay available sa karagdagang bayad.
+    - q: Maaari ko bang i-customize ang kulay at branding ng kagamitan?
+      a: Oo. Lahat ng package ay may buong customization — kulay ng board, logo prints, at disenyo ng packaging.
+    - q: Nagbibigay ba kayo ng after-sales support?
+      a: Oo. Bawat package ay may access sa aming online maintenance guides, video tutorials, at spare parts ordering system.
+cta:
+  title: Hindi Sigurado Kung Aling Package ang Babagay?
+  subtitle: Sagutin ang 3 mabilis na tanong at irerekomenda namin ang perpektong package para sa iyong negosyo.
+  actions:
+    - variant: primary
+      text: Kumuha ng Inirekumendang Package
+      href: /contact
+    - text: Tingnan ang Mga Solusyon Ayon sa Audience
+      href: /solutions
+    - text: Basahin ang Mga Kwento ng Tagumpay
+      href: /success-stories

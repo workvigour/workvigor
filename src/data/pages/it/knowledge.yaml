@@ -1,0 +1,90 @@
+hero:
+  tagline: Grafico della Conoscenza
+  title: Conoscenza dell'Esplorazione Acquatica
+  subtitle: |
+    Una base di conoscenza strutturata che copre la tecnologia SUP gonfiabile,<br />
+    la sicurezza in acqua, l'ingegneria delle imbarcazioni e la pianificazione di avventure.
+  taglineSection: Esplora. Impara. Vai con fiducia.
+clusters:
+  tagline: Cluster di Conoscenza
+  title: Esplora per argomento
+  subtitle: Approfondimenti sulla tecnologia, sicurezza e competenze dietro ogni prodotto Aquafarer.
+  items:
+    - title: Conoscenza SUP
+      description: Dalla scelta della tua prima tavola alle tecniche di touring avanzate — tutto sullo stand-up paddle.
+      icon: tabler:lifebuoy
+      topics:
+        - Come scegliere il tuo primo SUP gonfiabile
+        - Migliore misura SUP per principianti
+        - Quanto è difficile il paddle boarding?
+        - Confronto SUP gonfiabile vs rigido
+        - Lista di controllo sicurezza SUP
+    - title: Conoscenza Imbarcazioni
+      description: Guide tecniche su imbarcazioni gonfiabili, RIB, dinghy e kayak — ingegneria, materiali e operazione.
+      icon: tabler:sailboat
+      topics:
+        - Tipi di imbarcazioni gonfiabili spiegati
+        - Confronto PVC vs Hypalon
+        - Confronto RIB vs Dinghy
+        - Approfondimento tecnologia drop-stitch
+        - Guida ai materiali marini
+    - title: Conoscenza Sicurezza
+      description: Conoscenze essenziali di sicurezza per ogni pagaiatore — dalla scelta del giubbotto alla lettura del meteo alle tecniche di autorescue.
+      icon: tabler:shield
+      topics:
+        - Lista di controllo sicurezza SUP
+        - Serve un giubbotto di salvataggio?
+        - Guida alla sicurezza in paddle oceanico
+        - Sicurezza fluviale per kayak gonfiabili
+        - Consapevolezza delle condizioni meteorologiche e idriche
+    - title: Tecnologia
+      description: L'ingegneria dietro i prodotti Aquafarer — materiali, metodi di costruzione e test di qualità.
+      icon: tabler:microscope
+      topics:
+        - Tecnologia PVC per uso marino
+        - Nucleo drop-stitch spiegato
+        - Perché il PSI è importante per i SUP gonfiabili
+        - Saldatura RF vs incollaggio adesivo
+        - Test di qualità e certificazione
+    - title: Conoscenze Aziendali
+      description: 'Guide commerciali per costruire e ampliare la tua attività di sport acquatici: dalle operazioni di noleggio al branding del marchio del distributore.'
+      icon: tabler:briefcase
+      topics:
+        - Come avviare un'attività di noleggio SUP
+        - Costruire un centro per sport acquatici in un resort
+        - Dimensionamento della flotta di paddle board per i club
+        - Gonfiabile vs rigido SUP per uso commerciale
+        - Il miglior materiale per kayak per flotte a noleggio
+        - Avvio di un marchio di acqua a marchio del distributore
+        - Strategie di guadagno per gli sport acquatici nei resort
+        - Guida alla manutenzione delle attrezzature commerciali
+featured_guides:
+  tagline: Guide in Evidenza
+  title: Risorse di conoscenza più popolari
+  items:
+    - title: Basi del SUP
+      href: /learn/sup
+    - title: Gonfiabile vs Tavola Rigida
+      href: /compare/inflatable-vs-hardboard
+    - title: Guida alla Sicurezza in Acqua
+      href: /learn/water-safety
+    - title: Riferimento Materiali
+      href: /learn/materials
+    - title: Guida alle Misure SUP
+      href: /size-guide
+    - title: SUP Guida ai costi di noleggio
+      href: /v2/cost-to-start-sup-rental-business
+    - title: Centro di sport acquatici del resort
+      href: /v2/building-resort-water-sports-center
+    - title: Avvia Un Marchio D'acqua
+      href: /v2/start-water-sports-brand-private-label
+cta:
+  title: Inizia a esplorare
+  subtitle: Immergiti nella nostra base di conoscenza e ottieni le informazioni necessarie per la tua prossima avventura in acqua.
+  actions:
+    - variant: primary
+      text: Sfoglia tutte le guide
+      href: /academy
+    - text: Esplora il Grafico della Conoscenza
+      href: /knowledge
+

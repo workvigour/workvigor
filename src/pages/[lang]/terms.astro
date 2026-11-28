@@ -1,0 +1,381 @@
+---
+export const prerender = true;
+
+import Layout from '~/layouts/PageLayout.astro';
+import { SITE } from 'astrowind:config';
+import { languages } from '~/i18n/config';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+
+export async function getStaticPaths() {
+  return Object.keys(languages).map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const t = (key: string) => getUiForLang(lang)?.[key] || '';
+import TermsDe from '~/components/legal/terms.de.astro';
+import TermsEs from '~/components/legal/terms.es.astro';
+import TermsFr from '~/components/legal/terms.fr.astro';
+import TermsIt from '~/components/legal/terms.it.astro';
+import TermsCs from '~/components/legal/terms.cs.astro';
+import TermsSv from '~/components/legal/terms.sv.astro';
+import TermsDa from '~/components/legal/terms.da.astro';
+import TermsEl from '~/components/legal/terms.el.astro';
+import TermsNo from '~/components/legal/terms.no.astro';
+import TermsRu from '~/components/legal/terms.ru.astro';
+import TermsNl from '~/components/legal/terms.nl.astro';
+import TermsFi from '~/components/legal/terms.fi.astro';
+import TermsPl from '~/components/legal/terms.pl.astro';
+import TermsAr from '~/components/legal/terms.ar.astro';
+import TermsPt from '~/components/legal/terms.pt.astro';
+import TermsJa from '~/components/legal/terms.ja.astro';
+import TermsBg from '~/components/legal/terms.bg.astro';
+import TermsEt from '~/components/legal/terms.et.astro';
+import TermsHe from '~/components/legal/terms.he.astro';
+import TermsHr from '~/components/legal/terms.hr.astro';
+import TermsHu from '~/components/legal/terms.hu.astro';
+import TermsId from '~/components/legal/terms.id.astro';
+import TermsKo from '~/components/legal/terms.ko.astro';
+import TermsLt from '~/components/legal/terms.lt.astro';
+import TermsLv from '~/components/legal/terms.lv.astro';
+import TermsMs from '~/components/legal/terms.ms.astro';
+import TermsRo from '~/components/legal/terms.ro.astro';
+import TermsSk from '~/components/legal/terms.sk.astro';
+import TermsSl from '~/components/legal/terms.sl.astro';
+import TermsSr from '~/components/legal/terms.sr.astro';
+import TermsTh from '~/components/legal/terms.th.astro';
+import TermsTl from '~/components/legal/terms.tl.astro';
+import TermsTr from '~/components/legal/terms.tr.astro';
+const Body: any =
+  (
+    {
+      de: TermsDe,
+      es: TermsEs,
+      fr: TermsFr,
+      it: TermsIt,
+      cs: TermsCs,
+      sv: TermsSv,
+      da: TermsDa,
+      el: TermsEl,
+      no: TermsNo,
+      ru: TermsRu,
+      nl: TermsNl,
+      fi: TermsFi,
+      pl: TermsPl,
+      ar: TermsAr,
+      pt: TermsPt,
+      ja: TermsJa,
+      bg: TermsBg,
+      et: TermsEt,
+      he: TermsHe,
+      hr: TermsHr,
+      hu: TermsHu,
+      id: TermsId,
+      ko: TermsKo,
+      lt: TermsLt,
+      lv: TermsLv,
+      ms: TermsMs,
+      ro: TermsRo,
+      sk: TermsSk,
+      sl: TermsSl,
+      sr: TermsSr,
+      th: TermsTh,
+      tl: TermsTl,
+      tr: TermsTr,
+    } as Record<string, any>
+  )[lang] || null;
+
+const META: Record<string, { title: string; description: string }> = {
+  en: {
+    title: `Terms and Conditions — ${SITE.name}`,
+    description: 'Aquafarer terms and conditions governing the use of our website and services.',
+  },
+  de: {
+    title: 'Allgemeine Geschäftsbedingungen — Aquafarer',
+    description: 'Bitte lesen Sie diese Allgemeinen Geschäftsbedingungen sorgfältig, bevor Sie unseren Dienst nutzen.',
+  },
+  es: {
+    title: 'Términos y Condiciones — Aquafarer',
+    description: 'Lea atentamente estos términos y condiciones antes de utilizar Nuestro Servicio.',
+  },
+  fr: {
+    title: 'Conditions générales — Aquafarer',
+    description: "Veuillez lire attentivement ces conditions générales avant d'utiliser Notre Service.",
+  },
+  it: {
+    title: 'Termini e Condizioni — Aquafarer',
+    description:
+      'Ti preghiamo di leggere attentamente questi termini e condizioni prima di utilizzare il nostro Servizio.',
+  },
+  cs: {
+    title: 'Obchodní podmínky — Aquafarer',
+    description: 'Obchodní podmínky společnosti Aquafarer upravující využívání našich webových stránek a služeb.',
+  },
+  sv: {
+    title: `Allmänna villkor — ${SITE.name}`,
+    description: 'Aquafarer villkor som styr användningen av vår webbplats och tjänster.',
+  },
+  da: {
+    title: `Vilkår og betingelser — ${SITE.name}`,
+    description: 'Aquafarer vilkår og betingelser for brugen af ​​vores hjemmeside og tjenester.',
+  },
+  el: {
+    title: `Όροι και Προϋποθέσεις — ${SITE.name}`,
+    description: 'Aquafarer όροι και προϋποθέσεις που διέπουν τη χρήση του ιστότοπου και των υπηρεσιών μας.',
+  },
+  no: {
+    title: `Vilkår og betingelser — ${SITE.name}`,
+    description: 'Aquafarer vilkår og betingelser for bruken av nettstedet og tjenestene våre.',
+  },
+  ru: {
+    title: `Условия использования — ${SITE.name}`,
+    description: 'Aquafarer условия, регулирующие использование нашего веб-сайта и услуг.',
+  },
+  nl: {
+    title: `Algemene voorwaarden — ${SITE.name}`,
+    description: 'Aquafarer algemene voorwaarden die van toepassing zijn op het gebruik van onze website en diensten.',
+  },
+  fi: {
+    title: `Ehdot – ${SITE.name}`,
+    description: 'Aquafarer ehdot ja ehdot, jotka koskevat verkkosivustomme ja palveluidemme käyttöä.',
+  },
+  pl: {
+    title: `Regulamin — ${SITE.name}`,
+    description: 'Aquafarer warunki regulujące korzystanie z naszej strony internetowej i usług.',
+  },
+  ar: {
+    title: `الشروط والأحكام — ${SITE.name}`,
+    description: 'Aquafarer الشروط والأحكام التي تحكم استخدام موقعنا وخدماتنا.',
+  },
+  pt: {
+    title: `Termos e Condições — ${SITE.name}`,
+    description: 'Aquafarer termos e condições que regem o uso de nosso site e serviços.',
+  },
+  ja: {
+    title: `利用規約 — ${SITE.name}`,
+    description: 'Aquafarer 当社の Web サイトとサービスの使用を規定する利用規約。',
+  },
+  bg: {
+    title: 'Условия и положения — Aquafarer',
+    description: 'Aquafarer общи условия, уреждащи използването на нашия уебсайт и услуги.',
+  },
+  et: {
+    title: 'Tingimused ja sätted — Aquafarer',
+    description: 'Aquafarer veebisaidi ja teenuste kasutamist reguleerivad tingimused.',
+  },
+  he: {
+    title: 'תנאים והגבלות — Aquafarer',
+    description: 'Aquafarer תנאים והגבלות השולטים בשימוש באתר האינטרנט שלנו ובשירותינו.',
+  },
+  hr: {
+    title: 'Uvjeti i odredbe — Aquafarer',
+    description: 'Aquafarer Uvjeti korištenja naše web stranice i usluga.',
+  },
+  hu: {
+    title: 'Felhasználási feltételek — Aquafarer',
+    description: 'Aquafarer Weboldalunk és szolgáltatásaink használatát szabályozó feltételek.',
+  },
+  id: {
+    title: 'Syarat dan Ketentuan — Aquafarer',
+    description: 'Aquafarer syarat dan ketentuan yang mengatur penggunaan situs web dan layanan kami.',
+  },
+  ko: {
+    title: '약관 — Aquafarer',
+    description: 'Aquafarer 웹사이트 및 서비스 사용을 규제하는 이용 약관.',
+  },
+  lt: {
+    title: 'Sąlygos ir nuostatos — Aquafarer',
+    description: 'Aquafarer sąlygos ir nuostatos, reglamentuojančios mūsų svetainės ir paslaugų naudojimą.',
+  },
+  lv: {
+    title: 'Noteikumi un nosacījumi — Aquafarer',
+    description: 'Aquafarer noteikumi un nosacījumi, kas reglamentē mūsu tīmekļa vietnes un pakalpojumu izmantošanu.',
+  },
+  ms: {
+    title: 'Terma dan Syarat — Aquafarer',
+    description: 'Aquafarer terma dan syarat yang mengawal penggunaan laman web dan perkhidmatan kami.',
+  },
+  ro: {
+    title: 'Termeni și Condiții — Aquafarer',
+    description: 'Aquafarer termeni și condiții care guvernează utilizarea site-ului nostru și a serviciilor.',
+  },
+  sk: {
+    title: 'Podmienky a ustanovenia — Aquafarer',
+    description: 'Aquafarer Podmienky používania našej webovej stránky a služieb.',
+  },
+  sl: {
+    title: 'Pogoji in določila — Aquafarer',
+    description: 'Aquafarer pogoji in določila, ki urejajo uporabo naše spletne strani in storitev.',
+  },
+  sr: {
+    title: 'Uslovi korišćenja — Aquafarer',
+    description: 'Aquafarer uslovi korišćenja koji uređuju korišćenje našeg veb sajta i usluga.',
+  },
+  th: {
+    title: 'ข้อกำหนดและเงื่อนไข — Aquafarer',
+    description: 'Aquafarer ข้อกำหนดและเงื่อนไขที่ควบคุมการใช้เว็บไซต์และบริการของเรา',
+  },
+  tl: {
+    title: 'Mga Tuntunin at Kundisyon — Aquafarer',
+    description: 'Aquafarer mga tuntunin at kundisyon na namamahala sa paggamit ng aming website at mga serbisyo.',
+  },
+  tr: {
+    title: 'Şartlar ve Koşullar — Aquafarer',
+    description: 'Aquafarer web sitemizin ve hizmetlerimizin kullanımını düzenleyen hüküm ve koşullar.',
+  },
+};
+const meta = META[lang] || META.en;
+
+const metadata = {
+  title: meta.title,
+  description: meta.description,
+  ignoreTitleTemplate: true,
+};
+const crumbs = [
+  { name: t('nav.home') || 'Home', href: `/${lang}/` },
+  { name: t('legal.terms') || 'Terms and Conditions' },
+];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  {
+    Body ? (
+      <Body lang={lang} />
+    ) : (
+      <section class="px-4 py-16 sm:px-6 mx-auto lg:px-8 lg:py-20 max-w-4xl">
+        <h1 class="font-bold font-heading text-4xl md:text-5xl leading-tighter tracking-tighter">
+          {t('legal.terms') || 'Terms and Conditions'}
+        </h1>
+        <div class="mx-auto prose prose-lg max-w-4xl dark:prose-invert dark:prose-headings:text-slate-300 prose-md prose-headings:font-heading prose-headings:leading-tighter prose-headings:tracking-tighter prose-headings:font-bold prose-a:text-blue-600 dark:prose-a:text-blue-400 prose-img:rounded-md prose-img:shadow-lg mt-8">
+          <p>
+            <em>Last updated: January 06, 2023</em>
+          </p>
+          <p>Please read these terms and conditions carefully before using Our Service.</p>
+
+          <h2 id="interpretation-and-definitions">Interpretation and Definitions</h2>
+          <h3 id="interpretation">Interpretation</h3>
+          <p>
+            The words of which the initial letter is capitalized have meanings defined under the following conditions.
+          </p>
+          <h3 id="definitions">Definitions</h3>
+          <p>For the purposes of these Terms and Conditions:</p>
+          <ul>
+            <li>
+              <strong>Affiliate</strong> means an entity that controls, is controlled by or is under common control with
+              a party.
+            </li>
+            <li>
+              <strong>Country</strong> refers to: New Mexico, United States
+            </li>
+            <li>
+              <strong>Company</strong> refers to Aquafarer, a marine-engineering company.
+            </li>
+            <li>
+              <strong>Device</strong> means any device that can access the Service.
+            </li>
+            <li>
+              <strong>Service</strong> refers to the Website.
+            </li>
+            <li>
+              <strong>Website</strong> refers to Aquafarer, accessible from{' '}
+              <a href="https://aquafarer.com">https://aquafarer.com</a>
+            </li>
+            <li>
+              <strong>You</strong> means the individual accessing or using the Service.
+            </li>
+          </ul>
+
+          <h2 id="acknowledgment">Acknowledgment</h2>
+          <p>
+            These are the Terms and Conditions governing the use of this Service. Your access to and use of the Service
+            is conditioned on Your acceptance of and compliance with these Terms and Conditions.
+          </p>
+          <p>
+            You represent that you are over the age of 18. The Company does not permit those under 18 to use the
+            Service.
+          </p>
+
+          <h2 id="links-to-other-websites">Links to Other Websites</h2>
+          <p>
+            Our Service may contain links to third-party web sites or services that are not owned or controlled by the
+            Company. We assume no responsibility for the content, privacy policies, or practices of any third party
+            sites or services.
+          </p>
+
+          <h2 id="termination">Termination</h2>
+          <p>
+            We may terminate or suspend Your access immediately, without prior notice or liability, for any reason
+            whatsoever, including without limitation if You breach these Terms and Conditions.
+          </p>
+
+          <h2 id="limitation-of-liability">Limitation of Liability</h2>
+          <p>
+            To the maximum extent permitted by applicable law, in no event shall the Company or its suppliers be liable
+            for any special, incidental, indirect, or consequential damages whatsoever.
+          </p>
+
+          <h2 id="as-is-and-as-available-disclaimer">"AS IS" and "AS AVAILABLE" Disclaimer</h2>
+          <p>
+            The Service is provided to You "AS IS" and "AS AVAILABLE" and with all faults and defects without warranty
+            of any kind.
+          </p>
+
+          <h2 id="regional-distribution">Regional Distribution & Service Areas</h2>
+          <p>
+            Aquafarer LLC operates on exclusive regional distribution agreements. Commercial B2B inquiries for certain
+            regions (including US domestic and China domestic markets) are serviced via designated channels.
+          </p>
+
+          <h2 id="governing-law">Governing Law</h2>
+          <p>
+            The laws of the Country, excluding its conflicts of law rules, shall govern this Terms and Your use of the
+            Service.
+          </p>
+
+          <h2 id="disputes-resolution">Disputes Resolution</h2>
+          <p>
+            If You have any concern or dispute about the Service, You agree to first try to resolve the dispute
+            informally by contacting the Company.
+          </p>
+
+          <h2 id="for-european-union-eu-users">For European Union (EU) Users</h2>
+          <p>
+            If You are a European Union consumer, you will benefit from any mandatory provisions of the law of the
+            country in which you are resident in.
+          </p>
+
+          <h2 id="united-states-legal-compliance">United States Legal Compliance</h2>
+          <p>
+            You represent and warrant that You are not located in a country subject to US government embargo and You are
+            not listed on any US government list of prohibited or restricted parties.
+          </p>
+
+          <h2 id="severability-and-waiver">Severability and Waiver</h2>
+          <p>
+            If any provision of these Terms is held to be unenforceable or invalid, such provision will be changed and
+            interpreted to accomplish the objectives of such provision to the greatest extent possible under applicable
+            law.
+          </p>
+
+          <h2 id="translation-interpretation">Translation Interpretation</h2>
+          <p>
+            These Terms and Conditions may have been translated. You agree that the original English text shall prevail
+            in the case of a dispute.
+          </p>
+
+          <h2 id="changes-to-these-terms-and-conditions">Changes to These Terms and Conditions</h2>
+          <p>
+            We reserve the right to modify or replace these Terms at any time. If a revision is material We will make
+            reasonable efforts to provide at least 30 days' notice.
+          </p>
+
+          <h2 id="contact-us">Contact Us</h2>
+          <p>If you have any questions about these Terms and Conditions, You can contact us:</p>
+          <ul>
+            <li>By email: info@aquafarer.com</li>
+            <li>By mail: Economic Development Zone, Laixi, Qingdao, China, 266600</li>
+          </ul>
+        </div>
+      </section>
+    )
+  }
+</Layout>

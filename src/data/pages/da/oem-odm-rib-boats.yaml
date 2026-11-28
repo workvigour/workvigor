@@ -1,0 +1,210 @@
+hero:
+  tagline: Brugerdefineret RIB-fremstilling
+  title: Brugerdefinerede RIB-BÅD OEM-<br />og ODM-tjenester
+  subtitle: Fra gennemprøvede platforme til specialbyggede vandfartøjer - Aquafarer leverer RIB-specifikke OEM- og ODM-tjenester til mærker, forhandlere og professionelle operatører, der har brug for tilpassede skrogkonfigurationer, rørmaterialer, dæklayouter og overholdelsesdokumentation til deres målmarkeder.
+  image:
+    src: https://assets.aquafarer.com/images/aquafarer/hero/production-dept.webp
+    alt: Custom RIB-båd OEM-fremstilling hos Aquafarer
+direct_answer: Aquafarer tilbyder RIB-specifik OEM- og ODM-tilpasning fra en CE-certificeret Qingdao-fabrik - inklusive tilpassede skroglængder, rørmaterialer (PVC eller Hypalon/CSM), dæklayouter, konsol- og siddekonfigurationer og fuld RCD 2013/53/EU-overensstemmelsesdokumentation. MOQ starter ved 2-5 enheder for RIB-modeller.
+stats:
+  - value: 2-5
+    label: RIB MOQ
+    detail: Pr. model, eksisterende form
+  - value: 12.000 m²
+    label: ISO 9001 facilitet
+    detail: Qingdao produktionscampus
+  - value: 30-45
+    label: Dags ledetid
+    detail: Prøve til FOB Qingdao
+  - value: RCD 2013/53/EU
+    label: Overholdelse
+    detail: Pr. model, pr. konfiguration
+comparison_matrix:
+  title: OEM vs. ODM — Hvilken model passer til dit projekt?
+  subtitle: Fire samarbejdstilstande, hver med forskellige niveauer af fabriksinvolvering og brandkontrol
+  columns:
+    - header: Samarbejdstilstand
+    - header: Din brandrolle
+    - header: Aquafarer rolle
+  rows:
+    - option: OEM-fremstilling
+      standard: Angiv krav til mærke, specifikationer og overholdelse
+      premium: Byg efter dine specifikationer ved hjælp af vores eksisterende forme og produktionslinjer
+    - option: ODM-tilpasning
+      standard: Vælg en basismodel, tilpas funktioner og branding
+      premium: Tilpas gennemprøvet RIB-platform med dine ønskede modifikationer
+    - option: Semi-brugerdefineret RIB
+      standard: Definer skroglængde, rørmateriale, dæklayout og udstyr
+      premium: Rediger eksisterende skrog med tilpasset rørkonfiguration og dækplan
+    - option: Fuld tilpasset udvikling
+      standard: Giv koncept og målmarkedskrav
+      premium: Design fra bunden – tilpasset skrog, form og komplet dokumentation
+content_customization:
+  tagline: Hvad kan tilpasses
+  title: RIB-tilpasning<br />Indstillinger
+  subtitle: Hvert element i en RIB-båd kan skræddersyes til din applikation, dit marked og dine mærkekrav.
+  items:
+    - title: Skrog og strukturel
+      description: Skroglængde (2,5-8,5 m), skrogmateriale (GRP glasfiber eller marine-grade aluminium), skrogfarve (gelcoat eller malet), kølprofil (dyb-V, moderat-V, flad), agterspejlstype (lukket agterspejl med beslag eller brønd) og strukturel forstærkning til kommercielle belastningskrav.
+      icon: tabler:sailboat
+    - title: Rør & krave
+      description: Rørmateriale (0,9–1,2 mm PVC eller 1,4–1,7 mm Hypalon/CSM), rørdiameter (40–55 cm), antal kamre (3–7), ventiltype (Halkey-Roberts, Leafield D7 eller Boston), rørfarve (standard eller brugerdefineret) og kravekonus/konuskonfiguration.
+      icon: tabler:circle
+    - title: Deck- og konsollayout
+      description: Midterkonsol, sidekonsol eller styrestangsstyring. Sædelayout (jockeysæder, bænkesæder, bolstersæder). Dækbeklædning (EVA-skum i teak-look, skridsikker maling eller blank GRP). Udstyrsmonteringspunkter, gribeskinner og D-ringspositioner.
+      icon: tabler:layout-dashboard
+    - title: El & Navigation
+      description: Navigationslys (LED), lænsepumpesystem, batteristyring, VHF-radioinstallation, GPS/kortplottermontering, USB-opladningsporte og konfiguration af switchpanel.
+      icon: tabler:bolt
+    - title: Branding og grafik
+      description: Skrog- og rørgrafik (screen print, varmeoverførsel, UV digital print), logoplacering, skræddersyede farveskemaer, identifikationsmærker og brugerdefineret ejerdokumentation med dit brand.
+      icon: tabler:palette
+    - title: Sikkerhed og overholdelse
+      description: Designkategoriklassificering (A/B/C/D pr. RCD), brandslukningssystem, brændstofsystemspecifikation (transportabel tank, fast tank, under dæk) og overensstemmelsesdokumentationspakke til dit målmarked.
+      icon: tabler:shield
+content_applications:
+  tagline: Applikationskonfigurationer
+  title: RIB-konfigurationer<br />Efter applikation
+  subtitle: Forskellige missioner kræver forskellige konfigurationer. Her er gennemprøvede opsætninger til de mest almindelige RIB-applikationer.
+  items:
+    - title: Redning og patrulje
+      description: Deep-V-skrog, Hypalon-rør, selvbærende dæk, bolstersæder, gribehåndtag, navigationslys og kraftige D-ringe. RCD Design Kategori B eller C. Brandsikkert brændstofsystem og elektrisk start.
+      icon: tabler:lifebuoy
+    - title: Dykkerstøtte
+      description: Bred bjælke, bagerste boardingstige, tankstativpositioner, ekstra D-ringe, dykkerflagmontering, forstærket agterspejl til dobbelte påhængsmotorer og skridsikker EVA-beklædning i fuld dæk.
+      icon: tabler:mask
+    - title: Turisme & Kommerciel
+      description: Passagercertificeret layout med bænke, parasoll/Bimini, gribeskinner, tør opbevaring og dobbelt batterisystem. RCD Kategori C. Designet til resort- og charterflådeoperationer.
+      icon: tabler:beach
+    - title: Fiskeri
+      description: Åbent dækslayout, stangholderpositioner, levende agnbrønd, fishfinder-montering, trollingmotormontering, forstærket agterspejl og bærbart brændstofsystem. Valgmuligheder for midterkonsol eller sidekonsol.
+      icon: tabler:fish
+    - title: Fritid & Yacht Tender
+      description: Letvægtsskrog, PVC-rør, komfortable siddepladser, teleskopstang eller kompakt konsol, løftepunkter til davit og aftagelig brændstoftank. RCD kategori C eller D.
+      icon: tabler:sailboat
+    - title: Professionel arbejdsbåd
+      description: Mulighed for aluminiumsskrog, kraftig forstærkning, hydraulisk styring, elektrisk udstyr i kommerciel kvalitet, radarbue og missionsspecifikt udstyrsintegrationspunkter. Tilpasset overholdelse pr. projekt.
+      icon: tabler:anchor
+process_steps:
+  title: 7-trins RIB OEM/ODM udviklingsproces
+  subtitle: Fra projektopgave til eftersalg — en defineret arbejdsgang med klare milepæle og leverancer
+  steps:
+    - number: '01'
+      title: Projektbeskrivelse og krav
+      description: Definer målapplikationen, skrogstørrelsen, rørmateriale, overholdelseskrav og brandingbehov. Vi vurderer gennemførligheden og bekræfter samarbejdsmodellen (OEM/ODM/Semi-Custom/Fuld Custom).
+      timeline: 3-5 dage
+    - number: '02'
+      title: Teknisk gennemgang og gennemførlighed
+      description: Ingeniørteamet gennemgår strukturel gennemførlighed, stabilitet og opdriftsberegninger, overholdelsesvej og materialetilgængelighed. Vi identificerer eksisterende forme eller tilpassede formkrav.
+      timeline: 5-7 dage
+    - number: '03'
+      title: Forslag & Tilbud
+      description: Modtag et detaljeret forslag inklusive specifikationer, 3D-gengivelser eller GA-tegninger, compliance-omfang, tidslinje og enhedspriser baseret på volumenniveauer og MOQ.
+      timeline: 5-7 dage
+    - number: '04'
+      title: Designbekræftelse & prøveudtagning
+      description: Godkend endelig GA, dæklayout og rørkonfiguration. Vi producerer en præproduktionsprøve med dit brandfarver, logo og specificerede materialer til din fysiske inspektion.
+      timeline: 15-20 dage
+    - number: '05'
+      title: Prøvegodkendelse & QC-protokol
+      description: 'Inspicer og godkend prøven. Definer produktions-QC-protokollen: tryktest (1,25x / 24–48 timer), dimensionskontrol og tjekliste for overensstemmelsesdokumentation pr. skrog.'
+      timeline: 3-5 dage
+    - number: '06'
+      title: Masseproduktion og kvalitetskontrol
+      description: Fuld produktionskørsel med 100-punkts QC-tjekliste pr. enhed. Inspektioner i processen, trykprøvning og sporbarhed på seriel niveau. CE/ISO dokumentation udarbejdet parallelt.
+      timeline: 30-45 dage
+    - number: '07'
+      title: Pakning, forsendelse og eftersalg
+      description: Brugerdefineret emballage (standard, detailklar eller palleteret), eksportdokumentation, containerladning og logistik. Reservedelssæt og vedligeholdelsesdokumentation medfølger.
+      timeline: 7-14 dage
+certifications:
+  title: Overholdelse og certificeringer for RIB-både
+  subtitle: Hver brugerdefineret RIB-ordre leveres med modelspecifik overholdelsesdokumentation
+  items:
+    - name: CE 2013/53/EU
+      description: RCD-overensstemmelse pr. model og designkategori — DoC, byggeplade, brugervejledning inkluderet
+      badge: CE
+    - name: ISO 9001:2015
+      description: Kvalitetsstyringssystem certificeret af SGS, der dækker design, produktion og distribution
+      badge: ISO
+    - name: EN ISO 6185
+      description: Oppustelig bådkonstruktionsstandard — stabilitet, opdrift og mand-overbord genopretning
+      badge: 6185
+    - name: EN ISO 14945
+      description: Builder's plate standard — permanent markeret identifikations- og kapacitetsoplysninger
+      badge: 14945
+    - name: BSCI
+      description: Social compliance audit for etisk fremstilling — påkrævet af EU-detailhandlere
+      badge: BSCI
+    - name: NÅ
+      description: EU-overholdelse af kemikaliesikkerhed for PVC, Hypalon, klæbemidler og belægninger
+      badge: REACH
+faq:
+  title: RIB OEM/ODM — Ofte stillede spørgsmål
+  questions:
+    - q: Hvad er forskellen mellem OEM og ODM for RIB-både?
+      a: 'OEM (Original Equipment Manufacturing): du giver detaljerede specifikationer, og vi bygger dit design. ODM (Original Design Manufacturing): du vælger en gennemprøvet Aquafarer RIB-platform, og vi tilpasser den med dine ønskede funktioner og branding. ODM er hurtigere og lavere omkostninger; OEM tilbyder maksimal designkontrol.'
+    - q: Kan jeg tilpasse RIB-skrogets form og størrelse?
+      a: Ja. Vi tilbyder semi-tilpassede modifikationer af eksisterende skrogforme (forskellige dæklayouts, rørkonfigurationer) og fuld skræddersyet skrogudvikling med nye CNC-bearbejdede forme. Semi-tilpassede projekter kan starte ved 2-5 enheder; fuld skik kræver typisk højere forpligtelser.
+    - q: Hvilke rørmaterialer er tilgængelige til brugerdefinerede RIB'er?
+      a: Vi tilbyder 0,9-1,2 mm PVC til rekreativ og let kommerciel brug og 1,4-1,7 mm Hypalon/CSM til professionelle, rednings- og kommercielle applikationer, der kræver overlegen UV- og ozonbestandighed (10-15 års levetid vs. 5-8 år for PVC).
+    - q: Kan du konfigurere RIB'er til specifikke applikationer som redning, dykning eller fiskeri?
+      a: Ja. Vi opretholder gennemprøvede konfigurationsskabeloner til redning/patrulje, dykkerstøtte, turisme/charter, fiskeri, yachtudbud og professionelle arbejdsbådsapplikationer. Hver skabelon inkluderer anbefalet skrogtype, rørmateriale, dæklayout og udstyr - som vi derefter tilpasser til dine nøjagtige krav.
+    - q: Hvilke oplysninger har du brug for til et RIB OEM/ODM tilbud?
+      a: Målanvendelse, ønsket skroglængde, præference for rørmateriale (PVC eller Hypalon), omtrentlig mængde og leveringsplan, overholdelse af målmarkedets krav og eventuelle referenceprodukter eller specifikationer. Jo flere detaljer du giver, jo hurtigere og mere præcist er vores tilbud.
+    - q: Hvad er MOQ for brugerdefinerede RIB-både?
+      a: For eksisterende skrogforme med standardmodifikationer starter MOQ ved 2-5 enheder pr. design. For brugerdefinerede forme og fuld tilpasset udvikling afhænger MOQ af projektets kompleksitet - typisk 10-20 enheder til semi-custom og 30+ for fuld brugerdefineret med nyt værktøj.
+    - q: Hvem ejer de tilpassede forme og tegninger?
+      a: Forme udviklet med Aquafarer-basedesign forbliver Aquafarers ejendom. Fuldt tilpassede forme bestilt og betalt af kunden kan overdrages til kundens ejerskab i henhold til kontraktvilkår. Alle formejervilkår er dokumenteret inden projektstart.
+    - q: Hvordan pakkes brugerdefinerede RIB'er til eksport?
+      a: 'Standard: brugerdefineret vugge + strækomslag til containerladning. Premium: detailklar emballage, vakuumpakning eller palleteret. Vi tilbyder FOB Qingdao, CIF og DDP forsendelse. Fuld eksportdokumentation og fortoldning inkluderet.'
+cta:
+  title: Start dit brugerdefinerede RIB-projekt
+  subtitle: Del dine ansøgningskrav og modtag et detaljeret forslag med specifikationer, 3D-gengivelser og priser inden for 48 timer.
+  actions:
+    - variant: primary
+      text: Anmod om RIB OEM-tilbud
+      href: /contact
+    - text: Se CE-overensstemmelse
+      href: /ce-compliance
+content_service_modules:
+  tagline: Servicemoduler
+  title: OEM/ODM-service<br />Moduler
+  subtitle: Hvert projekt kombinerer de rigtige servicemoduler. Ikke ethvert projekt har brug for hvert modul - vi scoperer kun, hvad dit projekt kræver.
+  items:
+    - title: Teknisk gennemgang og gennemførighed
+      description: 'Vurdering af skrogplatform, kontrol af strukturel gennemførlighed, verifikation af stabilitet og opdrift, identifikation af overensstemmelsessti og bekræftelse af materialetilgængelighed. Output: feasibility-rapport med go/no-go-anbefaling.'
+      icon: tabler:math-function
+    - title: Design og konfiguration
+      description: 'GA-tegning, dæklayout, rørkonfiguration, konsol- og siddepositioner, udstyrsmonteringsplan og farve/materialevalg. Output: godkendt GA og konfigurationsspecifikation.'
+      icon: tabler:ruler
+    - title: Prøveeksemplar & prototype
+      description: Præproduktionsprøve med godkendte farver, logo og specificerede materialer til fysisk inspektion. Inkluderer prøvegodkendelsesprotokol, inspektionstjekliste og ændringsanmodningsproces.
+      icon: tabler:3d-cube-sphere
+    - title: Produktion & kvalitetskontrol
+      description: Masseproduktion med 100-punkts QC-tjekliste pr. enhed, inspektioner i processen, trykprøvning (1,25x / 24-48 timer) og sporbarhed på seriel niveau. CE/ISO dokumentation udarbejdet parallelt.
+      icon: tabler:clipboard-check
+    - title: Branding og emballage
+      description: Logoapplikation med private mærker, tilpasset skrog- og rørgrafik, dokumentation af mærkevareejere, detailklar eller palleteret emballage og forberedelse af reservedelssæt.
+      icon: tabler:palette
+    - title: Eksport og dokumentation
+      description: Eksportpakning, containerladningsplan, FOB/CIF/DDP dokumentation, overholdelsespapirer pr. destinationsmarked og kommunikationsprotokol efter levering.
+      icon: tabler:world
+content_risk_control:
+  tagline: Risiko & Leveringskontrol
+  title: Projektrisiko &<br />Leveringsstyring
+  subtitle: Professionelle OEM/ODM købere bekymrer sig lige så meget om risikokontrol som produktkvalitet. Sådan klarer vi det.
+  items:
+    - title: Definition af omfang og ejerskab
+      description: 'Inden udviklingen begynder, definerer vi skriftligt: ​​tilpasningsomfang, værktøjskrav, prøvegodkendelseskriterier, ejerskab af tegninger og forme og dokumentationsansvar. Ingen uklarhed om, hvem der ejer hvad.'
+      icon: tabler:file-text
+    - title: Ændringskontrolproces
+      description: Alle specifikationsændringer efter designbekræftelse følger en dokumenteret ændringsanmodningsproces med konsekvensanalyse (omkostninger, tidslinje, overholdelse). Ingen ikke-godkendte ændringer kommer i produktion.
+      icon: tabler:arrows-diff
+    - title: Batchkonsistensgaranti
+      description: Den 50. enhed matcher den 1. godkendte prøve. Godkendte specifikationer fryses, materiale- og procesparametre er låst, og kontrolpunkter i processen bekræfter konsistens på tværs af produktionskørslen.
+      icon: tabler:repeat
+    - title: Levering & Kapacitetsgennemsigtighed
+      description: Ledetider er angivet baseret på faktisk produktionskapacitet, materialelagerniveauer og nuværende ordrebelastning - ikke forhåbningsmål. Produktionsplan med milepælsdatoer angivet pr. ordre.
+      icon: tabler:calendar-stats
+

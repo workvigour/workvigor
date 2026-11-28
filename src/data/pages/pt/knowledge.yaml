@@ -1,0 +1,90 @@
+hero:
+  tagline: Grafo de Conhecimento
+  title: Conhecimento em Exploração Aquática
+  subtitle: |
+    Uma base de conhecimento estruturada cobrindo tecnologia de SUP inflável,<br />
+    segurança aquática, engenharia de barcos e planejamento de aventuras.
+  taglineSection: Explore. Aprenda. Vá com confiança.
+clusters:
+  tagline: Clusters de Conhecimento
+  title: Explore por tópico
+  subtitle: Aprofundamentos na tecnologia, segurança e habilidades por trás de cada produto Aquafarer.
+  items:
+    - title: Conhecimento em SUP
+      description: Desde escolher sua primeira prancha até técnicas avançadas de travessia — tudo sobre stand-up paddle.
+      icon: tabler:lifebuoy
+      topics:
+        - Como escolher seu primeiro SUP inflável
+        - Melhor tamanho de SUP para iniciantes
+        - Qual a dificuldade do paddle board?
+        - 'Comparação: inflável vs prancha rígida'
+        - Lista de verificação de segurança SUP
+    - title: Conhecimento em Barcos
+      description: Guias técnicos sobre botes infláveis, RIBs, dingues e caiaques — engenharia, materiais e operação.
+      icon: tabler:sailboat
+      topics:
+        - Tipos de botes infláveis explicados
+        - Comparação PVC vs Hypalon
+        - Comparação RIB vs Dingue
+        - Aprofundamento em tecnologia drop-stitch
+        - Guia de ciência dos materiais marítimos
+    - title: Conhecimento em Segurança
+      description: Conhecimento essencial de segurança para cada remador — desde seleção de colete salva-vidas até leitura meteorológica e técnicas de auto-resgate.
+      icon: tabler:shield
+      topics:
+        - Lista de verificação de segurança SUP
+        - Você precisa de um colete salva-vidas?
+        - Guia de segurança para remo em oceano
+        - Segurança em rios para caiaques infláveis
+        - Consciência meteorológica e condições da água
+    - title: Tecnologia
+      description: A engenharia por trás dos produtos Aquafarer — materiais, métodos de construção e testes de qualidade.
+      icon: tabler:microscope
+      topics:
+        - Tecnologia de PVC de grau marítimo
+        - Núcleo drop-stitch explicado
+        - Por que o PSI é importante para SUPs infláveis
+        - Soldagem RF vs colagem adesiva
+        - Testes de qualidade e certificação
+    - title: Conhecimento Empresarial
+      description: Guias comerciais para construir e expandir seu negócio de esportes aquáticos, desde operações de aluguel até marcas próprias.
+      icon: tabler:briefcase
+      topics:
+        - Como iniciar um negócio de aluguel SUP
+        - Construindo um centro resort de esportes aquáticos
+        - Dimensionamento da frota de paddle board para clubes
+        - Inflável vs rígido SUP para uso comercial
+        - Melhor material de caiaque para frotas de aluguel
+        - Iniciando uma marca própria de água
+        - Estratégias de receita de esportes aquáticos em resorts
+        - Guia de manutenção de equipamentos comerciais
+featured_guides:
+  tagline: Guias em Destaque
+  title: Recursos de conhecimento mais populares
+  items:
+    - title: Fundamentos de SUP
+      href: /learn/sup
+    - title: Inflável vs Prancha Rígida
+      href: /compare/inflatable-vs-hardboard
+    - title: Guia de Segurança Aquática
+      href: /learn/water-safety
+    - title: Referência de Materiais
+      href: /learn/materials
+    - title: Guia de Tamanho SUP
+      href: /size-guide
+    - title: SUP Guia de custos de aluguel
+      href: /v2/cost-to-start-sup-rental-business
+    - title: Centro de esportes aquáticos do resort
+      href: /v2/building-resort-water-sports-center
+    - title: Iniciar uma Marca de Água
+      href: /v2/start-water-sports-brand-private-label
+cta:
+  title: Comece a explorar
+  subtitle: Mergulhe em nossa base de conhecimento e obtenha as informações necessárias para sua próxima aventura aquática.
+  actions:
+    - variant: primary
+      text: Ver todos os guias
+      href: /academy
+    - text: Explorar Grafo de Conhecimento
+      href: /knowledge
+

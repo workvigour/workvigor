@@ -1,0 +1,227 @@
+hero:
+  tagline: 기술 도면 및 CAD
+  title: RIB 및 고무보트<br />기술 도면 및 CAD 다운로드
+  subtitle: 프로젝트 평가 및 사양 작성을 위한 계획 수준의 GA 도면, 치수 시트 및 갑판 배치도. 공개 PDF에서 프로젝트 수준의 STEP 파일까지 적절한 수준의 기술 도면에 접근할 수 있습니다.
+  image:
+    src: https://assets.aquafarer.com/images/aquafarer/hero/production-dept.webp
+    alt: RIB 보트 기술 도면 및 CAD 다운로드
+direct_answer: Aquafarer는 RIB 보트 및 고무 수상기구에 대한 조달 수준의 기술 도면을 제공합니다 — 일반 배치(GA) PDF, 치수 시트 및 갑판 배치도 포함. 높은 세부 수준의 형식(DXF/DWG, STEP/IGES)은 적격 문의 또는 프로젝트 신청 시 제공됩니다.
+stats:
+  - value: GA PDF
+    label: 무료 다운로드
+    detail: 모델별 일반 배치
+  - value: DXF/DWG
+    label: 라이트 형식 접근
+    detail: 계획 수준의 2D CAD
+  - value: STEP/IGES
+    label: 프로젝트 신청
+    detail: 통합을 위한 3D 모델
+  - value: NDA 전용
+    label: 구조 도면
+    detail: 선체 적층, 몰드 데이터
+content_tiers:
+  tagline: 다운로드 단계
+  title: 네 가지 접근 수준<br />— 적절한 단계에 맞는 적절한 세부 정보
+  subtitle: 저희는 제조 수준 파일이 아닌 조달 수준의 도면을 제공합니다. 각 단계는 다른 프로젝트 단계에 맞습니다.
+  items:
+    - title: 1단계 — 공개 PDF
+      description: 일반 배치(GA), 4면 치수 도면 및 PDF 형식의 갑판 배치도. 무료로 다운로드 가능. 프로젝트 계획, 공간 배치, 예비 사양 검토에 충분함.
+      icon: tabler:file-type-pdf
+    - title: 2단계 — 라이트 형식 DXF/DWG
+      description: 계획 수준의 레이아웃 통합을 위한 2D CAD 파일(DXF 또는 DWG). 짧은 자격 확인 양식(회사명, 프로젝트 유형, 사용 목적) 필요. 구조 또는 제조 데이터는 포함되지 않음.
+      icon: tabler:file-code
+    - title: 3단계 — 프로젝트 신청 STEP/IGES
+      description: 시스템 통합, 장비 설계 또는 조선 설계 조정을 위한 3D 모델 파일(STEP 또는 IGES). 범위, 일정 및 구매 의도를 포함한 프로젝트 신청 필요. 승인 대상.
+      icon: tabler:cube
+    - title: 4단계 — NDA 엔지니어링
+      description: 선체 구조 도면, 적층 일정, 튜브 절단 확장 및 몰드 데이터. 확정 주문이 있는 NDA에서만 제공. 이는 제조 수준 파일로 공개 배포용이 아님.
+      icon: tabler:lock
+content_included:
+  tagline: 포함된 내용
+  title: 그림 내용<br />모델별
+  subtitle: 각 모델은 B2B 구매자와 프로젝트 엔지니어를 위한 필수 계획 정보를 포함하는 표준 도면 패키지를 가지고 있습니다.
+  items:
+    - title: 일반 편열 (GA)
+      description: 측면 프로필, 상도 및 단면을 보여주는 선체 형태, 튜브 위치, 콘솔 위치, 좌석, 연료 시스템, 주요 치수(LOA, 빔, 튜브 직경, 데드라이즈 각도). 개정 상태 및 저작권은 제목 표시에 표기되어 있습니다.
+      icon: tabler:layout
+    - title: 4-뷰 차원 드로잉
+      description: 측면, 앞면, 후방, 상단 전경과 전체 치수(트레일러 높이, 컨테이너 빔, 들어 올리기 무게)가 포함되어 있습니다. 운영 및 운송 구성 포함.
+      icon: tabler:ruler-2
+    - title: 데크 배치 및 장비 계획
+      description: 콘솔 베이스, 좌석 위치, D-링 위치, 항법등 위치, 빌지 펌프 접근, 배터리/연료 구획, 장비 장착 지점을 보여주는 탑다운 덱 뷰. 독자적인 인터페이스에 대한 정밀도가 제한적입니다.
+      icon: tabler:map
+    - title: 운송 및 포장 도면
+      description: 물류 계획을 위한 컨테이너 적재 계획, 요람 크기, 무게 분포, 리프팅 포인트 위치. 표준 및 맞춤 포장 옵션 포함.
+      icon: tabler:truck
+content_protection:
+  tagline: IP 보호
+  title: 우리가 공유하지 않는 것들<br />& 왜
+  subtitle: 엔지니어링 IP를 보호함으로써 구매자가 프로젝트 계획에 필요한 모든 것을 제공하면서도 연구개발에 계속 투자할 수 있습니다.
+  items:
+    - title: 선체 몰드 코어 데이터
+      description: 플러그 앤 몰드 형하학, CNC 공구 경로, 적층 템플릿은 독점 제조 자산입니다. 확정된 계약 외에는 접근 계층에서 공유되지 않습니다 NDA.
+      icon: tabler:ban
+    - title: 튜브 절단 확장
+      description: 튜브 원단용 평면 패턴 절단 파일은 제조 수준 데이터입니다. NDA 확정된 생산 주문 하에서만 제공되며 계약자와만 공유됩니다.
+      icon: tabler:ban
+    - title: 구조 계산
+      description: 상세한 응력 분석, FEA 결과, 라미네이트 일정은 준수 민감 문서로, 적합성 평가 과정에서 공지기관 및 구속 고객에게만 공유됩니다NDA.
+      icon: tabler:ban
+    - title: 경쟁사 심사
+      description: 경쟁사, 프로젝트 맥락이 없는 학생, 정당한 조달 의도가 없는 당사자로부터 온 것으로 보이는 CAD 접근 요청을 거부할 권리를 보유합니다.
+      icon: tabler:shield
+content_models:
+  tagline: 사용 가능한 모델
+  title: 기술 도면<br />모델별 이용 가능성
+  subtitle: GA PDF 다운로드는 메인 RIB 및 인플레이터블 보트 모델에 대해 제공됩니다. 목록에 없는 특정 모델 도면은 저희에게 문의해 주세요.
+  items:
+    - title: AF580 RIB
+      description: 5.8 m RIB, GRP 딥-V 선체 Hypalon 또는 PVC 튜브, 센터 콘솔. GA, 치수, 갑판 배치, 운송 계획 제공. 설계 등급 C.
+      icon: tabler:sailboat
+    - title: AF520 RIB
+      description: 5.2 m RIB, GRP 중등급 V형 선체, Hypalon 또는 PVC 튜브, 측면 또는 중앙 콘솔. 일반 배치도 및 치수 제공. 설계 카테고리 C.
+      icon: tabler:sailboat
+    - title: AF430 RIB
+      description: 4.3 m RIB, GRP 선체, PVC 튜브, 틸러 또는 콘솔. 일반 배치도 및 치수 제공. 설계 카테고리 C/D.
+      icon: tabler:sailboat
+    - title: AF380 인플레이션 보트
+      description: 3.8 m 인플레이터블 딩기, 알루미늄 바닥, PVC 튜브. 일반 배치도 및 포장 치수 제공. EN ISO 6185 준수.
+      icon: tabler:sailboat
+    - title: AF320 인플레이션 보트
+      description: 3.2 m 인플레이터블 보트, 에어 데크 바닥, PVC 튜브. 일반 배치도 및 포장 치수 제공. EN ISO 6185 준수.
+      icon: tabler:sailboat
+content_downloads:
+  tagline: 다운로드 센터
+  title: CAD 다운로드<br />모델 및 등급별
+  subtitle: 모델과 접근 등급을 선택하여 기술 도면 요청 가능. 일반 배치 PDF 및 DXF/DWG 패키지는 무료 — 다운로드 링크는 짧은 자격 양식 작성 후 이메일로 제공; STEP 파일은 프로젝트 승인 필요.
+  models:
+    - name: AF580 RIB
+      length: 5.8 m
+      category: RIB
+      downloads:
+        - tier: 등급 1 — PDF
+          format: PDF
+          file: Aquafarer_RIB_AF580_General-Arrangement_Rev-A.pdf
+          size: ~1.2 MB
+          access: form
+          url: /technical-drawings#cad-form
+        - tier: 등급 1 — PDF
+          format: PDF
+          file: Aquafarer_RIB_AF580_4-View-Dimensions_Rev-A.pdf
+          size: ~0.8 MB
+          access: form
+          url: /technical-drawings#cad-form
+        - tier: 등급 2 — DXF
+          format: DXF
+          file: Aquafarer_RIB_AF580_2D-Planning-Pack_Rev-A.dxf
+          size: ~3.5 MB
+          access: form
+          url: /technical-drawings#cad-form
+        - tier: 등급 3 — STEP
+          format: STEP
+          file: Aquafarer_RIB_AF580_3D-Model_Rev-A.step
+          size: ~15 MB
+          access: project
+          url: /request-quotation
+    - name: AF520 RIB
+      length: 5.2 m
+      category: RIB
+      downloads:
+        - tier: 등급 1 — PDF
+          format: PDF
+          file: Aquafarer_RIB_AF520_General-Arrangement_Rev-A.pdf
+          size: ~1.0 MB
+          access: form
+          url: /technical-drawings#cad-form
+        - tier: 등급 1 — PDF
+          format: PDF
+          file: Aquafarer_RIB_AF520_4-View-Dimensions_Rev-A.pdf
+          size: ~0.7 MB
+          access: form
+          url: /technical-drawings#cad-form
+        - tier: 등급 2 — DXF
+          format: DXF
+          file: Aquafarer_RIB_AF520_2D-Planning-Pack_Rev-A.dxf
+          size: ~3.0 MB
+          access: form
+          url: /technical-drawings#cad-form
+    - name: AF430 RIB
+      length: 4.3 m
+      category: RIB
+      downloads:
+        - tier: 등급 1 — PDF
+          format: PDF
+          file: Aquafarer_RIB_AF430_General-Arrangement_Rev-A.pdf
+          size: ~0.9 MB
+          access: form
+          url: /technical-drawings#cad-form
+        - tier: 등급 1 — PDF
+          format: PDF
+          file: Aquafarer_RIB_AF430_4-View-Dimensions_Rev-A.pdf
+          size: ~0.6 MB
+          access: form
+          url: /technical-drawings#cad-form
+    - name: AF380 인플레이터블
+      length: 3.8 m
+      category: 에어보트
+      downloads:
+        - tier: 등급 1 — PDF
+          format: PDF
+          file: Aquafarer_IB_AF380_General-Arrangement_Rev-A.pdf
+          size: ~0.8 MB
+          access: form
+          url: /technical-drawings#cad-form
+        - tier: 등급 1 — PDF
+          format: PDF
+          file: Aquafarer_IB_AF380_Packed-Dimensions_Rev-A.pdf
+          size: ~0.5 MB
+          access: form
+          url: /technical-drawings#cad-form
+    - name: AF320 인플레이터블
+      length: 3.2 m
+      category: 에어보트
+      downloads:
+        - tier: 등급 1 — PDF
+          format: PDF
+          file: Aquafarer_IB_AF320_General-Arrangement_Rev-A.pdf
+          size: ~0.7 MB
+          access: form
+          url: /technical-drawings#cad-form
+content_version_control:
+  tagline: 버전 관리
+  title: 그림 버전<br />경영진
+  subtitle: 모든 도면은 통제된 수정 시스템을 따릅니다. 도면을 프로젝트 계획에 사용하기 전에 항상 현재 수정본을 가지고 있는지 확인하세요.
+  items:
+    - title: 수정 추적
+      description: 각 도면에는 개정 코드(Rev-A, Rev-B, Rev-C), 발행일, 마지막 검토일, 적용 모델/구성, 단위, 파일 크기 및 형식이 포함되어 있습니다. "현재" 개정판만 다운로드할 수 있습니다.
+      icon: tabler:git-branch
+    - title: 도면 상태 안내
+      description: 모든 공개 도면에는 "예비 레이아웃 전용으로, 건설, 인증, 생산 용도가 아님. 치수는 최종 사양 및 주문 확인 조건"으로 표시되어 있습니다. 이는 양측 모두 오용으로부터 보호합니다.
+      icon: tabler:alert-circle
+    - title: 업데이트 알림
+      description: 모델 사양이 변경되면 도면 개정판이 업데이트되고 이전 버전은 "대체됨"으로 표시됩니다. DXF/DWG 팩을 다운로드한 등록 사용자는 이메일로 중요한 업데이트 통보를 받습니다.
+      icon: tabler:bell
+faq:
+  title: 기술 도면 — 자주 묻는 질문
+  questions:
+    - q: GA PDF가 정말 무료인가요?
+      a: 네. 주요 모델에 대한 일반 배치 PDF는 무료로 제공됩니다 — 아래 간단한 자격 심사 양식을 작성하시면 다운로드 링크가 영업일 이내에 이메일로 전달됩니다. 이 PDF에는 프로젝트 평가, 공간 배분, 예비 사양 검토에 충분한 계획 수준의 정보가 포함되어 있습니다.
+    - q: DXF/DWG 파일에 어떻게 접근하나요?
+      a: 다운로드 페이지의 회사 이름, 프로젝트 유형, 사용 목적을 기재한 간단한 자격증명서를 작성하세요. 승인된 요청은 1영업일 이내에 이메일로 다운로드 링크를 받습니다.
+    - q: STEP/IGES 3D 모델을 받을 수 있나요?
+      a: STEP 또는 IGES 3D 모델 파일은 프로젝트 신청 절차를 통해 제공됩니다. 프로젝트 범위, 통합 요구사항, 일정, 구매 의도를 제공하세요. 승인 조건으로 — 보통 3-5영업일 이내에 완료됩니다.
+    - q: 왜 더 세밀한 파일 접근을 제한하나요?
+      a: 선체 형상, 금형 데이터, 구조 계산은 수년간의 연구개발 투자를 나타내며, 핵심 제조 IP입니다. 우리는 조달 계획과 프로젝트 통합에 필요한 모든 것을 제공하며, 신제품 개발에 대한 투자를 계속할 수 있는 능력을 보호합니다.
+    - q: 도면에 제조 세부 사항이 포함되어 있나요?
+      a: 아니요. 공개 및 경량 도면은 계획 및 명세를 위한 조달 수준의 정보를 포함합니다. 제조 수준의 세부 사항(적층 일정, 공구 경로, 절단 확장)은 NDA 확인된 주문과 함께 하에서만 공유됩니다.
+    - q: 맞춤형이나 세미 커스텀 구성용 도면이 있나요 RIB?
+      a: 맞춤형 프로젝트 도면은 개발 과정의 일부로 작성됩니다 OEM/ODM. 맞춤 프로젝트를 평가 중이라면 요구사항을 문의해 주 RIB 시면 제안서에 프로젝트 특화된 GA 도면을 제공해 드립니다.
+cta:
+  title: 프로젝트에 기술 도면이 필요 RIB 하신가요?
+  subtitle: 모델 전용 GA 도면, 치수 시트 또는 CAD 파일을 평가 및 통합 작업을 요청하세요.
+  actions:
+    - variant: primary
+      text: 기술 도면 요청
+      href: /contact
+    - text: OEM/ODM 서비스 보기
+      href: /oem-odm-rib-boats

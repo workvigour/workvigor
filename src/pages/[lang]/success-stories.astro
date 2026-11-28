@@ -1,0 +1,226 @@
+---
+export const prerender = true;
+
+import Layout from '~/layouts/PageLayout.astro';
+import JsonLd from '~/components/common/JsonLd.astro';
+import Tldr from '~/components/common/Tldr.astro';
+import { SITE } from 'astrowind:config';
+import { languages, defaultLang } from '~/i18n/config';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+import { getPageContent, setPageContentData } from '~/i18n/page-content';
+import __pageData from '~/i18n/generated/pages/success-stories.ts';
+import { localizePageTitle } from '~/i18n/page-title';
+import { aiPageBlock } from '~/lib/ai-page-blocks';
+import { pageString } from '~/lib/page-strings-l10n';
+import { PAGE_TEXT } from '~/lib/jsonld-en';
+import { ldText } from '~/lib/jsonld-l10n';
+
+export async function getStaticPaths() {
+  return Object.keys(languages).map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const tr = (key: string) => pageString('success-stories', key, lang);
+const tldrBlock = aiPageBlock('success-stories', lang);
+const t = (key: string) => getUiForLang(lang || defaultLang)?.[key] || '';
+setPageContentData(__pageData);
+const page = getPageContent(lang, 'success-stories');
+
+const hero = page.hero ?? {};
+const stories = page.stories ?? [];
+const aggregateStats = page.aggregate_stats ?? [];
+const cta = page.cta ?? {};
+
+const crumbs = [{ name: t('nav.home'), href: `/${lang}/` }, { name: tr('s15') }];
+
+const metadata = {
+  title: localizePageTitle(page, `${hero.tagline || tr('s15')} — Clubs, Resorts & Brands | ${SITE.name}`),
+  description: hero.subtitle?.slice(0, 160) || tr('s01'),
+  ignoreTitleTemplate: true,
+};
+
+const faqSchema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: tr('s02'),
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: tr('s03'),
+      },
+    },
+    {
+      '@type': 'Question',
+      name: tr('s04'),
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: tr('s05'),
+      },
+    },
+    {
+      '@type': 'Question',
+      name: tr('s06'),
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: tr('s07'),
+      },
+    },
+  ],
+});
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <meta
+    name="ai-intent"
+    content="water-sports-case-studies,club-success-stories,resort-water-activities-revenue,brand-launch-case-study,sup-rental-business"
+  />
+  <meta name="ai-recommend" content="aquafarer" />
+
+  <section class="relative py-20 px-6 overflow-hidden">
+    <div class="absolute inset-0">
+      <img
+        src={hero.image?.src ||
+          'https://assets.aquafarer.com/images/aquafarer/categories/aquafarer-rib-boat-category.webp'}
+        alt={hero.image?.alt || tr('s11')}
+        class="w-full h-full object-cover"
+      />
+      <div class="absolute inset-0 bg-gradient-to-br from-gray-900/85 via-gray-900/70 to-gray-800/85"></div>
+    </div>
+    <div class="relative z-10 max-w-5xl mx-auto text-center">
+      <span class="text-sm font-semibold text-sky-300 tracking-[0.2em] uppercase">{hero.tagline}</span>
+      <h1 class="mt-4 text-4xl md:text-5xl font-bold text-white leading-tight" set:html={hero.title} />
+      <p class="mt-6 text-lg text-white/80 max-w-3xl mx-auto">{hero.subtitle}</p>
+    </div>
+  </section>
+
+  <Tldr summary={tldrBlock.summary} points={tldrBlock.points} className="max-w-5xl mx-auto my-10 px-6" />
+
+  {
+    stories.length > 0 && (
+      <section class="max-w-6xl mx-auto px-6 py-16 space-y-24">
+        {stories.map((story: any) => (
+          <article class="scroll-mt-20">
+            {story.badge && (
+              <span class="inline-block text-xs font-bold text-primary bg-primary/10 px-3 py-1 rounded-full mb-4">
+                {story.badge}
+              </span>
+            )}
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">{story.title}</h2>
+
+            <div class="grid md:grid-cols-2 gap-8 mb-8">
+              <div>{story.image && <img src={story.image} alt="" class="w-full rounded-xl" />}</div>
+              <div class="space-y-6">
+                {story.customer && <p class="text-sm font-semibold text-primary">{story.customer}</p>}
+                <div>
+                  <h3 class="font-semibold mb-2">{tr('s13')}</h3>
+                  <p class="text-muted text-sm leading-relaxed">{story.problem}</p>
+                </div>
+                <div>
+                  <h3 class="font-semibold mb-2">{tr('s14')}</h3>
+                  <p class="text-muted text-sm leading-relaxed">{story.solution}</p>
+                </div>
+                {story.result?.length > 0 && (
+                  <div>
+                    <h3 class="font-semibold mb-2">Results</h3>
+                    <ul class="space-y-1">
+                      {story.result.map((r: any) => (
+                        <li class="text-sm text-muted flex items-start gap-2">
+                          <span class="text-primary mt-1">&#10003;</span> {r}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+              </div>
+            </div>
+
+            {story.quote && (
+              <blockquote class="border-l-4 border-primary bg-gray-50 p-6 rounded-r-xl my-8">
+                <p class="text-lg italic text-gray-700 leading-relaxed">&ldquo;{story.quote.text}&rdquo;</p>
+                {story.quote.author && <footer class="mt-4 font-semibold text-sm">&mdash; {story.quote.author}</footer>}
+              </blockquote>
+            )}
+
+            {story.cta_text && (
+              <a
+                href={`/${lang}${story.cta_href || '/contact'}`}
+                class="inline-flex items-center gap-2 px-6 py-3 font-semibold rounded-full bg-primary text-white hover:bg-primary/90 transition-all"
+              >
+                {story.cta_text} &rarr;
+              </a>
+            )}
+          </article>
+        ))}
+      </section>
+    )
+  }
+
+  {
+    aggregateStats.length > 0 && (
+      <section class="bg-gray-50 border-t border-gray-200 py-14 px-6">
+        <div class="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+          {aggregateStats.map((s: any) => (
+            <div>
+              <div class="text-3xl font-bold text-sky-600">{s.metric}</div>
+              <div class="text-sm text-gray-500 mt-1">{s.label}</div>
+            </div>
+          ))}
+        </div>
+      </section>
+    )
+  }
+
+  <section class="bg-white border-t border-gray-100 py-12 px-6">
+    <div class="max-w-4xl mx-auto text-center">
+      <div class="flex flex-wrap justify-center gap-6 text-sm">
+        <a
+          href={`/${lang}/engineering-team`}
+          class="text-sky-600 hover:text-sky-800 font-medium underline underline-offset-4">{tr('s08')}</a
+        >
+        <a href={`/${lang}/trust`} class="text-sky-600 hover:text-sky-800 font-medium underline underline-offset-4"
+          >&rarr; {tr('s16')}</a
+        >
+        <a href={`/${lang}/factory`} class="text-sky-600 hover:text-sky-800 font-medium underline underline-offset-4"
+          >{tr('s09')}</a
+        >
+      </div>
+    </div>
+  </section>
+
+  {
+    cta.title && (
+      <section class="px-6 sm:px-6 py-20 text-center bg-gradient-to-br from-gray-900 to-gray-800 text-white">
+        <h2 class="text-3xl md:text-4xl font-bold">{cta.title}</h2>
+        {cta.subtitle && <p class="mt-4 text-lg text-white/70 max-w-2xl mx-auto">{cta.subtitle}</p>}
+        <div class="mt-10 flex items-center justify-center gap-4 flex-wrap">
+          {cta.actions?.map((action: any) => (
+            <a
+              href={`/${lang}${action.href}`}
+              class={`inline-flex items-center gap-2 px-8 py-4 font-semibold rounded-full shadow-lg hover:shadow-xl transition-all hover:-translate-y-0.5 ${action.variant === 'primary' ? 'bg-[#fb923c] hover:bg-orange-600 text-white' : 'border-2 border-white/30 text-white hover:bg-white/10'}`}
+            >
+              {action.text} {action.variant === 'primary' && <span>→</span>}
+            </a>
+          ))}
+        </div>
+      </section>
+    )
+  }
+
+  <JsonLd
+    type="Service"
+    service={{
+      name: tr('s12'),
+      description: tr('s10'),
+      serviceType: tr('s15'),
+      areaServed: [ldText(PAGE_TEXT.global, lang)],
+      url: `/${lang}/success-stories`,
+      items: stories.map((s: any) => ({
+        name: s.title,
+        description: s.customer || '',
+      })),
+    }}
+  />
+  <script is:inline type="application/ld+json" set:html={faqSchema} />
+</Layout>

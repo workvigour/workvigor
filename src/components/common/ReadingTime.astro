@@ -1,0 +1,19 @@
+---
+import { getLangFromUrl } from '~/i18n/utils';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+
+export interface Props {
+  minutes: number;
+  class?: string;
+}
+
+const { minutes, class: className = 'ml-3 text-sm text-gray-400' } = Astro.props;
+
+// `{n} min read` — the placeholder keeps the number first, so languages that wrap it
+// differently (ja `{n}分で読めます`, ko `{n}분 읽기`) still read naturally.
+const ui = getUiForLang(getLangFromUrl(Astro.url));
+const template = ui?.['common.minRead'] || '{n} min read';
+const label = template.replace(/\{n\}/g, String(minutes));
+---
+
+<span class={className}>{label}</span>

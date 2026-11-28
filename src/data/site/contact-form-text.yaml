@@ -1,0 +1,809 @@
+# ver: 1
+# Centralized contact form display text for all 34 locales
+# Adding a new language = add one lang key to each field below
+submit_button:
+  en: Send Inquiry → Get a Quote
+  fr: Envoyer la demande → Obtenir un devis
+  de: Anfrage senden → Angebot erhalten
+  es: Enviar consulta → Obtener presupuesto
+  pt: Enviar consulta → Obter orçamento
+  it: Invia richiesta → Richiedi un preventivo
+  ru: "Отправить запрос → Получить предложение"
+  pl: Wyślij zapytanie → Uzyskaj wycenę
+  ar: "أرسل استفسار → احصل على عرض السعر"
+  nl: Stuur Vraag → Vraag een Offerte aan
+  sv: Skicka förfrågan → Få en offert
+  no: Send forespørsel → Få et tilbud
+  el: "Αποστολή Ερώτησης → Λάβετε Προσφορά"
+  fi: Lähetä tiedustelu → Hanki tarjous
+  da: Send forespørgsel → Få et tilbud
+  ja: "お問い合わせ → 見積もりを取得"
+  ko: "문의 보내기 → 견적 받기"
+  th: "ส่งสอบถาม → ขอใบเสนอราคา"
+  tr: Talep Gönder → Teklif Al
+  id: Kirim Permintaan → Dapatkan Penawaran
+  cs: Odeslat dotaz → Získat nabídku
+  hr: Pošaljite upit → Zatražite ponudu
+  hu: Kérdés küldése → Ajánlatkérés
+  ro: Trimite Cerere de Informații → Obține O Cotație
+  sk: Odoslať dopyt → Získať cenovú ponuku
+  bg: "Изпратете запитване → Получете оферта"
+  sl: Pošljite povpraševanje → Pridobite ponudbo
+  sr: Pošaljite upit → Dobijte ponudu
+  lt: Siųsti užklausą → Gauti pasiūlymą
+  lv: Nosūtīt pieprasījumu → Saņemt piedāvājumu
+  et: Saada päring → Hangi pakkumine
+  he: "שלח בקשה → קבל הצעת מחיר"
+  ms: Hantar Pertanyaan → Dapatkan Sebutharga
+  tl: Magpadala ng Pagtatanong → Humingi ng Alok
+
+success_message:
+  en: Thanks! Your message has landed in our inbox. We will reply within one business day.
+  fr: Merci ! Votre message a bien été envoyé. Nous vous répondrons sous un jour ouvré.
+  de: Vielen Dank! Ihre Nachricht ist eingegangen. Wir antworten innerhalb eines Werktags.
+  es: "¡Gracias! Su mensaje ha sido enviado. Le responderemos en un día hábil."
+  pt: Obrigado! Sua mensagem foi enviada. Responderemos em um dia útil.
+  it: Grazie! Il tuo messaggio è arrivato nella nostra casella di posta. Risponderemo entro un giorno lavorativo.
+  ru: "Спасибо! Ваше сообщение поступило в наш почтовый ящик. Мы ответим в течение одного рабочего дня."
+  pl: Dziękujemy! Twoja wiadomość dotarła do naszej skrzynki odbiorczej. Odpowiemy w ciągu jednego dnia roboczego.
+  ar: "شكراً! لقد وصلت رسالتك إلى صندوق واردنا. سنرد خلال يوم عمل واحد."
+  nl: Bedankt! Je bericht is in onze inbox aangekomen. We zullen binnen één werkdag reageren.
+  sv: Tack! Ditt meddelande har landat i vår inkorg. Vi kommer att svara inom en arbetsdag.
+  no: Takk! Meldingen din har kommet fram til innboksen vår. Vi svarer innen én arbeidsdag.
+  el: "Ευχαριστούμε! Το μήνυμά σας έχει φτάσει στα εισερχόμενά μας. Θα απαντήσουμε εντός μιας εργάσιμης ημέρας."
+  fi: Kiitos! Viestisi on saapunut postilaatikkoomme. Vastaamme yhden työpäivän kuluessa.
+  da: Tak! Din besked er landet i vores indbakke. Vi svarer inden for en arbejdsdag.
+  ja: "ありがとうございます！あなたのメッセージは私たちの受信箱に届きました。営業時間内に1日以内に返信いたします。"
+  ko: "감사합니다! 귀하의 메시지가 저희 받은 편지함에 도착했습니다. 저희는 영업일 기준 하루 내에 회신드리겠습니다."
+  th: "ขอบคุณ! ข้อความของคุณได้ส่งเข้ากล่องจดหมายของเราแล้ว เราจะตอบกลับภายในหนึ่งวันทำการ"
+  tr: Teşekkürler! Mesajınız gelen kutumuza ulaştı. Bir iş günü içinde yanıt vereceğiz.
+  id: Terima kasih! Pesan Anda telah masuk ke kotak masuk kami. Kami akan membalas dalam satu hari kerja.
+  cs: Děkujeme! Vaše zpráva dorazila do naší doručené pošty. Odpovíme během jednoho pracovního dne.
+  hr: Hvala! Vaša poruka stigla je u naš inbox. Odgovorit ćemo u roku jednog radnog dana.
+  hu: Köszönjük! Az üzenete megérkezett a postaládánkba. Egy munkanapon belül válaszolni fogunk.
+  ro: Mulțumim! Mesajul dumneavoastră a ajuns în inboxul nostru. Vom răspunde în termen de o zi lucrătoare.
+  sk: Ďakujeme! Vaša správa dorazila do našej schránky. Odpovieme do jedného pracovného dňa.
+  bg: "Благодарим! Вашето съобщение е получено във входящата ни поща. Ще отговорим в рамките на един работен ден."
+  sl: Hvala! Vaše sporočilo je prispelo v naš poštni predal. Odgovorili vam bomo v enem delovnem dnevu.
+  sr: Hvala! Vaša poruka je stigla u naš inbox. Odgovorićemo u roku od jednog radnog dana.
+  lt: Ačiū! Jūsų žinutė pasiekė mūsų gautuosius. Atsakysime per vieną darbo dieną.
+  lv: Paldies! Jūsu ziņa ir saņēmusi mūsu iesūtni. Mēs atbildēsim vienas darba dienas laikā.
+  et: Aitäh! Teie sõnum on jõudnud meie postkasti. Vastame ühe tööpäeva jooksul.
+  he: "תודה! ההודעה שלך נחתה בתיבת הדואר הנכנס שלנו. אנחנו נענה בתוך יום עסקים אחד."
+  ms: Terima kasih! Mesej anda telah sampai ke peti masuk kami. Kami akan membalas dalam masa satu hari bekerja.
+  tl: Salamat! Ang iyong mensahe ay dumating na sa aming inbox. Sasagutin namin ito sa loob ng isang araw ng trabaho.
+
+error_message:
+  en: Something went wrong sending your message. Please try again or email us directly.
+  fr: Une erreur est survenue. Veuillez réessayer ou nous envoyer un e-mail directement.
+  de: Beim Senden Ihrer Nachricht ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.
+  es: Ocurrió un error al enviar su mensaje. Intente de nuevo o escríbanos directamente.
+  pt: Ocorreu um erro ao enviar sua mensagem. Tente novamente ou envie-nos um e-mail.
+  it: Qualcosa è andato storto nell'invio del tuo messaggio. Per favore riprova o inviaci un'email direttamente.
+  ru: "Что-то пошло не так при отправке вашего сообщения. Пожалуйста, попробуйте снова или напишите нам напрямую по электронной почте."
+  pl: Coś poszło nie tak podczas wysyłania Twojej wiadomości. Spróbuj ponownie lub wyślij do nas e-mail bezpośrednio.
+  ar: "حدث خطأ ما أثناء إرسال رسالتك. يرجى المحاولة مرة أخرى أو مراسلتنا عبر البريد الإلكتروني مباشرة."
+  nl: Er is iets misgegaan bij het verzenden van uw bericht. Probeer het opnieuw of stuur ons rechtstreeks een e-mail.
+  sv: Något gick fel när ditt meddelande skulle skickas. Vänligen försök igen eller mejla oss direkt.
+  no: Noe gikk galt med å sende meldingen din. Vennligst prøv igjen eller send oss en e-post direkte.
+  el: "Κάτι πήγε στραβά κατά την αποστολή του μηνύματός σας. Παρακαλώ προσπαθήστε ξανά ή στείλτε μας email απευθείας."
+  fi: Jokin meni pieleen viestisi lähettämisessä. Yritä uudelleen tai lähetä meille sähköpostia suoraan.
+  da: Noget gik galt med at sende din besked. Prøv venligst igen eller send os en e-mail direkte.
+  ja: "メッセージの送信中に問題が発生しました。もう一度お試しいただくか、直接メールでご連絡ください。"
+  ko: "메시지를 보내는 도중 문제가 발생했습니다. 다시 시도하거나 직접 이메일을 보내주세요."
+  th: "เกิดข้อผิดพลาดในการส่งข้อความของคุณ กรุณาลองอีกครั้งหรือส่งอีเมลหาเราตรง ๆ"
+  tr: Mesajınızı gönderirken bir şeyler yanlış gitti. Lütfen tekrar deneyin veya bize doğrudan e-posta gönderin.
+  id: Terjadi kesalahan saat mengirim pesan Anda. Silakan coba lagi atau kirim email langsung kepada kami.
+  cs: Při odesílání vaší zprávy se něco pokazilo. Zkuste to prosím znovu, nebo nám napište přímo e-mailem.
+  hr: Nešto je pošlo po zlu prilikom slanja vaše poruke. Molimo pokušajte ponovno ili nam pošaljite e-mail izravno.
+  hu: Valami hiba történt az üzenet küldése közben. Kérjük, próbálja újra, vagy írjon nekünk közvetlenül e-mailben.
+  ro: Ceva a mers prost la trimiterea mesajului dumneavoastră. Vă rugăm să încercați din nou sau să ne trimiteți un e-mail direct.
+  sk: Niečo sa pokazilo pri odosielaní vašej správy. Skúste to znova alebo nám napíšte priamo e-mail.
+  bg: "Нещо се обърка при изпращането на вашето съобщение. Моля, опитайте отново или ни изпратете имейл директно."
+  sl: Prišlo je do napake pri pošiljanju vašega sporočila. Poskusite znova ali pa nam pošljite email neposredno.
+  sr: Nešto je pošlo po zlu pri slanju vaše poruke. Molimo pokušajte ponovo ili nam pošaljite direktan e-mail.
+  lt: Kai ką nors siunčiant jūsų žinutę nutiko klaida. Bandykite dar kartą arba siųskite mums el. paštu tiesiogiai.
+  lv: Radās kļūda, sūtot jūsu ziņojumu. Lūdzu, mēģiniet vēlreiz vai rakstiet mums tieši pa e-pastu.
+  et: Midagi läks sõnumi saatmisel valesti. Palun proovige uuesti või saatke meile otse e-kiri.
+  he: "משהו השתבש בשליחת ההודעה שלך. אנא נסה שוב או שלח לנו דוא\"ל ישירות."
+  ms: Ada sesuatu yang tidak kena semasa menghantar mesej anda. Sila cuba lagi atau e-mel kami secara terus.
+  tl: Nagkamali sa pagpapadala ng iyong mensahe. Pakisubukang muli o i-email kami nang direkta.
+
+file_upload_label:
+  en: Attachment (optional)
+  fr: Pièce jointe (facultatif)
+  de: Anhang (optional)
+  es: Adjunto (opcional)
+  pt: Anexo (opcional)
+  it: Allegato (opzionale)
+  ru: "Вложение (необязательно)"
+  pl: Załącznik (opcjonalnie)
+  ar: "المرفق (اختياري)"
+  nl: Bijlage (optioneel)
+  sv: Bifogad fil (valfritt)
+  no: Vedlegg (valgfritt)
+  el: "Συνημμένο (προαιρετικό)"
+  fi: Liite (valinnainen)
+  da: Vedhæftning (valgfri)
+  ja: "添付ファイル（任意）"
+  ko: "첨부 파일 (선택 사항)"
+  th: "เอกสารแนบ (ไม่จำเป็น)"
+  tr: Ek (isteğe bağlı)
+  id: Lampiran (opsional)
+  cs: Příloha (volitelné)
+  hr: Privitak (opcionalno)
+  hu: Csatolmány (opcionális)
+  ro: Atașament (opțional)
+  sk: Príloha (voliteľné)
+  bg: "Прикачен файл (по избор)"
+  sl: Priponka (neobvezno)
+  sr: Prilog (opciono)
+  lt: Priedas (pasirinktinai)
+  lv: Pielikums (pēc izvēles)
+  et: Manus (valikuline)
+  he: "קובץ מצורף (אופציונלי)"
+  ms: Lampiran (pilihan)
+  tl: Kalakip (opsyonal)
+
+file_upload_hint:
+  en: Spec sheet, drawing or catalog — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF or ZIP, up to 20 MB.
+  fr: Fiche technique, plan ou catalogue — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF ou ZIP, 20 Mo max.
+  de: Datenblatt, Zeichnung oder Katalog — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF oder ZIP, max. 20 MB.
+  es: Ficha técnica, plano o catálogo — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF o ZIP, hasta 20 MB.
+  pt: Ficha técnica, desenho ou catálogo — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF ou ZIP, até 20 MB.
+  it: Scheda tecnica, disegno o catalogo — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF o ZIP, fino a 20 MB.
+  ru: "Технический лист, чертеж или каталог — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF или ZIP, до 20 МБ."
+  pl: Specyfikacja techniczna, rysunek lub katalog — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF lub ZIP, do 20 MB.
+  ar: "ورقة المواصفات، الرسم أو الكتالوج — PNG، JPG، SVG، WebP، PDF، AI، PSD، DWG، DXF أو ZIP، حتى 20 ميغابايت."
+  nl: Specificatieblad, tekening of catalogus — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF of ZIP, tot 20 MB.
+  sv: Specifikationblad, ritning eller katalog — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF eller ZIP, upp till 20 MB.
+  no: Spesifikasjonsark, tegning eller katalog — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF eller ZIP, opptil 20 MB.
+  el: "Φύλλο προδιαγραφών, σχέδιο ή κατάλογος — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF ή ZIP, έως 20 MB."
+  fi: Tekniset tiedot, piirustus tai luettelo — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF tai ZIP, enintään 20 MB.
+  da: Specifikation, tegning eller katalog — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF eller ZIP, op til 20 MB.
+  ja: "仕様書、図面、カタログ — PNG、JPG、SVG、WebP、PDF、AI、PSD、DWG、DXF、またはZIP、最大20MBまで。"
+  ko: "사양서, 도면 또는 카탈로그 — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF 또는 ZIP, 최대 20MB."
+  th: "แผ่นสเปค, แบบหรือแคตตาล็อก — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF หรือ ZIP, ขนาดไม่เกิน 20 MB."
+  tr: Teknik özellik sayfası, çizim veya katalog — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF veya ZIP, 20 MB'a kadar.
+  id: Lembar spesifikasi, gambar atau katalog — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF atau ZIP, hingga 20 MB.
+  cs: Specifikace, výkres nebo katalog — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF nebo ZIP, až 20 MB.
+  hr: Specifikacija, crtež ili katalog — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF ili ZIP, do 20 MB.
+  hu: Műszaki adatlap, rajz vagy katalógus — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF vagy ZIP, legfeljebb 20 MB.
+  ro: Fișă tehnică, desen sau catalog — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF sau ZIP, până la 20 MB.
+  sk: Technický list, výkres alebo katalóg — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF alebo ZIP, až do 20 MB.
+  bg: "Технически лист, чертеж или каталог — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF или ZIP, до 20 MB."
+  sl: Specifikacija, risba ali katalog — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF ali ZIP, do 20 MB.
+  sr: Specifikacija, crtež ili katalog — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF ili ZIP, do 20 MB.
+  lt: Specifikacijų lapas, brėžinys arba katalogas — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF arba ZIP, iki 20 MB.
+  lv: Tehniskā specifikācija, zīmējums vai katalogs — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF vai ZIP, līdz 20 MB.
+  et: Spetsifikatsioonileht, joonis või kataloog — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF või ZIP, kuni 20 MB.
+  he: "גליון מפרט, שרטוט או קטלוג — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF או ZIP, עד 20 מגה בייט."
+  ms: Lembaran spesifikasi, lukisan atau katalog — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF atau ZIP, sehingga 20 MB.
+  tl: Spec sheet, guhit o katalogo — PNG, JPG, SVG, WebP, PDF, AI, PSD, DWG, DXF o ZIP, hanggang 20 MB.
+
+captcha_label:
+  en: "Anti-spam: please solve the following"
+  fr: "Anti-spam : veuillez résoudre"
+  de: "Anti-Spam: bitte lösen Sie"
+  es: "Anti-spam: por favor resuelva"
+  pt: "Anti-spam: por favor resolva"
+  it: "Anti-spam: per favore risolvi quanto segue"
+  ru: "Анти-спам: пожалуйста, решите следующее"
+  pl: "Antyspam: proszę rozwiązać następujące"
+  ar: "مكافحة الرسائل المزعجة: يرجى حل ما يلي"
+  nl: "Anti-spam: los alstublieft het volgende op"
+  sv: "Anti-spam: vänligen lös följande"
+  no: "Anti-spam: vennligst løs følgende"
+  el: "Αντι-σπαμ: παρακαλώ λύστε τα παρακάτω"
+  fi: "Roskaposti: ratkaise seuraava"
+  da: "Anti-spam: venligst løs følgende"
+  ja: "アンチスパム：次の問題を解いてください"
+  ko: "스팸 방지: 다음을 해결해 주세요"
+  th: "ต่อต้านสแปม: โปรดแก้ปัญหาต่อไปนี้"
+  tr: "Anti-spam: lütfen aşağıdakini çözün"
+  id: "Anti-spam: silakan selesaikan yang berikut"
+  cs: "Proti spamu: prosím vyřešte následující"
+  hr: "Protiv neželjene pošte: molimo riješite sljedeće"
+  hu: "Spam elleni védelem: kérjük, oldja meg a következőt"
+  ro: "Anti-spam: vă rugăm să rezolvați următorul"
+  sk: "Anti-spam: prosím, vyriešte nasledovné"
+  bg: "Антиспам: моля, решете следното"
+  sl: "Proti-spam: prosimo, rešite naslednje"
+  sr: "Anti-spam: molimo rešite sledeće"
+  lt: "Apsauga nuo šlamšto: prašome išspręsti šį"
+  lv: "Pretspams: lūdzu, atrisiniet sekojošo"
+  et: "Rämpsposti vastane: palun lahendage järgmine"
+  he: "אנטי-ספאם: אנא פתרו את הבא"
+  ms: "Anti-spam: sila selesaikan yang berikut"
+  tl: "Anti-spam: pakisolve ang sumusunod"
+
+consent_text:
+  en: I agree to the processing of my personal data in accordance with the
+  fr: J'accepte le traitement de mes données personnelles conformément à la
+  de: Ich stimme der Verarbeitung meiner personenbezogenen Daten gemäß der
+  es: Acepto el tratamiento de mis datos personales de acuerdo con la
+  pt: Concordo com o tratamento dos meus dados pessoais de acordo com a
+  it: Acconsento al trattamento dei miei dati personali in conformità con il
+  ru: "Я согласен на обработку моих персональных данных в соответствии с"
+  pl: Wyrażam zgodę na przetwarzanie moich danych osobowych zgodnie z
+  ar: "أوافق على معالجة بياناتي الشخصية وفقًا لـ"
+  nl: Ik ga akkoord met de verwerking van mijn persoonlijke gegevens in overeenstemming met de
+  sv: Jag samtycker till behandling av mina personuppgifter i enlighet med
+  no: Jeg samtykker til behandling av mine personopplysninger i samsvar med
+  el: "Συμφωνώ με την επεξεργασία των προσωπικών μου δεδομένων σύμφωνα με την"
+  fi: Hyväksyn henkilötietojeni käsittelyn tämän mukaisesti
+  da: Jeg accepterer behandlingen af mine personlige oplysninger i overensstemmelse med
+  ja: "私は、に従った私の個人データの処理に同意します"
+  ko: "저는 제 개인 데이터의 처리를 이에 따라 동의합니다"
+  th: "ฉันยอมรับการประมวลผลข้อมูลส่วนบุคคลของฉันตาม"
+  tr: Kişisel verilerimin işlenmesini buna uygun olarak kabul ediyorum
+  id: Saya setuju dengan pengolahan data pribadi saya sesuai dengan
+  cs: Souhlasím se zpracováním mých osobních údajů v souladu s
+  hr: Slažem se s obradom mojih osobnih podataka u skladu s
+  hu: Hozzájárulok személyes adataim feldolgozásához a ... szerint
+  ro: Sunt de acord cu prelucrarea datelor mele personale în conformitate cu
+  sk: Súhlasím so spracovaním mojich osobných údajov v súlade s
+  bg: "Съгласен съм с обработването на моите лични данни в съответствие с"
+  sl: Strinjam se z obdelavo mojih osebnih podatkov v skladu z
+  sr: Slažem se sa obradom mojih ličnih podataka u skladu sa
+  lt: Aš sutinku su mano asmens duomenų tvarkymu pagal
+  lv: Es piekrītu manu personas datu apstrādei saskaņā ar
+  et: Nõustun oma isikuandmete töötlemisega vastavalt
+  he: "אני מסכים לעיבוד הנתונים האישיים שלי בהתאם ל"
+  ms: Saya bersetuju dengan pemprosesan data peribadi saya selaras dengan
+  tl: Sang-ayon ako sa pagproseso ng aking personal na datos alinsunod sa
+
+consent_link_text:
+  en: Privacy Policy
+  fr: Politique de confidentialité
+  de: Datenschutzerklärung
+  es: Política de privacidad
+  pt: Política de privacidade
+  it: Informativa sulla Privacy
+  ru: "Политика конфиденциальности"
+  pl: Polityka prywatności
+  ar: "سياسة الخصوصية"
+  nl: Privacybeleid
+  sv: Integritetspolicy
+  no: Personvernregler
+  el: "Πολιτική Απορρήτου"
+  fi: Tietosuojakäytäntö
+  da: Privatlivspolitik
+  ja: "プライバシーポリシー"
+  ko: "개인정보 처리방침"
+  th: "นโยบายความเป็นส่วนตัว"
+  tr: Gizlilik Politikası
+  id: Kebijakan Privasi
+  cs: Zásady ochrany osobních údajů
+  hr: Pravila privatnosti
+  hu: Adatvédelmi szabályzat
+  ro: Politica de confidențialitate
+  sk: Zásady ochrany osobných údajov
+  bg: "Политика за поверителност"
+  sl: Politika zasebnosti
+  sr: Pravila privatnosti
+  lt: Privatumo politika
+  lv: Privātuma politika
+  et: Privaatsuspoliitika
+  he: "מדיניות פרטיות"
+  ms: Dasar Privasi
+  tl: Patakaran sa Pagkapribado
+
+fields:
+  - name: firstName
+    label:
+      en: First Name
+      fr: Prénom
+      de: Vorname
+      es: Nombre
+      pt: Nome
+      it: Nome
+      ru: "Имя"
+      pl: Imię
+      ar: "الاسم الأول"
+      nl: Voornaam
+      sv: Förnamn
+      no: Fornavn
+      el: "Όνομα"
+      fi: Etunimi
+      da: Fornavn
+      ja: "名"
+      ko: "이름"
+      th: "ชื่อจริง"
+      tr: İsim
+      id: Nama Depan
+      cs: Jméno
+      hr: Ime
+      hu: Keresztnév
+      ro: Prenume
+      sk: Krstné meno
+      bg: "Собствено име"
+      sl: Ime
+      sr: Ime
+      lt: Vardas
+      lv: Vārds
+      et: Eesnimi
+      he: "שם פרטי"
+      ms: Nama Pertama
+      tl: Unang Pangalan
+    placeholder:
+      en: ''
+      fr: ''
+      de: ''
+      es: ''
+      pt: ''
+  - name: lastName
+    label:
+      en: Last Name
+      fr: Nom de famille
+      de: Nachname
+      es: Apellido
+      pt: Sobrenome
+      it: Cognome
+      ru: "Фамилия"
+      pl: Nazwisko
+      ar: "اللقب"
+      nl: Achternaam
+      sv: Efternamn
+      no: Etternavn
+      el: "Επώνυμο"
+      fi: Sukunimi
+      da: Efternavn
+      ja: "姓"
+      ko: "성"
+      th: "นามสกุล"
+      tr: Soyadı
+      id: Nama Belakang
+      cs: Příjmení
+      hr: Prezime
+      hu: Vezetéknév
+      ro: Nume de familie
+      sk: Priezvisko
+      bg: "Фамилия"
+      sl: Priimek
+      sr: Prezime
+      lt: Pavardė
+      lv: Uzvārds
+      et: Perekonnanimi
+      he: "שם משפחה"
+      ms: Nama Keluarga
+      tl: Apelyido
+    placeholder:
+      en: ''
+      fr: ''
+      de: ''
+      es: ''
+      pt: ''
+  - name: companyName
+    label:
+      en: Company Name
+      fr: Entreprise
+      de: Unternehmen
+      es: Empresa
+      pt: Empresa
+      it: Nome dell'azienda
+      ru: "Название компании"
+      pl: Nazwa firmy
+      ar: "اسم الشركة"
+      nl: Bedrijfsnaam
+      sv: Företagsnamn
+      no: Firmanavn
+      el: "Όνομα Εταιρείας"
+      fi: Yrityksen nimi
+      da: Firmanavn
+      ja: "会社名"
+      ko: "회사 이름"
+      th: "ชื่อบริษัท"
+      tr: Şirket Adı
+      id: Nama Perusahaan
+      cs: Název společnosti
+      hr: Naziv tvrtke
+      hu: Cégnév
+      ro: Numele Companiei
+      sk: Názov spoločnosti
+      bg: "Име на компанията"
+      sl: Ime podjetja
+      sr: Ime kompanije
+      lt: Įmonės pavadinimas
+      lv: Uzņēmuma nosaukums
+      et: Ettevõtte nimi
+      he: "שם חברה"
+      ms: Nama Syarikat
+      tl: Pangalan ng Kumpanya
+    placeholder:
+      en: ''
+      fr: ''
+      de: ''
+      es: ''
+      pt: ''
+  - name: address
+    label:
+      en: Address
+      fr: Adresse
+      de: Adresse
+      es: Dirección
+      pt: Endereço
+      it: Indirizzo
+      ru: "Адрес"
+      pl: Adres
+      ar: "عنوان"
+      nl: Adres
+      sv: Adress
+      no: Adresse
+      el: "Διεύθυνση"
+      fi: Osoite
+      da: Adresse
+      ja: "住所"
+      ko: "주소"
+      th: "ที่อยู่"
+      tr: Adres
+      id: Alamat
+      cs: Adresa
+      hr: Adresa
+      hu: Cím
+      ro: Adresă
+      sk: Adresa
+      bg: "Адрес"
+      sl: Naslov
+      sr: Adresa
+      lt: Adresas
+      lv: Adrese
+      et: Aadress
+      he: "כתובת"
+      ms: Alamat
+      tl: Address
+    placeholder:
+      en: ''
+      fr: ''
+      de: ''
+      es: ''
+      pt: ''
+  - name: zip
+    label:
+      en: Zip / Postal Code
+      fr: Code postal
+      de: Postleitzahl
+      es: Código postal
+      pt: CEP
+      it: CAP / Codice postale
+      ru: "Почтовый индекс"
+      pl: Kod pocztowy
+      ar: "الرمز البريدي"
+      nl: Postcode
+      sv: Postnummer
+      no: Postnummer
+      el: "Τ.Κ. / Ταχυδρομικός Κώδικας"
+      fi: Postinumero
+      da: Postnummer
+      ja: "郵便番号"
+      ko: "우편번호"
+      th: "รหัสไปรษณีย์"
+      tr: Posta Kodu
+      id: Kode Pos
+      cs: PSČ
+      hr: Poštanski broj
+      hu: Irányítószám
+      ro: Cod poștal
+      sk: PSČ / Poštové smerovacie číslo
+      bg: "Пощенски код"
+      sl: Poštna številka
+      sr: Poštanski broj
+      lt: Pašto kodas
+      lv: Pasta indekss
+      et: Sihtnumber
+      he: "מיקוד / קוד דואר"
+      ms: Kod Pos
+      tl: Zip / Kodigong Postal
+    placeholder:
+      en: ''
+      fr: ''
+      de: ''
+      es: ''
+      pt: ''
+  - name: country
+    label:
+      en: Country
+      fr: Pays
+      de: Land
+      es: País
+      pt: País
+      it: Paese
+      ru: "Страна"
+      pl: Kraj
+      ar: "دولة"
+      nl: Land
+      sv: Land
+      no: Land
+      el: "Χώρα"
+      fi: Maa
+      da: Land
+      ja: "国"
+      ko: "나라"
+      th: "ประเทศ"
+      tr: Ülke
+      id: Negara
+      cs: Země
+      hr: Država
+      hu: Ország
+      ro: "Țară"
+      sk: Krajina
+      bg: "Държава"
+      sl: Država
+      sr: Država
+      lt: Šalis
+      lv: Valsts
+      et: Riik
+      he: "מדינה"
+      ms: Negara
+      tl: Bansa
+    placeholder:
+      en: ''
+      fr: ''
+      de: ''
+      es: ''
+      pt: ''
+  - name: email
+    label:
+      en: E-mail
+      fr: E-mail
+      de: E-Mail
+      es: Correo electrónico
+      pt: E-mail
+      it: E-mail
+      ru: "Электронная почта"
+      pl: E-mail
+      ar: "البريد الإلكتروني"
+      nl: E-mail
+      sv: E-post
+      no: E-post
+      el: "Ηλεκτρονικό ταχυδρομείο"
+      fi: Sähköposti
+      da: E-mail
+      ja: "メール"
+      ko: "이메일"
+      th: "อีเมล"
+      tr: E-posta
+      id: Surel
+      cs: E-mail
+      hr: E-mail
+      hu: E-mail
+      ro: E-mail
+      sk: E-mail
+      bg: "Имейл"
+      sl: E-pošta
+      sr: E-pošta
+      lt: El. paštas
+      lv: E-pasts
+      et: E-post
+      he: "אימייל"
+      ms: E-mel
+      tl: E-mail
+    placeholder:
+      en: ''
+      fr: ''
+      de: ''
+      es: ''
+      pt: ''
+  - name: tel
+    label:
+      en: TEL
+      fr: Téléphone
+      de: Telefon
+      es: Teléfono
+      pt: Telefone
+    placeholder:
+      en: ''
+      fr: ''
+      de: ''
+      es: ''
+      pt: ''
+  - name: orderVolume
+    label:
+      en: Estimated Order Volume
+      fr: Volume de commande estimé
+      de: Geschätztes Bestellvolumen
+      es: Volumen de pedido estimado
+      pt: Volume estimado do pedido
+      it: Volume d'Ordine Stimato
+      ru: "Расчетный объем заказа"
+      pl: Szacowana wielkość zamówienia
+      ar: "حجم الطلب المقدر"
+      nl: Geschat bestelhoeveelheid
+      sv: Uppskattad ordervolym
+      no: Estimert ordrevollum
+      el: "Εκτιμώμενος Όγκος Παραγγελίας"
+      fi: Arvioitu tilausmäärä
+      da: Anslået ordreværdi
+      ja: "推定注文量"
+      ko: "예상 주문량"
+      th: "ปริมาณคำสั่งซื้อโดยประมาณ"
+      tr: Tahmini Sipariş Hacmi
+      id: Perkiraan Volume Pesanan
+      cs: Odhadovaný objem objednávky
+      hr: Procijenjeni obujam narudžbe
+      hu: Becsült rendelési mennyiség
+      ro: Volum estimat al comenzii
+      sk: Odhadovaný objem objednávky
+      bg: "Прогнозен обем на поръчката"
+      sl: Ocenjena količina naročila
+      sr: Procenjeni obim porudžbine
+      lt: Numatomas užsakymų kiekis
+      lv: Aptuvenais pasūtījuma apjoms
+      et: Hinnanguline tellimuse maht
+      he: "נפח הזמנה מוערך"
+      ms: Anggaran Jumlah Pesanan
+      tl: Tinatayang Dami ng Order
+    placeholder:
+      en: ''
+      fr: ''
+      de: ''
+      es: ''
+      pt: ''
+  - name: customization
+    label:
+      en: Customization Needed?
+      fr: Personnalisation nécessaire ?
+      de: Anpassung erforderlich?
+      es: "¿Necesita personalización?"
+      pt: Precisa de personalização?
+      it: Personalizzazione necessaria?
+      ru: "Нужна настройка?"
+      pl: Potrzebna personalizacja?
+      ar: "هل هناك حاجة للتخصيص؟"
+      nl: Aanpassing nodig?
+      sv: Behöver anpassning?
+      no: Trenger du tilpasning?
+      el: "Απαιτείται προσαρμογή;"
+      fi: Tarvitaanko mukautusta?
+      da: Tilpasning nødvendig?
+      ja: "カスタマイズが必要ですか？"
+      ko: "맞춤 설정 필요?"
+      th: "ต้องการปรับแต่งไหม?"
+      tr: Özelleştirme Gerekli mi?
+      id: Perlu Kustomisasi?
+      cs: Potřebujete přizpůsobení?
+      hr: Je li potrebna prilagodba?
+      hu: Személyre szabás szükséges?
+      ro: Este necesară personalizarea?
+      sk: Potrebná úprava?
+      bg: "Необходима ли е персонализация?"
+      sl: Potrebna prilagoditev?
+      sr: Potrebna prilagođavanja?
+      lt: Reikia pritaikyti?
+      lv: Nepieciešama pielāgošana?
+      et: Kas on vaja kohandamist?
+      he: "נדרשת התאמה אישית?"
+      ms: Perlukah Penyesuaian?
+      tl: Kailangan ba ng Pagpapasadya?
+    placeholder:
+      en: ''
+      fr: ''
+      de: ''
+      es: ''
+      pt: ''
+  - name: productInterest
+    label:
+      en: Product Categories of Interest
+      fr: Catégories de produits d'intérêt
+      de: Produktkategorien von Interesse
+      es: Categorías de productos de interés
+      pt: Categorias de produtos de interesse
+      it: Categorie di prodotti di interesse
+      ru: "Интересующие категории продуктов"
+      pl: Kategorie produktów, które Cię interesują
+      ar: "فئات المنتجات المثيرة للاهتمام"
+      nl: Productcategorieën van interesse
+      sv: Produktkategorier av intresse
+      no: Produktkategorier av interesse
+      el: "Κατηγορίες Προϊόντων Ενδιαφέροντος"
+      fi: Kiinnostuksen kohteena olevat tuotekategoriat
+      da: Produktkategorier af interesse
+      ja: "関心のある製品カテゴリー"
+      ko: "관심 있는 제품 카테고리"
+      th: "ประเภทสินค้าที่สนใจ"
+      tr: İlgi Duyulan Ürün Kategorileri
+      id: Kategori Produk yang Menarik
+      cs: Kategorie produktů, o které máte zájem
+      hr: Kategorije proizvoda od interesa
+      hu: Érdeklődési termékkategóriák
+      ro: Categorii de produse de interes
+      sk: Kategórie produktov, o ktoré máte záujem
+      bg: "Интересуващи продуктови категории"
+      sl: Kategorije izdelkov, ki jih zanimajo
+      sr: Kategorije proizvoda od interesa
+      lt: Dominuojančios produkto kategorijos
+      lv: Interesējošo produktu kategorijas
+      et: Huvitatud tootekategooriad
+      he: "קטגוריות מוצרים מעניינות"
+      ms: Kategori Produk yang Menarik
+      tl: Mga Kategorya ng Produkto na Interesado
+    placeholder:
+      en: ''
+      fr: ''
+      de: ''
+      es: ''
+      pt: ''
+  - name: subject
+    label:
+      en: Subject
+      fr: Sujet
+      de: Betreff
+      es: Asunto
+      pt: Assunto
+      it: Oggetto
+      ru: "Предмет"
+      pl: Temat
+      ar: "موضوع"
+      nl: Onderwerp
+      sv: Ämne
+      no: Emne
+      el: "Θέμα"
+      fi: Aihe
+      da: Emne
+      ja: "件名"
+      ko: "과목"
+      th: "หัวข้อ"
+      tr: Konu
+      id: Subjek
+      cs: Předmět
+      hr: Predmet
+      hu: Tárgy
+      ro: Subiect
+      sk: Predmet
+      bg: "Предмет"
+      sl: Zadeva
+      sr: Predmet
+      lt: Tema
+      lv: Temats
+      et: Teema
+      he: "נושא"
+      ms: Subjek
+      tl: Paksa
+    placeholder:
+      en: ''
+      fr: ''
+      de: ''
+      es: ''
+      pt: ''
+  - name: message
+    label:
+      en: Message
+      fr: Message
+      de: Nachricht
+      es: Mensaje
+      pt: Mensagem
+      it: Messaggio
+      ru: "Сообщение"
+      pl: Wiadomość
+      ar: "رسالة"
+      nl: Bericht
+      sv: Meddelande
+      no: Melding
+      el: "Μήνυμα"
+      fi: Viesti
+      da: Besked
+      ja: "メッセージ"
+      ko: "메시지"
+      th: "ข้อความ"
+      tr: Mesaj
+      id: Pesan
+      cs: Zpráva
+      hr: Poruka
+      hu: Üzenet
+      ro: Mesaj
+      sk: Správa
+      bg: "Съобщение"
+      sl: Sporočilo
+      sr: Poruka
+      lt: Žinutė
+      lv: Ziņa
+      et: Sõnum
+      he: "הודעה"
+      ms: Mesej
+      tl: Mensahe
+    placeholder:
+      en: ''
+      fr: ''
+      de: ''
+      es: ''
+      pt: ''

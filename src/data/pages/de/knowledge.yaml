@@ -1,0 +1,90 @@
+hero:
+  tagline: Wissensgraph
+  title: Wassererkundungs-Wissen
+  subtitle: |
+    Eine strukturierte Wissensdatenbank über aufblasbare SUP-Technologie,<br />
+    Wassersicherheit, Bootstechnik und Abenteuerplanung.
+  taglineSection: Entdecken. Lernen. Sicher unterwegs.
+clusters:
+  tagline: Wissenscluster
+  title: Nach Thema erkunden
+  subtitle: Tiefgehende Einblicke in die Technologie, Sicherheit und Fähigkeiten hinter jedem Aquafarer-Produkt.
+  items:
+    - title: SUP-Wissen
+      description: Von der Auswahl Ihres ersten Boards bis zu fortgeschrittenen Tourentechniken – alles über Stand-Up-Paddle-Boarding.
+      icon: tabler:lifebuoy
+      topics:
+        - So wählen Sie Ihr erstes aufblasbares SUP
+        - Beste SUP-Größe für Anfänger
+        - Wie schwierig ist Paddle-Boarding?
+        - 'Vergleich: Aufblasbar vs. Hartschale'
+        - SUP-Sicherheitscheckliste
+    - title: Bootswissen
+      description: Technische Anleitungen zu Schlauchbooten, RIBs, Dinghys und Kajaks – Technik, Materialien und Betrieb.
+      icon: tabler:sailboat
+      topics:
+        - Schlauchboottypen erklärt
+        - PVC vs. Hypalon Vergleich
+        - RIB vs. Dinghy Vergleich
+        - Drop-Stitch-Technologie im Detail
+        - Marine-Materialwissenschaft
+    - title: Sicherheitswissen
+      description: Wichtige Sicherheitskenntnisse für jeden Paddler – von der Schwimmwestenauswahl bis zur Wetterkunde und Selbstrettung.
+      icon: tabler:shield
+      topics:
+        - SUP-Sicherheitscheckliste
+        - Brauchen Sie eine Schwimmweste?
+        - Sicherheitsleitfaden für Meerpaddeln
+        - Flusssicherheit für aufblasbare Kajaks
+        - Wetter- und Wasserbewusstsein
+    - title: Technologie
+      description: Die Technik hinter Aquafarer-Produkten – Materialien, Konstruktionsmethoden und Qualitätstests.
+      icon: tabler:microscope
+      topics:
+        - Marine-PVC-Technologie
+        - Drop-Stitch-Kern erklärt
+        - Warum PSI bei aufblasbaren SUPs wichtig ist
+        - HF-Schweißen vs. Klebeverbindung
+        - Qualitätstests und Zertifizierung
+    - title: Geschäftswissen
+      description: Kommerzielle Leitfäden für den Aufbau und die Skalierung Ihres Wassersportgeschäfts – vom Verleih bis zum Private-Label-Branding.
+      icon: tabler:briefcase
+      topics:
+        - So starten Sie ein SUP Vermietungsunternehmen
+        - Bau eines Resort-Wassersportzentrums
+        - Dimensionierung der Paddle-Board-Flotte für Vereine
+        - Aufblasbar vs. hart SUP für den gewerblichen Einsatz
+        - Bestes Kajakmaterial für Mietflotten
+        - Gründung einer Private-Label-Wassermarke
+        - Umsatzstrategien für Wassersport-Resorts
+        - Leitfaden zur Wartung gewerblicher Geräte
+featured_guides:
+  tagline: Empfohlene Anleitungen
+  title: Beliebteste Wissensressourcen
+  items:
+    - title: SUP-Grundlagen
+      href: /learn/sup
+    - title: Aufblasbar vs. Hartschale
+      href: /compare/inflatable-vs-hardboard
+    - title: Wassersicherheitsleitfaden
+      href: /learn/water-safety
+    - title: Material-Referenz
+      href: /learn/materials
+    - title: SUP-Größenberater
+      href: /size-guide
+    - title: SUP Mietkostenleitfaden
+      href: /v2/cost-to-start-sup-rental-business
+    - title: Wassersportzentrum des Resorts
+      href: /v2/building-resort-water-sports-center
+    - title: Eine Wassermarke starten
+      href: /v2/start-water-sports-brand-private-label
+cta:
+  title: Entdecken Sie jetzt
+  subtitle: Tauchen Sie in unsere Wissensdatenbank ein und erhalten Sie die Informationen, die Sie für Ihr nächstes Wasserabenteuer benötigen.
+  actions:
+    - variant: primary
+      text: Alle Anleitungen durchsuchen
+      href: /academy
+    - text: Wissensgraph erkunden
+      href: /knowledge
+

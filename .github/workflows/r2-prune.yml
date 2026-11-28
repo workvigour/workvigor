@@ -1,0 +1,96 @@
+name: R2 orphan prune
+
+# `fast-upload-r2.mjs` only uploads; a deleted or renamed source file leaves its
+# object in the bucket forever (439 of them, 495 MiB, mostly `-400w` renders from
+# before the site moved to Astro's responsive images).
+#
+# An object only counts as orphaned when nothing the site can reach refers to it:
+# public/, the repo, the built site, and the live news articles (their images
+# live in D1). Two scopes, because the risks differ:
+#
+#   redundant  a local file with the canonical name exists — deleting loses
+#              nothing. This is what `apply` does by default.
+#   all        also the stale-unique objects, whose only copy is the bucket
+#              (the old inflatable colour PNGs, the df540-coaster renders).
+#              Deleting those is data loss and has to be asked for.
+#
+# The token needs `Workers R2 Storage Read` to plan and `... Write` to apply.
+# Only `images/` is pruned by default: `public/files` does not exist in the repo,
+# so including it would mark every `files/*` object as an orphan.
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'plan = list only, apply = delete what is in scope'
+        type: choice
+        options:
+          - plan
+          - apply
+        default: plan
+      scope:
+        description: 'redundant = only objects the repo still holds, all = also stale-unique (data loss)'
+        type: choice
+        options:
+          - redundant
+          - all
+        default: redundant
+      prefix:
+        description: 'Comma-separated prefixes to compare (default: images/)'
+        type: string
+        default: 'images/'
+      max_delete:
+        description: 'Refuse to delete more than this many objects in one run'
+        type: string
+        default: '50'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: r2-prune
+  cancel-in-progress: false
+
+jobs:
+  prune:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          cache: npm
+
+      - run: npm ci
+
+      # dist/ is one of the reference sources: generated HTML carries asset URLs
+      # that no file in src/ spells out (JSON-LD, srcset, CSS). Without it the
+      # prune would be blind to them.
+      - name: Build the site (for dist/ references)
+        run: npm run build
+        env:
+          NODE_OPTIONS: --max-old-space-size=6144
+
+      - name: Prune R2 orphans (${{ inputs.mode }}, ${{ inputs.scope }})
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          INCLUDE_STALE: ${{ inputs.scope == 'all' && '--include-stale' || '' }}
+        run: >-
+          node scripts/r2-prune.mjs
+          --${{ inputs.mode }}
+          --prefix=${{ inputs.prefix }}
+          --max-delete=${{ inputs.max_delete }}
+          $INCLUDE_STALE
+
+      # Deletion is not proof: require the selected scope to be empty afterwards.
+      - name: Assert nothing is left in scope
+        if: inputs.mode == 'apply'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          INCLUDE_STALE: ${{ inputs.scope == 'all' && '--include-stale' || '' }}
+        run: |
+          node scripts/r2-prune.mjs --check --prefix=${{ inputs.prefix }} $INCLUDE_STALE
+          echo "::notice::R2 bucket has no orphans left in scope (${{ inputs.scope }})"

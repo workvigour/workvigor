@@ -1,0 +1,34 @@
+---
+import Icon from '~/components/ui/Icon.astro';
+
+import { UI } from 'astrowind:config';
+import { getLangFromUrl } from '~/i18n/utils';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+
+export interface Props {
+  label?: string;
+  class?: string;
+  iconClass?: string;
+  iconName?: string;
+}
+
+const {
+  label,
+  class:
+    className = 'text-muted dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 rounded-lg text-sm p-2.5 inline-flex items-center',
+  iconClass = 'w-6 h-6',
+  iconName = 'tabler:sun',
+} = Astro.props;
+
+// Localized accessible name (the button carries no visible text).
+const ui = getUiForLang(getLangFromUrl(Astro.url));
+const resolvedLabel = label || ui?.['a11y.toggleTheme'] || 'Toggle between Dark and Light mode';
+---
+
+{
+  !(UI.theme && UI.theme.endsWith(':only')) && (
+    <button type="button" class={className} aria-label={resolvedLabel} data-aw-toggle-color-scheme>
+      <Icon name={iconName} class={iconClass} />
+    </button>
+  )
+}

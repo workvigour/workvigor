@@ -1,0 +1,71 @@
+hero:
+  tagline: Teknologia
+  title: Rakennettu suorituskyvylle
+  subtitle: 'Jokainen Aquafarer-lauta on suunniteltu tarkkuusmateriaaleilla ja rakennusmenetelmillä, jotka on testattu merellisissä ympäristöissä. 12 000 m² T&K-keskus, jossa on oma prototyyppituotanto.'
+sections:
+  - title: Tikattu ydin
+    description: Tuhannet sisäiset polyesterilangat yhdistävät ylä- ja alakerrokset luoden jäykän rakenteen 12-15 PSI:n paineessa. Tämä on sama tekniikka, jota käytetään ammattimaisissa melontalaudoissa ja kumikilpaveneissä.
+    imageAlt: DS-ydin kaavio
+    standard: 12-15 PSI käyttöpaine
+    image: https://assets.aquafarer.com/images/aquafarer/tech/tech-drop-stitch.webp
+  - title: Sotilasluokan PVC
+    description: 'Monikerroksinen laminoitu PVC-kangas, joka on suunniteltu merenkulkuympäristöihin. Jokainen kerros on sulavalujitettu liimaamisen sijaan, mikä poistaa delaminaation riskit. Testattu UV-kestävyyden osalta (ASTM G154, 1 000+ tuntia), meriveden korroosiota vastaan (ISO 9227) ja kulutusta vastaan (ASTM D751).'
+    imageAlt: PVC-kerros
+    standard: Fuusiohitsattu | UV / suolavesi / hankaustestattu
+    image: https://assets.aquafarer.com/images/aquafarer/tech/tech-pvc-material.webp
+  - title: Hypalon-putket
+    description: RIB-malleissa käytetty Hypalon (CSM) -kumi tarjoaa ylivoimaisen UV- ja kemikaalikestävyyden verrattuna tavalliseen PVC:hen. Hypalon-putket säilyttävät joustavuutensa äärimmäisissä lämpötiloissa ja kestävät polttoaineen ja öljyn aiheuttamaa heikkenemistä.
+    imageAlt: Hypalon
+    standard: CSM kumia | UV / kemikaalien / äärimmäisten lämpötilojen kestävä
+    image: https://assets.aquafarer.com/images/aquafarer/tech/tech-hypalon-tubes.webp
+  - title: Ilmakanvilattia
+    description: Korkeapaineinen täytettävä lattiasysteemi, joka korvaa perinteiset vaneri- tai alumiinisälelattiat. Vähentää kokoamisaikaa, kokonaispainoa ja säilytystilaa tarjoten samalla riittävän jäykkyyden seisomiseen, kalastukseen ja kävelyyn.
+    imageAlt: Ilmakansi
+    standard: Korkeapaine puhallettava | Korvaa vanerin/alumiinin
+    image: https://assets.aquafarer.com/images/aquafarer/tech/tech-air-deck.webp
+related:
+  title: Aiheeseen liittyvää
+  links:
+    - text: T&K-keskus
+      url: /randdcenter
+    - text: Laatutestaus
+      url: /quality
+    - text: Turvallisuusstandardit
+      url: /safety
+    - text: Takuu
+      url: /warranty
+    - text: Kaupalliset työveneet
+      url: /use-cases/commercial-workboats
+    - text: Etsintä ja pelastus
+      url: /use-cases/search-and-rescue
+    - text: Matkailu ja virkistys
+      url: /use-cases/tourism-recreation
+    - text: Katastrofiapu
+      url: /use-cases/disaster-relief
+    - text: Meriturvallisuus ja puolustus
+      url: /use-cases/maritime-safety-defense
+    - text: Oppaat
+      url: /guides
+    - text: Tuotteet
+      url: /products
+trust_bar:
+  items:
+    - value: 12 000 m²
+      label: T&K- ja tuotantolaitos
+      sub: Qingdao, China
+    - value: 15+
+      label: Vuotta materiaali-T&K:ta
+      sub: Vuodesta 2012
+    - value: 64
+      label: Sertifioidut mallit
+      sub: CE / ISO / USCG Tyyppi III/V
+    - value: 12-15 PSI
+      label: Pudotusommel ydinpaine
+      sub: Kilpa-luokan jäykkyys
+testimonial:
+  quote: Se, mikä erottaa Aquafarer muista, on heidän materiaalitiede. He eivät vain kokoa komponentteja – ne suunnittelevat PVC-yhdisteet, hitsausparametrit ja rakenteiden kokoonpanon talon sisällä. Tämä vertikaalinen integraatio näkyy lopputuotteessa.
+  author: David Park
+  title: Tuotekehityspäällikkö
+  company: Bluewater Sports Equipment
+  location: Australia
+
