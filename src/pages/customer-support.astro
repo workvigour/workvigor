@@ -1,0 +1,82 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import Icon from '~/components/ui/Icon.astro';
+import { SITE } from 'astrowind:config';
+
+const metadata = {
+  title: `Customer Support — ${SITE.name}`,
+  description: `Get help with ${SITE.name} workwear orders — sizing, shipping, returns, team orders and product questions.`,
+};
+const crumbs = [{ name: 'Home', href: '/' }, { name: 'Customer Support' }];
+
+const topics = [
+  {
+    icon: 'tabler:ruler',
+    title: 'Sizing & Fit',
+    desc: 'Find the right size — request a size chart or fit guidance for any style.',
+    action: { label: 'Browse Products', href: '/products' },
+  },
+  {
+    icon: 'tabler:truck-delivery',
+    title: 'Order Status & Shipping',
+    desc: 'Questions about processing times, tracking or delivery of your order.',
+    action: { label: 'Shipping & Returns', href: '/shipping-returns' },
+  },
+  {
+    icon: 'tabler:refresh',
+    title: 'Returns & Exchanges',
+    desc: 'Start a return or exchange, or report a damaged or incorrect item.',
+    action: { label: 'Return Policy', href: '/shipping-returns' },
+  },
+  {
+    icon: 'tabler:users',
+    title: 'Team & Bulk Orders',
+    desc: 'Custom colors, logos and labeling for teams, facilities and uniform programs.',
+    action: { label: 'Contact Us', href: '/contact' },
+  },
+];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <section class="px-4 py-16 sm:px-6 mx-auto lg:px-8 max-w-5xl">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <p class="text-sm font-semibold uppercase tracking-widest text-primary mb-2">Customer Support</p>
+      <h1 class="font-bold font-heading text-4xl md:text-5xl leading-tighter tracking-tighter">How Can We Help?</h1>
+      <p class="mt-4 text-lg text-gray-500 dark:text-slate-400">
+        Our team is ready to help with sizing, orders, returns and team programs.
+      </p>
+    </div>
+
+    <div class="grid gap-6 sm:grid-cols-2 mb-12">
+      {
+        topics.map((topic) => (
+          <div class="bg-white dark:bg-slate-800 rounded-2xl border border-gray-200 dark:border-slate-700 p-6">
+            <div class="w-12 h-12 rounded-xl bg-blue-50 dark:bg-blue-900/30 flex items-center justify-center mb-4">
+              <Icon name={topic.icon} class="w-6 h-6 text-blue-600 dark:text-blue-400" />
+            </div>
+            <h2 class="font-semibold text-gray-900 dark:text-slate-100 text-lg">{topic.title}</h2>
+            <p class="mt-2 text-sm text-gray-500 dark:text-slate-400">{topic.desc}</p>
+            <a href={topic.action.href} class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline">
+              {topic.action.label}
+              <Icon name="tabler:arrow-right" class="w-4 h-4" />
+            </a>
+          </div>
+        ))
+      }
+    </div>
+
+    <div class="bg-gray-50 dark:bg-slate-900/50 rounded-2xl p-8 text-center">
+      <h2 class="text-2xl font-bold text-gray-900 dark:text-slate-100">Still Need Help?</h2>
+      <p class="mt-3 text-gray-500 dark:text-slate-400">
+        Email us at
+        <a href="mailto:info@workvigor.com" class="text-primary font-semibold hover:underline">info@workvigor.com</a>
+        or call
+        <a href="tel:+12792131111" class="text-primary font-semibold hover:underline">+1-279-213-1111</a>.
+      </p>
+      <p class="mt-2 text-sm text-gray-400 dark:text-slate-500">
+        5067 Saddleback St, Montclair, CA 91763, USA
+      </p>
+      <a href="/contact" class="btn btn-primary mt-6">Contact Us</a>
+    </div>
+  </section>
+</Layout>

@@ -1,0 +1,61 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import { SITE } from 'astrowind:config';
+
+const metadata = {
+  title: `Shipping & Returns — ${SITE.name}`,
+  description: `Shipping and return policy for ${SITE.name} workwear orders — shipping times, order processing and how to start a return.`,
+};
+const crumbs = [{ name: 'Home', href: '/' }, { name: 'Shipping & Returns' }];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <section class="px-4 py-16 sm:px-6 mx-auto lg:px-8 lg:py-20 max-w-4xl">
+    <h1 class="font-bold font-heading text-4xl md:text-5xl leading-tighter tracking-tighter">Shipping & Returns</h1>
+    <div
+      class="mx-auto prose prose-lg max-w-4xl dark:prose-invert dark:prose-headings:text-slate-300 prose-md prose-headings:font-heading prose-headings:leading-tighter prose-headings:tracking-tighter prose-headings:font-bold prose-a:text-blue-600 dark:prose-a:text-blue-400 prose-img:rounded-md prose-img:shadow-lg mt-8"
+    >
+      <p><em>Last updated: November 28, 2026</em></p>
+
+      <h2 id="processing">Order Processing</h2>
+      <p>
+        Orders are processed Monday through Friday. You will receive an order confirmation when your order is placed
+        and a shipping confirmation with tracking information once your order ships.
+      </p>
+
+      <h2 id="shipping">Shipping Times & Rates</h2>
+      <p>
+        Shipping times and rates depend on your location and the shipping method selected at checkout. Standard
+        shipping typically arrives within 3–7 business days within the continental United States after your order
+        ships. Team and bulk orders may require additional processing time.
+      </p>
+
+      <h2 id="damaged">Damaged or Incorrect Items</h2>
+      <p>
+        If your order arrives damaged, or you received the wrong item, contact us within 7 days of delivery at
+        info@workvigor.com or +1-279-213-1111 with your order number and photos of the issue. We will make it right —
+        replacement or refund, your choice.
+      </p>
+
+      <h2 id="returns">Returns</h2>
+      <p>
+        Unused, unworn items in original condition with tags attached can be returned within 30 days of delivery for
+        a refund or exchange, unless otherwise noted at time of purchase. To start a return, contact us at
+        info@workvigor.com with your order number. Custom-decorated items (custom logos, colors or labeling) are made
+        to order and are not returnable unless defective.
+      </p>
+
+      <h2 id="refunds">Refunds</h2>
+      <p>
+        Once your return is received and inspected, we will notify you and issue your refund to the original payment
+        method. Shipping charges are non-refundable unless the return is due to our error.
+      </p>
+
+      <h2 id="questions">Questions</h2>
+      <p>
+        Questions about shipping or returns? Visit our <a href="/customer-support">Customer Support</a> page or
+        contact us at info@workvigor.com.
+      </p>
+    </div>
+  </section>
+</Layout>

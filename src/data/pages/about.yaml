@@ -1,136 +1,136 @@
 hero:
   tagline: About us
   image:
-    src: https://assets.aquafarer.com/images/aquafarer/factory/aquafarer-factory-building.webp
-    alt: Aquafarer factory and workshop
+    src: /images/workvigor/products/workstyleplus-fr-hi-visibility-waterproof-bib-overalls-1.webp
+    alt: Workvigor high-visibility flame resistant workwear
   title: |
-    Marine engineering, <br />
-    built the <span class="text-accent dark:text-white">Aquafarer</span> way
-  subtitle: 'We started in a coastal workshop with one boat and a stubborn belief: marine products should be engineered like they matter, because they do. Today we ship to over 50 countries, but every hull still passes through the same hands that started the company.'
+    Workwear built for <br />
+    the real <span class="text-accent dark:text-white">workday</span>
+  subtitle: 'Workvigor is the workwear brand of VATRAD GROUP CO., LTD. Since 2004 we have focused on one thing: dependable work clothing for the people who keep everything running — on job sites, in kitchens, in clinics and everywhere in between.'
 
 stats:
   title: By the numbers
   columns: 4
   stats:
-    - title: Hulls delivered
-      amount: '2,400+'
-    - title: Countries shipped
-      amount: '50+'
-    - title: Years of combined experience
-      amount: '60'
-    - title: Average warranty response (hours)
-      amount: '24'
+    - title: Years of experience
+      amount: '20+'
+    - title: Products in the catalog
+      amount: '100+'
+    - title: Product categories
+      amount: '7'
+    - title: Support response
+      amount: '1 business day'
 
 features3_what_we_build:
   title: What we build
-  subtitle: A focused product line that we know inside out — no half-finished experiments, no badge-engineering.
+  subtitle: A focused catalog of workwear and uniforms — no filler, no badge-engineering.
   columns: 3
   isBeforeContent: true
   items:
-    - title: RIB boats
-      description: Aluminium-hull RIBs from 3.3 m to 7.5 m. Designed for patrol, dive, fishing and family use.
-      icon: tabler:ship
-    - title: Inflatable boats
-      description: PVC and Hypalon inflatable dinghies from 2.4 m to 4.2 m. Light, tough and easy to stow.
-      icon: tabler:speedboat
-    - title: Superyacht tenders
-      description: Compact, high-spec RIBs custom-built to match the look of your mothership.
-      icon: tabler:crown
+    - title: Men's & women's workwear
+      description: Work pants, shirts, coveralls and outerwear cut for long shifts and hard use.
+      icon: tabler:users
+    - title: Safety workwear
+      description: High-visibility and flame-resistant (FR) styles for job sites, road work and utilities.
+      icon: tabler:flame
+    - title: Medical, chef & accessories
+      description: Scrubs, chef coats and kitchen wear, plus caps, gloves and everyday accessories.
+      icon: tabler:stethoscope
 
 features3_more:
   columns: 3
   isAfterContent: true
   items:
-    - title: Accessories
-      description: Oars, pumps, covers, dry-bags, fuel tanks and electronics. All matched to our boats.
+    - title: Team & facility orders
+      description: Single items or full programs — the same catalog serves individuals and crews.
       icon: tabler:package
-    - title: Refit & repair
-      description: In-house tube replacement, electronics retrofit and engine upgrades.
-      icon: tabler:tool
-    - title: Custom builds
-      description: Project-by-project design for commercial, scientific and military customers.
-      icon: tabler:hammer
+    - title: Custom branding
+      description: Logo and branding options for teams that want a unified look.
+      icon: tabler:palette
+    - title: Everyday support
+      description: Sizing help, order status and returns handled by real people, within one business day.
+      icon: tabler:headset
   image:
-    src: https://assets.aquafarer.com/images/aquafarer/factory/aquafarer-design-discussion-2.webp
-    alt: Boat design and engineering discussion
+    src: /images/workvigor/products/workstyleplus-medical-and-nursing-one-pocket-scrub-top-1.webp
+    alt: Workvigor medical and nursing scrub top
 
 steps2_values:
   title: Our values
-  subtitle: Three principles that have shaped every product since day one.
+  subtitle: Three principles behind every garment we sell.
   items:
-    - title: Build like it carries your family
-      description: Every hull, weld and fastener is treated as if our own families will use it.
+    - title: Built for the real workday
+      description: Fabrics and construction chosen for long shifts, repeated washing and honest wear.
       icon: tabler:heart
-    - title: Engineer before we sell
-      description: If a spec is wrong, we change the spec — never the customer.
+    - title: Honest specs
+      description: What the product page says is what ships — plain materials, plain fit notes, no marketing fog.
       icon: tabler:settings
-    - title: Support that outlasts the warranty
-      description: Twenty-year-old hulls still call us for spare parts, and we still pick up.
+    - title: Support that shows up
+      description: Questions answered within one business day, and returns handled without a fight.
       icon: tabler:headset
 
 steps2_milestones:
   title: Milestones
-  subtitle: A short version of the Aquafarer story.
+  subtitle: A short version of the Workvigor story.
   isReversed: true
   items:
-    - title: Founded in a coastal workshop
-      description: Started by two naval architects with a CNC mill and a stubborn idea.
+    - title: Founded in 2004
+      description: VATRAD GROUP CO., LTD begins manufacturing workwear — more than two decades of production experience.
       icon: tabler:building-factory
-    - title: First 1,000 hulls delivered
-      description: Reached in our seventh year, mostly through word of mouth and repeat customers.
+    - title: A catalog that grew with the trades
+      description: From basic work pants to seven categories: men's, women's, hi-vis, FR, medical, chef and accessories.
       icon: tabler:circle-check
-    - title: International export programme
-      description: Now shipping to 50+ countries with localised support partners on five continents.
+    - title: Serving teams across industries
+      description: Construction, energy, healthcare, hospitality and logistics — one catalog, many trades.
       icon: tabler:world
-    - title: A new global operating structure
-      description: 'In September 2026, brand operations moved from Qingdao Vatrad Group to Aquafarer LLC (New Mexico, USA); the Qingdao manufacturing hub continues R&D, production, and factory-direct export.'
+    - title: Workvigor today
+      description: Operating from Montclair, California with a 100+ style catalog and support that replies within one business day.
       icon: tabler:building-skyscraper
 
 features2_locations:
-  title: Our locations
-  tagline: Find us
+  title: Where to find us
+  tagline: Contact
   columns: 3
   items:
-    - title: Headquarters & workshop
-      description: Coastal industrial park, building 4 — open Mon–Fri for visits by appointment.
-    - title: EU service centre
-      description: Mediterranean port — refit, repair and warranty support for European customers.
-    - title: APAC partner network
-      description: Authorised service partners in Australia, Japan, Singapore and Hong Kong.
+    - title: Headquarters
+      description: 5067 Saddleback St, Montclair, CA 91763, USA — visits by appointment.
+    - title: Online catalog
+      description: The full Workvigor catalog at workvigor.com — browse, compare and order any time.
+    - title: Customer support
+      description: info@workvigor.com · +1-279-213-1111 — replies within one business day.
 
-brand_hub_tagline: Brand
-brand_hub_title: Explore Our Brand
-brand_hub_subtitle: Dive deeper into our marine engineering expertise, global presence, and the principles that drive us.
+brand_hub_tagline: Explore
+brand_hub_title: Explore Workvigor
+brand_hub_subtitle: Browse the catalog, compare styles side by side, or talk to our team about a workwear program.
 
 brand_hub_cards:
-  - title: Marine Expertise
-    desc: Decades of material science, precision manufacturing, and real-world testing — from PVC/Hypalon fabrication to deep-V hull design and drop-stitch technology.
-    link: /brand-marine-expertise
-    link_label: 'Learn more →'
-  - title: Global Presence
-    desc: Shipping to 50+ countries from our Qingdao facility with authorized service partners across Europe, Asia-Pacific, and the Americas.
-    link: /brand-global-presence
-    link_label: 'Learn more →'
-  - title: Why Aquafarer
-    desc: Vertical integration, dual certification (ISO 9001 + BSCI), CE compliance, and low MOQs — built for brands, distributors, and government agencies.
-    link: /brand-why-aquafarer
-    link_label: 'Learn more →'
+  - title: Product Catalog
+    desc: '100+ styles across seven categories: men''s and women''s workwear, high-visibility, flame resistant, medical, chef and accessories.'
+    link: /products
+    link_label: 'Browse products →'
+  - title: Compare Products
+    desc: Put styles side by side to compare fabrics, features and prices before you order.
+    link: /products/compare
+    link_label: 'Compare now →'
+  - title: Contact & Support
+    desc: Sizing help, team orders, returns — reach the Workvigor team by email or phone.
+    link: /contact
+    link_label: 'Get in touch →'
 
 production_section:
   tagline: 'Production Excellence'
-  title: 'Ensuring Exquisite Craftsmanship'
-  description: 'The Aquafarer production line is dedicated to producing high-quality, durable, and high-performance inflatable boat products.'
+  title: 'Quality You Can Feel in the Fabric'
+  description: 'Every Workvigor garment is produced by a manufacturer with more than two decades of workwear experience, then inspected before it ships.'
   cards:
-    - title: 'Experienced Technician Team'
+    - title: 'Experienced Production Team'
       items:
-        - 'Professional knowledge of PVC, Hypalon, and marine materials'
-        - 'Precise craftsmanship in cutting, bonding, and accessory installation'
-        - 'Continuous training to master latest production technologies'
-    - title: 'Advanced Production Equipment'
+        - 'More than two decades of workwear manufacturing experience'
+        - 'Skilled cutting, sewing and finishing for durable seams'
+        - 'Continuous training on garment construction techniques'
+    - title: 'Dependable Materials'
       items:
-        - 'CNC cutting equipment for precise fabric cutting with minimal error'
-        - 'High-precision heat/cold bonding for airtight, durable seams'
-        - 'Professional airtightness and tensile testing equipment'
+        - 'Fabrics selected for durability, comfort and repeated washing'
+        - 'Reflective trims and FR materials sourced for safety styles'
+        - 'Consistent materials between production runs'
     - title: 'Mature Management System'
       items:
         - 'Standardized production processes with clear quality standards'
@@ -138,18 +138,18 @@ production_section:
         - 'Efficient supply chain management with reliable supplier partnerships'
     - title: 'Strict Quality Control'
       items:
-        - 'certified quality management system'
-        - 'Multi-stage inspection: raw material, in-process, final outgoing'
-        - 'Strict airtightness and durability testing before shipping'
+        - 'Multi-stage inspection: materials, in-process, final outgoing'
+        - 'Fit and construction checks before styles enter the catalog'
+        - 'Every order inspected before it ships'
 
 global_ops_section:
-  tagline: 'Global Operation Architecture'
-  title_html: 'One brand, <span class="text-white/90">two hubs</span>'
-  description_html: 'Since September 2026, Aquafarer has been operated by <strong class="text-white">Aquafarer LLC</strong> (New Mexico, USA) — the global entity for distribution, commercial B2B sales, contracts, billing, and after-sales. R&D, production, and quality control remain at the <strong class="text-white">Aquafarer Qingdao Manufacturing Hub</strong>, which ships every order factory-direct, FOB Qingdao. The transition changed who signs your contract — not who builds your boat.'
+  tagline: 'Workvigor Today'
+  title_html: 'One brand, <span class="text-white/90">one standard</span>'
+  description_html: 'Workvigor is the workwear brand of <strong class="text-white">VATRAD GROUP CO., LTD</strong>, founded in 2004. Operating from <strong class="text-white">Montclair, California</strong>, we ship the full catalog across the United States and support every customer directly — individuals, teams and facilities alike.'
   stats:
-    - value: '2,400+'
-      label: 'Hulls delivered globally'
-    - value: '50+'
-      label: 'Countries exported'
-    - value: '10+'
-      label: 'Years of manufacturing'
+    - value: '20+'
+      label: 'Years of experience'
+    - value: '100+'
+      label: 'Products in catalog'
+    - value: '7'
+      label: 'Product categories'

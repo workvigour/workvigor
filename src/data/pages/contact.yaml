@@ -4,9 +4,9 @@ hero_text:
 contact_form:
   id: form
   title: Send us a message
-  subtitle: For quotes, technical questions or partnership enquiries, drop us a line. We reply within one business day.
-  email_to: info@aquafarer.com
-  submit_button: Send Inquiry → Get a Quote
+  subtitle: For quotes, sizing help, team orders or partnership enquiries, drop us a line. We reply within one business day.
+  email_to: info@workvigor.com
+  submit_button: Send Message
   success_message: Thanks! Your message has landed in our inbox. We will reply within one business day.
   error_message: Something went wrong sending your message. Please try again or email us directly.
   default_country_code: '+1'
@@ -50,13 +50,13 @@ contact_form:
         - value: ''
           label: Select your estimated volume...
         - value: sample
-          label: Samples / Prototypes only
-        - value: '5-10'
-          label: 5–10 units (Standard MOQ)
-        - value: '100-500'
-          label: 100–500 units
-        - value: '500-plus'
-          label: 500+ units (Volume pricing)
+          label: Individual items / Small order
+        - value: '10-50'
+          label: 10–50 units (Team order)
+        - value: '50-200'
+          label: 50–200 units (Facility / Program)
+        - value: '200-plus'
+          label: 200+ units (Volume pricing)
     - name: customization
       label: Customization Needed?
       row: 7
@@ -68,8 +68,8 @@ contact_form:
           label: Standard product (no customization)
         - value: logo
           label: Custom Logo / Branding only
-        - value: full
-          label: Full OEM (size, color, graphics, packaging)
+        - value: colors
+          label: Custom colors for my team
         - value: consultation
           label: Not sure — need consultation
     - name: productInterest
@@ -81,18 +81,20 @@ contact_form:
           label: Select product category...
         - value: all
           label: All products / Full catalog
-        - value: sup
-          label: SUP Boards / Paddleboards
-        - value: kayak
-          label: Inflatable Kayaks
-        - value: rib
-          label: RIB Boats
-        - value: dinghy
-          label: Dinghies / Tenders
-        - value: safety
-          label: Safety Equipment / Life Vests
-        - value: accessory
-          label: Accessories (pumps, oars, bags)
+        - value: men
+          label: Men's Workwear
+        - value: women
+          label: Women's Workwear
+        - value: high-visibility
+          label: High Visibility
+        - value: flame-resistance
+          label: Flame Resistant (FR) Workwear
+        - value: medical-wear
+          label: Medical Wear
+        - value: chefwear
+          label: Chefwear
+        - value: accessories
+          label: Accessories
     - name: subject
       label: Subject
       row: 9
@@ -105,26 +107,26 @@ features2_other_ways:
   title: Other ways to reach us
   columns: 3
   items:
-    - title: Sales enquiries
-      description: Quotes, configurations, dealer applications and bulk orders.
+    - title: Sales & team orders
+      description: Quotes, sizing, team and uniform program orders.
       icon: tabler:shopping-bag
-    - title: Technical support
-      description: Warranty, repairs, spare parts and operating questions.
+    - title: Customer support
+      description: Order status, returns, exchanges and product questions.
       icon: tabler:tool
     - title: Press & partnerships
-      description: Media kits, sponsorship and industry collaboration.
+      description: Media, distributors and industry collaboration.
       icon: tabler:news
     - title: Phone
-      description: '+1 279 732 3333 (US HQ) · +86 13305324192 (factory)'
+      description: '+1-279-213-1111'
       icon: tabler:headset
     - title: Email
-      description: info@aquafarer.com
+      description: info@workvigor.com
       icon: tabler:mail
-    - title: Global HQ & Billing
-      description: Aquafarer LLC, New Mexico, United States
+    - title: Office
+      description: 5067 Saddleback St, Montclair, CA 91763, USA
       icon: tabler:map-pin
 map:
   title: Our Location
-  subtitle: Visit our Qingdao manufacturing hub
-  address: Economic Development Zone, Laixi, Qingdao, China, 266600
-  zoom: 15
+  subtitle: Workvigor — Montclair, California
+  address: 5067 Saddleback St, Montclair, CA 91763, USA
+  zoom: 14

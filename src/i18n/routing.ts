@@ -18,7 +18,6 @@ export const LOCALIZED_ROUTES = new Set([
   '/disclaimer',
   '/privacy',
   '/terms',
-  '/terms-conditions',
   '/products',
   '/men',
   '/women',
@@ -31,8 +30,6 @@ export const LOCALIZED_ROUTES = new Set([
   '/news',
   '/about',
   '/contact',
-  '/shipping-returns',
-  '/customer-support',
 ]);
 
 /**
