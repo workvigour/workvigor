@@ -1,0 +1,31 @@
+products: 107, categories: 12
+category distribution: {
+  'medical-wear': 11,
+  men: 24,
+  'flame-resistance': 28,
+  chefwear: 12,
+  accessories: 12,
+  women: 13,
+  'high-visibility': 7
+}
+images to download: 398
+  images: 40/398
+  IMG FAIL workstyleplus-men-vest-hi-vis: Error: EBUSY: resource busy or locked, unlink 'E:\DevEcoCode\workvigor\official-
+  images: 80/398
+  images: 120/398
+  images: 160/398
+  images: 200/398
+  images: 240/398
+  IMG FAIL workstyleplus-fr-welding-overall: TypeError: terminated
+  images: 280/398
+  IMG FAIL workstyleplus-women-work-hoodie-wwh3: TypeError: terminated
+  IMG FAIL high-performance-tactical-polo: TypeError: fetch failed
+  IMG FAIL high-performance-tactical-polo: TypeError: fetch failed
+  images: 320/398
+  IMG FAIL workstyleplus-lightweight-nomex-fr-hard-hat-liner: TypeError: terminated
+  images: 360/398
+images done=392 failed=6
+wrote src/data/products.ts: 107 records
+cleared old MDX files
+wrote 107 MDX files to src/content/products/
+DONE

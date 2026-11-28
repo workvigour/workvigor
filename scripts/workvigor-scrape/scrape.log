@@ -113,3 +113,31 @@ cat OK chefwear: 48 items
 cat OK copy-of-electric-utility: 52 items
 cat OK shop-all: 80 items
 cat OK flame-resistance: 88 items
+cat OK men: 100 items
+cat OK medical-wear: 44 items
+cat OK women: 100 items
+cat OK high-visibility: 16 items
+cat OK copy-of-chemical-splash: 100 items
+cat OK copy-of-men: 4 items
+cat FAIL copy-of-polos: Error: page.goto: net::ERR_PROXY_CONNECTION_FAILED at https://hifond.wixsite.com/workvigor/copy-of-polos
+Call log:
+[2m 
+page FAIL about-us: Error: page.goto: net::ERR_PROXY_CONNECTION_FAILED at https://hifond.wixsite.com/workvigor/about-us
+Call log:
+[2m  - na
+page FAIL contact-us: Error: page.goto: net::ERR_PROXY_CONNECTION_FAILED at https://hifond.wixsite.com/workvigor/contact-us
+Call log:
+[2m  - 
+page FAIL customer-support: Error: page.goto: net::ERR_PROXY_CONNECTION_FAILED at https://hifond.wixsite.com/workvigor/customer-support
+Call log:
+[
+page FAIL shipping-returns: Error: page.goto: net::ERR_PROXY_CONNECTION_FAILED at https://hifond.wixsite.com/workvigor/shipping-returns
+Call log:
+[
+page FAIL terms-conditions: Error: page.goto: net::ERR_PROXY_CONNECTION_FAILED at https://hifond.wixsite.com/workvigor/terms-conditions
+Call log:
+[
+home FAIL: Error: page.goto: net::ERR_PROXY_CONNECTION_FAILED at https://hifond.wixsite.com/workvigor
+Call log:
+[2m  - navigating 
+SCRAPER DONE
