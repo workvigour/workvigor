@@ -1,0 +1,85 @@
+name: R2 connect domain
+
+# Attaches assets.workvigor.com to the workvigor-assets bucket through the R2
+# custom domains API (scripts/r2-connect-domain.mjs).
+#
+# Why a workflow instead of the dashboard: R2 custom domains have no wrangler
+# command, and the dashboard flow depends on being logged into the exact
+# account that owns BOTH the zone and the bucket. During bring-up the domain
+# was connected in a second Cloudflare account (empty bucket, no live zone) —
+# it showed "Active" there while the authoritative nameservers had no record,
+# so every image on the site was broken with no build failure.
+#
+# mode: plan = show state only, apply = attach + ensure DNS + wait for active,
+# verify = fail unless the domain is attached, active and serving.
+#
+# The token needs "Workers R2 Storage Edit" + "Zone > Zone > Read" (+ "Zone >
+# DNS > Edit" when the attach call does not create the DNS record itself).
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'plan = show state, apply = attach the domain, verify = fail unless live'
+        type: choice
+        options:
+          - plan
+          - apply
+          - verify
+        default: plan
+
+permissions:
+  contents: read
+
+concurrency:
+  group: r2-connect-domain
+  cancel-in-progress: false
+
+jobs:
+  connect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Check for Cloudflare credentials
+        id: guard
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -n "$CLOUDFLARE_API_TOKEN" ] && [ -n "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "::error::CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID not set."
+          fi
+
+      - name: Attach domain (${{ inputs.mode }})
+        if: steps.guard.outputs.enabled == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: node scripts/r2-connect-domain.mjs --${{ inputs.mode }}
+
+      # The API accepting the attachment is not proof it serves: require the
+      # probe object over the custom domain, retrying through DNS propagation.
+      - name: Assert the custom domain serves the bucket
+        if: steps.guard.outputs.enabled == 'true' && inputs.mode != 'plan'
+        run: |
+          probe='https://assets.workvigor.com/images/workvigor/products/comfort-knit-t-shirt-1.webp'
+          for attempt in $(seq 1 12); do
+            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 "$probe" || true)
+            echo "attempt $attempt: HTTP $code $probe"
+            if [ "$code" = "200" ]; then
+              echo "::notice::assets.workvigor.com serves the bucket (HTTP 200)"
+              exit 0
+            fi
+            sleep 15
+          done
+          echo "::error::assets.workvigor.com did not serve the probe object"
+          exit 1
