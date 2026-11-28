@@ -117,9 +117,13 @@ const metadata = {
   />
   <section class="bg-gradient-to-br from-sky-600 via-sky-700 to-blue-800 text-white py-20 px-6">
     <div class="max-w-6xl mx-auto text-center">
-      <span class="text-sm font-semibold tracking-widest uppercase text-sky-200">{ht.tagline || 'Contact'}</span>
-      <h1 class="mt-4 text-4xl md:text-5xl font-bold">{ht.title || 'Get in Touch'}</h1>
-      <p class="mt-4 text-lg text-white/80 max-w-2xl mx-auto">{ht.subtitle || form.subtitle || ''}</p>
+      <span class="text-sm font-semibold tracking-widest uppercase text-sky-200"
+        >{t(ft.hero_tagline, ht.tagline || 'Contact')}</span
+      >
+      <h1 class="mt-4 text-4xl md:text-5xl font-bold">{t(ft.hero_title, ht.title || 'Get in Touch')}</h1>
+      <p class="mt-4 text-lg text-white/80 max-w-2xl mx-auto">
+        {ht.subtitle || t(ft.form_subtitle, form.subtitle) || ''}
+      </p>
     </div>
   </section>
 
@@ -128,8 +132,8 @@ const metadata = {
       <div class="md:col-span-3">
         <ContactUs
           id={form.id ?? 'form'}
-          title={form.title}
-          subtitle={form.subtitle}
+          title={t(ft.form_title, form.title)}
+          subtitle={t(ft.form_subtitle, form.subtitle)}
           emailTo={resolvedEmailTo}
           submitButton={submitButton}
           successMessage={successMessage}
