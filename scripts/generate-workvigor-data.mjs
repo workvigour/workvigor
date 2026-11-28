@@ -189,16 +189,17 @@ console.log('category distribution:', catCount);
 fs.writeFileSync(path.join(DIR, 'catalog.json'), JSON.stringify(catalog, null, 2));
 
 // ---------- download images ----------
+for (const c of catalog) {
+  c.localImages = (c.images || []).map((_, i) => `/images/workvigor/products/${c.slug}-${i + 1}.webp`);
+}
 if (WITH_IMAGES) {
   fs.mkdirSync(IMG_DIR, { recursive: true });
   let done = 0;
   let failed = 0;
   const jobs = [];
   for (const c of catalog) {
-    c.localImages = [];
     c.images.forEach((url, i) => {
       const out = path.join(IMG_DIR, `${c.slug}-${i + 1}.webp`);
-      c.localImages.push(`/images/workvigor/products/${c.slug}-${i + 1}.webp`);
       if (fs.existsSync(out) && fs.statSync(out).size > 1000) return;
       jobs.push({ url, out, slug: c.slug });
     });
@@ -251,6 +252,8 @@ const records = catalog.map((c) => {
   return `  {
     id: ${tsStr(c.slug)},
     name: ${tsStr(c.name)},
+    image: ${tsStr(c.localImages && c.localImages[0] ? c.localImages[0] : '')},
+    gallery: ${JSON.stringify(c.localImages || [])},
     category: '${CATEGORY_UNION[c.category]}',
     region: ['US', 'EU'],
     skill: 'professional',
@@ -279,6 +282,8 @@ const records = catalog.map((c) => {
 const productsTs = `export interface ProductRecord {
   id: string;
   name: string;
+  image: string;
+  gallery: string[];
   category:
     | 'MEN'
     | 'WOMEN'

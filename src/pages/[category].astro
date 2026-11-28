@@ -35,35 +35,47 @@ if (!activeCategory) {
 }
 
 const CATEGORY_COPY: Record<string, { title: string; description: string; h1: string; subtitle: string }> = {
-  'rib-boats': {
-    title: `RIBs & Inflatable Patrol Boats 2.5\u20137.6 m | OEM/ODM | ${SITE.name}`,
-    description: `Commercial-grade RIBs with aluminium or fibreglass hulls \u2014 2.5\u20137.6 m, Hypalon/PVC tubes, CE certified. OEM/ODM patrol, rescue & tender boats from MOQ 2\u20135 units.`,
-    h1: 'Commercial & Patrol RIBs \u2014 2.5\u20137.6 m, OEM/ODM',
-    subtitle: 'Aluminium-hull rigid inflatable boats for patrol, rescue, diving and yacht tender fleets.',
+  men: {
+    title: `Men's Workwear — Shirts, Pants, Overalls & Outerwear | ${SITE.name}`,
+    description: `Men's work shirts, work pants, overalls, hoodies and jackets built for industrial, trade and field work. Workvigor quality from a 20+ year workwear manufacturer.`,
+    h1: "Men's Workwear — Built for the Job",
+    subtitle: 'Work shirts, pants, overalls and outerwear engineered for daily shifts and tough job sites.',
   },
-  'inflatable-boats': {
-    title: `Inflatable Boats & Dinghies | Marine-Grade PVC & Hypalon | ${SITE.name}`,
-    description: `Inflatable dinghies, boats and tenders in marine-grade PVC and Hypalon \u2014 drop-stitch floors, 1.5\u00d7 pressure-tested, CE certified. Factory-direct OEM/ODM.`,
-    h1: 'Inflatable Boats & Dinghies \u2014 PVC & Hypalon, Factory Direct',
-    subtitle: 'Marine-grade inflatable dinghies and boats for tenders, rentals and commercial fleets.',
+  women: {
+    title: `Women's Workwear — Fit for Women, Built for Work | ${SITE.name}`,
+    description: `Women's workwear with a true women's fit — work pants, shirts, hoodies, jeans and lab coats. Workvigor quality from a 20+ year workwear manufacturer.`,
+    h1: "Women's Workwear — Real Fit, Real Durability",
+    subtitle: 'Workwear patterned for a women\u2019s silhouette without giving up work-grade fabrics and construction.',
   },
-  supboard: {
-    title: `Inflatable SUP Boards & Paddleboards | Drop-Stitch, OEM | ${SITE.name}`,
-    description: `Drop-stitch inflatable paddle boards at 12\u201315 PSI with EVA decks \u2014 all-round, touring, yoga, fishing and kids models. OEM/ODM from MOQ 5\u201310 units.`,
-    h1: 'Inflatable SUP Boards \u2014 Drop-Stitch, 12\u201315 PSI, OEM',
-    subtitle: 'Drop-stitch paddleboards built for rentals, resorts and retail brands.',
+  'high-visibility': {
+    title: `High Visibility Workwear — Hi-Vis Vests, Hoodies & Outerwear | ${SITE.name}`,
+    description: `High visibility vests, hoodies, jackets and overalls that keep crews seen near traffic, equipment and in low light. Workvigor workwear for safety-focused teams.`,
+    h1: 'High Visibility Workwear — Stay Seen, Stay Safe',
+    subtitle: 'Hi-vis garments for roadside, warehouse, utility and low-light operations.',
   },
-  accessory: {
-    title: `Inflatable Boat & SUP Accessories | Pumps, Paddles, Fins | ${SITE.name}`,
-    description: `Factory-direct inflatable boat and SUP accessories \u2014 electric pumps, paddles, fins, repair kits, life vests and covers. Wholesale OEM/ODM available.`,
-    h1: 'Pumps, Paddles, Fins & Repair Kits \u2014 Factory Direct',
-    subtitle: 'Everything your rental fleet or retail line needs \u2014 from electric pumps to repair kits.',
+  'flame-resistance': {
+    title: `Flame Resistant Workwear — FR Shirts, Pants & Overalls | ${SITE.name}`,
+    description: `Flame resistant (FR) workwear — FR shirts, henleys, jeans, overalls, lab coats and welding gear for electric utility, oil & gas and industrial thermal hazards.`,
+    h1: 'Flame Resistant Workwear — FR Protection That Lasts',
+    subtitle: 'FR garments for electric utility, welding, molten metal and other thermal-hazard environments.',
   },
-  kayaks: {
-    title: `Inflatable Kayaks & Catamaran Kayaks | Drop-Stitch, OEM | ${SITE.name}`,
-    description: `Drop-stitch inflatable kayaks and catamaran kayaks \u2014 full drop-stitch performance touring, hybrid recreational, and stable twin-hull KaBoat models. Factory-direct OEM/ODM.`,
-    h1: 'Inflatable Kayaks & Catamarans \u2014 Drop-Stitch, Factory Direct',
-    subtitle: 'Rigid drop-stitch hulls and stable twin-hull platforms for touring, fishing and rental fleets.',
+  'medical-wear': {
+    title: `Medical Wear — Scrubs, Lab Coats & Nursing Uniforms | ${SITE.name}`,
+    description: `Medical wear for hospitals, clinics and labs — scrub tops and pants, snap-front jackets, FR/CP lab coats and nursing uniforms from Workvigor.`,
+    h1: 'Medical Wear — Scrubs, Lab Coats & Clinical Uniforms',
+    subtitle: 'Garments built for long shifts, frequent laundering and strict hygiene requirements.',
+  },
+  chefwear: {
+    title: `Chefwear — Chef Coats, Cook Shirts & Kitchen Uniforms | ${SITE.name}`,
+    description: `Chefwear for professional kitchens — chef coats, cook shirts with stain protection, chef pants, aprons and hats. Workvigor chefwear for restaurants and hotels.`,
+    h1: 'Chefwear — Built for Professional Kitchens',
+    subtitle: 'Chef coats, cook shirts, pants, aprons and hats that stand up to heat and long service shifts.',
+  },
+  accessories: {
+    title: `Workwear Accessories — Hats, Gloves, Socks & Face Coverings | ${SITE.name}`,
+    description: `Workwear accessories — beanies, bucket hats, balaclavas, face coverings, gloves, socks and headwear that complete your team's workwear program.`,
+    h1: 'Workwear Accessories — Complete the Kit',
+    subtitle: 'Headwear, gloves, socks and face coverings made for work environments.',
   },
 };
 
@@ -77,10 +89,10 @@ const hidden = !isProductsEnabled() || !isProductsListEnabled();
 
 const metadata = merge(
   {
-    title: copy ? copy.title : `${activeCategory.toUpperCase()} \u2014 Inflatable Boat & SUP Products | ${SITE.name}`,
+    title: copy ? copy.title : `Workvigor ${activeCategory} Workwear | ${SITE.name}`,
     description: copy
       ? copy.description
-      : `Browse ${SITE.name} ${activeCategory} products \u2014 OEM/ODM available. Factory-direct pricing.`,
+      : `Browse ${SITE.name} ${activeCategory} workwear \u2014 professional workwear from a 20+ year manufacturer.`,
     canonical: getCanonical('/' + urlSlug + '/'),
     robots: { index: !hidden, follow: true },
     openGraph: { type: 'website' },
@@ -116,10 +128,10 @@ const categoryGraph = {
     <header class="mb-8 md:mb-12 text-center max-w-3xl mx-auto">
       <p class="text-sm font-semibold uppercase tracking-wider text-primary dark:text-blue-400 mb-2">Catalog</p>
       <h1 class="text-4xl md:text-5xl font-bold leading-tighter tracking-tighter font-heading">
-        {copy ? copy.h1 : `Aquafarer ${urlSlug}`}
+        {copy ? copy.h1 : `Workvigor ${urlSlug}`}
       </h1>
       <p class="mt-3 md:mt-4 mx-auto text-xl text-gray-500 dark:text-slate-400 font-medium">
-        {copy ? copy.subtitle : `Premium ${urlSlug} — built for life on the water.`}
+        {copy ? copy.subtitle : `Workvigor ${urlSlug} \u2014 professional workwear built for the job.`}
       </p>
     </header>
 
@@ -158,38 +170,6 @@ const categoryGraph = {
       )
     }
 
-    <!-- Category Catalog Download -->
-    {
-      (activeCategory === 'sup' || activeCategory === 'rib' || activeCategory === 'inflatable') && (
-        <WidgetWrapper containerClass="mb-10">
-          <div class="flex flex-wrap items-center justify-center gap-4">
-            {activeCategory === 'sup' && (
-              <a
-                href="/catalogs/aquafarer-sup-catalog.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 px-4 py-2 bg-sky-50 dark:bg-sky-900/30 border border-sky-200 dark:border-sky-800 text-sky-700 dark:text-sky-300 text-sm font-medium rounded-full hover:bg-sky-100 dark:hover:bg-sky-900/50 transition-colors"
-              >
-                <Icon name="tabler:download" class="w-4 h-4" />
-                Download SUP Board Catalog
-              </a>
-            )}
-            {(activeCategory === 'rib' || activeCategory === 'inflatable') && (
-              <a
-                href="/catalogs/aquafarer-inflatable-boat-catalog.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 px-4 py-2 bg-emerald-50 dark:bg-emerald-900/30 border border-emerald-200 dark:border-emerald-800 text-emerald-700 dark:text-emerald-300 text-sm font-medium rounded-full hover:bg-emerald-100 dark:hover:bg-emerald-900/50 transition-colors"
-              >
-                <Icon name="tabler:download" class="w-4 h-4" />
-                Download Inflatable Boat Catalog
-              </a>
-            )}
-          </div>
-        </WidgetWrapper>
-      )
-    }
-
     {
       filteredProducts.length === 0 ? (
         <div class="text-center py-16 text-muted dark:text-slate-400">
@@ -213,6 +193,6 @@ const categoryGraph = {
   </section>
 
   <section class="sr-only" data-ai-block="definition" aria-hidden="true">
-    <p>Aquafarer product catalog — {urlSlug} category.</p>
+    <p>Workvigor workwear catalog — {urlSlug} category.</p>
   </section>
 </Layout>
