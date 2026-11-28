@@ -4,12 +4,13 @@ import { APP_PRODUCTS } from 'astrowind:config';
 import { cleanSlug, PRODUCT_PERMALINK_PATTERN } from './permalinks';
 
 const PRODUCT_CATEGORY_LABELS: Record<ProductCategory, string> = {
-  rib: 'RIB Boats',
-  inflatable: 'Inflatable Boats',
-  sup: 'SUP Paddle Boards',
-  accessory: 'Accessories',
-  kayak: 'Kayaks & Catamarans',
-  service: 'Services',
+  men: "Men's Workwear",
+  women: "Women's Workwear",
+  'high-visibility': 'High Visibility',
+  'flame-resistance': 'Flame Resistance',
+  'medical-wear': 'Medical Wear',
+  chefwear: 'Chefwear',
+  accessories: 'Accessories',
 };
 
 export const productCategoryLabels = PRODUCT_CATEGORY_LABELS;
@@ -187,12 +188,13 @@ export const getProductCategories = async (): Promise<
 };
 
 export const CATEGORY_SLUG_TO_URL: Record<ProductCategory, string> = {
-  rib: 'rib-boats',
-  inflatable: 'inflatable-boats',
-  sup: 'supboard',
-  accessory: 'accessory',
-  kayak: 'kayaks',
-  service: 'services',
+  men: 'men',
+  women: 'women',
+  'high-visibility': 'high-visibility',
+  'flame-resistance': 'flame-resistance',
+  'medical-wear': 'medical-wear',
+  chefwear: 'chefwear',
+  accessories: 'accessories',
 };
 
 export const CATEGORY_URL_SET = new Set(Object.values(CATEGORY_SLUG_TO_URL));

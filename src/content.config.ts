@@ -318,7 +318,17 @@ const productCollection = defineCollection({
     description: z.string().optional(),
     image: z.string().optional(),
     gallery: z.array(productImageSchema).optional(),
-    category: z.enum(['rib', 'inflatable', 'accessory', 'service', 'sup', 'kayak']).optional(),
+    category: z
+      .enum([
+        'men',
+        'women',
+        'high-visibility',
+        'flame-resistance',
+        'medical-wear',
+        'chefwear',
+        'accessories',
+      ])
+      .optional(),
     tags: z.array(z.string()).optional(),
     specs: z.array(productSpecSchema).optional(),
     price: productPriceSchema,

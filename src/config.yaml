@@ -1,6 +1,6 @@
 site:
-  name: Aquafarer
-  site: 'https://aquafarer.com'
+  name: Workvigor
+  site: 'https://workvigor.com'
   base: '/'
   trailingSlash: true
   googleSiteVerificationId: ''
@@ -8,26 +8,26 @@ site:
 # Default SEO metadata
 metadata:
   title:
-    default: Aquafarer | RIB Boats, Inflatable Boats & SUP Boards Manufacturer — OEM/ODM
-    template: '%s — Aquafarer'
-  description: 'RIB boats, inflatable boats and SUP boards manufacturer with full OEM/ODM capability. CE certified per applicable EU directives, 64 models, 15,000 units annual capacity.'
+    default: Workvigor | Workwear & Uniforms Manufacturer — Hi-Vis, FR, Medical & Chef Wear
+    template: '%s — Workvigor'
+  description: 'Workvigor manufactures professional workwear and uniforms — high visibility, flame resistant, medical and chef wear — with 20+ years of industry experience for brands, distributors and workforce programs.'
   keywords:
-    - Aquafarer
-    - RIB boat manufacturer
-    - inflatable boat OEM
-    - SUP board ODM
-    - inflatable boats
-    - RIB boats factory
-    - drop stitch SUP
-    - OEM ODM manufacturer
-    - CE certified watercraft
-    - inflatable SUP manufacturer
-  author: Aquafarer
+    - Workvigor
+    - workwear manufacturer
+    - high visibility clothing
+    - flame resistant workwear
+    - medical wear
+    - chef wear
+    - uniforms supplier
+    - safety workwear
+    - FR clothing
+    - hi-vis apparel
+  author: Workvigor
   robots:
     index: true
     follow: true
   openGraph:
-    site_name: Aquafarer
+    site_name: Workvigor
     images:
       - url: '~/assets/images/default.webp'
         width: 1200
@@ -35,8 +35,8 @@ metadata:
     type: website
     locale: en_US
   twitter:
-    handle: '@aquafarer'
-    site: '@aquafarer'
+    handle: '@workvigor'
+    site: '@workvigor'
     cardType: summary_large_image
 
 i18n:
@@ -100,31 +100,28 @@ analytics:
       id: null
 
 siteSettings:
-  siteName: Aquafarer
-  siteTagline: 'RIB Boats, Inflatable Boats & SUP Boards Manufacturer — OEM/ODM Factory Since 2012'
-  siteDescription: 'Chinese factory manufacturing RIB boats, inflatable boats and SUP boards, with full OEM/ODM capability for B2B buyers. CE certified per applicable EU directives, 64 models, 15,000 units annual capacity from a 12,000 m² facility in Qingdao. MOQ from 2-5 units (RIB), 5-10 units (SUP).'
+  siteName: Workvigor
+  siteTagline: 'Professional Workwear & Uniforms — Hi-Vis, FR, Medical & Chef Wear'
+  siteDescription: 'Workvigor designs and manufactures professional workwear and uniforms — high visibility, flame resistant, medical wear and chef wear — backed by 20+ years of industry experience, serving brands, distributors and workforce programs worldwide.'
   organization:
-    name: Aquafarer
+    name: Workvigor
     logo: ''
-    contactEmail: info@aquafarer.com
-    contactPhone: '+86 13305324192'
-    address: 'Economic Development Zone, Laixi, Qingdao, China, 266600'
+    contactEmail: info@workvigor.com
+    contactPhone: '+1-279-213-1111'
+    address: '5067 Saddleback St, Montclair, CA 91763, USA'
   socialLinks:
-    - platform: linkedin
-      url: 'https://www.linkedin.com/company/aquafarer'
-      icon: tabler:brand-linkedin
-    - platform: youtube
-      url: 'https://www.youtube.com/@Aquafarer'
-      icon: tabler:brand-youtube
-    - platform: x
-      url: 'https://x.com/aquafarer'
-      icon: tabler:brand-x
     - platform: instagram
-      url: 'https://www.instagram.com/aquafarer'
+      url: 'https://www.instagram.com/workvigor'
       icon: tabler:brand-instagram
     - platform: facebook
-      url: 'https://www.facebook.com/aquafarer'
+      url: 'https://www.facebook.com/workvigor'
       icon: tabler:brand-facebook
+    - platform: x
+      url: 'https://x.com/workvigor'
+      icon: tabler:brand-x
+    - platform: youtube
+      url: 'https://www.youtube.com/@workvigor'
+      icon: tabler:brand-youtube
     - platform: rss
       url: /rss.xml
 
@@ -132,19 +129,19 @@ ui:
   theme: 'system'
 
 branding:
-  site_name: 'Aquafarer'
+  site_name: 'Workvigor'
   logo_image: ''
-  logo_alt: 'Aquafarer logo'
-  copyright: '© {year} {site_name} LLC. All Rights Reserved.'
-  phone: '+86 13305324192'
-  address: 'Economic Development Zone, Laixi, Qingdao, China, 266600'
-  email: info@aquafarer.com
-  whatsapp_number: '+86 13305324192'
+  logo_alt: 'Workvigor logo'
+  copyright: '© {year} {site_name}. All Rights Reserved.'
+  phone: '+1-279-213-1111'
+  address: '5067 Saddleback St, Montclair, CA 91763, USA'
+  email: info@workvigor.com
+  whatsapp_number: '+1-279-213-1111'
   whatsapp_default_message: 'Hello, I would like to inquire about a product.'
-  contact_email_to: info@aquafarer.com
+  contact_email_to: info@workvigor.com
   # API keys moved to /keystatic (API Keys panel) or Cloudflare Worker secrets
   # Run: wrangler secret put CONTACT_RESEND_API_KEY
-  contact_from_email: info@aquafarer.com
-  contact_from_name: Aquafarer
-  map_latitude: '36.8861'
-  map_longitude: '120.5261'
+  contact_from_email: info@workvigor.com
+  contact_from_name: Workvigor
+  map_latitude: '34.0853'
+  map_longitude: '-117.6885'

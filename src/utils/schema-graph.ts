@@ -24,7 +24,7 @@ import facts from '../config/facts.json';
 import { ENTITY_TEXT } from '../lib/jsonld-en';
 import { ldList, ldText } from '../lib/jsonld-l10n';
 
-const SITE = 'https://aquafarer.com';
+const SITE = 'https://workvigor.com';
 
 // 稳定的 @id 锚点。@id 是实体身份的唯一凭据，一旦发布不要再改。
 export const ID = {
@@ -89,11 +89,15 @@ export function organizationNode(lang = 'en') {
       },
     ],
 
-    numberOfEmployees: {
-      '@type': 'QuantitativeValue',
-      minValue: facts.factory.workforceMin,
-      maxValue: facts.factory.workforceMax,
-    },
+    ...(facts.factory.workforceMin
+      ? {
+          numberOfEmployees: {
+            '@type': 'QuantitativeValue',
+            minValue: facts.factory.workforceMin,
+            maxValue: facts.factory.workforceMax,
+          },
+        }
+      : {}),
 
     // sameAs 必须全部是绝对 URL。原来混进了相对路径 /rss.xml。
     sameAs: [

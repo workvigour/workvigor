@@ -42,7 +42,14 @@ export interface Taxonomy {
   title: string;
 }
 
-export type ProductCategory = 'rib' | 'inflatable' | 'sup' | 'accessory' | 'kayak' | 'service';
+export type ProductCategory =
+  | 'men'
+  | 'women'
+  | 'high-visibility'
+  | 'flame-resistance'
+  | 'medical-wear'
+  | 'chefwear'
+  | 'accessories';
 
 export interface ProductSpec {
   label: string;
