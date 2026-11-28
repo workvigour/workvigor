@@ -1,7 +1,7 @@
 // Appends a content hash to every public image URL in the built HTML:
 //
-//   https://assets.workvigor.com/images/products/rib/ap330/ap330-grey.webp
-// → https://assets.workvigor.com/images/products/rib/ap330/ap330-grey.webp?v=8f3c1d0a92
+//   https://assets.workvigor.com/images/workvigor/products/workvigor-men-pants-wmp1-1.webp
+// → https://assets.workvigor.com/images/workvigor/products/workvigor-men-pants-wmp1-1.webp?v=8f3c1d0a92
 //
 // Why: assets.workvigor.com (R2 custom domain) returns no Cache-Control header,
 // so browsers fall back to heuristic caching and keep rendering the previous

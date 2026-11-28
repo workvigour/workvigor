@@ -9,7 +9,7 @@ readTokenFromCookies(Astro.cookies);
 const initial = {
   frontmatter: {
     title: '',
-    category: 'inflatable',
+    category: 'men',
     inStock: true,
     featured: false,
     draft: false,
@@ -21,7 +21,7 @@ const initial = {
 
 <AdminLayout title="New Product" active="products">
   <div class="mb-6">
-    <a href="/keystatic/products" class="text-sm text-gray-500 hover:underline"> ?Back to Products list</a>
+    <a href="/keystatic/products" class="text-sm text-gray-500 hover:underline">← Back to Products list</a>
     <h1 class="mt-2 text-2xl font-semibold">New Product</h1>
   </div>
   <ProductForm mode="create" initial={initial} />
@@ -128,7 +128,7 @@ const initial = {
         if (description) frontmatter.description = description;
         const image = data.get('image')?.toString().trim();
         if (image) frontmatter.image = image;
-        frontmatter.category = data.get('category')?.toString() || 'inflatable';
+        frontmatter.category = data.get('category')?.toString() || 'men';
         if (gallery.length) frontmatter.gallery = gallery;
         if (specs.length) frontmatter.specs = specs;
         if (Object.keys(price).length) frontmatter.price = price;

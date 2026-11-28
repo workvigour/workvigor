@@ -181,7 +181,7 @@ const askRes = await worker.fetch(
   new Request('https://example.test/api/ask', {
     method: 'POST',
     headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({ question: 'boat', locale: 'en' }),
+    body: JSON.stringify({ question: 'workwear', locale: 'en' }),
   }),
   env,
   ctx

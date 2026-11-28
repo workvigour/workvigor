@@ -22,7 +22,7 @@ const tags = Array.isArray(fm.tags) ? (fm.tags as string[]) : [];
 const gallery = Array.isArray(fm.gallery) ? (fm.gallery as Array<{ url: string; alt?: string }>) : [];
 const specs = Array.isArray(fm.specs) ? (fm.specs as Array<{ label: string; value: string }>) : [];
 const price = (fm.price as Record<string, unknown> | undefined) ?? {};
-const category = (fm.category as string) ?? 'inflatable';
+const category = (fm.category as string) ?? 'men';
 
 const environment = Array.isArray(fm.environment) ? (fm.environment as string[]) : [];
 const water_condition = Array.isArray(fm.water_condition) ? (fm.water_condition as string[]) : [];
@@ -146,10 +146,13 @@ const skill = (fm.skill as string) ?? '';
           name="category"
           class="w-full px-3 py-2 border border-gray-300 dark:border-gray-700 rounded-md bg-white dark:bg-gray-900 text-sm focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none"
         >
-          <option value="rib" selected={category === 'rib'}>RIB Powerboat</option>
-          <option value="inflatable" selected={category === 'inflatable'}>Inflatable</option>
-          <option value="accessory" selected={category === 'accessory'}>Accessory</option>
-          <option value="service" selected={category === 'service'}>Service</option>
+          <option value="men" selected={category === 'men'}>Men's Workwear</option>
+          <option value="women" selected={category === 'women'}>Women's Workwear</option>
+          <option value="high-visibility" selected={category === 'high-visibility'}>High Visibility</option>
+          <option value="flame-resistance" selected={category === 'flame-resistance'}>Flame Resistance</option>
+          <option value="medical-wear" selected={category === 'medical-wear'}>Medical Wear</option>
+          <option value="chefwear" selected={category === 'chefwear'}>Chefwear</option>
+          <option value="accessories" selected={category === 'accessories'}>Accessories</option>
         </select>
       </div>
       <div>

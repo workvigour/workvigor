@@ -3,7 +3,7 @@
 //
 // spec.json:
 // {
-//   "base": "solutions-watersports",
+//   "base": "faq",
 //   "langs": ["sv", "no"],                  // or "*" (default: all 14 non-EN langs)
 //   "set": { "hero.tagline": "value" },     // same value applied to every lang in langs
 //   "setPerLang": { "fr": { "hero.title": "Titre" } },

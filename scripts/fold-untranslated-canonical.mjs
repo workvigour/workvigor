@@ -522,7 +522,7 @@ function stopwordHits(text) {
 // 来自列表卡片英文摘要——正文开头即瑞典语仍误折叠）。
 //
 // 判据：正文前 600 字符唯一变音词型 ≥3，或前 300 字符 ≥2。真翻译页正文第一句即
-// 本地化（/sv/guides h600=18、/fi/people、/de/guides "Führer Neu bei SUP?"）；未
+// 本地化；未
 // 翻译页头部变音词仅来自分类标签/面包屑（"Anvendelsestilfælde"），唯一词型 ≤1
 // （实测 294 折叠页中 211 页 h600=0）。"Läs mer"×N 类 CTA 只贡献 1 个词型，不会
 // 误救。title/description 已翻译但正文英文的页面（research/use-cases 摘要组）

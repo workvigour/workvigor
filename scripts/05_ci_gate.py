@@ -62,7 +62,7 @@ def _load_generic_title():
         m = re.search(r"default:\s*[\"']?([^\"'\n]+)", txt)
         if m:
             return m.group(1).strip()
-    return "workvigor | RIB Boats, Inflatable Boats & SUP Boards Manufacturer \u2014 OEM/ODM"
+    return "workvigor | Professional Workwear & Uniforms — Hi-Vis, FR, Medical & Chef Wear"
 
 
 GENERIC_TITLE = _load_generic_title()
@@ -76,8 +76,6 @@ TAG_STRIP = re.compile(r"<(script|style|nav|header|footer|template|noscript|svg)
 FACT_CHECKS = {
     "服务国家数": r"(?<!partnerships across )(?<!distributors in )(?<!centers in )(\d{2,3})\+?\s*(?:countries|Länder|pays|países|paesi|landen|länder|land|maita|χώρες|стран|krajach|بلد)",
     "型号数量": r"(?<!\()(\d{2,3})\s*(?:CE-certified\s+)?(?:models|Modelle|modèles|modelos|modelli|modellen)",
-    "品牌 slogan": r"Engineering\s+(Reliable\s+Adventures|Freedom)\s+On\s+Water",
-    "压测倍数": r"(1\.\d)\s*[x×]\s*(?:rated\s+)?(?:PSI|pressure)",
 }
 
 

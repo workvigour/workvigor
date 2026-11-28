@@ -111,7 +111,7 @@ const keys = Object.keys(defaultData);
       </div>
     </div>
     <p class="mt-1 text-sm text-gray-500">
-      Images and gradients for the 6 product category cards on the homepage. File: <code class="font-mono">{file}</code>
+      Images and gradients for the 7 product category cards on the homepage. File: <code class="font-mono">{file}</code>
       {!isDefault && <span class="text-amber-600 dark:text-amber-400"> — locale override</span>}
     </p>
   </div>
@@ -236,7 +236,7 @@ const keys = Object.keys(defaultData);
         saveBtn.textContent = 'Saving...';
         publishBtn.disabled = true;
         const fd = new FormData(form);
-        const keys = ['RIB', 'INFLATABLE', 'SUP', 'ACCESSORY'];
+        const keys = ['MEN', 'WOMEN', 'HIGH_VISIBILITY', 'FLAME_RESISTANCE', 'MEDICAL_WEAR', 'CHEFWEAR', 'ACCESSORIES'];
         const data = {};
         for (const key of keys) {
           data[key] = {

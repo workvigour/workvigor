@@ -120,7 +120,7 @@ jobs:
         run: |
           code=$(curl -sS -o /tmp/ask.json -w '%{http_code}' -X POST "https://workvigor.com/api/ask" \
             -H "Content-Type: application/json" \
-            -d '{"question":"What boats does workvigor manufacture?"}')
+            -d '{"question":"What workwear does workvigor manufacture?"}')
           echo "[ask] HTTP $code: $(head -c 500 /tmp/ask.json)"
           if grep -qiE '4006|used up your daily free allocation|neurons' /tmp/ask.json; then
             echo "::notice::/api/ask unavailable — Workers AI daily neuron allocation is spent (Workers Free plan). The worker degrades to keyword answers once the quota-pause fix is deployed."

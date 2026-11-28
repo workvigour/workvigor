@@ -60,7 +60,7 @@ function splitHref(href: string): { path: string; suffix: string } {
 
 /** Does `path` (with or without its trailing slash) sit under a localized route? */
 function isLocalizedRoute(path: string): boolean {
-  const segments = path.split('/'); // ['', 'compare', 'sup-vs-kayak']
+  const segments = path.split('/'); // ['', 'high-visibility']
   for (let i = segments.length; i > 1; i--) {
     if (LOCALIZED_ROUTES.has(segments.slice(0, i).join('/'))) return true;
   }

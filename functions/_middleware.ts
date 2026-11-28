@@ -128,11 +128,6 @@ const I18N_EXCLUDED = [
   '/assets',
   '/favicon',
   '/llms',
-  '/solutions-diving-center-boats',
-  '/solutions-fishing-boat-solutions',
-  '/solutions-marine-tourism-equipment',
-  '/solutions-rescue-watercraft',
-  '/solutions-yacht-tender-solutions',
 ];
 const ASSET_PREFIXES = ['/images', '/files'];
 

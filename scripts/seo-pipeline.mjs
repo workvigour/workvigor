@@ -7,80 +7,80 @@ const OUT = join(__dirname, '..', 'output');
 
 const SAMPLE_DATA = [
   {
-    query: 'inflatable sup board for beginners',
-    page: '/en/guides/beginner-guide',
+    query: 'hi vis work jacket for construction',
+    page: '/en/high-visibility',
     impressions: 340,
     clicks: 6,
     ctr: 0.0176,
     position: 11.2,
   },
   {
-    query: 'best paddle board for fishing',
-    page: '/en/guides/sup-fishing',
+    query: 'flame resistant coveralls for welding',
+    page: '/en/flame-resistance',
     impressions: 280,
     clicks: 4,
     ctr: 0.0143,
     position: 14.5,
   },
   {
-    query: 'how to choose a paddle board size',
-    page: '/en/guides/choosing-paddle',
+    query: 'how to choose fr workwear ratings',
+    page: '/en/flame-resistance',
     impressions: 510,
     clicks: 11,
     ctr: 0.0216,
     position: 9.8,
   },
   {
-    query: 'inflatable vs hard paddle board',
-    page: '/en/guides/inflatable-vs-hard',
+    query: 'moisture wicking work pants for summer',
+    page: '/en/men',
     impressions: 720,
     clicks: 18,
     ctr: 0.025,
     position: 7.3,
   },
   {
-    query: 'sup board maintenance tips',
-    page: '/en/guides/sup-maintenance',
+    query: 'medical scrubs for nursing staff',
+    page: '/en/medical-wear',
     impressions: 190,
     clicks: 3,
     ctr: 0.0158,
     position: 16.1,
   },
   {
-    query: 'paddle board yoga poses',
-    page: '/en/guides/sup-yoga',
+    query: 'chef coats for kitchen crew',
+    page: '/en/chefwear',
     impressions: 145,
     clicks: 2,
     ctr: 0.0138,
     position: 18.4,
   },
   {
-    query: 'beginner sup guide',
-    page: '/en/guides/beginner-guide',
+    query: 'womens workwear supplier',
+    page: '/en/women',
     impressions: 890,
     clicks: 31,
     ctr: 0.0348,
     position: 5.2,
   },
   {
-    query: 'best paddle board for kids',
-    page: '/en/guides/sup-with-kids',
+    query: 'bulk work uniforms for crew programs',
+    page: '/en/products',
     impressions: 230,
     clicks: 5,
     ctr: 0.0217,
     position: 12.8,
   },
   {
-    query: 'kayak paddling techniques',
-    page: '/en/guides/kayak-techniques',
+    query: 'high visibility vest safety standards',
+    page: '/en/high-visibility',
     impressions: 410,
     clicks: 9,
     ctr: 0.022,
     position: 10.3,
   },
   {
-    query: 'multi day sup trip planning',
-    page: '/en/guides/multi-day-trip',
+    query: 'workwear embroidery and logo customization',
+    page: '/en/contact',
     impressions: 165,
     clicks: 2,
     ctr: 0.0121,
@@ -144,17 +144,17 @@ function generateGeo(data) {
     page,
     tldr: `Practical guide for ${page.split('/').pop().replace(/-/g, ' ')}.`,
     definition: 'Structured content answering common user questions.',
-    steps: ['Assess skill level', 'Research gear', 'Follow safety guidelines', 'Practice regularly'],
-    faq: [{ q: 'How do I get started?', a: 'Start with fundamentals and build gradually.' }],
+    steps: ['Assess workplace requirements', 'Compare garment specs', 'Check care instructions', 'Order samples'],
+    faq: [{ q: 'How do I get started?', a: 'Start with your team requirements and build from there.' }],
   }));
 }
 
 const SOCIAL_HOOKS = [
-  'Most surfers get this wrong...',
-  'Stop doing this with your board...',
-  'The #1 mistake beginners make:',
-  'This changes everything about surfing:',
-  "I tested every board size so you don't have to:",
+  'Most buyers get this wrong...',
+  'Stop guessing on workwear specs...',
+  'The #1 mistake procurement teams make:',
+  'This changes everything about crew uniforms:',
+  "We tested these garments so you don't have to:",
 ];
 
 function generateSocialPosts(pageSlug) {
@@ -188,7 +188,7 @@ function generateSocialPosts(pageSlug) {
         ].includes(w)
     );
   const hook = SOCIAL_HOOKS[Math.floor(Math.random() * SOCIAL_HOOKS.length)];
-  const hashtags = ['#workvigor', '#surfing', '#ocean', ...keywords.slice(0, 3).map((k) => `#${k}`)];
+  const hashtags = ['#workvigor', '#workwear', '#safetygear', ...keywords.slice(0, 3).map((k) => `#${k}`)];
 
   return [
     {
@@ -199,25 +199,25 @@ function generateSocialPosts(pageSlug) {
     },
     {
       platform: 'tiktok',
-      content: `${hook} 馃憜 Full guide at workvigor.com${url}`,
+      content: `${hook} Full guide at workvigor.com${url}`,
       hashtags: hashtags.slice(0, 3),
       cta: 'Full guide in bio',
     },
     {
       platform: 'twitter',
-      content: `${hook}\n\n${title}\n\nRead 鈫?workvigor.com${url}\n\n${hashtags.slice(0, 3).join(' ')}`,
+      content: `${hook}\n\n${title}\n\nRead → workvigor.com${url}\n\n${hashtags.slice(0, 3).join(' ')}`,
       hashtags,
       cta: 'Read full guide',
     },
     {
       platform: 'pinterest',
-      content: `${title} u2014 Complete Guide\n\nworkvigor.com${url}`,
+      content: `${title} — Complete Guide\n\nworkvigor.com${url}`,
       hashtags,
       cta: 'Save for later',
     },
     {
       platform: 'reddit',
-      content: `**${title}**\n\nI've been testing different ${keywords.slice(0, 3).join(', ')} in real conditions.\n\n${hook.replace(':', '.')}\n\nFull breakdown: https://workvigor.com${url}`,
+      content: `**${title}**\n\nI've been comparing different ${keywords.slice(0, 3).join(', ')} for a crew program.\n\n${hook.replace(':', '.')}\n\nFull breakdown: https://workvigor.com${url}`,
       hashtags: [],
       cta: 'Full breakdown',
     },
@@ -232,11 +232,11 @@ function toMarkdown(tasks) {
   const lines = ['# SEO Tasks\n', `Generated: ${new Date().toISOString()}\n`];
   if (tasks.high?.length) {
     lines.push('## High Priority\n');
-    for (const t of tasks.high) lines.push(`- **[${t.type}]** ${t.page} u2014 ${t.action}\n`);
+    for (const t of tasks.high) lines.push(`- **[${t.type}]** ${t.page} — ${t.action}\n`);
   }
   if (tasks.medium?.length) {
     lines.push('## Medium Priority\n');
-    for (const t of tasks.medium) lines.push(`- **[${t.type}]** ${t.page} u2014 ${t.action}\n`);
+    for (const t of tasks.medium) lines.push(`- **[${t.type}]** ${t.page} — ${t.action}\n`);
   }
   return lines.join('\n');
 }

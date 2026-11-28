@@ -11,12 +11,14 @@ const headerData = {
     links: (entry?.links ?? []).map((l: { text?: string; href?: string }) => ({ text: l?.text, href: l?.href })),
   })) ?? [
     {
-      text: 'Products',
+      text: 'Shop',
       links: [
-        { text: 'All Products', href: getPermalink(PRODUCT_LIST) },
-        { text: 'RIB Boats', href: getPermalink('/rib-boats') },
-        { text: 'Inflatable Boats', href: getPermalink('/inflatable-boats') },
-        { text: 'Accessories', href: getPermalink('/accessory') },
+        { text: 'Shop All', href: getPermalink(PRODUCT_LIST) },
+        { text: 'Men', href: getPermalink('/men') },
+        { text: 'Women', href: getPermalink('/women') },
+        { text: 'High Visibility', href: getPermalink('/high-visibility') },
+        { text: 'Flame Resistance', href: getPermalink('/flame-resistance') },
+        { text: 'Accessories', href: getPermalink('/accessories') },
       ],
     },
   ],
@@ -30,12 +32,14 @@ export { headerData };
 export const footerData = {
   links: navData?.footer?.links ?? [
     {
-      title: 'Products',
+      title: 'Shop',
       links: [
-        { text: 'All Products', href: getPermalink(PRODUCT_LIST) },
-        { text: 'RIB Boats', href: getPermalink('/rib-boats') },
-        { text: 'Inflatable Boats', href: getPermalink('/inflatable-boats') },
-        { text: 'Accessories', href: getPermalink('/accessory') },
+        { text: 'Shop All', href: getPermalink(PRODUCT_LIST) },
+        { text: 'Men', href: getPermalink('/men') },
+        { text: 'Women', href: getPermalink('/women') },
+        { text: 'High Visibility', href: getPermalink('/high-visibility') },
+        { text: 'Flame Resistance', href: getPermalink('/flame-resistance') },
+        { text: 'Accessories', href: getPermalink('/accessories') },
       ],
     },
   ],

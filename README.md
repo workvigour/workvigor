@@ -113,7 +113,7 @@ All pages are pre-rendered at build time (pure SSG, no SSR adapter). API Workers
 - **Cloudflare Turnstile** verification when `TURNSTILE_SECRET_KEY` is set
 - **Rate limit:** 5 submissions / IP / hour via D1 `rate_limit` table (HTTP 429 + Retry-After)
 - Submission stored in D1 `inquiry`; Resend email with `Reply-To` = submitter
-- **Secrets:** `CONTACT_RESEND_API_KEY`, `CONTACT_EMAIL_TO`, `CONTACT_FROM_EMAIL`, `TURNSTILE_SECRET_KEY`
+- **Secrets:** `CONTACT_RESEND_API_KEY`, `CONTACT_EMAIL_TO`, `CONTACT_FROM_EMAIL`, `TURNSTILE_SECRET_KEY` (+ optional `CONTACT_FROM_NAME`, defaults to "Workvigor Contact")
 
 ### 3.2 ai-worker (`workvigor-ai`)
 
@@ -130,7 +130,7 @@ All pages are pre-rendered at build time (pure SSG, no SSR adapter). API Workers
 - GitHub CRUD for the CMS (`list/read/create/update/delete/publish`); content edits target a `draft` branch
 - Inquiries read/export (CSV formula-injection safe) + R2 attachment streaming
 - **Vars:** `GITHUB_OWNER=workvigour`, `GITHUB_REPO=workvigor`, `BETTER_AUTH_URL`
-- **Secrets:** `BETTER_AUTH_SECRET`, `SESSION_SECRET`, `GITHUB_TOKEN`, `ADMIN_EMAILS`, `GOOGLE_CLIENT_ID/SECRET`, `TURNSTILE_SECRET_KEY`
+- **Secrets:** `BETTER_AUTH_SECRET`, `GITHUB_TOKEN` (repo PAT fallback when no cookie token — set manually via `wrangler secret put`), `ADMIN_EMAILS`, `GOOGLE_CLIENT_ID/SECRET`, `TURNSTILE_SECRET_KEY`
 
 ### 3.4 news-worker (`workvigor-news`)
 
@@ -142,6 +142,7 @@ All pages are pre-rendered at build time (pure SSG, no SSR adapter). API Workers
 
 - **Route:** `workvigor.com/api/automation/*` — **Cron:** daily `0 2 * * *`
 - D1 cleanup (expired sessions + `rate_limit` rows), GEO pipeline (rules/score), IndexNow, task export
+- **Optional secrets** (set manually via `wrangler secret put`; features self-disable when absent): `GSC_CLIENT_ID`, `GSC_CLIENT_SECRET`, `GSC_REFRESH_TOKEN`, `GSC_SITE_URL` (Google Search Console analytics), `INDEXNOW_KEY`, `CLEANUP_TOKEN`
 
 ### 3.6 Worker Constraints
 
@@ -182,7 +183,84 @@ All Workers must stay **under 3 MB** (uncompressed code + static assets). Load d
 | `r2-prune.yml`                | Manual         | R2 orphan prune (`plan` / `apply`)                                                                                                                   |
 | `cloudflare-www-redirect.yml` | Manual         | `www` → apex 301 ruleset                                                                                                                             |
 
-**Required Secrets:** `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_ZONE_ID`, `CF_PROD_D1_ID`, `TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY`, `RESEND_API_KEY`, `CONTACT_EMAIL_TO`, `BETTER_AUTH_SECRET`, `ADMIN_EMAILS`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`.
+### 4.1 GitHub Repository Secrets
+
+All secrets below must exist under **Settings → Secrets and variables → Actions**. `deploy.yml` skips its Cloudflare steps gracefully when a secret is missing; the build still succeeds but nothing is published.
+
+**Required for deploy (`deploy.yml`):**
+
+| Secret                  | Consumed as                                         | Notes                                                                     |
+| ----------------------- | --------------------------------------------------- | ------------------------------------------------------------------------- |
+| `CLOUDFLARE_API_TOKEN`  | wrangler env + R2 upload script                     | Cloudflare API token — permissions in §4.3                                |
+| `CLOUDFLARE_ACCOUNT_ID` | wrangler env                                        | Cloudflare account ID (hex)                                               |
+| `CLOUDFLARE_ZONE_ID`    | cache purge + www-redirect workflow                 | Zone ID of `workvigor.com`; unset ⇒ edge cache purge is skipped (warning) |
+| `CF_PROD_D1_ID`         | sed-injected into all `wrangler.toml` + D1 commands | D1 database ID of `workvigor-db`                                          |
+| `TURNSTILE_SITE_KEY`    | build env `PUBLIC_TURNSTILE_SITE_KEY`               | Turnstile sitekey (also used by `ci.yml` + `seo-gate.yml` builds)         |
+| `TURNSTILE_SECRET_KEY`  | worker secret (contact + admin)                     | Turnstile secret key                                                      |
+| `RESEND_API_KEY`        | worker secret `CONTACT_RESEND_API_KEY` (contact)    | Resend API key                                                            |
+| `CONTACT_EMAIL_TO`      | worker secret (contact)                             | Notification inbox, comma-separated                                       |
+| `CONTACT_FROM_EMAIL`    | worker secret (contact)                             | Verified Resend sender                                                    |
+| `BETTER_AUTH_SECRET`    | worker secret (admin)                               | Session signing key (`openssl rand -base64 32`)                           |
+| `ADMIN_EMAILS`          | worker secret (admin)                               | Comma-separated admin accounts (role source of truth)                     |
+| `GOOGLE_CLIENT_ID`      | worker secret (admin)                               | Google OAuth client for admin login                                       |
+| `GOOGLE_CLIENT_SECRET`  | worker secret (admin)                               | Google OAuth client secret                                                |
+| `REINDEX_TOKEN`         | worker secret (ai) + `ai-index.yml`                 | Shared bearer token gating `POST /api/reindex`                            |
+
+**Optional:**
+
+| Secret                        | Used by                       | Notes                                                                                                                                                                                                                         |
+| ----------------------------- | ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `CLOUDFLARE_RULES_TOKEN`      | `cloudflare-www-redirect.yml` | Dedicated token with Single Redirects Edit + DNS Read; falls back to `CLOUDFLARE_API_TOKEN`                                                                                                                                   |
+| `CONTACT_FROM_NAME`           | contact-worker                | Sender display name; defaults to "Workvigor Contact". **Not synced by deploy** — set via `wrangler secret put` if needed                                                                                                      |
+| `GITHUB_TOKEN` (admin-worker) | admin-worker GitHub CRUD      | Fine-grained PAT (contents r/w on `workvigour/workvigor`). **Not synced by deploy** — set via `wrangler secret put GITHUB_TOKEN -c workers/admin-worker/wrangler.toml`; used only as fallback when no cookie token is present |
+
+### 4.2 Worker Runtime Secrets & Vars
+
+Secrets are pushed by `deploy.yml` via one `wrangler secret bulk` per worker (empty values are filtered out). Anything **not** listed there must be set manually.
+
+| Worker                 | Secrets (synced by deploy)                                                                               | Manual secrets                                                                                                            | Non-secret vars (`wrangler.toml`)                                                                                       |
+| ---------------------- | -------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| `workvigor-contact`    | `CONTACT_RESEND_API_KEY`, `CONTACT_EMAIL_TO`, `CONTACT_FROM_EMAIL`, `TURNSTILE_SECRET_KEY`               | `CONTACT_FROM_NAME` (optional)                                                                                            | D1 `DB`, R2 `DATA_BUCKET`                                                                                               |
+| `workvigor-admin`      | `BETTER_AUTH_SECRET`, `ADMIN_EMAILS`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `TURNSTILE_SECRET_KEY` | `GITHUB_TOKEN` (optional fallback)                                                                                        | `GITHUB_OWNER=workvigour`, `GITHUB_REPO=workvigor`, `BETTER_AUTH_URL=https://workvigor.com`, D1 `DB`, R2 `DATA_BUCKET`  |
+| `workvigor-ai`         | `REINDEX_TOKEN`                                                                                          | —                                                                                                                         | `SITE_ORIGIN`, `INDEX_LOCALES=en,de,es` (Workers Free vector budget), `AI`, `VECTORIZE` (ai-index-v2), R2 `DATA_BUCKET` |
+| `workvigor-news`       | —                                                                                                        | —                                                                                                                         | D1 `DB`, R2 `DATA_BUCKET`                                                                                               |
+| `workvigor-automation` | —                                                                                                        | `GSC_CLIENT_ID`, `GSC_CLIENT_SECRET`, `GSC_REFRESH_TOKEN`, `GSC_SITE_URL`, `INDEXNOW_KEY`, `CLEANUP_TOKEN` (all optional) | `INDEXNOW_HOST=workvigor.com`, `INDEXNOW_KEY_LOCATION`, D1 `DB`, R2 `DATA_BUCKET`                                       |
+
+All five workers share the D1 database `workvigor-db` (ID injected from `CF_PROD_D1_ID` at deploy time) and the R2 bucket `workvigor-data`.
+
+### 4.3 CLOUDFLARE_API_TOKEN Permissions
+
+Create under **My Profile → API Tokens → Create Token (Custom)**. Zone Resources: _Include → Specific zone → workvigor.com_.
+
+| Scope                  | Permission         | Level | Needed for                                                                                                            |
+| ---------------------- | ------------------ | ----- | --------------------------------------------------------------------------------------------------------------------- |
+| Account                | Workers R2 Storage | Edit  | R2 upload + bucket CORS (`deploy.yml`), orphan list/delete (`r2-prune.yml`)                                           |
+| Account                | Cloudflare Pages   | Edit  | `wrangler pages deploy` (project `workvigor`)                                                                         |
+| Account                | Workers Scripts    | Edit  | Deploying the 5 Workers                                                                                               |
+| Account                | D1                 | Edit  | `wrangler d1 migrations apply` + `execute` (news seed)                                                                |
+| Account                | Vectorize          | Edit  | `wrangler vectorize create` / index ensure (`deploy.yml`, `ai-index.yml`)                                             |
+| Account                | Account Settings   | Read  | wrangler account resolution                                                                                           |
+| Zone (`workvigor.com`) | Workers Routes     | Edit  | Zone routes attached on Worker deploy                                                                                 |
+| Zone (`workvigor.com`) | Cache Purge        | Purge | Edge cache purge after deploy (`/zones/{id}/purge_cache`)                                                             |
+| Zone (`workvigor.com`) | Zone               | Read  | Zone-ID resolution                                                                                                    |
+| Zone (`workvigor.com`) | Single Redirects   | Edit  | **Optional** — only when `CLOUDFLARE_RULES_TOKEN` is unset and `cloudflare-www-redirect.yml` falls back to this token |
+| Zone (`workvigor.com`) | DNS                | Read  | **Optional** — `www` CNAME proxy check in `cloudflare-www-redirect.yml` (skipped without it)                          |
+
+`ci.yml` and `seo-gate.yml` never touch the Cloudflare API (build + dry-run bundles only). `r2-prune.yml` needs Workers R2 Storage only (plan = Read is enough, apply = Edit).
+
+### 4.4 Other Configuration Parameters (non-secret)
+
+| Item                     | Value / Source                                                                  |
+| ------------------------ | ------------------------------------------------------------------------------- |
+| Cloudflare Pages project | `workvigor` (Direct Upload, `dist/`)                                            |
+| D1 database              | `workvigor-db` (migrations in `migrations/`)                                    |
+| R2 buckets               | `workvigor-assets` (served at `assets.workvigor.com`), `workvigor-data`         |
+| Vectorize index          | `ai-index-v2` — 1024-dim cosine, locales limited by `INDEX_LOCALES`             |
+| Workers AI models        | `bge-m3` (embeddings), `llama-3.2-3b-instruct` (chat) via `AI` binding          |
+| Resend                   | Domain `workvigor.com` verified; sender `CONTACT_FROM_EMAIL`                    |
+| Cloudflare Turnstile     | Widget bound to `workvigor.com`                                                 |
+| Google OAuth client      | Authorized origin `https://workvigor.com`, redirect `/api/auth/callback/google` |
+| IndexNow key             | Host `workvigor.com`, key file at `INDEXNOW_KEY_LOCATION` (optional)            |
 
 ---
 

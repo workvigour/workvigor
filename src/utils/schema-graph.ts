@@ -8,7 +8,7 @@
  *     实体被拆成互不相认的碎片，Google 与 AI 引擎都难以合并成一个知识实体。
  *  2. knowsAbout 里有两条被字符串管道破坏的值：
  *       " certified manufacturing"（ISO 9001 丢了）
- *       "CE  inflatable boat compliance"（中间标准号丢了）
+ *       "CE  compliance"（中间标准号丢了）
  *     与 P0 的箭头污染是同一类根因：替换脚本吃掉了 token。
  *  3. /products/ /supboard/ /compare/ /testimonials/ 等列表页完全没有
  *     ItemList / CollectionPage / BreadcrumbList，只继承了全局 Organization。

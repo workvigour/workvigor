@@ -253,7 +253,7 @@ const AI_TOP_SECTIONS = [
 
 function main() {
   if (!existsSync(DIST)) {
-    console.error('[sitemaps] dist/ not found 鈥?run after astro build');
+    console.error('[sitemaps] dist/ not found —?run after astro build');
     process.exit(1);
   }
 
@@ -280,12 +280,7 @@ function main() {
   writeFileSync(path.join(PUBLIC, 'sitemap-products.xml'), productsXml);
 
   // 单一 sitemap 入口（robots.txt 指向 sitemap-index.xml；gate 汇总时跳过 sitemapindex）
-  const INDEX_FILES = [
-    'sitemap-entity.xml',
-    'ai-sitemap.xml',
-    'knowledge-sitemap.xml',
-    'sitemap-products.xml',
-  ];
+  const INDEX_FILES = ['sitemap-entity.xml', 'ai-sitemap.xml', 'knowledge-sitemap.xml', 'sitemap-products.xml'];
   const indexXml =
     `<?xml version="1.0" encoding="UTF-8"?>\n` +
     `<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +

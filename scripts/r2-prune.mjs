@@ -33,7 +33,7 @@
  *                 renders, the `images/images/` double prefix) — deleting it
  *                 loses nothing, the repo still holds the source.
  *   stale-unique  no local copy anywhere: the bucket is the only place it exists
- *                 (the old inflatable colour PNGs, the df540-coaster renders).
+ *                 (legacy renders and colour variants with no repo copy).
  *                 Deleting that is data loss, so it needs --include-stale.
  * --apply and --check both act on the selected scope, so `--check` after a
  * redundant-only apply still reports the stale-unique ones if they exist.

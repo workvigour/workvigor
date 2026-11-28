@@ -11,7 +11,7 @@ name: R2 orphan prune
 #   redundant  a local file with the canonical name exists — deleting loses
 #              nothing. This is what `apply` does by default.
 #   all        also the stale-unique objects, whose only copy is the bucket
-#              (the old inflatable colour PNGs, the df540-coaster renders).
+#              (legacy renders and colour variants with no repo copy).
 #              Deleting those is data loss and has to be asked for.
 #
 # The token needs `Workers R2 Storage Read` to plan and `... Write` to apply.

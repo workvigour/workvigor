@@ -46,11 +46,6 @@
   "quality": {
     "defectFreeRate": "",
     "defectFreeRateNote": "",
-    "pressureTest": {
-      "multiplier": "",
-      "holdHours": "",
-      "full": ""
-    },
     "samplingStandard": "",
     "testCoverage": ""
   },
@@ -58,12 +53,10 @@
   "certifications": [],
 
   "commercial": {
-    "moqSupKayak": "",
-    "moqRib": "",
+    "moq": "",
     "samplingLeadTimeDays": "",
     "productionLeadTimeDays": "",
-    "warrantyBoat": "Product quality guaranteed against manufacturing defects",
-    "warrantySup": "Product quality guaranteed against manufacturing defects",
+    "warranty": "Product quality guaranteed against manufacturing defects",
     "warrantyNote": "Workvigor products are guaranteed against manufacturing defects"
   },
 
