@@ -183,6 +183,18 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
 
+      # The five parallel `wrangler deploy` processes each auto-provision missing
+      # bindings; when the R2 data bucket did not exist yet they raced to create
+      # it and the losers aborted with code 10004 (bucket already exists, and you
+      # own it), failing 3/5 worker deploys. Create it once up front so no deploy
+      # tries to provision it.
+      - name: Ensure R2 data bucket exists
+        if: steps.guard.outputs.enabled == 'true'
+        run: npx wrangler r2 bucket create workvigor-data || echo "[r2] bucket 'workvigor-data' already exists — continuing"
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
       - name: Deploy Workers
         if: steps.guard.outputs.enabled == 'true'
         run: npm run deploy:workers
