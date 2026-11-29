@@ -1,0 +1,54 @@
+hero:
+  tagline: 'Hazard Guide'
+  title: 'Arc Flash Protection'
+  subtitle: 'An arc flash is an electrical explosion that releases extreme heat, intense light and a powerful blast. Arc-rated (AR) and flame resistant clothing is the last line of defense for electrical workers.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Workvigor flame resistant knit henley for arc flash protection'
+
+sections:
+  - tagline: 'The hazard'
+    heading: 'What happens during an arc flash'
+    paragraphs:
+      - 'An arc flash occurs when electric current passes through the air between conductors, or from a conductor to the ground. It can be triggered by equipment failure, accidental contact or other faults in an electrical system.'
+      - 'The resulting event produces extreme heat, intense light and a pressure wave — capable of causing severe burns and other injuries in a fraction of a second. Non-flame-resistant clothing can ignite and melt onto the skin, turning the garment itself into a hazard.'
+    points:
+      - 'Extreme heat and arc energy cause burns before a worker can react'
+      - 'Everyday synthetics can melt, drip and worsen burn injuries'
+      - 'Arc-rated garments do not ignite and help limit burn severity'
+  - tagline: 'Standards'
+    heading: 'PPE categories per NFPA 70E'
+    paragraphs:
+      - 'The NFPA 70E standard categorizes PPE by arc rating — the maximum incident energy (cal/cm²) a garment can withstand before the onset of a second-degree burn.'
+    points:
+      - 'Category 1 — minimum arc rating 4 cal/cm²: arc-rated shirt and pants, arc-rated face shield'
+      - 'Category 2 — minimum arc rating 8 cal/cm²: arc-rated long-sleeve shirt and pants, face shield or arc-rated hood'
+      - 'Category 3 — minimum arc rating 25 cal/cm²: arc-rated suit, hood, gloves and additional protective clothing as necessary'
+      - 'Category 4 — minimum arc rating 40 cal/cm²: full arc-rated suit, hood, gloves and other protective clothing'
+
+cards:
+  title: 'Essential arc flash PPE'
+  subtitle: 'A complete arc flash kit protects the whole body, not just the torso.'
+  items:
+    - title: 'Arc-rated clothing'
+      description: 'Shirts, pants, coveralls and suits made from flame resistant materials, rated to withstand arc energy without igniting.'
+      icon: 'tabler:shirt'
+    - title: 'Face and head protection'
+      description: 'An arc-rated face shield or hood shields the face and eyes from the intense light and heat of the arc.'
+      icon: 'tabler:face-mask'
+    - title: 'Hand protection'
+      description: 'Rubber insulating gloves with leather protectors guard against electrical shock and burns.'
+      icon: 'tabler:hand-stop'
+    - title: 'Foot and hearing protection'
+      description: 'Leather footwear protects against electrical hazards and burns; earplugs or earmuffs protect against blast noise.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'FR workwear for arc flash environments'
+  subtitle: 'Flame resistant shirts, henleys, pants and outerwear from the Workvigor catalog.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Specifying arc-rated workwear for your crew?'
+  subtitle: 'Share your incident energy analysis or job scope and we will help you match fabrics, arc ratings and styles to the task.'
+  button: 'Talk to our team'

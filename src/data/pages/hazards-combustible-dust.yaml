@@ -1,0 +1,52 @@
+hero:
+  tagline: 'Hazard Guide'
+  title: 'Combustible Dust Protection'
+  subtitle: 'Fine particles of metal, wood, coal, plastic, sugar or flour can ignite and explode when dispersed in air. Where combustible dust is present, flame resistant clothing is essential PPE.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Workvigor flame resistant henley for combustible dust environments'
+
+sections:
+  - tagline: 'The hazard'
+    heading: 'Why dust is explosive'
+    paragraphs:
+      - 'Combustible dust refers to fine particles of solid material that can ignite and explode when dispersed in the air under certain conditions. These particles come from a wide range of materials — metals, wood, coal, plastics and even food products like sugar and flour.'
+      - 'Dust explosions are extremely dangerous: they cause injuries, fatalities and major property damage. Engineering controls come first, but when an event occurs, the worker''s clothing is the final barrier. A garment that ignites or melts turns a momentary event into severe burns.'
+    points:
+      - 'Any finely divided organic or metal material can fuel an explosion'
+      - 'A primary explosion can suspend more dust and trigger secondary blasts'
+      - 'FR and AR garments resist ignition and self-extinguish'
+  - tagline: 'The protection'
+    heading: 'PPE for combustible dust environments'
+    paragraphs:
+      - 'Where there is risk of flash fire or explosion from combustible dust, workers need flame resistant (FR) clothing made from materials that resist ignition and self-extinguish — commonly inherent or treated fabrics such as Nomex or Kevlar blends.'
+      - 'Where arc flash and combustible dust risks overlap — for example in electric utility or processing plants — arc-rated (AR) clothing tested to withstand arc flash incidents adds another layer of protection against an ignition source that can also trigger a dust event.'
+    points:
+      - 'FR clothing protects against the thermal hazard of a dust explosion'
+      - 'AR clothing where arc flash and dust hazards overlap'
+      - 'Respiratory and face protection prevents inhalation of airborne dust'
+      - 'FR gloves, footwear and head protection complete the kit'
+
+cards:
+  title: 'Head-to-toe dust protection'
+  subtitle: 'Thermal protection plus dust exclusion.'
+  items:
+    - title: 'FR clothing'
+      description: 'Shirts, pants and coveralls from self-extinguishing fabrics such as Nomex and Kevlar blends.'
+      icon: 'tabler:flame'
+    - title: 'Respiratory and face protection'
+      description: 'Dust masks and face coverings prevent inhalation of combustible dust particles in high-concentration areas.'
+      icon: 'tabler:face-mask'
+    - title: 'Head, hand and foot protection'
+      description: 'Hard hats, FR hoods with protective shields, FR gloves and slip-resistant boots for overhead hazards and handling tasks.'
+      icon: 'tabler:helmet'
+
+related_products:
+  title: 'FR workwear for dust-hazard environments'
+  subtitle: 'Flame resistant garments from the Workvigor catalog for processing, wood, metals and food production.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Managing combustible dust risk?'
+  subtitle: 'Tell us which materials your crew handles and we will help you specify FR clothing and accessories for the environment.'
+  button: 'Talk to our team'

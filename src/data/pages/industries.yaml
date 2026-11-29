@@ -1,0 +1,36 @@
+hero:
+  tagline: 'Industry Solutions'
+  title: 'Workwear by Industry'
+  subtitle: 'From general industry floors to laboratories, electric utility crews and oil and gas sites — each industry puts different demands on workwear. These guides map the hazards to the garments.'
+  image:
+    src: /images/workvigor/products/workvigor-men-pants-wmp1-1.webp
+    alt: 'Workvigor men workwear pants for general industry'
+
+guides_intro:
+  heading: 'Match the garment to the job'
+  description: 'The same catalog serves very different jobs. These guides describe the PPE priorities of each industry and which Workvigor categories answer them.'
+
+related_guides_title: 'Related industry guides'
+
+guides:
+  - title: 'General Industry'
+    description: 'Physical hazards, chemical safety, biological exposure, respiratory protection and OSHA compliance for everyday industrial work.'
+    href: '/industries/general-industry'
+    icon: 'tabler:building-factory-2'
+  - title: 'Laboratories & Material Handling'
+    description: 'Lab coats and gloves against chemical splashes, biological safety, radiological protection and mechanical hazards in labs and warehouses.'
+    href: '/industries/laboratories-material-handling'
+    icon: 'tabler:flask'
+  - title: 'Electric Utility'
+    description: 'Insulated gloves, arc flash suits and FR clothing that protect lineworkers and electricians from shock, arc flash and burns.'
+    href: '/industries/electric-utility'
+    icon: 'tabler:bolt'
+  - title: 'Oil & Gas'
+    description: 'FR clothing, high visibility, chemical resistance and anti-static garments for drilling, refining and production operations.'
+    href: '/industries/oil-gas'
+    icon: 'tabler:gas-station'
+
+cta:
+  title: 'Your industry not listed?'
+  subtitle: 'The Workvigor catalog serves construction, logistics, healthcare, hospitality and many other trades. Tell us what your crew does and we will point you to the right styles.'
+  button: 'Talk to our team'

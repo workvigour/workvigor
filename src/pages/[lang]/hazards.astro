@@ -1,0 +1,34 @@
+---
+export const prerender = true;
+
+import Layout from '~/layouts/PageLayout.astro';
+import HubPage from '~/components/pages/HubPage.astro';
+import { setPageContentData, getPageContent } from '~/i18n/page-content';
+import { localizePageTitle, localizePageDescription } from '~/i18n/page-title';
+import { languages } from '~/i18n/config';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+import __pageData from '~/i18n/generated/pages/hazards.ts';
+
+export async function getStaticPaths() {
+  return Object.keys(languages).map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+const t = (key: string) => getUiForLang(lang)?.[key] || '';
+setPageContentData(__pageData);
+const page = getPageContent(lang, 'hazards');
+
+const metadata = {
+  title: localizePageTitle(page, 'Workplace Hazard Guides | Workvigor'),
+  description: localizePageDescription(
+    page,
+    'Practical guides to workplace hazards — arc flash, flash fire, combustible dust, chemical splashes, molten metals and low visibility — and the workwear that protects against them.'
+  ),
+};
+
+const crumbs = [{ name: t('nav.home') || 'Home', href: `/${lang}/` }, { name: 'Hazard Guides' }];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <HubPage lang={lang} page={page} />
+</Layout>

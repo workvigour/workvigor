@@ -1,0 +1,51 @@
+hero:
+  tagline: 'Hazard Guide'
+  title: 'Flash Fire Protection'
+  subtitle: 'A flash fire is a sudden, intense fire fueled by a dispersed flammable substance. It lasts seconds but can cause severe burns — flame resistant (FR) clothing is what stands between a survivable event and a life-changing injury.'
+  image:
+    src: /images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp
+    alt: 'Workvigor flame resistant high visibility bib overalls for flash fire protection'
+
+sections:
+  - tagline: 'The hazard'
+    heading: 'What is a flash fire'
+    paragraphs:
+      - 'A flash fire is the sudden ignition of a mixture of air and a dispersed flammable substance — dust, flammable liquid vapor or gas. It is characterized by high temperature, short duration and a rapidly moving flame front.'
+      - 'Flash fires are a significant hazard in oil and gas, manufacturing and any environment where flammable materials are present. Because the flame front moves fast, survival often depends on what the worker is wearing: FR fabrics self-extinguish and do not continue to burn after the fire passes.'
+    points:
+      - 'High temperature, short duration, fast-moving flame front'
+      - 'Common in drilling, refining, chemical processing and manufacturing'
+      - 'FR garments self-extinguish instead of continuing to burn'
+  - tagline: 'Standards'
+    heading: 'NFPA 2112 and layering'
+    paragraphs:
+      - 'Look for garments that meet NFPA 2112, the standard that specifies performance requirements for FR garments used in areas at risk of flash fires. Layering multiplies protection: an FR base layer under FR outerwear, with the outermost layer also flame resistant, gives the wearer the best chance of walking away from an event.'
+    points:
+      - 'Choose garments certified to NFPA 2112 for flash fire environments'
+      - 'FR base layers add protection under FR outer garments'
+      - 'The outermost layer must also be flame resistant for maximum protection'
+      - 'FR balaclavas, hoods, gloves and boots protect the head, face and extremities'
+
+cards:
+  title: 'Building a flash fire kit'
+  subtitle: 'Protection is a system — every layer matters.'
+  items:
+    - title: 'FR clothing'
+      description: 'Coveralls, jackets, pants and shirts made from materials that self-extinguish when exposed to flame.'
+      icon: 'tabler:flame'
+    - title: 'FR layering'
+      description: 'FR base layers under FR outerwear for added thermal insulation without adding weight.'
+      icon: 'tabler:stack-2'
+    - title: 'Head and face protection'
+      description: 'FR balaclavas, face shields and hoods shield the face and head from the flame front.'
+      icon: 'tabler:face-mask'
+
+related_products:
+  title: 'FR workwear for flash fire environments'
+  subtitle: 'Flame resistant coveralls, shirts, pants and outerwear from the Workvigor catalog.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Dressing a crew for flash fire risk?'
+  subtitle: 'Tell us about your site, the fuels present and the tasks performed — we will help you build a compliant FR kit from base layer to outerwear.'
+  button: 'Talk to our team'

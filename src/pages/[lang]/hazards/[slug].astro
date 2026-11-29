@@ -1,0 +1,66 @@
+---
+export const prerender = true;
+
+import Layout from '~/layouts/PageLayout.astro';
+import GuidePage from '~/components/pages/GuidePage.astro';
+import { setPageContentData, getPageContent } from '~/i18n/page-content';
+import { localizePageTitle, localizePageDescription } from '~/i18n/page-title';
+import { languages } from '~/i18n/config';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+import __hubData from '~/i18n/generated/pages/hazards.ts';
+import __arcFlash from '~/i18n/generated/pages/hazards-arc-flash.ts';
+import __chemicalSplashes from '~/i18n/generated/pages/hazards-chemical-splashes.ts';
+import __combustibleDust from '~/i18n/generated/pages/hazards-combustible-dust.ts';
+import __flashFire from '~/i18n/generated/pages/hazards-flash-fire.ts';
+import __highVisibility from '~/i18n/generated/pages/hazards-high-visibility.ts';
+import __hazardousIndustries from '~/i18n/generated/pages/hazards-hazardous-industries.ts';
+import __moltenMetals from '~/i18n/generated/pages/hazards-molten-metals.ts';
+
+const SLUGS: Record<string, Record<string, any>> = {
+  'arc-flash': __arcFlash,
+  'chemical-splashes': __chemicalSplashes,
+  'combustible-dust': __combustibleDust,
+  'flash-fire': __flashFire,
+  'high-visibility': __highVisibility,
+  'hazardous-industries': __hazardousIndustries,
+  'molten-metals': __moltenMetals,
+};
+
+export async function getStaticPaths() {
+  // NOTE: getStaticPaths is hoisted by the Astro compiler and cannot reference
+  // frontmatter consts — keep the slug list inlined here and in sync with SLUGS.
+  const slugs = [
+    'arc-flash',
+    'chemical-splashes',
+    'combustible-dust',
+    'flash-fire',
+    'high-visibility',
+    'hazardous-industries',
+    'molten-metals',
+  ];
+  return Object.keys(languages).flatMap((lang) => slugs.map((slug) => ({ params: { lang, slug } })));
+}
+
+const { lang, slug } = Astro.params;
+const t = (key: string) => getUiForLang(lang)?.[key] || '';
+const pageName = `hazards-${slug}`;
+setPageContentData(SLUGS[slug] ?? {});
+setPageContentData(__hubData);
+const page = getPageContent(lang, pageName);
+const hub = getPageContent(lang, 'hazards');
+
+const metadata = {
+  title: localizePageTitle(page, `Hazard Guide | Workvigor`),
+  description: localizePageDescription(page, 'Workplace hazard guide from Workvigor.'),
+};
+
+const crumbs = [
+  { name: t('nav.home') || 'Home', href: `/${lang}/` },
+  { name: 'Hazard Guides', href: lang && lang !== 'en' ? `/${lang}/hazards/` : '/hazards/' },
+  { name: localizePageTitle(page, 'Guide') },
+];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <GuidePage lang={lang} page={page} hub={hub} currentHref={`/hazards/${slug}`} />
+</Layout>

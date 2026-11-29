@@ -1,0 +1,48 @@
+hero:
+  tagline: 'Safety Programs'
+  title: 'Workplace Hazard Guides'
+  subtitle: 'Practical guides to the hazards your crew faces every day — arc flash, flash fire, combustible dust, chemical splashes, molten metals and low visibility — and the workwear that helps protect against them.'
+  image:
+    src: /images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp
+    alt: 'Workvigor flame resistant high visibility waterproof bib overalls'
+
+guides_intro:
+  heading: 'Understand the hazard before you choose the garment'
+  description: 'Every hazard places different demands on fabric, construction and visibility. These guides explain what happens during each hazard event, which standards apply, and what to look for when specifying workwear for your team.'
+
+related_guides_title: 'Related hazard guides'
+
+guides:
+  - title: 'Arc Flash'
+    description: 'Electrical explosions produce extreme heat, intense light and a pressure blast. Learn how arc-rated (AR) clothing and NFPA 70E PPE categories protect electrical workers.'
+    href: '/hazards/arc-flash'
+    icon: 'tabler:bolt'
+  - title: 'Flash Fire'
+    description: 'A sudden, intense fire from ignited fuel-air mixtures. See why NFPA 2112 flame resistant (FR) garments are essential in oil and gas, chemical and manufacturing environments.'
+    href: '/hazards/flash-fire'
+    icon: 'tabler:flame'
+  - title: 'Combustible Dust'
+    description: 'Fine particles of metal, wood, coal, plastic or food can ignite and explode when dispersed in air. FR and arc-rated clothing is the last line of defense.'
+    href: '/hazards/combustible-dust'
+    icon: 'tabler:cloud-storm'
+  - title: 'Chemical Splashes'
+    description: 'Corrosive chemicals cause severe burns and eye damage in seconds. Chemical resistant coveralls, aprons, gloves and face protection keep skin and eyes protected.'
+    href: '/hazards/chemical-splashes'
+    icon: 'tabler:flask'
+  - title: 'Molten Metals'
+    description: 'Extreme temperatures, radiant heat, sparks and explosive reactions make foundry work among the most demanding. Heat resistant clothing and face protection are critical.'
+    href: '/hazards/molten-metals'
+    icon: 'tabler:temperature'
+  - title: 'High Visibility'
+    description: 'Workers near traffic, machinery and low-light operations need to be seen. Understand hi-vis garment classes and when each level of visibility is required.'
+    href: '/hazards/high-visibility'
+    icon: 'tabler:eye'
+  - title: 'Hazardous Industries'
+    description: 'An overview of FR and PPE selection across chemical manufacturing, oil and gas, and electrical utilities — where multiple hazards often overlap.'
+    href: '/hazards/hazardous-industries'
+    icon: 'tabler:alert-triangle'
+
+cta:
+  title: 'Not sure which hazard you are dressing for?'
+  subtitle: 'Tell us about the job site and the tasks your crew performs. Our team will help you match the right fabrics, standards and styles to the hazards on the ground.'
+  button: 'Talk to our team'
