@@ -174,15 +174,16 @@ All Workers must stay **under 3 MB** (uncompressed code + static assets). Load d
 
 ### CI/CD
 
-| Workflow                      | Trigger        | Steps                                                                                                                                                |
-| ----------------------------- | -------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `ci.yml`                      | Pull requests  | npm ci → `npm run check` → `npm run build` → worker dry-run bundles                                                                                  |
-| `deploy.yml`                  | Push to `main` | credential guard → npm ci → build → R2 upload → Pages deploy → D1 migrations + news seed → wrangler secret bulk → 5 worker deploys → CDN cache purge |
-| `ai-index.yml`                | Post-deploy    | Loops `POST /api/reindex` until done, smoke-tests `/api/ask`                                                                                         |
-| `seo-gate.yml`                | PR/push/cron   | Build-after SEO gate (`scripts/05_ci_gate.py`)                                                                                                       |
-| `r2-prune.yml`                | Manual         | R2 orphan prune (`plan` / `apply`)                                                                                                                   |
-| `r2-connect-domain.yml`       | Manual         | Attach `assets.workvigor.com` to the R2 bucket (`plan` / `apply` / `verify`)                                                                         |
-| `cloudflare-www-redirect.yml` | Manual         | `www` → apex 301 ruleset                                                                                                                             |
+| Workflow                           | Trigger        | Steps                                                                                                                                                |
+| ---------------------------------- | -------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `ci.yml`                           | Pull requests  | npm ci → `npm run check` → `npm run build` → worker dry-run bundles                                                                                  |
+| `deploy.yml`                       | Push to `main` | credential guard → npm ci → build → R2 upload → Pages deploy → D1 migrations + news seed → wrangler secret bulk → 5 worker deploys → CDN cache purge |
+| `ai-index.yml`                     | Post-deploy    | Loops `POST /api/reindex` until done, smoke-tests `/api/ask`                                                                                         |
+| `seo-gate.yml`                     | PR/push/cron   | Build-after SEO gate (`scripts/05_ci_gate.py`)                                                                                                       |
+| `r2-prune.yml`                     | Manual         | R2 orphan prune (`plan` / `apply`)                                                                                                                   |
+| `r2-connect-domain.yml`            | Manual         | Attach `assets.workvigor.com` to the R2 bucket (`plan` / `apply` / `verify`)                                                                         |
+| `cloudflare-www-redirect.yml`      | Manual         | `www` → apex 301 ruleset                                                                                                                             |
+| `cloudflare-email-obfuscation.yml` | Manual         | Zone Email Address Obfuscation toggle (`plan` / `apply` / `verify`, target `off`/`on`) — keeps contact emails plain text in the HTML                 |
 
 ### 4.0 One-time Cloudflare Provisioning Checklist
 
@@ -225,11 +226,12 @@ All secrets below must exist under **Settings → Secrets and variables → Acti
 
 **Optional:**
 
-| Secret                        | Used by                       | Notes                                                                                                                                                                                                                         |
-| ----------------------------- | ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `CLOUDFLARE_RULES_TOKEN`      | `cloudflare-www-redirect.yml` | Dedicated token with Single Redirects Edit + DNS Read; falls back to `CLOUDFLARE_API_TOKEN`                                                                                                                                   |
-| `CONTACT_FROM_NAME`           | contact-worker                | Sender display name; defaults to "Workvigor Contact". **Not synced by deploy** — set via `wrangler secret put` if needed                                                                                                      |
-| `GITHUB_TOKEN` (admin-worker) | admin-worker GitHub CRUD      | Fine-grained PAT (contents r/w on `workvigour/workvigor`). **Not synced by deploy** — set via `wrangler secret put GITHUB_TOKEN -c workers/admin-worker/wrangler.toml`; used only as fallback when no cookie token is present |
+| Secret                        | Used by                            | Notes                                                                                                                                                                                                                         |
+| ----------------------------- | ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `CLOUDFLARE_RULES_TOKEN`      | `cloudflare-www-redirect.yml`      | Dedicated token with Single Redirects Edit + DNS Read; falls back to `CLOUDFLARE_API_TOKEN`                                                                                                                                   |
+| `CLOUDFLARE_SETTINGS_TOKEN`   | `cloudflare-email-obfuscation.yml` | Dedicated token with Zone Settings Edit (+ Cache Purge); falls back to `CLOUDFLARE_API_TOKEN`                                                                                                                                 |
+| `CONTACT_FROM_NAME`           | contact-worker                     | Sender display name; defaults to "Workvigor Contact". **Not synced by deploy** — set via `wrangler secret put` if needed                                                                                                      |
+| `GITHUB_TOKEN` (admin-worker) | admin-worker GitHub CRUD           | Fine-grained PAT (contents r/w on `workvigour/workvigor`). **Not synced by deploy** — set via `wrangler secret put GITHUB_TOKEN -c workers/admin-worker/wrangler.toml`; used only as fallback when no cookie token is present |
 
 ### 4.2 Worker Runtime Secrets & Vars
 
@@ -249,19 +251,20 @@ All five workers share the D1 database `workvigor-db` (ID injected from `CF_PROD
 
 Create under **My Profile → API Tokens → Create Token (Custom)**. Zone Resources: _Include → Specific zone → workvigor.com_.
 
-| Scope                  | Permission         | Level | Needed for                                                                                                            |
-| ---------------------- | ------------------ | ----- | --------------------------------------------------------------------------------------------------------------------- |
-| Account                | Workers R2 Storage | Edit  | R2 upload + bucket CORS (`deploy.yml`), orphan list/delete (`r2-prune.yml`)                                           |
-| Account                | Cloudflare Pages   | Edit  | `wrangler pages deploy` (project `workvigor`)                                                                         |
-| Account                | Workers Scripts    | Edit  | Deploying the 5 Workers                                                                                               |
-| Account                | D1                 | Edit  | `wrangler d1 migrations apply` + `execute` (news seed)                                                                |
-| Account                | Vectorize          | Edit  | `wrangler vectorize create` / index ensure (`deploy.yml`, `ai-index.yml`)                                             |
-| Account                | Account Settings   | Read  | wrangler account resolution                                                                                           |
-| Zone (`workvigor.com`) | Workers Routes     | Edit  | Zone routes attached on Worker deploy                                                                                 |
-| Zone (`workvigor.com`) | Cache Purge        | Purge | Edge cache purge after deploy (`/zones/{id}/purge_cache`)                                                             |
-| Zone (`workvigor.com`) | Zone               | Read  | Zone-ID resolution                                                                                                    |
-| Zone (`workvigor.com`) | Single Redirects   | Edit  | **Optional** — only when `CLOUDFLARE_RULES_TOKEN` is unset and `cloudflare-www-redirect.yml` falls back to this token |
-| Zone (`workvigor.com`) | DNS                | Read  | **Optional** — `www` CNAME proxy check in `cloudflare-www-redirect.yml` (skipped without it)                          |
+| Scope                  | Permission         | Level | Needed for                                                                                                                    |
+| ---------------------- | ------------------ | ----- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Account                | Workers R2 Storage | Edit  | R2 upload + bucket CORS (`deploy.yml`), orphan list/delete (`r2-prune.yml`)                                                   |
+| Account                | Cloudflare Pages   | Edit  | `wrangler pages deploy` (project `workvigor`)                                                                                 |
+| Account                | Workers Scripts    | Edit  | Deploying the 5 Workers                                                                                                       |
+| Account                | D1                 | Edit  | `wrangler d1 migrations apply` + `execute` (news seed)                                                                        |
+| Account                | Vectorize          | Edit  | `wrangler vectorize create` / index ensure (`deploy.yml`, `ai-index.yml`)                                                     |
+| Account                | Account Settings   | Read  | wrangler account resolution                                                                                                   |
+| Zone (`workvigor.com`) | Workers Routes     | Edit  | Zone routes attached on Worker deploy                                                                                         |
+| Zone (`workvigor.com`) | Cache Purge        | Purge | Edge cache purge after deploy (`/zones/{id}/purge_cache`)                                                                     |
+| Zone (`workvigor.com`) | Zone               | Read  | Zone-ID resolution                                                                                                            |
+| Zone (`workvigor.com`) | Single Redirects   | Edit  | **Optional** — only when `CLOUDFLARE_RULES_TOKEN` is unset and `cloudflare-www-redirect.yml` falls back to this token         |
+| Zone (`workvigor.com`) | DNS                | Read  | **Optional** — `www` CNAME proxy check in `cloudflare-www-redirect.yml` (skipped without it)                                  |
+| Zone (`workvigor.com`) | Zone Settings      | Edit  | **Optional** — only when `CLOUDFLARE_SETTINGS_TOKEN` is unset and `cloudflare-email-obfuscation.yml` falls back to this token |
 
 `ci.yml` and `seo-gate.yml` never touch the Cloudflare API (build + dry-run bundles only). `r2-prune.yml` needs Workers R2 Storage only (plan = Read is enough, apply = Edit).
 

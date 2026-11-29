@@ -1,0 +1,93 @@
+name: Cloudflare email obfuscation
+
+# Toggles the zone-level Cloudflare "Email Address Obfuscation" (Scrape Shield)
+# setting for workvigor.com through the Zone Settings API.
+#
+# Why: with the setting on, Cloudflare rewrites every visible email in the HTML
+# into `[email protected]` + a JS decoder, so the contact email is not plain
+# text in the page source. The brand wants info@workvigor.com visible without
+# obfuscation.
+#
+# The token needs `Zone > Zone Settings > Edit`; the cache purge additionally
+# uses `Zone > Cache Purge > Purge` and is skipped with a warning when the
+# permission is missing.
+#
+# A dedicated `CLOUDFLARE_SETTINGS_TOKEN` secret is used when present, so the
+# broad deploy token does not need to carry zone-settings permissions;
+# otherwise the step falls back to `CLOUDFLARE_API_TOKEN`.
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'plan = show the current setting only, apply = set it (purges cache), verify = fail unless it matches'
+        type: choice
+        options:
+          - plan
+          - apply
+          - verify
+        default: plan
+      value:
+        description: 'Target value for the Email Address Obfuscation setting'
+        type: choice
+        options:
+          - 'off'
+          - 'on'
+        default: 'off'
+
+concurrency:
+  group: cloudflare-email-obfuscation
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  email-obfuscation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Check for Cloudflare credentials
+        id: guard
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_SETTINGS_TOKEN || secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          if [ -n "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "::error::Neither CLOUDFLARE_SETTINGS_TOKEN nor CLOUDFLARE_API_TOKEN is set."
+          fi
+
+      - name: Email obfuscation (${{ inputs.mode }} → ${{ inputs.value }})
+        if: steps.guard.outputs.enabled == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_SETTINGS_TOKEN || secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ZONE_ID: ${{ secrets.CLOUDFLARE_ZONE_ID || '' }}
+          CF_EMAIL_OBFUSCATION: ${{ inputs.value }}
+        run: node scripts/cloudflare-email-obfuscation.mjs --${{ inputs.mode }}
+
+      # Setting off is not proof the page source changed: the edge may still
+      # serve the obfuscated HTML from cache. Require plain text emails — no
+      # `__cf_email__` markers — on the contact page.
+      - name: Assert the live response
+        if: steps.guard.outputs.enabled == 'true' && inputs.mode != 'plan' && inputs.value == 'off'
+        run: |
+          for attempt in 1 2 3 4 5 6; do
+            body=$(curl -s --max-time 20 'https://workvigor.com/contact/' || true)
+            markers=$(printf '%s' "$body" | grep -c '__cf_email__' || true)
+            plain=$(printf '%s' "$body" | grep -c 'info@workvigor.com' || true)
+            echo "attempt $attempt: __cf_email__ markers=${markers:-0}, plain info@workvigor.com occurrences=${plain:-0}"
+            if [ "${markers:-0}" -eq 0 ] && [ "${plain:-0}" -gt 0 ]; then
+              echo "::notice::/contact/ serves plain info@workvigor.com with no Cloudflare email obfuscation"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::/contact/ still shows Cloudflare email obfuscation (__cf_email__) after $((6 * 10))s"
+          exit 1
