@@ -136,7 +136,7 @@ All pages are pre-rendered at build time (pure SSG, no SSR adapter). API Workers
 
 - **Routes:** `/{lang}/news*`, `/{lang}/rss.xml`, `/sitemap-news.xml`, `/llms/news*` (16 locales)
 - Serves news, RSS, news sitemap and LLM markdown directly from D1 (no static news pages)
-- Admin composes news at `/keystatic/news`; seeded on first deploy by `scripts/seed-news.mjs`
+- Admin composes news at `/keystatic/news`; the 8 seed posts are upserted from `src/content/news/*.mdx` on **every** deploy by `scripts/seed-news.mjs` (`ON CONFLICT(slug) DO UPDATE` — admin-created posts with other slugs are preserved)
 
 ### 3.5 automation-worker (`workvigor-automation`)
 
@@ -313,6 +313,7 @@ Create under **My Profile → API Tokens → Create Token (Custom)**. Zone Resou
   - `public/images/workvigor/products/{slug}-{n}.webp` — 398 images (renamed, not re-downloaded, on `--no-images` re-runs)
 - **Normalization:** slugs, names, descriptions and image filenames are normalized to the **Workvigor** brand (`normalizeSlug`/`normalizeText` rewrite the Wix-era `WorkVigour`/`WorkStylePlus`/`work-style-plus` spellings; `rawSlug` in `catalog.json` preserves the old→new mapping).
 - **Categories (7):** men, women, chefwear, medical-wear, flame-resistance, high-visibility, accessories.
+- **Content images** (outside the product pipeline): `public/images/workvigor/guides/{slug}.webp` (14 page-hero images, referenced by page YAML `hero.image.src`) and `public/images/workvigor/news/{slug}.webp` (8 post images, referenced by `src/content/news/*.mdx` `image` frontmatter); uploaded to R2 by `fast-upload-r2.mjs`.
 - Re-run after a re-scrape: `node scripts/scrape-workvigor.mjs` → `node scripts/generate-workvigor-data.mjs` → `npm run build`.
 
 ---

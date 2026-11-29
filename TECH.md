@@ -140,6 +140,8 @@ workvigor-scrape/products.jsonl
 src/data/products.ts          # 107 条产品记录
 src/content/products/*.mdx    # 107 个产品 MDX
 public/images/workvigor/products/{slug}-{n}.webp   # 398 张图
+public/images/workvigor/guides/{slug}.webp         # 14 张页面 hero 图
+public/images/workvigor/news/{slug}.webp           # 8 张新闻配图（MDX image frontmatter）
 scripts/workvigor-scrape/catalog.json              # 中间产物（rawSlug 保留新旧映射）
 ```
 

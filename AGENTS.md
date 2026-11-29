@@ -104,6 +104,9 @@ functions/             # Cloudflare Pages Functions middleware (locale + R2 asse
   in all slugs, filenames, image names and content.
 - Images live in `public/images/workvigor/products/` (`{slug}-{n}.webp`, 398 files);
   they are uploaded to R2 (`assets.workvigor.com`) by `fast-upload-r2.mjs`.
+- Content images: `public/images/workvigor/guides/` (14 page-hero webp, one per
+  guide/team page) and `public/images/workvigor/news/` (8 post webp, referenced by
+  the `image` frontmatter in `src/content/news/*.mdx`); same R2 upload path.
 
 ### JSON-LD Entity Hub
 
