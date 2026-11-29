@@ -224,4 +224,103 @@ export const faqs: FaqRecord[] = [
     relatedProducts: [],
     relatedGuides: [],
   },
+  {
+    id: 'fr-uniform-role',
+    question: 'What role do flame-resistant (FR) uniforms play in workplace safety?',
+    answer:
+      'FR uniforms are a key piece of personal protective equipment (PPE) wherever workers face fire, heat or electrical arc hazards. They are designed to self-extinguish once the ignition source is removed, which reduces burn severity and stops flame spread. Many industries — oil and gas, electric utilities, firefighting — mandate FR clothing under their safety regulations, and modern FR fabrics are engineered to be breathable so protection does not have to mean heat stress. See our arc flash and flash fire guides for hazard-specific guidance.',
+    category: 'product',
+    relatedProducts: [],
+    relatedGuides: ['/hazards/arc-flash/', '/hazards/flash-fire/'],
+  },
+  {
+    id: 'buying-fr-uniforms',
+    question: 'What should I consider when buying FR uniforms?',
+    answer:
+      'Start with the standards your workplace requires — NFPA 2112, NFPA 70E or ASTM F1506, depending on the hazard. Then look at material (aramid fibers like Nomex and Kevlar offer proven protection and durability; modacrylic blends lean toward comfort), fit and comfort for long shifts, fabric durability, and the care routine the garment needs. If you work in low light, choose styles with high-visibility features. Prioritize protection and quality over price — a garment that has to be replaced early is the expensive one.',
+    category: 'product',
+    relatedProducts: [],
+    relatedGuides: ['/hazards/flash-fire/', '/hazards/arc-flash/'],
+  },
+  {
+    id: 'protective-clothing-types',
+    question: 'What are the different types of protective clothing?',
+    answer:
+      'Common types include: flame-resistant (FR) clothing that self-extinguishes; high-visibility clothing using bright fabrics and reflective trim; chemical-resistant clothing made from barrier materials like Tyvek; arc-flash clothing rated for electrical incidents; cut-resistant clothing using high-strength fibers; insulated cold-weather gear; disposable coveralls for healthcare and food processing; and anti-static clothing for environments where a spark could ignite flammable substances. Match the garment type to the specific hazards identified in your workplace assessment.',
+    category: 'product',
+    relatedProducts: [],
+    relatedGuides: ['/hazards/'],
+  },
+  {
+    id: 'fr-embroidery',
+    question: 'Can FR garments be customized with embroidery or logos?',
+    answer:
+      'Yes, FR garments can carry logos, but the details matter: embroidery should use flame-resistant thread so the stitching does not undermine the protection, and logo placement should not interfere with the garment’s coverage or function. For team orders with branding, contact our support team and we will confirm what is possible while keeping the garment compliant.',
+    category: 'ordering',
+    relatedProducts: [],
+    relatedGuides: [],
+  },
+  {
+    id: 'under-fr-uniform',
+    question: 'Can I wear regular clothing under my FR uniform?',
+    answer:
+      'Yes — choose the underlayers carefully. Natural fibers such as cotton, wool or silk will not melt against your skin if heat gets through, while synthetics like polyester or nylon can melt and worsen a burn. A snug but non-restrictive fit preserves the FR garment’s function, and moisture-wicking underlayers help keep you dry, since excess moisture reduces insulation. Never let an underlayer compromise the fit or FR performance of the outer garment.',
+    category: 'product',
+    relatedProducts: [],
+    relatedGuides: ['/hazards/flash-fire/'],
+  },
+  {
+    id: 'who-needs-fr',
+    question: 'Who needs to wear flame-resistant clothing?',
+    answer:
+      'Anyone working where fire, heat or electrical arcs are a real risk: oil and gas drilling and refining, electric utility linemen and electricians facing arc flash, industrial welding and foundries, chemical plants, mining, railroad maintenance, and construction tasks like welding and cutting near flammable materials. Your workplace hazard assessment — not habit — should decide. Our industry guides cover typical FR requirements for electric utility, oil and gas and general industry work.',
+    category: 'product',
+    relatedProducts: [],
+    relatedGuides: ['/industries/electric-utility/', '/industries/oil-gas/', '/industries/general-industry/'],
+  },
+  {
+    id: 'fr-comfort',
+    question: 'Are FR garments comfortable to wear?',
+    answer:
+      'Modern FR clothing is far more comfortable than the stiff, heavy gear of past decades. Today’s fabrics are lighter and more breathable, many styles wick moisture to keep you dry in hot conditions, and garment cuts are designed for a full range of motion. Comfort still varies by fabric and style, so check the product page details — a garment people will actually wear is part of the safety system.',
+    category: 'product',
+    relatedProducts: [],
+    relatedGuides: [],
+  },
+  {
+    id: 'fr-lifespan',
+    question: 'How long do flame-resistant garments last?',
+    answer:
+      'With regular use and proper care, expect roughly 1 to 3 years of service. Inherent-fiber fabrics such as aramids generally outlast treated cotton; daily wear, harsh conditions with abrasion, heat or chemical exposure, and harsh laundering all shorten the life. Inspect FR garments regularly for wear and contamination, and retire anything that is damaged or no longer protects — an FR garment only counts while it is intact.',
+    category: 'maintenance',
+    relatedProducts: [],
+    relatedGuides: [],
+  },
+  {
+    id: 'when-hi-vis',
+    question: 'When is high-visibility apparel needed?',
+    answer:
+      'Whenever workers must be clearly seen to stay safe: around traffic and roadwork, on construction sites near heavy machinery, on or near railroads, at airports on the tarmac, in warehouses and loading docks with forklift traffic, and at ports and docks. Emergency responders wear it in low-light conditions, and utility crews working near roadways depend on it. If moving vehicles or equipment share the workspace — or lighting is poor — high-visibility apparel should be the default.',
+    category: 'product',
+    relatedProducts: [],
+    relatedGuides: ['/hazards/high-visibility/'],
+  },
+  {
+    id: 'chef-jacket-white',
+    question: 'Why are chef jackets traditionally white?',
+    answer:
+      'Practicality first: white shows every stain, which pushes chefs to keep their jackets spotlessly clean; it can be bleached and sanitized thoroughly; and it reflects heat from stoves and ovens rather than absorbing it. White also carries meaning — it is the traditional symbol of professionalism and discipline in the kitchen, and in many brigades a pristine jacket signals rank. Modern kitchens branch out into other colors and styles, but the white chef coat remains the classic.',
+    category: 'general',
+    relatedProducts: [],
+    relatedGuides: [],
+  },
+  {
+    id: 'chef-fr',
+    question: 'Why is flame resistance important for chef clothing?',
+    answer:
+      'A professional kitchen is full of ignition sources — open flames, hot surfaces, hot oil. Flame-resistant chef clothing resists igniting and does not spread flame, which turns a potential severe burn into a far smaller incident. FR kitchen wear also gives chefs confidence around high heat, letting them focus on the work instead of the hazard. See our chefwear category for kitchen-ready styles.',
+    category: 'product',
+    relatedProducts: [],
+    relatedGuides: ['/chefwear/'],
+  },
 ];
