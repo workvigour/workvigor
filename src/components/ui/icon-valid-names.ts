@@ -37,6 +37,7 @@ export const VALID_ICON_NAMES = new Set([
   "tabler:package",
   "tabler:package-off",
   "tabler:palette",
+  "tabler:phone",
   "tabler:photo",
   "tabler:refresh",
   "tabler:rss",

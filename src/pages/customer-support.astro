@@ -68,6 +68,46 @@ const topics = [
       }
     </div>
 
+    <div class="grid gap-6 sm:grid-cols-3 mb-12">
+      {
+        [
+          {
+            icon: 'tabler:phone',
+            title: 'Call Us',
+            lines: ['+1-279-213-1111', 'Weekdays, 8am–6pm'],
+          },
+          {
+            icon: 'tabler:mail',
+            title: 'Email Us',
+            lines: ['info@workvigor.com', 'Write anytime — replies within one business day'],
+          },
+          {
+            icon: 'tabler:message-circle',
+            title: 'Send a Message',
+            lines: ['Use the contact form', 'Attach specs or photos — answered in the order received'],
+          },
+        ].map((way) => (
+          <div class="bg-white dark:bg-slate-800 rounded-2xl border border-gray-200 dark:border-slate-700 p-6 text-center">
+            <div class="w-12 h-12 mx-auto rounded-xl bg-blue-50 dark:bg-blue-900/30 flex items-center justify-center mb-4">
+              <Icon name={way.icon} class="w-6 h-6 text-blue-600 dark:text-blue-400" />
+            </div>
+            <h2 class="font-semibold text-gray-900 dark:text-slate-100">{way.title}</h2>
+            {way.lines.map((line, li) => (
+              <p
+                class={
+                  li === 0
+                    ? 'mt-2 text-sm font-medium text-gray-700 dark:text-slate-300'
+                    : 'mt-1 text-sm text-gray-500 dark:text-slate-400'
+                }
+              >
+                {line}
+              </p>
+            ))}
+          </div>
+        ))
+      }
+    </div>
+
     <div class="bg-gray-50 dark:bg-slate-900/50 rounded-2xl p-8 text-center">
       <h2 class="text-2xl font-bold text-gray-900 dark:text-slate-100">Still Need Help?</h2>
       <p class="mt-3 text-gray-500 dark:text-slate-400">

@@ -12,7 +12,7 @@ export const faqs: FaqRecord[] = [
     id: 'who-is-workvigor',
     question: 'Who is Workvigor?',
     answer:
-      'Workvigor is the workwear brand of VATRAD GROUP CO., LTD, a manufacturer founded in 2004. We operate from Montclair, California and sell a catalog of 100+ workwear styles across seven categories: men’s and women’s workwear, high-visibility, flame resistant (FR), medical wear, chefwear and accessories.',
+      'Workvigor is the workwear brand of VATRAD GROUP CO., LTD, a manufacturer founded in 2003. We operate from Montclair, California and sell a catalog of 100+ workwear styles across seven categories: men’s and women’s workwear, high-visibility, flame resistant (FR), medical wear, chefwear and accessories.',
     category: 'general',
     relatedProducts: [],
     relatedGuides: [],

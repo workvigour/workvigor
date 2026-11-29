@@ -111,7 +111,7 @@ functions/             # Cloudflare Pages Functions middleware (locale + R2 asse
   (Organization+ManufacturingBusiness dual-type `@id` hub + WebSite + Brand +
   Person(founder)), all fields rendered from `src/config/facts.json`.
 - Entity facts (single source of truth, do not hardcode elsewhere): Workvigor,
-  legal name VATRAD GROUP CO., LTD, founded 2004, info@workvigor.com,
+  legal name VATRAD GROUP CO., LTD, founded 2003, info@workvigor.com,
   +1-279-213-1111, 5067 Saddleback St, Montclair, CA 91763.
 - No page may inline a new Organization/Brand/WebSite/Person declaration; entity
   identity always goes through `buildGraph()` or the Layout global blocks.

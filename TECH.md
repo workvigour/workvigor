@@ -282,7 +282,7 @@ lockfile 未解析到 `package.json` 区间内最新版本。修复：`npm updat
    旧品牌时期的任何拼写（GitHub org `workvigour` 属于基础设施命名，不是站点
    品牌内容）。
 2. **实体事实以 `src/config/facts.json` 为唯一来源**（Workvigor · VATRAD GROUP
-   CO., LTD · 2004 年创立 · info@workvigor.com · +1-279-213-1111 · Montclair, CA）。
+   CO., LTD · 2003 年创立 · info@workvigor.com · +1-279-213-1111 · Montclair, CA）。
    禁止新页面内联 Organization/Brand/Person 声明，一律走 `buildGraph()`。
 3. **`scripts/workvigor-scrape/` 原始记录不可修改**（数据来源凭证）。
 4. **生成产物不要手改：** `src/i18n/generated/`、`public/sitemap-*.xml`、
