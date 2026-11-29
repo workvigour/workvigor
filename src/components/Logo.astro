@@ -18,19 +18,21 @@ const homeLabel = getUiForLang(getLangFromUrl(Astro.url))?.['a11y.home'] || 'Hom
       <img
         src={logoImage}
         alt={logoAlt}
-        class="h-9 w-9 rounded-lg object-cover shadow-sm group-hover:shadow-md transition-shadow"
+        class="h-9 md:h-10 w-auto rounded-lg bg-white object-contain px-1 shadow-sm group-hover:shadow-md transition-shadow"
         loading="eager"
       />
     ) : (
-      <span
-        class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-gradient-to-br from-sky-500 to-blue-600 text-white font-black text-lg shadow-sm group-hover:shadow-md transition-shadow"
-        aria-hidden="true"
-      >
-        {initial}
-      </span>
+      <>
+        <span
+          class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-gradient-to-br from-sky-500 to-blue-600 text-white font-black text-lg shadow-sm group-hover:shadow-md transition-shadow"
+          aria-hidden="true"
+        >
+          {initial}
+        </span>
+        <span class="self-center text-xl md:text-xl font-bold text-gray-900 whitespace-nowrap dark:text-white tracking-tight">
+          {siteName}
+        </span>
+      </>
     )
   }
-  <span class="self-center text-xl md:text-xl font-bold text-gray-900 whitespace-nowrap dark:text-white tracking-tight">
-    {siteName}
-  </span>
 </a>
