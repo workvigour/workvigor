@@ -1,0 +1,40 @@
+hero:
+  tagline: 'Resources'
+  title: 'Workwear Guides & Resources'
+  subtitle: 'Practical guides for buying, specifying and maintaining workwear — from choosing fabrics and planning sizes to caring for FR garments and understanding safety standards.'
+  image:
+    src: /images/workvigor/guides/resources.webp
+    alt: 'Close-up of flame resistant knit workwear fabric'
+
+guides_intro:
+  heading: 'Guides for every workwear decision'
+  description: 'The short, practical answers to the questions teams ask most often when they buy and manage workwear.'
+
+related_guides_title: 'More resources'
+
+guides:
+  - title: 'Workwear Buying Guide'
+    description: 'How to assess needs, choose categories and plan a team order from start to finish.'
+    href: '/resources/buying-guide'
+    icon: 'tabler:shopping-cart'
+  - title: 'Fabric Guide'
+    description: 'Cotton, poly-cotton blends and FR fabrics — what each one is good at and how to choose.'
+    href: '/resources/fabric-guide'
+    icon: 'tabler:spool-filled'
+  - title: 'Care Guide'
+    description: 'Washing, laundering and storing workwear so it lasts — including FR-specific care rules.'
+    href: '/resources/care-guide'
+    icon: 'tabler:wash'
+  - title: 'Size Guide'
+    description: 'How to measure, how to read size charts and how to plan sizes for a whole team.'
+    href: '/resources/size-guide'
+    icon: 'tabler:ruler'
+  - title: 'Safety Standards Guide'
+    description: 'The standards behind high visibility and flame resistant workwear and what they mean for your team.'
+    href: '/resources/safety-guide'
+    icon: 'tabler:certificate'
+
+cta:
+  title: 'Still have questions?'
+  subtitle: 'If a guide does not cover your situation, our team can help — tell us about your crew, your hazards and your program.'
+  button: 'Talk to our team'

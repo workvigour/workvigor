@@ -1,0 +1,48 @@
+hero:
+  tagline: 'Resource Guide'
+  title: 'Workwear Care Guide'
+  subtitle: 'Washing, laundering and storing workwear the right way — so garments last longer, look better and keep protecting, including the special rules for FR clothing.'
+  image:
+    src: /images/workvigor/guides/resources-care-guide.webp
+    alt: 'Poly cotton apron garment for a workwear care guide'
+
+sections:
+  - tagline: 'Everyday care'
+    heading: 'Caring for everyday workwear'
+    paragraphs:
+      - 'The care label is the first rule: it reflects how the fabric was made and what it can tolerate. Follow it for wash temperature, drying and ironing and most workwear will deliver a long service life.'
+      - 'Heavily soiled workwear lasts longer when it is washed promptly — ground-in oil, grease and dirt break fibers down over time. Wash heavily soiled garments separately from lightly soiled ones.'
+    points:
+      - 'Follow the care label on every garment'
+      - 'Wash heavily soiled garments promptly and separately'
+      - 'Close zippers and fasteners before washing to reduce snags'
+      - 'Store workwear dry and ventilated to avoid mildew and odors'
+  - tagline: 'FR care'
+    heading: 'The special rules for FR garments'
+    paragraphs:
+      - 'Flame resistant garments keep their protection only if the FR properties survive laundering. Standard mistakes — fabric softeners, chlorine bleach and harsh starch — can coat or degrade FR fibers and reduce protection.'
+      - 'Wash FR garments separately from non-FR clothing, keep them free of flammable residues, and retire any FR garment that is contaminated with flammable material you cannot wash out, or damaged beyond repair.'
+    points:
+      - 'No fabric softeners on FR garments'
+      - 'No chlorine bleach on FR garments'
+      - 'Wash FR separately from non-FR clothing'
+      - 'Retire FR garments contaminated by flammable residues or badly damaged'
+
+cards:
+  title: 'Care at a glance'
+  subtitle: 'The habits that keep workwear working.'
+  items:
+    - title: 'Read the label'
+      description: 'The care label reflects what the fabric can tolerate.'
+      icon: 'tabler:file-text'
+    - title: 'Wash promptly'
+      description: 'Ground-in soiling breaks fibers down over time.'
+      icon: 'tabler:wash'
+    - title: 'Protect FR garments'
+      description: 'No softeners, no bleach, separate washes.'
+      icon: 'tabler:flame'
+
+cta:
+  title: 'Questions about garment care?'
+  subtitle: 'If you are unsure how to care for a specific style, ask us — we can help you set up a care routine for your whole program.'
+  button: 'Talk to our team'

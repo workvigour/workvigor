@@ -1,0 +1,52 @@
+---
+export const prerender = true;
+
+import Layout from '~/layouts/PageLayout.astro';
+import GuidePage from '~/components/pages/GuidePage.astro';
+import { setPageContentData, getPageContent } from '~/i18n/page-content';
+import { localizePageTitle, localizePageDescription } from '~/i18n/page-title';
+import { languages } from '~/i18n/config';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+import __hubData from '~/i18n/generated/pages/solutions.ts';
+import __businessWorkwear from '~/i18n/generated/pages/solutions-business-workwear.ts';
+import __bulkWorkwear from '~/i18n/generated/pages/solutions-bulk-workwear.ts';
+import __customUniforms from '~/i18n/generated/pages/solutions-custom-uniforms.ts';
+import __uniformPrograms from '~/i18n/generated/pages/solutions-uniform-programs.ts';
+
+const SLUGS: Record<string, Record<string, any>> = {
+  'business-workwear': __businessWorkwear,
+  'bulk-workwear': __bulkWorkwear,
+  'custom-uniforms': __customUniforms,
+  'uniform-programs': __uniformPrograms,
+};
+
+export async function getStaticPaths() {
+  // NOTE: getStaticPaths is hoisted by the Astro compiler and cannot reference
+  // frontmatter consts — keep the slug list inlined here and in sync with SLUGS.
+  const slugs = ['business-workwear', 'bulk-workwear', 'custom-uniforms', 'uniform-programs'];
+  return Object.keys(languages).flatMap((lang) => slugs.map((slug) => ({ params: { lang, slug } })));
+}
+
+const { lang, slug } = Astro.params;
+const t = (key: string) => getUiForLang(lang)?.[key] || '';
+const pageName = `solutions-${slug}`;
+setPageContentData(SLUGS[slug] ?? {});
+setPageContentData(__hubData);
+const page = getPageContent(lang, pageName);
+const hub = getPageContent(lang, 'solutions');
+
+const metadata = {
+  title: localizePageTitle(page, `Workwear Solution | Workvigor`),
+  description: localizePageDescription(page, 'Workwear solutions from Workvigor for teams and programs.'),
+};
+
+const crumbs = [
+  { name: t('nav.home') || 'Home', href: `/${lang}/` },
+  { name: 'Workwear Solutions', href: lang && lang !== 'en' ? `/${lang}/solutions/` : '/solutions/' },
+  { name: localizePageTitle(page, 'Solution') },
+];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <GuidePage lang={lang} page={page} hub={hub} currentHref={`/solutions/${slug}`} />
+</Layout>

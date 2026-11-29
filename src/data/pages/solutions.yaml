@@ -1,0 +1,36 @@
+hero:
+  tagline: 'Workwear Solutions'
+  title: 'Workwear Solutions for Teams & Programs'
+  subtitle: 'From outfitting a small crew to running a full uniform program — these guides explain how teams buy workwear in volume, customize garments to their brand and manage programs across roles.'
+  image:
+    src: /images/workvigor/guides/team.webp
+    alt: 'Workvigor team reviewing fabric samples and garments in the design studio'
+
+guides_intro:
+  heading: 'Solutions for every kind of team order'
+  description: 'Whether you need consistent basics for a growing crew, custom uniforms for your brand or a managed program across many roles, these guides walk through the options.'
+
+related_guides_title: 'Related solutions'
+
+guides:
+  - title: 'Business Workwear'
+    description: 'Polos, work shirts and professional pants for customer-facing roles that need to look sharp and work hard.'
+    href: '/solutions/business-workwear'
+    icon: 'tabler:briefcase'
+  - title: 'Bulk Workwear'
+    description: 'Consistent styles, planned size mixes and easy replenishment for outfitting entire crews.'
+    href: '/solutions/bulk-workwear'
+    icon: 'tabler:packages'
+  - title: 'Custom Uniforms'
+    description: 'Custom colors, logos and labeling that turn workwear into a uniform for your brand.'
+    href: '/solutions/custom-uniforms'
+    icon: 'tabler:palette'
+  - title: 'Uniform Programs'
+    description: 'Role-based kits and managed category coverage for teams that span many jobs and locations.'
+    href: '/solutions/uniform-programs'
+    icon: 'tabler:clipboard-list'
+
+cta:
+  title: 'Planning a team order?'
+  subtitle: 'Tell us about your crew, the roles you outfit and the styles you need — we will help you build the right solution, from bulk basics to fully custom uniforms.'
+  button: 'Request a quote'

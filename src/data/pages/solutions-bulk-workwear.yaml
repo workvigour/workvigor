@@ -1,0 +1,53 @@
+hero:
+  tagline: 'Workwear Solution'
+  title: 'Bulk Workwear'
+  subtitle: 'Outfitting a whole crew means consistent styles, a planned size mix and easy replenishment. Bulk ordering keeps every team member in the same garment and makes replacements simple.'
+  image:
+    src: /images/workvigor/guides/solutions-bulk-workwear.webp
+    alt: 'Short sleeve basic work shirt for bulk team orders'
+
+sections:
+  - tagline: 'The solution'
+    heading: 'Consistency for the whole crew'
+    paragraphs:
+      - 'When a team grows past a handful of people, ad-hoc clothing purchases stop working. Styles drift, colors stop matching and replacing a worn-out garment becomes a search. Bulk workwear solves this: one consistent set of styles for everyone.'
+      - 'Consistent workwear also presents a single team image to customers and visitors, and makes it obvious when someone is on the crew.'
+    points:
+      - 'Same styles across the whole team'
+      - 'A single team image for customers and visitors'
+      - 'Planned size mixes instead of guesswork'
+      - 'Simple replenishment when garments wear out'
+  - tagline: 'Planning the order'
+    heading: 'How to plan a bulk workwear order'
+    paragraphs:
+      - 'Start by listing the roles you are outfitting and the categories each role needs — for example work shirts and pants for the floor, hi-vis layers for the yard, or scrubs for clinical staff.'
+      - 'Then plan sizes: collect measurements or run a try-on session, and order spares in common sizes so replacements are on the shelf when they are needed.'
+    points:
+      - 'Map roles to categories before choosing styles'
+      - 'Collect real measurements for the size mix'
+      - 'Order spare garments in common sizes'
+      - 'Keep the style list short and consistent'
+
+cards:
+  title: 'What makes bulk ordering work'
+  subtitle: 'The planning that keeps a growing team consistently dressed.'
+  items:
+    - title: 'Consistent styles'
+      description: 'A short list of styles that fit every role on the team.'
+      icon: 'tabler:packages'
+    - title: 'Planned size mixes'
+      description: 'Real measurements instead of guesses, plus spares for the shelf.'
+      icon: 'tabler:ruler'
+    - title: 'Easy replenishment'
+      description: 'Reorder the same styles when garments wear out.'
+      icon: 'tabler:arrows-exchange'
+
+related_products:
+  title: 'Workwear for bulk team orders'
+  subtitle: 'Core garments from the Workvigor catalog for outfitting entire crews.'
+  category: 'MEN'
+
+cta:
+  title: 'Outfitting a growing crew?'
+  subtitle: 'Tell us how many people you are dressing and the roles involved — we will help you plan a consistent bulk order with the right size mix.'
+  button: 'Request a quote'

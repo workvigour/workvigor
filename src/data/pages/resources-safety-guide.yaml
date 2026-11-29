@@ -1,0 +1,58 @@
+hero:
+  tagline: 'Resource Guide'
+  title: 'Workwear Safety Standards Guide'
+  subtitle: 'The standards behind high visibility and flame resistant workwear — what ANSI/ISEA 107, NFPA 2112 and arc ratings mean and how to match them to the hazards your team faces.'
+  image:
+    src: /images/workvigor/guides/hazards-molten-metals.webp
+    alt: 'Worker in protective clothing performing hot work with sparks'
+
+sections:
+  - tagline: 'Visibility'
+    heading: 'High visibility standards'
+    paragraphs:
+      - 'High visibility safety apparel in the United States is governed by ANSI/ISEA 107, which defines performance classes based on how much retroreflective material and fluorescent background fabric a garment carries and how visible it makes the wearer.'
+      - 'The right class depends on the work environment: roadway and traffic-exposed work generally demands higher-visibility classes than a closed warehouse aisle, and nighttime work leans more heavily on retroreflective performance than daytime work.'
+    points:
+      - 'ANSI/ISEA 107 defines the performance classes for hi-vis apparel'
+      - 'Traffic exposure and speed drive the required class'
+      - 'Nighttime work depends on retroreflective performance'
+      - 'Garment condition matters — faded or dirty hi-vis loses visibility'
+  - tagline: 'Flame resistance'
+    heading: 'FR standards and arc ratings'
+    paragraphs:
+      - 'Flame resistant garments in the US are commonly benchmarked against NFPA 2112, the standard on flame resistant clothing for protection against industrial flash fire, and arc-rated garments carry an Arc Thermal Performance Value (ATPV) describing protection against electric arc exposure.'
+      - 'A garment labeled CAT 2, for example, meets an arc rating category suitable for many electrical work tasks — but the correct rating always comes from the hazard analysis of the actual work, not from the label alone.'
+    points:
+      - 'NFPA 2112 — the benchmark for flash fire protection'
+      - 'Arc ratings (ATPV) describe electric arc protection'
+      - 'CAT ratings summarize arc protection into categories'
+      - 'The hazard analysis of the job decides the required rating'
+  - tagline: 'Putting it together'
+    heading: 'Matching standards to the job'
+    paragraphs:
+      - 'Start from the hazard assessment: identify the hazards — traffic, arc flash, flash fire, molten metal — and let the assessment drive the standard and class each role needs.'
+      - 'Then verify that the garments you order are labeled for those requirements, and keep them in condition: standards apply to garments that are intact, clean and correctly worn, not to faded, damaged or modified clothing.'
+    points:
+      - 'Let the hazard assessment drive the standard'
+      - 'Check garment labels against the requirement'
+      - 'Keep garments intact, clean and unmodified'
+      - 'Replace garments whose protection is worn out'
+
+cards:
+  title: 'Standards at a glance'
+  subtitle: 'The quick reference for the most common requirements.'
+  items:
+    - title: 'Hi-vis classes'
+      description: 'ANSI/ISEA 107 performance classes for traffic-exposed work.'
+      icon: 'tabler:eye'
+    - title: 'Flash fire'
+      description: 'NFPA 2112 benchmarks protection against industrial flash fire.'
+      icon: 'tabler:flame'
+    - title: 'Arc ratings'
+      description: 'ATPV and CAT ratings describe electric arc protection.'
+      icon: 'tabler:bolt'
+
+cta:
+  title: 'Specifying to a standard?'
+  subtitle: 'Tell us the standards and ratings your jobs require — we will help you match catalog styles to the hazards on your site.'
+  button: 'Talk to our team'

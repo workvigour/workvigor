@@ -1,0 +1,54 @@
+---
+export const prerender = true;
+
+import Layout from '~/layouts/PageLayout.astro';
+import GuidePage from '~/components/pages/GuidePage.astro';
+import { setPageContentData, getPageContent } from '~/i18n/page-content';
+import { localizePageTitle, localizePageDescription } from '~/i18n/page-title';
+import { languages } from '~/i18n/config';
+import { getUiForLang } from '~/i18n/generated/ui-all';
+import __hubData from '~/i18n/generated/pages/resources.ts';
+import __buyingGuide from '~/i18n/generated/pages/resources-buying-guide.ts';
+import __fabricGuide from '~/i18n/generated/pages/resources-fabric-guide.ts';
+import __careGuide from '~/i18n/generated/pages/resources-care-guide.ts';
+import __sizeGuide from '~/i18n/generated/pages/resources-size-guide.ts';
+import __safetyGuide from '~/i18n/generated/pages/resources-safety-guide.ts';
+
+const SLUGS: Record<string, Record<string, any>> = {
+  'buying-guide': __buyingGuide,
+  'fabric-guide': __fabricGuide,
+  'care-guide': __careGuide,
+  'size-guide': __sizeGuide,
+  'safety-guide': __safetyGuide,
+};
+
+export async function getStaticPaths() {
+  // NOTE: getStaticPaths is hoisted by the Astro compiler and cannot reference
+  // frontmatter consts — keep the slug list inlined here and in sync with SLUGS.
+  const slugs = ['buying-guide', 'fabric-guide', 'care-guide', 'size-guide', 'safety-guide'];
+  return Object.keys(languages).flatMap((lang) => slugs.map((slug) => ({ params: { lang, slug } })));
+}
+
+const { lang, slug } = Astro.params;
+const t = (key: string) => getUiForLang(lang)?.[key] || '';
+const pageName = `resources-${slug}`;
+setPageContentData(SLUGS[slug] ?? {});
+setPageContentData(__hubData);
+const page = getPageContent(lang, pageName);
+const hub = getPageContent(lang, 'resources');
+
+const metadata = {
+  title: localizePageTitle(page, `Workwear Guide | Workvigor`),
+  description: localizePageDescription(page, 'Workwear guides and resources from Workvigor.'),
+};
+
+const crumbs = [
+  { name: t('nav.home') || 'Home', href: `/${lang}/` },
+  { name: 'Resources', href: lang && lang !== 'en' ? `/${lang}/resources/` : '/resources/' },
+  { name: localizePageTitle(page, 'Guide') },
+];
+---
+
+<Layout metadata={metadata} breadcrumbs={crumbs}>
+  <GuidePage lang={lang} page={page} hub={hub} currentHref={`/resources/${slug}`} />
+</Layout>

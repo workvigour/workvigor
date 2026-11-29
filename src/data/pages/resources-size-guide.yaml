@@ -1,0 +1,48 @@
+hero:
+  tagline: 'Resource Guide'
+  title: 'Workwear Size Guide'
+  subtitle: 'How to measure for workwear, how to read size charts and how to plan a size mix that fits the whole team — not just the average of it.'
+  image:
+    src: /images/workvigor/guides/resources-size-guide.webp
+    alt: 'Curvy fit work pants illustrating workwear sizing and fit'
+
+sections:
+  - tagline: 'Measuring'
+    heading: 'How to measure for workwear'
+    paragraphs:
+      - 'Measure over light clothing with a soft tape. For tops, measure around the fullest part of the chest and note the sleeve length from the center back to the wrist. For pants, measure the natural waist and the seat at its fullest point.'
+      - 'Inseam is measured from the top of the inner thigh to the ankle bone. For overalls and coveralls, also note torso length so the garment does not pull at the shoulders when bending.'
+    points:
+      - 'Chest — around the fullest part, over light clothing'
+      - 'Waist — at the natural waistline'
+      - 'Inseam — from the inner thigh to the ankle bone'
+      - 'Sleeve — from the center back to the wrist'
+  - tagline: 'Planning'
+    heading: 'Sizing a whole team'
+    paragraphs:
+      - 'Individual measurements beat guesswork: a try-on session or a collected measurement sheet gives a size mix that fits the real team. Always consult the size chart for the specific style — sizes are not identical across styles.'
+      - 'Order spares in the most common sizes so new hires and replacements are covered without a new order. If a style runs between sizes for a role that moves constantly, the larger size is usually the more comfortable choice for active work.'
+    points:
+      - 'Collect real measurements instead of guessing'
+      - 'Always check the size chart for the specific style'
+      - 'Order spares in the most common sizes'
+      - 'For active roles, size up between sizes'
+
+cards:
+  title: 'Sizing at a glance'
+  subtitle: 'The quick reference for measuring and planning.'
+  items:
+    - title: 'Measure'
+      description: 'Chest, waist, inseam and sleeve over light clothing.'
+      icon: 'tabler:ruler'
+    - title: 'Check the chart'
+      description: 'Sizes are not identical across styles — always check.'
+      icon: 'tabler:list-check'
+    - title: 'Plan spares'
+      description: 'Common sizes on the shelf for new hires and replacements.'
+      icon: 'tabler:packages'
+
+cta:
+  title: 'Need help with sizes?'
+  subtitle: 'Tell us the styles and the roles you are outfitting — we will help you plan a size mix that fits your whole team.'
+  button: 'Talk to our team'

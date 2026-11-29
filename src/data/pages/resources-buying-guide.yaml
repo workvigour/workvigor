@@ -1,0 +1,51 @@
+hero:
+  tagline: 'Resource Guide'
+  title: 'Workwear Buying Guide'
+  subtitle: 'From assessing what the team needs to placing the order — a practical walkthrough of buying workwear for a crew, a facility or a whole organization.'
+  image:
+    src: /images/workvigor/guides/resources-buying-guide.webp
+    alt: 'Long sleeve work shirt for a workwear buying guide'
+
+sections:
+  - tagline: 'Before you buy'
+    heading: 'Assess what the team actually needs'
+    paragraphs:
+      - 'The best workwear orders start with the work itself. List the roles you are outfitting, the environment each role works in and the hazards present — vehicle traffic, hot work, chemicals, or simply long shifts of physical work.'
+      - 'The hazards decide the categories: hi-vis for traffic, FR for flames and sparks, medical wear for clinical roles, and durable basics for everything else.'
+    points:
+      - 'List every role and its working environment'
+      - 'Identify the hazards each role faces'
+      - 'Match hazards to workwear categories'
+      - 'Note customer-facing roles that need a professional look'
+  - tagline: 'Placing the order'
+    heading: 'Plan the order before you place it'
+    paragraphs:
+      - 'Collect real measurements or run a try-on session so the size mix reflects the team, not a guess. Order spares in common sizes so replacements are on hand when garments wear out.'
+      - 'Keep the style list short. A few consistent styles are easier to manage, easier to replace and present a better team image than a long list of one-off garments.'
+    points:
+      - 'Collect real measurements for the size mix'
+      - 'Order spare garments in common sizes'
+      - 'Keep the style list short and consistent'
+      - 'Plan a replacement cycle for worn garments'
+
+cards:
+  title: 'The buying checklist'
+  subtitle: 'The four steps of a well-planned workwear order.'
+  items:
+    - title: 'Assess'
+      description: 'Roles, environments and hazards mapped before choosing anything.'
+      icon: 'tabler:clipboard-check'
+    - title: 'Choose'
+      description: 'Categories and styles matched to what the work demands.'
+      icon: 'tabler:shopping-cart'
+    - title: 'Measure'
+      description: 'Real measurements for a size mix that fits the team.'
+      icon: 'tabler:ruler'
+    - title: 'Replenish'
+      description: 'Spares and a replacement cycle so the program keeps running.'
+      icon: 'tabler:arrows-exchange'
+
+cta:
+  title: 'Ready to plan an order?'
+  subtitle: 'Tell us about your team and the work they do — we will help you plan categories, styles and sizes for the order.'
+  button: 'Request a quote'

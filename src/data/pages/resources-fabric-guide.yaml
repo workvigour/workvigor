@@ -1,0 +1,49 @@
+hero:
+  tagline: 'Resource Guide'
+  title: 'Workwear Fabric Guide'
+  subtitle: 'Cotton, poly-cotton blends and flame resistant fabrics — what each fabric is good at, where it works best and how to choose between them.'
+  image:
+    src: /images/workvigor/guides/resources-fabric-guide.webp
+    alt: 'Close-up of knit workwear fabric texture'
+
+sections:
+  - tagline: 'The fabrics'
+    heading: 'The fabrics workwear is made of'
+    paragraphs:
+      - 'Cotton is comfortable, breathable and tolerates high wash temperatures, which makes it a classic choice for hot environments and garments that need deep cleaning. Pure cotton wrinkles more and can wear faster in high-abrasion roles.'
+      - 'Poly-cotton blends combine the comfort of cotton with the durability, shape retention and faster drying of polyester. They are the everyday workhorse of workwear and usually launder cleaner and last longer than pure cotton.'
+      - 'Flame resistant fabrics are engineered to resist ignition and self-extinguish — inherent FR fibers are permanently flame resistant, while treated FR fabrics gain their resistance through a treatment. Both protect against flash fire and electric arc hazards.'
+    points:
+      - 'Cotton — breathable and comfortable, tolerates hot washing'
+      - 'Poly-cotton — durable, shape-stable and easy to launder'
+      - 'Inherent FR — permanently flame resistant fibers'
+      - 'Treated FR — flame resistance applied to the fabric'
+  - tagline: 'Choosing'
+    heading: 'Matching fabric to the job'
+    paragraphs:
+      - 'Start with the hazards: any role exposed to flames, sparks or electric arc needs FR fabric, full stop. Roles without thermal hazards choose between cotton and poly-cotton based on comfort, laundering and durability needs.'
+      - 'For hot, physically demanding work, breathable cottons and cotton-rich blends keep wearers cooler. For daily industrial laundering and high-abrasion roles, poly-cotton blends usually deliver better cost per wear.'
+    points:
+      - 'Thermal hazards — always choose FR fabric'
+      - 'Hot physical work — breathable cotton or cotton-rich blends'
+      - 'Industrial laundering — poly-cotton blends hold up best'
+      - 'High abrasion — blended fabrics deliver better cost per wear'
+
+cards:
+  title: 'Fabric at a glance'
+  subtitle: 'The quick comparison for everyday decisions.'
+  items:
+    - title: 'Cotton'
+      description: 'Breathable and comfortable in heat; tolerates hot washing.'
+      icon: 'tabler:feather'
+    - title: 'Poly-cotton'
+      description: 'The durable, easy-care workhorse of everyday workwear.'
+      icon: 'tabler:spool-filled'
+    - title: 'FR fabrics'
+      description: 'Resist ignition and self-extinguish for thermal hazards.'
+      icon: 'tabler:flame'
+
+cta:
+  title: 'Not sure which fabric fits?'
+  subtitle: 'Tell us the work and the hazards involved — we will help you choose the right fabrics for each role on the team.'
+  button: 'Talk to our team'

@@ -12,18 +12,38 @@ import __generalIndustry from '~/i18n/generated/pages/industries-general-industr
 import __laboratories from '~/i18n/generated/pages/industries-laboratories-material-handling.ts';
 import __electricUtility from '~/i18n/generated/pages/industries-electric-utility.ts';
 import __oilGas from '~/i18n/generated/pages/industries-oil-gas.ts';
+import __construction from '~/i18n/generated/pages/industries-construction.ts';
+import __manufacturing from '~/i18n/generated/pages/industries-manufacturing.ts';
+import __warehouseLogistics from '~/i18n/generated/pages/industries-warehouse-logistics.ts';
+import __automotive from '~/i18n/generated/pages/industries-automotive.ts';
+import __facilityMaintenance from '~/i18n/generated/pages/industries-facility-maintenance.ts';
 
 const SLUGS: Record<string, Record<string, any>> = {
   'general-industry': __generalIndustry,
   'laboratories-material-handling': __laboratories,
   'electric-utility': __electricUtility,
   'oil-gas': __oilGas,
+  construction: __construction,
+  manufacturing: __manufacturing,
+  'warehouse-logistics': __warehouseLogistics,
+  automotive: __automotive,
+  'facility-maintenance': __facilityMaintenance,
 };
 
 export async function getStaticPaths() {
   // NOTE: getStaticPaths is hoisted by the Astro compiler and cannot reference
   // frontmatter consts — keep the slug list inlined here and in sync with SLUGS.
-  const slugs = ['general-industry', 'laboratories-material-handling', 'electric-utility', 'oil-gas'];
+  const slugs = [
+    'general-industry',
+    'laboratories-material-handling',
+    'electric-utility',
+    'oil-gas',
+    'construction',
+    'manufacturing',
+    'warehouse-logistics',
+    'automotive',
+    'facility-maintenance',
+  ];
   return Object.keys(languages).flatMap((lang) => slugs.map((slug) => ({ params: { lang, slug } })));
 }
 
