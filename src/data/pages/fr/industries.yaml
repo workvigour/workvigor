@@ -1,36 +1,52 @@
 hero:
-  tagline: 'Solutions par secteur'
-  title: 'Vêtements de travail par secteur'
-  subtitle: 'Des ateliers de l''industrie générale aux laboratoires, en passant par les équipes des services électriques et les sites pétroliers et gaziers — chaque secteur impose des exigences différentes aux vêtements de travail. Ces guides associent les dangers aux vêtements.'
+  tagline: Solutions par secteur
+  title: Vêtements de travail par secteur
+  subtitle: Des ateliers de l'industrie générale aux laboratoires, en passant par les équipes des services électriques et les sites pétroliers et gaziers — chaque secteur impose des exigences différentes aux vêtements de travail. Ces guides associent les dangers aux vêtements.
   image:
     src: /images/workvigor/guides/industries.webp
-    alt: 'Ouvrier du bâtiment en vêtements haute visibilité près d''une excavatrice de nuit'
-
+    alt: Ouvrier du bâtiment en vêtements haute visibilité près d'une excavatrice de nuit
 guides_intro:
-  heading: 'Associez le vêtement au métier'
-  description: 'Le même catalogue sert des métiers très différents. Ces guides décrivent les priorités d''EPI de chaque secteur et les catégories Workvigor qui y répondent.'
-
-related_guides_title: 'Guides sectoriels associés'
-
+  heading: Associez le vêtement au métier
+  description: Le même catalogue sert des métiers très différents. Ces guides décrivent les priorités d'EPI de chaque secteur et les catégories Workvigor qui y répondent.
+related_guides_title: Guides sectoriels associés
 guides:
-  - title: 'Industrie générale'
-    description: 'Risques physiques, sécurité chimique, exposition biologique, protection respiratoire et conformité OSHA pour le travail industriel quotidien.'
-    href: '/industries/general-industry'
-    icon: 'tabler:building-factory-2'
-  - title: 'Laboratoires et manutention'
-    description: 'Blouses et gants contre les éclaboussures chimiques, sécurité biologique, protection radiologique et risques mécaniques dans les laboratoires et les entrepôts.'
-    href: '/industries/laboratories-material-handling'
-    icon: 'tabler:flask'
-  - title: 'Services électriques'
-    description: 'Gants isolants, ensembles anti-arc et vêtements FR qui protègent les monteurs de lignes et les électriciens contre les chocs, l''arc électrique et les brûlures.'
-    href: '/industries/electric-utility'
-    icon: 'tabler:bolt'
-  - title: 'Pétrole et gaz'
-    description: 'Vêtements FR, haute visibilité, résistance chimique et vêtements antistatiques pour les opérations de forage, de raffinage et de production.'
-    href: '/industries/oil-gas'
-    icon: 'tabler:gas-station'
-
+  - title: Industrie générale
+    description: Risques physiques, sécurité chimique, exposition biologique, protection respiratoire et conformité OSHA pour le travail industriel quotidien.
+    href: /industries/general-industry
+    icon: tabler:building-factory-2
+  - title: Construction
+    description: Haute visibilité pour la circulation routière et les engins de chantier, vêtements de travail résistants pour l'abrasion du site et vêtements FR pour les travaux à chaud.
+    href: /industries/construction
+    icon: tabler:crane
+  - title: Fabrication
+    description: Vêtements de travail résistants pour les ateliers machines, vêtements FR pour les postes de soudage et procédés à chaud, haute visibilité pour la circulation des chariots.
+    href: /industries/manufacturing
+    icon: tabler:settings
+  - title: Entrepôt & Logistique
+    description: Pantalons et combinaisons pensés pour le mouvement, options de genouillères et couches haute visibilité pour les quais, cours et zones de préparation.
+    href: /industries/warehouse-logistics
+    icon: tabler:forklift
+  - title: Automobile
+    description: Vêtements d'atelier faciles d'entretien, vêtements FR carrosserie pour le soudage et le meulage, et un style d'équipe cohérent pour la réception.
+    href: /industries/automotive
+    icon: tabler:car
+  - title: Maintenance de bâtiments
+    description: Combinaisons polyvalentes, pantalons résistants et couches haute visibilité pour les équipes de maintenance intervenant dans chaque recoin du bâtiment.
+    href: /industries/facility-maintenance
+    icon: tabler:tool
+  - title: Laboratoires et manutention
+    description: Blouses et gants contre les éclaboussures chimiques, sécurité biologique, protection radiologique et risques mécaniques dans les laboratoires et les entrepôts.
+    href: /industries/laboratories-material-handling
+    icon: tabler:flask
+  - title: Services électriques
+    description: Gants isolants, ensembles anti-arc et vêtements FR qui protègent les monteurs de lignes et les électriciens contre les chocs, l'arc électrique et les brûlures.
+    href: /industries/electric-utility
+    icon: tabler:bolt
+  - title: Pétrole et gaz
+    description: Vêtements FR, haute visibilité, résistance chimique et vêtements antistatiques pour les opérations de forage, de raffinage et de production.
+    href: /industries/oil-gas
+    icon: tabler:gas-station
 cta:
-  title: 'Votre secteur n''est pas listé ?'
-  subtitle: 'Le catalogue Workvigor sert la construction, la logistique, la santé, l''hôtellerie et bien d''autres métiers. Décrivez-nous l''activité de votre équipe et nous vous orienterons vers les bons modèles.'
-  button: 'Parlez à notre équipe'
+  title: Votre secteur n'est pas listé ?
+  subtitle: Le catalogue Workvigor sert la construction, la logistique, la santé, l'hôtellerie et bien d'autres métiers. Décrivez-nous l'activité de votre équipe et nous vous orienterons vers les bons modèles.
+  button: Parlez à notre équipe

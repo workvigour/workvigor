@@ -1,36 +1,52 @@
 hero:
-  tagline: 'Nozaru risinājumi'
-  title: 'Darba apģērbs pa nozarēm'
-  subtitle: 'No vispārējās rūpniecības cehiem līdz laboratorijām, elektroenerģētikas komandām un naftas un gāzes objektiem — katra nozare izvirza atšķirīgas prasības darba apģērbam. Šie ceļveži sasaista bīstamības ar apģērbu.'
+  tagline: Nozaru risinājumi
+  title: Darba apģērbs pa nozarēm
+  subtitle: No vispārējās rūpniecības cehiem līdz laboratorijām, elektroenerģētikas komandām un naftas un gāzes objektiem — katra nozare izvirza atšķirīgas prasības darba apģērbam. Šie ceļveži sasaista bīstamības ar apģērbu.
   image:
     src: /images/workvigor/guides/industries.webp
-    alt: 'Būvdarbu darbinieks augstas redzamības apģērbā pie ekskavatora naktī'
-
+    alt: Būvdarbu darbinieks augstas redzamības apģērbā pie ekskavatora naktī
 guides_intro:
-  heading: 'Piemērojiet apģērbu darbam'
-  description: 'Viens un tas pats katalogs kalpo ļoti atšķirīgiem darbiem. Šie ceļveži apraksta katras nozares IAL prioritātes un to, kuras Workvigor kategorijas tām atbild.'
-
-related_guides_title: 'Saistītie nozaru ceļveži'
-
+  heading: Piemērojiet apģērbu darbam
+  description: Viens un tas pats katalogs kalpo ļoti atšķirīgiem darbiem. Šie ceļveži apraksta katras nozares IAL prioritātes un to, kuras Workvigor kategorijas tām atbild.
+related_guides_title: Saistītie nozaru ceļveži
 guides:
-  - title: 'Vispārējā rūpniecība'
-    description: 'Fiziskās bīstamības, ķīmiskā drošība, bioloģiskā iedarbība, elpošanas aizsardzība un OSHA atbilstība ikdienas rūpnieciskajam darbam.'
-    href: '/industries/general-industry'
-    icon: 'tabler:building-factory-2'
-  - title: 'Laboratorijas un materiālu pārvietošana'
-    description: 'Laboratorijas mēteļi un cimdi pret ķīmiskajām šļakatām, bioloģiskā drošība, radiācijas aizsardzība un mehāniskās bīstamības laboratorijās un noliktavās.'
-    href: '/industries/laboratories-material-handling'
-    icon: 'tabler:flask'
-  - title: 'Elektroenerģētika'
-    description: 'Izolējoši cimdi, loka aizsargkombinezoni un FR apģērbs, kas aizsargā līniju montierus un elektriķus no elektriskā trieciena, elektriskā loka un apdegumiem.'
-    href: '/industries/electric-utility'
-    icon: 'tabler:bolt'
-  - title: 'Nafta un gāze'
-    description: 'FR apģērbs, augsta redzamība, ķīmiskā izturība un antistatisks apģērbs urbu darbiem, pārstrādei un ieguvei.'
-    href: '/industries/oil-gas'
-    icon: 'tabler:gas-station'
-
+  - title: Vispārējā rūpniecība
+    description: Fiziskās bīstamības, ķīmiskā drošība, bioloģiskā iedarbība, elpošanas aizsardzība un OSHA atbilstība ikdienas rūpnieciskajam darbam.
+    href: /industries/general-industry
+    icon: tabler:building-factory-2
+  - title: Būvniecība
+    description: Augsta redzamība ceļu un tehnikas satiksmei, izturīga darba apģērba būvobjektu berzei un FR apģērbs karstajiem darbiem.
+    href: /industries/construction
+    icon: tabler:crane
+  - title: Ražošana
+    description: Izturīga darba apģērba mašīnu cehiem, FR apģērbs metināšanas iecirkņiem un karstiem procesiem, augsta redzamība iekrāvu satiksmei.
+    href: /industries/manufacturing
+    icon: tabler:settings
+  - title: Noliktava un loģistika
+    description: Kustībai veidotas bikses un kombinezoni, ceļa spilvenu opcijas un augstas redzamības slāņi rampām, pagalmiem un izsniegšanas zonām.
+    href: /industries/warehouse-logistics
+    icon: tabler:forklift
+  - title: Automobiļu nozare
+    description: Viegli kopjama servisa darba apģērba, FR apģērbs virsbūvju metināšanai un slīpēšanai un saskaņota komandas stilizācija uzņemšanas zonā.
+    href: /industries/automotive
+    icon: tabler:car
+  - title: Ēku apkope
+    description: Universāli kombinezoni, izturīgas bikses un augstas redzamības slāņi apkopes komandām, kas strādā katrā ēkas stūrī.
+    href: /industries/facility-maintenance
+    icon: tabler:tool
+  - title: Laboratorijas un materiālu pārvietošana
+    description: Laboratorijas mēteļi un cimdi pret ķīmiskajām šļakatām, bioloģiskā drošība, radiācijas aizsardzība un mehāniskās bīstamības laboratorijās un noliktavās.
+    href: /industries/laboratories-material-handling
+    icon: tabler:flask
+  - title: Elektroenerģētika
+    description: Izolējoši cimdi, loka aizsargkombinezoni un FR apģērbs, kas aizsargā līniju montierus un elektriķus no elektriskā trieciena, elektriskā loka un apdegumiem.
+    href: /industries/electric-utility
+    icon: tabler:bolt
+  - title: Nafta un gāze
+    description: FR apģērbs, augsta redzamība, ķīmiskā izturība un antistatisks apģērbs urbu darbiem, pārstrādei un ieguvei.
+    href: /industries/oil-gas
+    icon: tabler:gas-station
 cta:
-  title: 'Jūsu nozare nav sarakstā?'
-  subtitle: 'Workvigor katalogs kalpo arī būvniecībai, loģistikai, veselības aprūpei, viesmīlības nozarei un daudzām citām profesijām. Pastāstiet, ar ko nodarbojas jūsu komanda, un mēs norādīsim uz pareizajiem modeļiem.'
-  button: 'Sazinieties ar mūsu komandu'
+  title: Jūsu nozare nav sarakstā?
+  subtitle: Workvigor katalogs kalpo arī būvniecībai, loģistikai, veselības aprūpei, viesmīlības nozarei un daudzām citām profesijām. Pastāstiet, ar ko nodarbojas jūsu komanda, un mēs norādīsim uz pareizajiem modeļiem.
+  button: Sazinieties ar mūsu komandu

@@ -1,36 +1,52 @@
 hero:
-  tagline: 'Rešenja za industrije'
-  title: 'Radna odeća po industrijama'
-  subtitle: 'Od pogona opšte industrije do laboratorija, ekipa u elektroenergetici i naftnih i gasnih lokacija — svaka industrija postavlja različite zahteve prema radnoj odeći. Ovi vodiči mapiraju opasnosti na odevne predmete.'
+  tagline: Rešenja za industrije
+  title: Radna odeća po industrijama
+  subtitle: Od pogona opšte industrije do laboratorija, ekipa u elektroenergetici i naftnih i gasnih lokacija — svaka industrija postavlja različite zahteve prema radnoj odeći. Ovi vodiči mapiraju opasnosti na odevne predmete.
   image:
     src: /images/workvigor/guides/industries.webp
-    alt: 'Građevinski radnik u visoko vidljivoj odeći pored bagera noću'
-
+    alt: Građevinski radnik u visoko vidljivoj odeći pored bagera noću
 guides_intro:
-  heading: 'Uskladite odevni predmet sa poslom'
-  description: 'Isti katalog opslužuje vrlo različite poslove. Ovi vodiči opisuju prioritete sredstava lične zaštite svake industrije i koje Workvigor kategorije odgovaraju na njih.'
-
-related_guides_title: 'Povezani vodiči za industrije'
-
+  heading: Uskladite odevni predmet sa poslom
+  description: Isti katalog opslužuje vrlo različite poslove. Ovi vodiči opisuju prioritete sredstava lične zaštite svake industrije i koje Workvigor kategorije odgovaraju na njih.
+related_guides_title: Povezani vodiči za industrije
 guides:
-  - title: 'Opšta industrija'
-    description: 'Fizičke opasnosti, hemijska bezbednost, biološka izloženost, respiratorna zaštita i usklađenost sa OSHA propisima za svakodnevni industrijski rad.'
-    href: '/industries/general-industry'
-    icon: 'tabler:building-factory-2'
-  - title: 'Laboratorije i rukovanje materijalima'
-    description: 'Laboratorijski mantili i rukavice protiv prskanja hemikalijama, biološka bezbednost, radiološka zaštita i mehaničke opasnosti u laboratorijama i skladištima.'
-    href: '/industries/laboratories-material-handling'
-    icon: 'tabler:flask'
-  - title: 'Elektroenergetika'
-    description: 'Izolacione rukavice, odela za električni luk i FR odeća koja štite radnike na dalekovodima i električare od udara struje, električnog luka i opekotina.'
-    href: '/industries/electric-utility'
-    icon: 'tabler:bolt'
-  - title: 'Naftna i gasna industrija'
-    description: 'FR odeća, visoka vidljivost, otpornost na hemikalije i antistatički odevni predmeti za bušenje, rafinerije i proizvodnju.'
-    href: '/industries/oil-gas'
-    icon: 'tabler:gas-station'
-
+  - title: Opšta industrija
+    description: Fizičke opasnosti, hemijska bezbednost, biološka izloženost, respiratorna zaštita i usklađenost sa OSHA propisima za svakodnevni industrijski rad.
+    href: /industries/general-industry
+    icon: tabler:building-factory-2
+  - title: Građevinarstvo
+    description: Visoka vidljivost za saobraćaj i mašine, radna odeća otporna na habanje na gradilištu i FR odeća za rad na visokim temperaturama.
+    href: /industries/construction
+    icon: tabler:crane
+  - title: Proizvodnja
+    description: Otporna radna odeća za mašinske hale, FR odeća za varioničke ćelije i vruće procese, visoka vidljivost za saobraćaj viljuškara.
+    href: /industries/manufacturing
+    icon: tabler:settings
+  - title: Skladište i logistika
+    description: Pantalone i kombinezoni dizajnirani za kretanje, opcije zaštite kolena i slojevi visoke vidljivosti za rampe, dvorišta i zone komisioniranja.
+    href: /industries/warehouse-logistics
+    icon: tabler:forklift
+  - title: Automobilska industrija
+    description: Servisna radna odeća laka za održavanje, FR odeća za limariju pri zavarivanju i brušenju i dosledan stil tima u prijemu.
+    href: /industries/automotive
+    icon: tabler:car
+  - title: Održavanje objekata
+    description: Svestrani kombinezoni, izdržljive pantalone i slojevi visoke vidljivosti za timove održavanja koji pokrivaju svaki ugao zgrade.
+    href: /industries/facility-maintenance
+    icon: tabler:tool
+  - title: Laboratorije i rukovanje materijalima
+    description: Laboratorijski mantili i rukavice protiv prskanja hemikalijama, biološka bezbednost, radiološka zaštita i mehaničke opasnosti u laboratorijama i skladištima.
+    href: /industries/laboratories-material-handling
+    icon: tabler:flask
+  - title: Elektroenergetika
+    description: Izolacione rukavice, odela za električni luk i FR odeća koja štite radnike na dalekovodima i električare od udara struje, električnog luka i opekotina.
+    href: /industries/electric-utility
+    icon: tabler:bolt
+  - title: Naftna i gasna industrija
+    description: FR odeća, visoka vidljivost, otpornost na hemikalije i antistatički odevni predmeti za bušenje, rafinerije i proizvodnju.
+    href: /industries/oil-gas
+    icon: tabler:gas-station
 cta:
-  title: 'Vaša industrija nije navedena?'
-  subtitle: 'Workvigor katalog opslužuje građevinarstvo, logistiku, zdravstvo, ugostiteljstvo i mnoge druge delatnosti. Recite nam čime se vaša ekipa bavi i uputićemo vas na prave modele.'
-  button: 'Razgovarajte sa našim timom'
+  title: Vaša industrija nije navedena?
+  subtitle: Workvigor katalog opslužuje građevinarstvo, logistiku, zdravstvo, ugostiteljstvo i mnoge druge delatnosti. Recite nam čime se vaša ekipa bavi i uputićemo vas na prave modele.
+  button: Razgovarajte sa našim timom

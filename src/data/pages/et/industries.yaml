@@ -1,36 +1,52 @@
 hero:
-  tagline: 'Tööstusharu lahendused'
-  title: 'Töörõivad tööstusharu järgi'
-  subtitle: 'Üldtööstuse saalidest laboriteni, elektriliini meeskondadeni ja nafta- ning gaasipaikadeni — iga tööstusharu esitab töörõivastele erinevad nõuded. Need juhendid seostavad ohud rõivastega.'
+  tagline: Tööstusharu lahendused
+  title: Töörõivad tööstusharu järgi
+  subtitle: Üldtööstuse saalidest laboriteni, elektriliini meeskondadeni ja nafta- ning gaasipaikadeni — iga tööstusharu esitab töörõivastele erinevad nõuded. Need juhendid seostavad ohud rõivastega.
   image:
     src: /images/workvigor/guides/industries.webp
-    alt: 'Ehitustööline kõrgelt nähtavates riietes ekskavaatori kõrval öösel'
-
+    alt: Ehitustööline kõrgelt nähtavates riietes ekskavaatori kõrval öösel
 guides_intro:
-  heading: 'Sobitage rõiv tööga'
-  description: 'Sama kataloog teenindab väga erinevaid töid. Need juhendid kirjeldavad iga tööstusharu isikukaitsevahendite prioriteete ja seda, millised Workvigor kategooriad neile vastavad.'
-
-related_guides_title: 'Seotud tööstusharu juhendid'
-
+  heading: Sobitage rõiv tööga
+  description: Sama kataloog teenindab väga erinevaid töid. Need juhendid kirjeldavad iga tööstusharu isikukaitsevahendite prioriteete ja seda, millised Workvigor kategooriad neile vastavad.
+related_guides_title: Seotud tööstusharu juhendid
 guides:
-  - title: 'Üldtööstus'
-    description: 'Füüsilised ohud, kemikaalide ohutus, bioloogiline mõju, hingamisteede kaitse ja OSHA nõuetele vastavus igapäevaseks tööstustööks.'
-    href: '/industries/general-industry'
-    icon: 'tabler:building-factory-2'
-  - title: 'Laborid ja materjalikäitlus'
-    description: 'Laborimantlid ja kindad kemikaalipritsmete vastu, bioloogiline ohutus, radioloogiline kaitse ning mehaanilised ohud laborites ja ladudes.'
-    href: '/industries/laboratories-material-handling'
-    icon: 'tabler:flask'
-  - title: 'Elektriettevõte'
-    description: 'Isoleerivad kindad, kaarsähvatuse ülikonnad ja FR rõivad, mis kaitsevad liinitöölisi ja elektrikuid elektrilöögi, kaarsähvatuse ning põletuste eest.'
-    href: '/industries/electric-utility'
-    icon: 'tabler:bolt'
-  - title: 'Nafta ja gaas'
-    description: 'FR rõivad, suur nähtavus, kemikaalikindlus ja antistaatilised rõivad puurimis-, rafineerimis- ja tootmisoperatsioonidele.'
-    href: '/industries/oil-gas'
-    icon: 'tabler:gas-station'
-
+  - title: Üldtööstus
+    description: Füüsilised ohud, kemikaalide ohutus, bioloogiline mõju, hingamisteede kaitse ja OSHA nõuetele vastavus igapäevaseks tööstustööks.
+    href: /industries/general-industry
+    icon: tabler:building-factory-2
+  - title: Ehitus
+    description: Kõrge nähtavus tee- ja masinliikluseks, kulumiskindlad töörõivad ehitusplatsi kulumiseks ja FR-rõivad kuuma töö jaoks.
+    href: /industries/construction
+    icon: tabler:crane
+  - title: Tootmine
+    description: Kulumiskindlad töörõivad masinasaalidele, FR-rõivad keevitusakadele ja kuumadele protsessidele, kõrge nähtavus kahukelite liikluseks.
+    href: /industries/manufacturing
+    icon: tabler:settings
+  - title: Ladu ja logistika
+    description: Liikumisele keskendunud püksid ja kombeksid, põlvekaitsmete valikud ning kõrge nähtavuse kihid dokkidele, hoovidele ja komplekteerimistsoonidele.
+    href: /industries/warehouse-logistics
+    icon: tabler:forklift
+  - title: Autondus
+    description: Kergesti hooldatavad teenindustöörõivad, FR-rõivad keevitus- ja lihvimistöödeks kehakodades ning ühtlane meeskonna stiil vastuvõtualas.
+    href: /industries/automotive
+    icon: tabler:car
+  - title: Hoonehooldus
+    description: Mitmeotstarbelised kombeksid, vastupidavad püksid ja kõrge nähtavuse kihid hooldusmeeskondadele, kes töötavad hoone igas nurgas.
+    href: /industries/facility-maintenance
+    icon: tabler:tool
+  - title: Laborid ja materjalikäitlus
+    description: Laborimantlid ja kindad kemikaalipritsmete vastu, bioloogiline ohutus, radioloogiline kaitse ning mehaanilised ohud laborites ja ladudes.
+    href: /industries/laboratories-material-handling
+    icon: tabler:flask
+  - title: Elektriettevõte
+    description: Isoleerivad kindad, kaarsähvatuse ülikonnad ja FR rõivad, mis kaitsevad liinitöölisi ja elektrikuid elektrilöögi, kaarsähvatuse ning põletuste eest.
+    href: /industries/electric-utility
+    icon: tabler:bolt
+  - title: Nafta ja gaas
+    description: FR rõivad, suur nähtavus, kemikaalikindlus ja antistaatilised rõivad puurimis-, rafineerimis- ja tootmisoperatsioonidele.
+    href: /industries/oil-gas
+    icon: tabler:gas-station
 cta:
-  title: 'Teie tööstusharu pole loendis?'
-  subtitle: 'Workvigor kataloog teenindab ehitust, logistikat, tervishoidu, hotellindust ja paljusid muid valdkondi. Öelge meile, mida teie meeskond teeb, ja osutame teile õigetele mudelitele.'
-  button: 'Võtke meiega ühendust'
+  title: Teie tööstusharu pole loendis?
+  subtitle: Workvigor kataloog teenindab ehitust, logistikat, tervishoidu, hotellindust ja paljusid muid valdkondi. Öelge meile, mida teie meeskond teeb, ja osutame teile õigetele mudelitele.
+  button: Võtke meiega ühendust

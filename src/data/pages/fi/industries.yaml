@@ -1,36 +1,52 @@
 hero:
-  tagline: 'Toimialaratkaisut'
-  title: 'Työvaatteet toimialan mukaan'
-  subtitle: 'Yleisteollisuuden tuotantohalleista laboratorioihin, sähköverkon työryhmiin ja öljy- ja kaasulaitoksiin — jokainen toimiala asettaa työvaatteille omat vaatimuksensa. Nämä oppaat kytkevät vaarat vaatteisiin.'
+  tagline: Toimialaratkaisut
+  title: Työvaatteet toimialan mukaan
+  subtitle: Yleisteollisuuden tuotantohalleista laboratorioihin, sähköverkon työryhmiin ja öljy- ja kaasulaitoksiin — jokainen toimiala asettaa työvaatteille omat vaatimuksensa. Nämä oppaat kytkevät vaarat vaatteisiin.
   image:
     src: /images/workvigor/guides/industries.webp
-    alt: 'Rakennustyöntekijä näkyvissä vaatteissa kaivinkoneen vieressä yöllä'
-
+    alt: Rakennustyöntekijä näkyvissä vaatteissa kaivinkoneen vieressä yöllä
 guides_intro:
-  heading: 'Sovita vaate työhön'
-  description: 'Sama valikoima palvelee hyvin erilaisia töitä. Nämä oppaat kuvaavat kunkin toimialan suojainprioriteetit ja sitä, mitkä Workvigorin kategoriat vastaavat niihin.'
-
-related_guides_title: 'Aiheeseen liittyvät toimialaoppaat'
-
+  heading: Sovita vaate työhön
+  description: Sama valikoima palvelee hyvin erilaisia töitä. Nämä oppaat kuvaavat kunkin toimialan suojainprioriteetit ja sitä, mitkä Workvigorin kategoriat vastaavat niihin.
+related_guides_title: Aiheeseen liittyvät toimialaoppaat
 guides:
-  - title: 'Yleisteollisuus'
-    description: 'Fyysiset vaarat, kemikaliaturvallisuus, biologinen altistus, hengityssuojaus ja OSHA-vaatimustenmukaisuus arkipäivän teollisuustyössä.'
-    href: '/industries/general-industry'
-    icon: 'tabler:building-factory-2'
-  - title: 'Laboratoriot ja materiaalinkäsittely'
-    description: 'Laboratoriotakit ja käsineet kemikaalien roiskeita vastaan, biologinen turvallisuus, säteilysuojaus ja mekaaniset vaarat laboratorioissa ja varastoissa.'
-    href: '/industries/laboratories-material-handling'
-    icon: 'tabler:flask'
-  - title: 'Sähköenergia'
-    description: 'Eristyskäsineet, valokaariasut ja liekinkestävät vaatteet, jotka suojaavat sähköverkon rakentajia ja sähköasentajia sähköiskuilta, valokaarilta ja palovammoilta.'
-    href: '/industries/electric-utility'
-    icon: 'tabler:bolt'
-  - title: 'Öljy ja kaasu'
-    description: 'Liekinkestävät vaatteet, näkyvyys, kemikaalienkesto ja antistaattiset vaatteet poraukseen, jalostukseen ja tuotantotoimintaan.'
-    href: '/industries/oil-gas'
-    icon: 'tabler:gas-station'
-
+  - title: Yleisteollisuus
+    description: Fyysiset vaarat, kemikaliaturvallisuus, biologinen altistus, hengityssuojaus ja OSHA-vaatimustenmukaisuus arkipäivän teollisuustyössä.
+    href: /industries/general-industry
+    icon: tabler:building-factory-2
+  - title: Rakennusala
+    description: Korkea näkyvyys tie- ja koneajoneuvoliikenteessä, työmaakulumista kestävä työvaatetus ja FR-vaatteet kuumiin töihin.
+    href: /industries/construction
+    icon: tabler:crane
+  - title: Metalliteollisuus
+    description: Konehallien kulutusta kestävä työvaatetus, hitsauskopelien ja kuumien prosessien FR-vaatteet, korkea näkyvyys trukkiliikenteeseen.
+    href: /industries/manufacturing
+    icon: tabler:settings
+  - title: Varasto ja Logistiikka
+    description: Liikkeeseen suunnitellut housut ja haalarit, polvisuojavaihtoehdot ja korkean näkyvyyden kerrokset laitureille, pihoille ja keräilyalueille.
+    href: /industries/warehouse-logistics
+    icon: tabler:forklift
+  - title: Autokorjaamoala
+    description: Helppohoitoiset korjaamovaatteet, koripajan FR-vaatteet hitsaukseen ja hiontaan sekä yhtenäinen tiimityyli vastaanotossa.
+    href: /industries/automotive
+    icon: tabler:car
+  - title: Kiinteistöhuolto
+    description: Monipuoliset haalarit, kestävät housut ja korkean näkyvyyden kerrokset huoltotiimeille, jotka työskentelevät rakennuksen jokaisessa nurkassa.
+    href: /industries/facility-maintenance
+    icon: tabler:tool
+  - title: Laboratoriot ja materiaalinkäsittely
+    description: Laboratoriotakit ja käsineet kemikaalien roiskeita vastaan, biologinen turvallisuus, säteilysuojaus ja mekaaniset vaarat laboratorioissa ja varastoissa.
+    href: /industries/laboratories-material-handling
+    icon: tabler:flask
+  - title: Sähköenergia
+    description: Eristyskäsineet, valokaariasut ja liekinkestävät vaatteet, jotka suojaavat sähköverkon rakentajia ja sähköasentajia sähköiskuilta, valokaarilta ja palovammoilta.
+    href: /industries/electric-utility
+    icon: tabler:bolt
+  - title: Öljy ja kaasu
+    description: Liekinkestävät vaatteet, näkyvyys, kemikaalienkesto ja antistaattiset vaatteet poraukseen, jalostukseen ja tuotantotoimintaan.
+    href: /industries/oil-gas
+    icon: tabler:gas-station
 cta:
-  title: 'Eikö toimialasi ole listalla?'
-  subtitle: 'Workvigorin valikoima palvelee rakennusalaa, logistiikkaa, terveydenhuoltoa, hotellialaa ja monia muita ammattikuntia. Kerro, mitä työryhmäsi tekee, niin ohjaamme sinut oikeiden mallien luo.'
-  button: 'Puhu tiimimme kanssa'
+  title: Eikö toimialasi ole listalla?
+  subtitle: Workvigorin valikoima palvelee rakennusalaa, logistiikkaa, terveydenhuoltoa, hotellialaa ja monia muita ammattikuntia. Kerro, mitä työryhmäsi tekee, niin ohjaamme sinut oikeiden mallien luo.
+  button: Puhu tiimimme kanssa

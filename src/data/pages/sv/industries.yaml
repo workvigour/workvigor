@@ -1,36 +1,52 @@
 hero:
-  tagline: 'Branschlösningar'
-  title: 'Arbetskläder per bransch'
-  subtitle: 'Från industrigolv till laboratorier, team inom eldistribution och anläggningar för olja och gas — varje bransch ställer olika krav på arbetskläderna. Dessa guider kopplar riskerna till rätt plagg.'
+  tagline: Branschlösningar
+  title: Arbetskläder per bransch
+  subtitle: Från industrigolv till laboratorier, team inom eldistribution och anläggningar för olja och gas — varje bransch ställer olika krav på arbetskläderna. Dessa guider kopplar riskerna till rätt plagg.
   image:
     src: /images/workvigor/guides/industries.webp
-    alt: 'Byggarbetare i högvisibla kläder bredvid en grävmaskin på natten'
-
+    alt: Byggarbetare i högvisibla kläder bredvid en grävmaskin på natten
 guides_intro:
-  heading: 'Matcha plagget till jobbet'
-  description: 'Samma sortiment täcker mycket olika jobb. Guiderna beskriver varje branschs prioriteringar inom personlig skyddsutrustning och vilka Workvigor-kategorier som motsvarar dem.'
-
-related_guides_title: 'Relaterade branschguider'
-
+  heading: Matcha plagget till jobbet
+  description: Samma sortiment täcker mycket olika jobb. Guiderna beskriver varje branschs prioriteringar inom personlig skyddsutrustning och vilka Workvigor-kategorier som motsvarar dem.
+related_guides_title: Relaterade branschguider
 guides:
-  - title: 'Allmän industri'
-    description: 'Fysiska risker, kemisk säkerhet, biologisk exponering, andningsskydd och OSHA-efterlevnad för dagligt industriarbete.'
-    href: '/industries/general-industry'
-    icon: 'tabler:building-factory-2'
-  - title: 'Laboratorier & materialhantering'
-    description: 'Labbrockar och handskar mot kemikaliestänk, biologisk säkerhet, radiologiskt skydd och mekaniska risker i labb och lager.'
-    href: '/industries/laboratories-material-handling'
-    icon: 'tabler:flask'
-  - title: 'Eldistribution'
-    description: 'Isolerande handskar, ljusbågsdräkter och FR-kläder som skyddar linjearbetare och elektriker mot chock, ljusbåge och brännskador.'
-    href: '/industries/electric-utility'
-    icon: 'tabler:bolt'
-  - title: 'Olja & gas'
-    description: 'FR-kläder, hög synbarhet, kemikalieresistens och antistatiska plagg för borrning, raffinering och produktion.'
-    href: '/industries/oil-gas'
-    icon: 'tabler:gas-station'
-
+  - title: Allmän industri
+    description: Fysiska risker, kemisk säkerhet, biologisk exponering, andningsskydd och OSHA-efterlevnad för dagligt industriarbete.
+    href: /industries/general-industry
+    icon: tabler:building-factory-2
+  - title: Bygg
+    description: Hög synbarhet vid väg- och maskintrafik, slitstarka arbetskläder mot byggsliage och FR-plagg för varmt arbete.
+    href: /industries/construction
+    icon: tabler:crane
+  - title: Tillverkning
+    description: Slitstarka arbetskläder för maskinhallar, FR-plagg för svetsceller och heta processer, hög synbarhet för trucktrafik.
+    href: /industries/manufacturing
+    icon: tabler:settings
+  - title: Lager och Logistik
+    description: Byxor och overaller byggda för rörelse, alternativ med knäskydd och lager med hög synbarhet för kajer, gårder och plockzoner.
+    href: /industries/warehouse-logistics
+    icon: tabler:forklift
+  - title: Fordonsbranschen
+    description: Lätt skötta verkstadskläder, FR-plagg för karosseriarbete med svetsning och slipning samt enhetlig teamstil i mottagningen.
+    href: /industries/automotive
+    icon: tabler:car
+  - title: Fastighetsunderhåll
+    description: Mångsidiga overaller, slitstarka byxor och lager med hög synbarhet för underhållsteam som jobbar i varje vrå av byggnaden.
+    href: /industries/facility-maintenance
+    icon: tabler:tool
+  - title: Laboratorier & materialhantering
+    description: Labbrockar och handskar mot kemikaliestänk, biologisk säkerhet, radiologiskt skydd och mekaniska risker i labb och lager.
+    href: /industries/laboratories-material-handling
+    icon: tabler:flask
+  - title: Eldistribution
+    description: Isolerande handskar, ljusbågsdräkter och FR-kläder som skyddar linjearbetare och elektriker mot chock, ljusbåge och brännskador.
+    href: /industries/electric-utility
+    icon: tabler:bolt
+  - title: Olja & gas
+    description: FR-kläder, hög synbarhet, kemikalieresistens och antistatiska plagg för borrning, raffinering och produktion.
+    href: /industries/oil-gas
+    icon: tabler:gas-station
 cta:
-  title: 'Saknas din bransch?'
-  subtitle: 'Workvigors sortiment täcker bygg, logistik, vård, hotell och restaurang samt många andra yrken. Berätta vad ditt team gör så visar vi rätt modeller.'
-  button: 'Prata med vårt team'
+  title: Saknas din bransch?
+  subtitle: Workvigors sortiment täcker bygg, logistik, vård, hotell och restaurang samt många andra yrken. Berätta vad ditt team gör så visar vi rätt modeller.
+  button: Prata med vårt team

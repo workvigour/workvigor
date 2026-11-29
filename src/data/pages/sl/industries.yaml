@@ -1,36 +1,52 @@
 hero:
-  tagline: 'Rešitve po panogah'
-  title: 'Delovna obleka po panogah'
-  subtitle: 'Od proizvodnih obratov splošne industrije do laboratorijev, ekip elektroenergetike in lokacij naftne in plinske panoge — vsaka panoga postavlja delovni obleki drugačne zahteve. Ti vodniki preslikajo nevarnosti na oblačila.'
+  tagline: Rešitve po panogah
+  title: Delovna obleka po panogah
+  subtitle: Od proizvodnih obratov splošne industrije do laboratorijev, ekip elektroenergetike in lokacij naftne in plinske panoge — vsaka panoga postavlja delovni obleki drugačne zahteve. Ti vodniki preslikajo nevarnosti na oblačila.
   image:
     src: /images/workvigor/guides/industries.webp
-    alt: 'Gradbeni delavec v visoko vidni obleki ob izkopalcu ponoči'
-
+    alt: Gradbeni delavec v visoko vidni obleki ob izkopalcu ponoči
 guides_intro:
-  heading: 'Uskladite oblačilo z delom'
-  description: 'Isti katalog služi zelo različnim delom. Ti vodniki opisujejo prednostne naloge osebne zaščitne opreme vsake panoge in katere kategorije Workvigor jim ustrezajo.'
-
-related_guides_title: 'Sorodni vodniki po panogah'
-
+  heading: Uskladite oblačilo z delom
+  description: Isti katalog služi zelo različnim delom. Ti vodniki opisujejo prednostne naloge osebne zaščitne opreme vsake panoge in katere kategorije Workvigor jim ustrezajo.
+related_guides_title: Sorodni vodniki po panogah
 guides:
-  - title: 'Splošna industrija'
-    description: 'Fizikalne nevarnosti, varnost pri delu s kemikalijami, biološka izpostavljenost, zaščita dihal in skladnost z OSHA za vsakdanje industrijsko delo.'
-    href: '/industries/general-industry'
-    icon: 'tabler:building-factory-2'
-  - title: 'Laboratoriji in pretovarjanje'
-    description: 'Laboratorijski plašči in rokavice proti kemičnim brizgom, biološka varnost, radiološka zaščita in mehanske nevarnosti v laboratorijih in skladiščih.'
-    href: '/industries/laboratories-material-handling'
-    icon: 'tabler:flask'
-  - title: 'Elektroenergetika'
-    description: 'Izolacijske rokavice, obleke za obločni blisk in negorljiva oblačila, ki ščitijo elektrodelavce in električarje pred udarom, obločnim bliskom in opeklinami.'
-    href: '/industries/electric-utility'
-    icon: 'tabler:bolt'
-  - title: 'Naftna in plinska industrija'
-    description: 'Negorljiva oblačila, visoka vidnost, odpornost proti kemikalijam in antistatična oblačila za vrtanje, rafiniranje in proizvodnjo.'
-    href: '/industries/oil-gas'
-    icon: 'tabler:gas-station'
-
+  - title: Splošna industrija
+    description: Fizikalne nevarnosti, varnost pri delu s kemikalijami, biološka izpostavljenost, zaščita dihal in skladnost z OSHA za vsakdanje industrijsko delo.
+    href: /industries/general-industry
+    icon: tabler:building-factory-2
+  - title: Gradbeništvo
+    description: Visoka vidljivost za cestni in strojni promet, delovna oblačila, odporna na obrabo na gradbišču, in FR oblačila za vroča dela.
+    href: /industries/construction
+    icon: tabler:crane
+  - title: Proizvodnja
+    description: Odporna delovna oblačila za strojne hale, FR oblačila za varilne celice in vroče procese, visoka vidljivost za promet viličarjev.
+    href: /industries/manufacturing
+    icon: tabler:settings
+  - title: Skladišče in logistika
+    description: Hlače in kombinezoni, zasnovani za gibanje, možnosti zaščite kolen in plasti visoke vidljivosti za dokove, dvorišča in cone pobiranja.
+    href: /industries/warehouse-logistics
+    icon: tabler:forklift
+  - title: Avtomobilska industrija
+    description: Delovna oblačila za servis, ki jih je enostavno vzdrževati, FR oblačila za karoserijsko varjenje in brušenje ter dosleden slog ekipe v sprejemu.
+    href: /industries/automotive
+    icon: tabler:car
+  - title: Vzdrževanje objektov
+    description: Vsestranski kombinezoni, vzdržljive hlače in plasti visoke vidljivosti za ekipe za vzdrževanje, ki delajo v vsakem kotu stavbe.
+    href: /industries/facility-maintenance
+    icon: tabler:tool
+  - title: Laboratoriji in pretovarjanje
+    description: Laboratorijski plašči in rokavice proti kemičnim brizgom, biološka varnost, radiološka zaščita in mehanske nevarnosti v laboratorijih in skladiščih.
+    href: /industries/laboratories-material-handling
+    icon: tabler:flask
+  - title: Elektroenergetika
+    description: Izolacijske rokavice, obleke za obločni blisk in negorljiva oblačila, ki ščitijo elektrodelavce in električarje pred udarom, obločnim bliskom in opeklinami.
+    href: /industries/electric-utility
+    icon: tabler:bolt
+  - title: Naftna in plinska industrija
+    description: Negorljiva oblačila, visoka vidnost, odpornost proti kemikalijam in antistatična oblačila za vrtanje, rafiniranje in proizvodnjo.
+    href: /industries/oil-gas
+    icon: tabler:gas-station
 cta:
-  title: 'Vaše panoge ni na seznamu?'
-  subtitle: 'Katalog Workvigor služi gradbeništvu, logistiki, zdravstvu, gostinstvu in številnim drugim dejavnostim. Povejte nam, kaj počne vaša ekipa, in usmerili vas bomo k pravim modelom.'
-  button: 'Stopite v stik z našo ekipo'
+  title: Vaše panoge ni na seznamu?
+  subtitle: Katalog Workvigor služi gradbeništvu, logistiki, zdravstvu, gostinstvu in številnim drugim dejavnostim. Povejte nam, kaj počne vaša ekipa, in usmerili vas bomo k pravim modelom.
+  button: Stopite v stik z našo ekipo

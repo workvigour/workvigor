@@ -1,36 +1,52 @@
 hero:
-  tagline: 'Soluções por Setor'
-  title: 'Vestuário de Trabalho por Setor'
-  subtitle: 'Dos pavimentos da indústria geral aos laboratórios, às equipas de serviços elétricos e aos campos de petróleo e gás — cada setor coloca exigências diferentes ao vestuário de trabalho. Estes guias relacionam os riscos com as peças de vestuário.'
+  tagline: Soluções por Setor
+  title: Vestuário de Trabalho por Setor
+  subtitle: Dos pavimentos da indústria geral aos laboratórios, às equipas de serviços elétricos e aos campos de petróleo e gás — cada setor coloca exigências diferentes ao vestuário de trabalho. Estes guias relacionam os riscos com as peças de vestuário.
   image:
     src: /images/workvigor/guides/industries.webp
-    alt: 'Trabalhador da construção com roupa de alta visibilidade ao lado de uma escavadeira à noite'
-
+    alt: Trabalhador da construção com roupa de alta visibilidade ao lado de uma escavadeira à noite
 guides_intro:
-  heading: 'Corresponder a peça de vestuário à função'
-  description: 'O mesmo catálogo serve profissões muito diferentes. Estes guias descrevem as prioridades de EPI de cada setor e quais as categorias Workvigor que lhes respondem.'
-
-related_guides_title: 'Guias de setor relacionados'
-
+  heading: Corresponder a peça de vestuário à função
+  description: O mesmo catálogo serve profissões muito diferentes. Estes guias descrevem as prioridades de EPI de cada setor e quais as categorias Workvigor que lhes respondem.
+related_guides_title: Guias de setor relacionados
 guides:
-  - title: 'Indústria Geral'
-    description: 'Riscos físicos, segurança química, exposição biológica, proteção respiratória e conformidade com a OSHA para o trabalho industrial do dia a dia.'
-    href: '/industries/general-industry'
-    icon: 'tabler:building-factory-2'
-  - title: 'Laboratórios e Manuseamento de Materiais'
-    description: 'Jalecos e luvas contra respingos químicos, segurança biológica, proteção radiológica e perigos mecânicos em laboratórios e armazéns.'
-    href: '/industries/laboratories-material-handling'
-    icon: 'tabler:flask'
-  - title: 'Serviços Elétricos'
-    description: 'Luvas isolantes, fatos de arco elétrico e roupa FR que protegem os técnicos de linhas elétricas e os eletricistas contra choques, arcos elétricos e queimaduras.'
-    href: '/industries/electric-utility'
-    icon: 'tabler:bolt'
-  - title: 'Petróleo e Gás'
-    description: 'Roupa FR, alta visibilidade, resistência química e peças antiestáticas para operações de perfuração, refinação e produção.'
-    href: '/industries/oil-gas'
-    icon: 'tabler:gas-station'
-
+  - title: Indústria Geral
+    description: Riscos físicos, segurança química, exposição biológica, proteção respiratória e conformidade com a OSHA para o trabalho industrial do dia a dia.
+    href: /industries/general-industry
+    icon: tabler:building-factory-2
+  - title: Construção
+    description: Alta visibilidade para o tráfego de viaturas e equipamentos, roupa de trabalho resistente à abrasão da obra e vestuário FR para trabalhos a quente.
+    href: /industries/construction
+    icon: tabler:crane
+  - title: Manufatura
+    description: Roupa de trabalho resistente para pisos com maquinaria, vestuário FR para células de soldadura e processos a quente, alta visibilidade para tráfego de empilhadores.
+    href: /industries/manufacturing
+    icon: tabler:settings
+  - title: Armazém e Logística
+    description: Calças e macacões pensados para o movimento, opções de joelheiras e camadas de alta visibilidade para cais, pátios e áreas de picking.
+    href: /industries/warehouse-logistics
+    icon: tabler:forklift
+  - title: Automotivo
+    description: Roupa de oficina de fácil manutenção, vestuário FR para funilaria em solda e esmerilhamento e estilo de equipe consistente na recepção.
+    href: /industries/automotive
+    icon: tabler:car
+  - title: Manutenção Predial
+    description: Macacões versáteis, calças resistentes e camadas de alta visibilidade para equipes de manutenção que atuam em cada canto do edifício.
+    href: /industries/facility-maintenance
+    icon: tabler:tool
+  - title: Laboratórios e Manuseamento de Materiais
+    description: Jalecos e luvas contra respingos químicos, segurança biológica, proteção radiológica e perigos mecânicos em laboratórios e armazéns.
+    href: /industries/laboratories-material-handling
+    icon: tabler:flask
+  - title: Serviços Elétricos
+    description: Luvas isolantes, fatos de arco elétrico e roupa FR que protegem os técnicos de linhas elétricas e os eletricistas contra choques, arcos elétricos e queimaduras.
+    href: /industries/electric-utility
+    icon: tabler:bolt
+  - title: Petróleo e Gás
+    description: Roupa FR, alta visibilidade, resistência química e peças antiestáticas para operações de perfuração, refinação e produção.
+    href: /industries/oil-gas
+    icon: tabler:gas-station
 cta:
-  title: 'O seu setor não está na lista?'
-  subtitle: 'O catálogo Workvigor serve a construção, a logística, a saúde, a hotelaria e muitas outras atividades. Diga-nos o que a sua equipa faz e nós indicaremos os modelos certos.'
-  button: 'Fale com a nossa equipa'
+  title: O seu setor não está na lista?
+  subtitle: O catálogo Workvigor serve a construção, a logística, a saúde, a hotelaria e muitas outras atividades. Diga-nos o que a sua equipa faz e nós indicaremos os modelos certos.
+  button: Fale com a nossa equipa

@@ -1,36 +1,52 @@
 hero:
-  tagline: 'Solusi Industri'
-  title: 'Pakaian Kerja Berdasarkan Industri'
-  subtitle: 'Dari lantai industri umum hingga laboratorium, kru utilitas listrik, dan lokasi minyak dan gas — setiap industri menuntut hal yang berbeda dari pakaian kerja. Panduan-panduan ini memetakan bahaya-bahaya tersebut ke pakaiannya.'
+  tagline: Solusi Industri
+  title: Pakaian Kerja Berdasarkan Industri
+  subtitle: Dari lantai industri umum hingga laboratorium, kru utilitas listrik, dan lokasi minyak dan gas — setiap industri menuntut hal yang berbeda dari pakaian kerja. Panduan-panduan ini memetakan bahaya-bahaya tersebut ke pakaiannya.
   image:
     src: /images/workvigor/guides/industries.webp
-    alt: 'Pekerja konstruksi dengan pakaian visibilitas tinggi di samping ekskavator pada malam hari'
-
+    alt: Pekerja konstruksi dengan pakaian visibilitas tinggi di samping ekskavator pada malam hari
 guides_intro:
-  heading: 'Cocokkan pakaiannya dengan pekerjaannya'
-  description: 'Katalog yang sama melayani pekerjaan yang sangat berbeda. Panduan-panduan ini menguraikan prioritas APD setiap industri dan kategori Workvigor mana yang menjawabnya.'
-
-related_guides_title: 'Panduan industri terkait'
-
+  heading: Cocokkan pakaiannya dengan pekerjaannya
+  description: Katalog yang sama melayani pekerjaan yang sangat berbeda. Panduan-panduan ini menguraikan prioritas APD setiap industri dan kategori Workvigor mana yang menjawabnya.
+related_guides_title: Panduan industri terkait
 guides:
-  - title: 'Industri Umum'
-    description: 'Bahaya fisik, keselamatan kimia, paparan biologis, perlindungan pernapasan, dan kepatuhan OSHA untuk pekerjaan industri sehari-hari.'
-    href: '/industries/general-industry'
-    icon: 'tabler:building-factory-2'
-  - title: 'Laboratorium & Penanganan Material'
-    description: 'Jas lab dan sarung tangan terhadap percikan bahan kimia, keselamatan biologis, perlindungan radiologis, dan bahaya mekanis di laboratorium dan gudang.'
-    href: '/industries/laboratories-material-handling'
-    icon: 'tabler:flask'
-  - title: 'Utilitas Listrik'
-    description: 'Sarung tangan bersifat isolasi, setelan busur api, dan pakaian FR yang melindungi pekerja jaringan listrik dan teknisi listrik dari sengatan, busur api, dan luka bakar.'
-    href: '/industries/electric-utility'
-    icon: 'tabler:bolt'
-  - title: 'Minyak & Gas'
-    description: 'Pakaian FR, visibilitas tinggi, ketahanan kimia, dan pakaian anti-statis untuk operasi pemboran, pengolahan, dan produksi.'
-    href: '/industries/oil-gas'
-    icon: 'tabler:gas-station'
-
+  - title: Industri Umum
+    description: Bahaya fisik, keselamatan kimia, paparan biologis, perlindungan pernapasan, dan kepatuhan OSHA untuk pekerjaan industri sehari-hari.
+    href: /industries/general-industry
+    icon: tabler:building-factory-2
+  - title: Konstruksi
+    description: Visibilitas tinggi untuk lalu lintas kendaraan dan alat berat, pakaian kerja tahan abrasi di lokasi, dan pakaian FR untuk pekerjaan panas.
+    href: /industries/construction
+    icon: tabler:crane
+  - title: Manufaktur
+    description: Pakaian kerja tahan lama untuk lantai mesin, pakaian FR untuk sel pengelasan dan proses panas, visibilitas tinggi untuk lalu lintas forklift.
+    href: /industries/manufacturing
+    icon: tabler:settings
+  - title: Gudang dan Logistik
+    description: Celana dan overall yang mengutamakan gerakan, opsi bantalan lutut, dan lapisan visibilitas tinggi untuk dermaga, halaman, dan area picking.
+    href: /industries/warehouse-logistics
+    icon: tabler:forklift
+  - title: Otomotif
+    description: Pakaian kerja bengkel yang mudah dirawat, pakaian FR untuk pengelasan dan penggerindaan bodi, serta gaya tim yang konsisten di area servis.
+    href: /industries/automotive
+    icon: tabler:car
+  - title: Pemeliharaan Fasilitas
+    description: Overall serbaguna, celana tahan lama, dan lapisan visibilitas tinggi untuk tim pemeliharaan yang bekerja di setiap sudut gedung.
+    href: /industries/facility-maintenance
+    icon: tabler:tool
+  - title: Laboratorium & Penanganan Material
+    description: Jas lab dan sarung tangan terhadap percikan bahan kimia, keselamatan biologis, perlindungan radiologis, dan bahaya mekanis di laboratorium dan gudang.
+    href: /industries/laboratories-material-handling
+    icon: tabler:flask
+  - title: Utilitas Listrik
+    description: Sarung tangan bersifat isolasi, setelan busur api, dan pakaian FR yang melindungi pekerja jaringan listrik dan teknisi listrik dari sengatan, busur api, dan luka bakar.
+    href: /industries/electric-utility
+    icon: tabler:bolt
+  - title: Minyak & Gas
+    description: Pakaian FR, visibilitas tinggi, ketahanan kimia, dan pakaian anti-statis untuk operasi pemboran, pengolahan, dan produksi.
+    href: /industries/oil-gas
+    icon: tabler:gas-station
 cta:
-  title: 'Industri Anda tidak tercantum?'
-  subtitle: 'Katalog Workvigor melayani konstruksi, logistik, layanan kesehatan, perhotelan, dan banyak bidang usaha lainnya. Ceritakan pekerjaan kru Anda dan kami akan mengarahkan Anda ke model yang tepat.'
-  button: 'Bicara dengan tim kami'
+  title: Industri Anda tidak tercantum?
+  subtitle: Katalog Workvigor melayani konstruksi, logistik, layanan kesehatan, perhotelan, dan banyak bidang usaha lainnya. Ceritakan pekerjaan kru Anda dan kami akan mengarahkan Anda ke model yang tepat.
+  button: Bicara dengan tim kami

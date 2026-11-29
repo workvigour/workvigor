@@ -1,36 +1,52 @@
 hero:
-  tagline: 'Mga Solusyon sa Industriya'
-  title: 'Workwear ayon sa Industriya'
-  subtitle: 'Mula sa mga piyer ng general industry hanggang sa mga laboratoryo, electric utility crew at oil and gas site — bawat industriya ay may iba''t ibang pangangailangan sa workwear. Inimapa ng mga gabay na ito ang mga panganib sa mga kasuotan.'
+  tagline: Mga Solusyon sa Industriya
+  title: Workwear ayon sa Industriya
+  subtitle: Mula sa mga piyer ng general industry hanggang sa mga laboratoryo, electric utility crew at oil and gas site — bawat industriya ay may iba't ibang pangangailangan sa workwear. Inimapa ng mga gabay na ito ang mga panganib sa mga kasuotan.
   image:
     src: /images/workvigor/guides/industries.webp
-    alt: 'Konstruksiyong manggagawa na nakasuot ng high-visibility na kasuotan sa tabi ng excavator sa gabi'
-
+    alt: Konstruksiyong manggagawa na nakasuot ng high-visibility na kasuotan sa tabi ng excavator sa gabi
 guides_intro:
-  heading: 'Itugma ang kasuotan sa trabaho'
-  description: 'Ang parehong catalog ay nagsisilbi sa mga napakakaibang trabaho. Inilalarawan ng mga gabay na ito ang mga priyoridad sa PPE ng bawat industriya at kung aling mga kategorya ng Workvigor ang tumutugon sa mga ito.'
-
-related_guides_title: 'Mga kaugnay na gabay sa industriya'
-
+  heading: Itugma ang kasuotan sa trabaho
+  description: Ang parehong catalog ay nagsisilbi sa mga napakakaibang trabaho. Inilalarawan ng mga gabay na ito ang mga priyoridad sa PPE ng bawat industriya at kung aling mga kategorya ng Workvigor ang tumutugon sa mga ito.
+related_guides_title: Mga kaugnay na gabay sa industriya
 guides:
-  - title: 'General Industry'
-    description: 'Mga pisikal na panganib, kaligtasan sa kemikal, pagkakalantad sa biological, respiratory protection at pagsunod sa OSHA para sa pang-araw-araw na gawaing industriyal.'
-    href: '/industries/general-industry'
-    icon: 'tabler:building-factory-2'
-  - title: 'Mga Laboratoryo at Material Handling'
-    description: 'Mga lab coat at gloves laban sa chemical splash, biological safety, radiological protection at mekanikal na panganib sa mga laboratoryo at bodega.'
-    href: '/industries/laboratories-material-handling'
-    icon: 'tabler:flask'
-  - title: 'Electric Utility'
-    description: 'Mga insulating gloves, arc flash suit at FR na kasuotan na nagpoprotekta sa mga lineworker at electrician mula sa shock, arc flash at paso.'
-    href: '/industries/electric-utility'
-    icon: 'tabler:bolt'
-  - title: 'Oil & Gas'
-    description: 'FR na kasuotan, high visibility, chemical resistance at anti-static na kasuotan para sa drilling, refining at mga operasyon ng produksyon.'
-    href: '/industries/oil-gas'
-    icon: 'tabler:gas-station'
-
+  - title: General Industry
+    description: Mga pisikal na panganib, kaligtasan sa kemikal, pagkakalantad sa biological, respiratory protection at pagsunod sa OSHA para sa pang-araw-araw na gawaing industriyal.
+    href: /industries/general-industry
+    icon: tabler:building-factory-2
+  - title: Konstruksyon
+    description: Mataas na visibility para sa trapiko ng sasakyan at makinarya, matibay na workwear laban sa pagkaagas sa site, at FR na kasuotan para sa mainit na trabaho.
+    href: /industries/construction
+    icon: tabler:crane
+  - title: Manupaktura
+    description: Matibay na workwear para sa mga pasilian ng makinarya, FR na kasuotan para sa welding cells at mainit na proseso, at mataas na visibility para sa trapiko ng forklift.
+    href: /industries/manufacturing
+    icon: tabler:settings
+  - title: Bodega at Logistics
+    description: Mga pantalon at overall na disenyo para sa galaw, mga opsyon ng knee pad, at mga layer ng mataas na visibility para sa mga dock, bakuran, at picking area.
+    href: /industries/warehouse-logistics
+    icon: tabler:forklift
+  - title: Automotibo
+    description: Workwear sa serbisyo na madaling alagaan, FR na kasuotan para sa welding at pag-giling sa body shop, at pare-parehong estilo ng team sa service area.
+    href: /industries/automotive
+    icon: tabler:car
+  - title: Pangangalaga ng Pasilidad
+    description: Pangkalahatang overall, matibay na pantalon, at mga layer ng mataas na visibility para sa mga team ng maintenance na gumagawa sa bawat sulok ng gusali.
+    href: /industries/facility-maintenance
+    icon: tabler:tool
+  - title: Mga Laboratoryo at Material Handling
+    description: Mga lab coat at gloves laban sa chemical splash, biological safety, radiological protection at mekanikal na panganib sa mga laboratoryo at bodega.
+    href: /industries/laboratories-material-handling
+    icon: tabler:flask
+  - title: Electric Utility
+    description: Mga insulating gloves, arc flash suit at FR na kasuotan na nagpoprotekta sa mga lineworker at electrician mula sa shock, arc flash at paso.
+    href: /industries/electric-utility
+    icon: tabler:bolt
+  - title: Oil & Gas
+    description: FR na kasuotan, high visibility, chemical resistance at anti-static na kasuotan para sa drilling, refining at mga operasyon ng produksyon.
+    href: /industries/oil-gas
+    icon: tabler:gas-station
 cta:
-  title: 'Hindi nakalista ang inyong industriya?'
-  subtitle: 'Ang Workvigor catalog ay nagsisilbi sa konstruksyon, logistics, healthcare, hospitality at marami pang ibang larangan. Sabihin sa amin kung ano ang ginagawa ng inyong crew at ituturo namin sa inyo ang tamang mga estilo.'
-  button: 'Makipag-usap sa aming team'
+  title: Hindi nakalista ang inyong industriya?
+  subtitle: Ang Workvigor catalog ay nagsisilbi sa konstruksyon, logistics, healthcare, hospitality at marami pang ibang larangan. Sabihin sa amin kung ano ang ginagawa ng inyong crew at ituturo namin sa inyo ang tamang mga estilo.
+  button: Makipag-usap sa aming team

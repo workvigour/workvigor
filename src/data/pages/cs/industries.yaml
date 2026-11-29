@@ -1,36 +1,52 @@
 hero:
-  tagline: 'Řešení pro odvětví'
-  title: 'Pracovní oděvy podle odvětví'
-  subtitle: 'Od provozů všeobecného průmyslu přes laboratoře až po čety energetiky a lokality ropného a plynárenského průmyslu — každé odvětví klade na pracovní oděvy jiné nároky. Tyto průvodce mapují rizika na konkrétní oděvy.'
+  tagline: Řešení pro odvětví
+  title: Pracovní oděvy podle odvětví
+  subtitle: Od provozů všeobecného průmyslu přes laboratoře až po čety energetiky a lokality ropného a plynárenského průmyslu — každé odvětví klade na pracovní oděvy jiné nároky. Tyto průvodce mapují rizika na konkrétní oděvy.
   image:
     src: /images/workvigor/guides/industries.webp
-    alt: 'Stavební dělník ve vysokoviditelném oděvu vedle bagru v noci'
-
+    alt: Stavební dělník ve vysokoviditelném oděvu vedle bagru v noci
 guides_intro:
-  heading: 'Přizpůsobte oděv práci'
-  description: 'Tentýž katalog obsluhuje velmi odlišné profese. Tyto průvodce popisují priority OOP jednotlivých odvětví a kategorie Workvigor, které je řeší.'
-
-related_guides_title: 'Související průvodci odvětvími'
-
+  heading: Přizpůsobte oděv práci
+  description: Tentýž katalog obsluhuje velmi odlišné profese. Tyto průvodce popisují priority OOP jednotlivých odvětví a kategorie Workvigor, které je řeší.
+related_guides_title: Související průvodci odvětvími
 guides:
-  - title: 'Všeobecný průmysl'
-    description: 'Fyzikální rizika, bezpečnost chemie, biologická expozice, ochrana dýchacích cest a soulad s předpisy OSHA pro běžnou průmyslovou práci.'
-    href: '/industries/general-industry'
-    icon: 'tabler:building-factory-2'
-  - title: 'Laboratoře a manipulace s materiálem'
-    description: 'Laboratorní pláště a rukavice proti chemickému postříkání, biologická bezpečnost, radiologická ochrana a mechanická rizika v laboratořích a skladech.'
-    href: '/industries/laboratories-material-handling'
-    icon: 'tabler:flask'
-  - title: 'Energetika'
-    description: 'Izolační rukavice, obleky proti obloukovému výboji a ohňovzdorné oděvy, které chrání pracovníky na vedení a elektrikáře před úrazem proudem, obloukovým výbojem a popáleninami.'
-    href: '/industries/electric-utility'
-    icon: 'tabler:bolt'
-  - title: 'Ropný a plynárenský průmysl'
-    description: 'Ohňovzdorné oděvy, vysoká viditelnost, chemická odolnost a antistatické oděvy pro vrtání, rafinaci a těžbu.'
-    href: '/industries/oil-gas'
-    icon: 'tabler:gas-station'
-
+  - title: Všeobecný průmysl
+    description: Fyzikální rizika, bezpečnost chemie, biologická expozice, ochrana dýchacích cest a soulad s předpisy OSHA pro běžnou průmyslovou práci.
+    href: /industries/general-industry
+    icon: tabler:building-factory-2
+  - title: Stavebnictví
+    description: Vysoká viditelnost pro silniční a strojní provoz, oděrům odolné pracovní oblečení na stavbě a FR oděvy pro práce za horka.
+    href: /industries/construction
+    icon: tabler:crane
+  - title: Výroba
+    description: Odolné pracovní oděvy pro strojní haly, FR oděvy pro svařovací buňky a horké procesy, vysoká viditelnost pro provoz vysokozdvižných vozíků.
+    href: /industries/manufacturing
+    icon: tabler:settings
+  - title: Sklad a logistika
+    description: Kalhoty a overaly navržené pro pohyb, možnosti kolenních chráničů a vrstvy s vysokou viditelností pro rampy, dvory a zóny komisionování.
+    href: /industries/warehouse-logistics
+    icon: tabler:forklift
+  - title: Automobilový obor
+    description: Snadno udržovatelné servisní oděvy, FR oděvy pro klempířskou svářku a broušení a jednotný styl týmu v recepci.
+    href: /industries/automotive
+    icon: tabler:car
+  - title: Údržba budov
+    description: Univerzální overaly, odolné kalhoty a vrstvy s vysokou viditelností pro údržbářské týmy pracující v každém koutě budovy.
+    href: /industries/facility-maintenance
+    icon: tabler:tool
+  - title: Laboratoře a manipulace s materiálem
+    description: Laboratorní pláště a rukavice proti chemickému postříkání, biologická bezpečnost, radiologická ochrana a mechanická rizika v laboratořích a skladech.
+    href: /industries/laboratories-material-handling
+    icon: tabler:flask
+  - title: Energetika
+    description: Izolační rukavice, obleky proti obloukovému výboji a ohňovzdorné oděvy, které chrání pracovníky na vedení a elektrikáře před úrazem proudem, obloukovým výbojem a popáleninami.
+    href: /industries/electric-utility
+    icon: tabler:bolt
+  - title: Ropný a plynárenský průmysl
+    description: Ohňovzdorné oděvy, vysoká viditelnost, chemická odolnost a antistatické oděvy pro vrtání, rafinaci a těžbu.
+    href: /industries/oil-gas
+    icon: tabler:gas-station
 cta:
-  title: 'Vaše odvětví zde není?'
-  subtitle: 'Katalog Workvigor obsluhuje stavebnictví, logistiku, zdravotnictví, gastronomii i řadu dalších oborů. Popište nám, co vaše týmy dělají, a nasměrujeme vás ke správným stylům.'
-  button: 'Promluvte si s naším týmem'
+  title: Vaše odvětví zde není?
+  subtitle: Katalog Workvigor obsluhuje stavebnictví, logistiku, zdravotnictví, gastronomii i řadu dalších oborů. Popište nám, co vaše týmy dělají, a nasměrujeme vás ke správným stylům.
+  button: Promluvte si s naším týmem

@@ -1,36 +1,52 @@
 hero:
-  tagline: 'Brancheløsninger'
-  title: 'Arbejdstøj efter branche'
-  subtitle: 'Fra produktionsgulve i generel industri til laboratorier, hold i elforsyningen og olie- og gasanlæg — hver branche stiller forskellige krav til arbejdstøjet. Disse guider kobler farerne til tøjet.'
+  tagline: Brancheløsninger
+  title: Arbejdstøj efter branche
+  subtitle: Fra produktionsgulve i generel industri til laboratorier, hold i elforsyningen og olie- og gasanlæg — hver branche stiller forskellige krav til arbejdstøjet. Disse guider kobler farerne til tøjet.
   image:
     src: /images/workvigor/guides/industries.webp
-    alt: 'Bygningsarbejder i højsynligt tøj ved siden af en gravemaskine om natten'
-
+    alt: Bygningsarbejder i højsynligt tøj ved siden af en gravemaskine om natten
 guides_intro:
-  heading: 'Match plagget til jobbet'
-  description: 'Det samme katalog betjener vidt forskellige jobs. Disse guider beskriver hver branches prioriteringer for personlige værnemidler, og hvilke Workvigor-kategorier der opfylder dem.'
-
-related_guides_title: 'Relaterede brancheguider'
-
+  heading: Match plagget til jobbet
+  description: Det samme katalog betjener vidt forskellige jobs. Disse guider beskriver hver branches prioriteringer for personlige værnemidler, og hvilke Workvigor-kategorier der opfylder dem.
+related_guides_title: Relaterede brancheguider
 guides:
-  - title: 'Generel industri'
-    description: 'Fysiske farer, kemikalisikkerhed, biologisk eksponering, åndedrætsbeskyttelse og OSHA-overholdelse til hverdagens industrielle arbejde.'
-    href: '/industries/general-industry'
-    icon: 'tabler:building-factory-2'
-  - title: 'Laboratorier & materialehåndtering'
-    description: 'Laborkittler og handsker mod kemikaliestænk, biologisk sikkerhed, radiologisk beskyttelse og mekaniske farer i laboratorier og lagre.'
-    href: '/industries/laboratories-material-handling'
-    icon: 'tabler:flask'
-  - title: 'Elforsyning'
-    description: 'Isolerende handsker, lysbuedragter og FR-tøj, der beskytter linjemontører og elektrikere mod stød, lysbue og forbrændinger.'
-    href: '/industries/electric-utility'
-    icon: 'tabler:bolt'
-  - title: 'Olie & Gas'
-    description: 'FR-tøj, høj synlighed, kemikaliebestandighed og antistatiske plagg til boring, raffinering og produktion.'
-    href: '/industries/oil-gas'
-    icon: 'tabler:gas-station'
-
+  - title: Generel industri
+    description: Fysiske farer, kemikalisikkerhed, biologisk eksponering, åndedrætsbeskyttelse og OSHA-overholdelse til hverdagens industrielle arbejde.
+    href: /industries/general-industry
+    icon: tabler:building-factory-2
+  - title: Byggeri
+    description: Høj synlighed ved vej- og maskintrafik, slidstærkt arbejdstøj mod byggepladsslid og FR-tøj til varmt arbejde.
+    href: /industries/construction
+    icon: tabler:crane
+  - title: Produktion
+    description: Slidstærkt arbejdstøj til maskinhaller, FR-tøj til svejseceller og varme processer, høj synlighed til gaffeltrucktrafik.
+    href: /industries/manufacturing
+    icon: tabler:settings
+  - title: Lager og Logistik
+    description: Bukser og heldragter bygget til bevægelse, knæbeskyttervalg og lag med høj synlighed til kajer, gårdspladser og plukzoner.
+    href: /industries/warehouse-logistics
+    icon: tabler:forklift
+  - title: Bilbranchen
+    description: Nem-til-at-vedligeholde værkstedstøj, FR-tøj til karrosseriarbejde med svejsning og slibning samt ensartet teamstil i modtagelsen.
+    href: /industries/automotive
+    icon: tabler:car
+  - title: Bygningsvedligehold
+    description: Alsidige heldragter, slidstærke bukser og lag med høj synlighed til vedligeholdsteam, der arbejder i hver en krog af bygningen.
+    href: /industries/facility-maintenance
+    icon: tabler:tool
+  - title: Laboratorier & materialehåndtering
+    description: Laborkittler og handsker mod kemikaliestænk, biologisk sikkerhed, radiologisk beskyttelse og mekaniske farer i laboratorier og lagre.
+    href: /industries/laboratories-material-handling
+    icon: tabler:flask
+  - title: Elforsyning
+    description: Isolerende handsker, lysbuedragter og FR-tøj, der beskytter linjemontører og elektrikere mod stød, lysbue og forbrændinger.
+    href: /industries/electric-utility
+    icon: tabler:bolt
+  - title: Olie & Gas
+    description: FR-tøj, høj synlighed, kemikaliebestandighed og antistatiske plagg til boring, raffinering og produktion.
+    href: /industries/oil-gas
+    icon: tabler:gas-station
 cta:
-  title: 'Er din branche ikke på listen?'
-  subtitle: 'Workvigor-kataloget betjener bygge og anlæg, logistik, sundhedsvæsen, hotel- og restaurationsbranchen og mange andre fag. Fortæl os, hvad dit hold laver, så viser vi dig de rigtige modeller.'
-  button: 'Tal med vores team'
+  title: Er din branche ikke på listen?
+  subtitle: Workvigor-kataloget betjener bygge og anlæg, logistik, sundhedsvæsen, hotel- og restaurationsbranchen og mange andre fag. Fortæl os, hvad dit hold laver, så viser vi dig de rigtige modeller.
+  button: Tal med vores team

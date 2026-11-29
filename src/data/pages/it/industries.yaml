@@ -1,36 +1,52 @@
 hero:
-  tagline: 'Soluzioni per settore'
-  title: 'Abbigliamento da lavoro per settore'
-  subtitle: 'Dai reparti dell''industria generale ai laboratori, dalle squadre delle aziende elettriche ai siti oil and gas — ogni settore pone richieste diverse all''abbigliamento da lavoro. Queste guide collegano i pericoli ai capi giusti.'
+  tagline: Soluzioni per settore
+  title: Abbigliamento da lavoro per settore
+  subtitle: Dai reparti dell'industria generale ai laboratori, dalle squadre delle aziende elettriche ai siti oil and gas — ogni settore pone richieste diverse all'abbigliamento da lavoro. Queste guide collegano i pericoli ai capi giusti.
   image:
     src: /images/workvigor/guides/industries.webp
-    alt: 'Operaio edile in abbigliamento ad alta visibilità accanto a un escavatore di notte'
-
+    alt: Operaio edile in abbigliamento ad alta visibilità accanto a un escavatore di notte
 guides_intro:
-  heading: 'Abbinare il capo al lavoro'
-  description: 'Lo stesso catalogo serve lavori molto diversi. Queste guide descrivono le priorità in materia di DPI di ciascun settore e quali categorie Workvigor le soddisfano.'
-
-related_guides_title: 'Guide ai settori correlate'
-
+  heading: Abbinare il capo al lavoro
+  description: Lo stesso catalogo serve lavori molto diversi. Queste guide descrivono le priorità in materia di DPI di ciascun settore e quali categorie Workvigor le soddisfano.
+related_guides_title: Guide ai settori correlate
 guides:
-  - title: 'Industria generale'
-    description: 'Rischi fisici, sicurezza chimica, esposizione biologica, protezione respiratoria e conformità OSHA per il lavoro industriale quotidiano.'
-    href: '/industries/general-industry'
-    icon: 'tabler:building-factory-2'
-  - title: 'Laboratori e movimentazione materiali'
-    description: 'Camici e guanti contro gli schizzi chimici, sicurezza biologica, protezione radiologica e rischi meccanici in laboratori e magazzini.'
-    href: '/industries/laboratories-material-handling'
-    icon: 'tabler:flask'
-  - title: 'Aziende elettriche'
-    description: 'Guanti isolanti, tute antiarco e abbigliamento FR che proteggono addetti alle linee elettriche ed elettricisti da scosse, arco elettrico e ustioni.'
-    href: '/industries/electric-utility'
-    icon: 'tabler:bolt'
-  - title: 'Oil and gas'
-    description: 'Abbigliamento FR, alta visibilità, resistenza chimica e capi antistatici per le operazioni di perforazione, raffinazione e produzione.'
-    href: '/industries/oil-gas'
-    icon: 'tabler:gas-station'
-
+  - title: Industria generale
+    description: Rischi fisici, sicurezza chimica, esposizione biologica, protezione respiratoria e conformità OSHA per il lavoro industriale quotidiano.
+    href: /industries/general-industry
+    icon: tabler:building-factory-2
+  - title: Edilizia
+    description: Alta visibilità per il traffico di veicoli e mezzi, abbigliamento da lavoro resistente all'abrasione del cantiere e capi FR per lavori a caldo.
+    href: /industries/construction
+    icon: tabler:crane
+  - title: Produzione
+    description: Abbigliamento da lavoro resistente per reparti macchine, capi FR per celle di saldatura e processi a caldo, alta visibilità per il traffico dei carrelli.
+    href: /industries/manufacturing
+    icon: tabler:settings
+  - title: Magazzino e Logistica
+    description: Pantaloni e tute pensati per il movimento, opzioni ginocchiere e strati ad alta visibilità per banchine, piazzali e zone di prelievo.
+    href: /industries/warehouse-logistics
+    icon: tabler:forklift
+  - title: Automotive
+    description: Abbigliamento da officina di facile manutenzione, capi FR per carrozzeria tra saldatura e molatura e uno stile di squadra coerente in reception.
+    href: /industries/automotive
+    icon: tabler:car
+  - title: Manutenzione degli Impiantanti
+    description: Tute versatili, pantaloni resistenti e strati ad alta visibilità per le squadre di manutenzione che operano in ogni angolo dell'edificio.
+    href: /industries/facility-maintenance
+    icon: tabler:tool
+  - title: Laboratori e movimentazione materiali
+    description: Camici e guanti contro gli schizzi chimici, sicurezza biologica, protezione radiologica e rischi meccanici in laboratori e magazzini.
+    href: /industries/laboratories-material-handling
+    icon: tabler:flask
+  - title: Aziende elettriche
+    description: Guanti isolanti, tute antiarco e abbigliamento FR che proteggono addetti alle linee elettriche ed elettricisti da scosse, arco elettrico e ustioni.
+    href: /industries/electric-utility
+    icon: tabler:bolt
+  - title: Oil and gas
+    description: Abbigliamento FR, alta visibilità, resistenza chimica e capi antistatici per le operazioni di perforazione, raffinazione e produzione.
+    href: /industries/oil-gas
+    icon: tabler:gas-station
 cta:
-  title: 'Il tuo settore non è in elenco?'
-  subtitle: 'Il catalogo Workvigor serve l''edilizia, la logistica, la sanità, il settore alberghiero e molti altri mestieri. Dicci cosa fa la tua squadra e ti indirizzeremo verso i modelli giusti.'
-  button: 'Parla con il nostro team'
+  title: Il tuo settore non è in elenco?
+  subtitle: Il catalogo Workvigor serve l'edilizia, la logistica, la sanità, il settore alberghiero e molti altri mestieri. Dicci cosa fa la tua squadra e ti indirizzeremo verso i modelli giusti.
+  button: Parla con il nostro team

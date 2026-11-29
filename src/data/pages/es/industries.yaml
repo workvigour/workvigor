@@ -1,36 +1,52 @@
 hero:
-  tagline: 'Soluciones por industria'
-  title: 'Ropa de trabajo por industria'
-  subtitle: 'Desde los pisos de la industria general hasta laboratorios, cuadrillas de servicios eléctricos y sitios de petróleo y gas — cada industria exige cosas distintas de la ropa de trabajo. Estas guías vinculan los peligros con las prendas.'
+  tagline: Soluciones por industria
+  title: Ropa de trabajo por industria
+  subtitle: Desde los pisos de la industria general hasta laboratorios, cuadrillas de servicios eléctricos y sitios de petróleo y gas — cada industria exige cosas distintas de la ropa de trabajo. Estas guías vinculan los peligros con las prendas.
   image:
     src: /images/workvigor/guides/industries.webp
-    alt: 'Trabajador de la construcción con ropa de alta visibilidad junto a una excavadora por la noche'
-
+    alt: Trabajador de la construcción con ropa de alta visibilidad junto a una excavadora por la noche
 guides_intro:
-  heading: 'Ajuste la prenda al trabajo'
-  description: 'El mismo catálogo sirve a trabajos muy diferentes. Estas guías describen las prioridades de EPP de cada industria y qué categorías de Workvigor las cubren.'
-
-related_guides_title: 'Guías de industrias relacionadas'
-
+  heading: Ajuste la prenda al trabajo
+  description: El mismo catálogo sirve a trabajos muy diferentes. Estas guías describen las prioridades de EPP de cada industria y qué categorías de Workvigor las cubren.
+related_guides_title: Guías de industrias relacionadas
 guides:
-  - title: 'Industria general'
-    description: 'Peligros físicos, seguridad química, exposición biológica, protección respiratoria y cumplimiento de OSHA para el trabajo industrial cotidiano.'
-    href: '/industries/general-industry'
-    icon: 'tabler:building-factory-2'
-  - title: 'Laboratorios y manejo de materiales'
-    description: 'Batas de laboratorio y guantes contra salpicaduras químicas, seguridad biológica, protección radiológica y peligros mecánicos en laboratorios y almacenes.'
-    href: '/industries/laboratories-material-handling'
-    icon: 'tabler:flask'
-  - title: 'Servicios eléctricos'
-    description: 'Guantes aislados, trajes contra arco eléctrico y ropa FR que protegen a los linieros y electricistas contra descargas, arco eléctrico y quemaduras.'
-    href: '/industries/electric-utility'
-    icon: 'tabler:bolt'
-  - title: 'Petróleo y gas'
-    description: 'Ropa FR, alta visibilidad, resistencia química y prendas antiestáticas para operaciones de perforación, refinación y producción.'
-    href: '/industries/oil-gas'
-    icon: 'tabler:gas-station'
-
+  - title: Industria general
+    description: Peligros físicos, seguridad química, exposición biológica, protección respiratoria y cumplimiento de OSHA para el trabajo industrial cotidiano.
+    href: /industries/general-industry
+    icon: tabler:building-factory-2
+  - title: Construcción
+    description: Alta visibilidad para el tráfico de vehículos y maquinaria, ropa de trabajo resistente a la abrasión de obra y prendas FR para trabajos en caliente.
+    href: /industries/construction
+    icon: tabler:crane
+  - title: Manufactura
+    description: Ropa de trabajo resistente para naves de maquinaria, prendas FR para celdas de soldadura y procesos en caliente, alta visibilidad para el tráfico de carretillas.
+    href: /industries/manufacturing
+    icon: tabler:settings
+  - title: Almacén y Logística
+    description: Pantalones y overoles pensados para el movimiento, opciones de rodilleras y capas de alta visibilidad para muelles, patios y zonas de picking.
+    href: /industries/warehouse-logistics
+    icon: tabler:forklift
+  - title: Automoción
+    description: Ropa de taller de fácil cuidado, prendas FR para carrocería en soldadura y esmerilado y una imagen de equipo coherente en la recepción.
+    href: /industries/automotive
+    icon: tabler:car
+  - title: Mantenimiento de Instalaciones
+    description: Overoles versátiles, pantalones resistentes y capas de alta visibilidad para equipos de mantenimiento que cubren cada rincón del edificio.
+    href: /industries/facility-maintenance
+    icon: tabler:tool
+  - title: Laboratorios y manejo de materiales
+    description: Batas de laboratorio y guantes contra salpicaduras químicas, seguridad biológica, protección radiológica y peligros mecánicos en laboratorios y almacenes.
+    href: /industries/laboratories-material-handling
+    icon: tabler:flask
+  - title: Servicios eléctricos
+    description: Guantes aislados, trajes contra arco eléctrico y ropa FR que protegen a los linieros y electricistas contra descargas, arco eléctrico y quemaduras.
+    href: /industries/electric-utility
+    icon: tabler:bolt
+  - title: Petróleo y gas
+    description: Ropa FR, alta visibilidad, resistencia química y prendas antiestáticas para operaciones de perforación, refinación y producción.
+    href: /industries/oil-gas
+    icon: tabler:gas-station
 cta:
-  title: '¿Su industria no aparece en la lista?'
-  subtitle: 'El catálogo de Workvigor sirve a la construcción, la logística, la salud, la hotelería y muchos otros oficios. Cuéntenos a qué se dedica su equipo y le indicaremos los estilos adecuados.'
-  button: 'Hable con nuestro equipo'
+  title: ¿Su industria no aparece en la lista?
+  subtitle: El catálogo de Workvigor sirve a la construcción, la logística, la salud, la hotelería y muchos otros oficios. Cuéntenos a qué se dedica su equipo y le indicaremos los estilos adecuados.
+  button: Hable con nuestro equipo

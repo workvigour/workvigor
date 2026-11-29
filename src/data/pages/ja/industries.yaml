@@ -1,36 +1,52 @@
 hero:
-  tagline: '業界別ソリューション'
-  title: '業界別作業服'
-  subtitle: '一般産業の現場から研究所、電力の作業チーム、石油・ガスのサイトまで、各業界は作業服に異なる要求を課します。これらのガイドが、ハザードと衣服の対応関係を整理します。'
+  tagline: 業界別ソリューション
+  title: 業界別作業服
+  subtitle: 一般産業の現場から研究所、電力の作業チーム、石油・ガスのサイトまで、各業界は作業服に異なる要求を課します。これらのガイドが、ハザードと衣服の対応関係を整理します。
   image:
     src: /images/workvigor/guides/industries.webp
-    alt: '高視認性作業服を着た建設作業員が夜間ショベルカーのそばにいる'
-
+    alt: 高視認性作業服を着た建設作業員が夜間ショベルカーのそばにいる
 guides_intro:
-  heading: '仕事に合わせた衣服選び'
-  description: '同じカタログが、まったく異なる仕事に対応します。これらのガイドでは、各業界の PPE 優先事項と、それに応える Workvigor カテゴリを解説します。'
-
-related_guides_title: '関連業界ガイド'
-
+  heading: 仕事に合わせた衣服選び
+  description: 同じカタログが、まったく異なる仕事に対応します。これらのガイドでは、各業界の PPE 優先事項と、それに応える Workvigor カテゴリを解説します。
+related_guides_title: 関連業界ガイド
 guides:
-  - title: '一般産業'
-    description: '日常的な産業作業に必要な、物理的ハザード、化学的安全性、生物学的ばく露、呼吸保護、OSHA コンプライアンス。'
-    href: '/industries/general-industry'
-    icon: 'tabler:building-factory-2'
-  - title: '研究所・荷役'
-    description: '研究所や倉庫における、薬品飛散対策のラボコートと手袋、生物学的安全性、放射線防護、機械的ハザード。'
-    href: '/industries/laboratories-material-handling'
-    icon: 'tabler:flask'
-  - title: '電力事業'
-    description: '線路作業員や電気技術者を感電、アークフラッシュ、熱傷から守る絶縁手袋、アークフラッシュスーツ、FR 衣服。'
-    href: '/industries/electric-utility'
-    icon: 'tabler:bolt'
-  - title: '石油・ガス'
-    description: '掘削、精製、生産作業向けの FR 衣服、高視認性、耐薬品性、帯電防止衣服。'
-    href: '/industries/oil-gas'
-    icon: 'tabler:gas-station'
-
+  - title: 一般産業
+    description: 日常的な産業作業に必要な、物理的ハザード、化学的安全性、生物学的ばく露、呼吸保護、OSHA コンプライアンス。
+    href: /industries/general-industry
+    icon: tabler:building-factory-2
+  - title: 建設
+    description: 道路・重機交通への高視認性、現場の摩耗に耐える作業服、火気作業向け FR 衣服。
+    href: /industries/construction
+    icon: tabler:crane
+  - title: 製造
+    description: 機械フロアに耐える作業服、溶接セルと高温工程向け FR 衣服、フォークリフト交通への高視認性。
+    href: /industries/manufacturing
+    icon: tabler:settings
+  - title: 倉庫・物流
+    description: 動きやすさを重視したパンツとオーバーオール、ニーパッドオプション、ドック・ヤード・ピッキングフロア向け高視認レイヤー。
+    href: /industries/warehouse-logistics
+    icon: tabler:forklift
+  - title: 自動車
+    description: 手入れのしやすいサービスベイ用作業服、板金部門の溶接・研磨向け FR 衣服、サービスレーン統一のチームスタイル。
+    href: /industries/automotive
+    icon: tabler:car
+  - title: 設備保全
+    description: 建物の隅々まで作業する保守チーム向けの万能つなぎ、耐久パンツ、高視認レイヤー。
+    href: /industries/facility-maintenance
+    icon: tabler:tool
+  - title: 研究所・荷役
+    description: 研究所や倉庫における、薬品飛散対策のラボコートと手袋、生物学的安全性、放射線防護、機械的ハザード。
+    href: /industries/laboratories-material-handling
+    icon: tabler:flask
+  - title: 電力事業
+    description: 線路作業員や電気技術者を感電、アークフラッシュ、熱傷から守る絶縁手袋、アークフラッシュスーツ、FR 衣服。
+    href: /industries/electric-utility
+    icon: tabler:bolt
+  - title: 石油・ガス
+    description: 掘削、精製、生産作業向けの FR 衣服、高視認性、耐薬品性、帯電防止衣服。
+    href: /industries/oil-gas
+    icon: tabler:gas-station
 cta:
-  title: 'お客様の業界が掲載されていませんか？'
-  subtitle: 'Workvigor カタログは、建設、物流、医療、宿泊をはじめ、多くの業種に対応しています。チームの業務内容をお知らせいただければ、適切なスタイルをご案内します。'
-  button: 'チームに相談する'
+  title: お客様の業界が掲載されていませんか？
+  subtitle: Workvigor カタログは、建設、物流、医療、宿泊をはじめ、多くの業種に対応しています。チームの業務内容をお知らせいただければ、適切なスタイルをご案内します。
+  button: チームに相談する

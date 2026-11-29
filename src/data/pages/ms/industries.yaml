@@ -1,36 +1,52 @@
 hero:
-  tagline: 'Penyelesaian Industri'
-  title: 'Pakaian Kerja Mengikut Industri'
-  subtitle: 'Daripada lantai industri am hingga ke makmal, pasukan utiliti elektrik dan tapak minyak dan gas — setiap industri meletakkan tuntutan yang berbeza pada pakaian kerja. Panduan ini memetakan bahaya kepada pakaian yang sesuai.'
+  tagline: Penyelesaian Industri
+  title: Pakaian Kerja Mengikut Industri
+  subtitle: Daripada lantai industri am hingga ke makmal, pasukan utiliti elektrik dan tapak minyak dan gas — setiap industri meletakkan tuntutan yang berbeza pada pakaian kerja. Panduan ini memetakan bahaya kepada pakaian yang sesuai.
   image:
     src: /images/workvigor/guides/industries.webp
-    alt: 'Pekerja pembinaan dalam pakaian kebolehlihatan tinggi di sebelah jentolak pada waktu malam'
-
+    alt: Pekerja pembinaan dalam pakaian kebolehlihatan tinggi di sebelah jentolak pada waktu malam
 guides_intro:
-  heading: 'Padankan pakaian dengan pekerjaan'
-  description: 'Katalog yang sama memenuhi keperluan pekerjaan yang sangat berbeza. Panduan ini menerangkan keutamaan PPD setiap industri dan kategori Workvigor yang menjawabnya.'
-
-related_guides_title: 'Panduan industri berkaitan'
-
+  heading: Padankan pakaian dengan pekerjaan
+  description: Katalog yang sama memenuhi keperluan pekerjaan yang sangat berbeza. Panduan ini menerangkan keutamaan PPD setiap industri dan kategori Workvigor yang menjawabnya.
+related_guides_title: Panduan industri berkaitan
 guides:
-  - title: 'Industri Am'
-    description: 'Bahaya fizikal, keselamatan kimia, pendedahan biologi, perlindungan pernafasan dan pematuhan OSHA untuk kerja industri harian.'
-    href: '/industries/general-industry'
-    icon: 'tabler:building-factory-2'
-  - title: 'Makmal & Pengendalian Bahan'
-    description: 'Kot makmal dan sarung tangan terhadap percikan kimia, keselamatan biologi, perlindungan radiologi serta bahaya mekanikal di makmal dan gudang.'
-    href: '/industries/laboratories-material-handling'
-    icon: 'tabler:flask'
-  - title: 'Utiliti Elektrik'
-    description: 'Sarung tangan penebat, sut letusan arka dan pakaian FR yang melindungi pekerja talian dan juruelektrik daripada kejutan elektrik, letusan arka dan kelecuran.'
-    href: '/industries/electric-utility'
-    icon: 'tabler:bolt'
-  - title: 'Minyak & Gas'
-    description: 'Pakaian FR, kebolehlihatan tinggi, rintangan kimia dan pakaian antistatik untuk operasi penggerudian, penapisan dan pengeluaran.'
-    href: '/industries/oil-gas'
-    icon: 'tabler:gas-station'
-
+  - title: Industri Am
+    description: Bahaya fizikal, keselamatan kimia, pendedahan biologi, perlindungan pernafasan dan pematuhan OSHA untuk kerja industri harian.
+    href: /industries/general-industry
+    icon: tabler:building-factory-2
+  - title: Pembinaan
+    description: Kebolehlihatan tinggi untuk lalu lintas kenderaan dan jentera, pakaian kerja tahan lasak terhadap lelasan tapak bina dan pakaian FR untuk kerja panas.
+    href: /industries/construction
+    icon: tabler:crane
+  - title: Pembuatan
+    description: Pakaian kerja tahan lasak untuk lantai jentera, pakaian FR untuk sel kimpalan dan proses panas, kebolehlihatan tinggi untuk lalu lintas forklift.
+    href: /industries/manufacturing
+    icon: tabler:settings
+  - title: Gudang dan Logistik
+    description: Seluar dan overall yang mengutamakan pergerakan, pilihan pad lutut dan lapisan kebolehlihatan tinggi untuk dok, halaman dan kawasan pemungutan.
+    href: /industries/warehouse-logistics
+    icon: tabler:forklift
+  - title: Automotif
+    description: Pakaian kerja bengkel mudah dijaga, pakaian FR untuk kimpalan dan pengamplas badan kenderaan serta gaya pasukan yang konsisten di kawasan servis.
+    href: /industries/automotive
+    icon: tabler:car
+  - title: Penyelenggaraan Fasiliti
+    description: Overall serba guna, seluar tahan lasak dan lapisan kebolehlihatan tinggi untuk pasukan penyelenggaraan yang bekerja di setiap penjuru bangunan.
+    href: /industries/facility-maintenance
+    icon: tabler:tool
+  - title: Makmal & Pengendalian Bahan
+    description: Kot makmal dan sarung tangan terhadap percikan kimia, keselamatan biologi, perlindungan radiologi serta bahaya mekanikal di makmal dan gudang.
+    href: /industries/laboratories-material-handling
+    icon: tabler:flask
+  - title: Utiliti Elektrik
+    description: Sarung tangan penebat, sut letusan arka dan pakaian FR yang melindungi pekerja talian dan juruelektrik daripada kejutan elektrik, letusan arka dan kelecuran.
+    href: /industries/electric-utility
+    icon: tabler:bolt
+  - title: Minyak & Gas
+    description: Pakaian FR, kebolehlihatan tinggi, rintangan kimia dan pakaian antistatik untuk operasi penggerudian, penapisan dan pengeluaran.
+    href: /industries/oil-gas
+    icon: tabler:gas-station
 cta:
-  title: 'Industri anda tidak tersenarai?'
-  subtitle: 'Katalog Workvigor turut memenuhi keperluan pembinaan, logistik, penjagaan kesihatan, perhotelan dan banyak lagi bidang. Ceritakan tugasan pasukan anda dan kami akan menunjukkan gaya yang sesuai.'
-  button: 'Hubungi pasukan kami'
+  title: Industri anda tidak tersenarai?
+  subtitle: Katalog Workvigor turut memenuhi keperluan pembinaan, logistik, penjagaan kesihatan, perhotelan dan banyak lagi bidang. Ceritakan tugasan pasukan anda dan kami akan menunjukkan gaya yang sesuai.
+  button: Hubungi pasukan kami
