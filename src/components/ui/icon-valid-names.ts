@@ -83,6 +83,7 @@ export const VALID_ICON_NAMES = new Set([
   "tabler:sun",
   "tabler:tag",
   "tabler:temperature",
+  "tabler:texture",
   "tabler:tool",
   "tabler:tools",
   "tabler:truck",
@@ -96,11 +97,5 @@ export const VALID_ICON_NAMES = new Set([
 ]);
 
 export const BROKEN_ICON_NAMES = [
-  "tabler:anvil",
-  "tabler:brand-",
-  "tabler:doctor",
-  "tabler:hard-hat",
-  "tabler:pants",
-  "tabler:spool-filled",
-  "tabler:vest",
+
 ];
