@@ -1,0 +1,54 @@
+hero:
+  tagline: 'Fareveiledning'
+  title: 'Beskyttelse mot lysbue'
+  subtitle: 'En lysbue er en elektrisk eksplosjon som frigir ekstrem varme, sterkt lys og en kraftig trykkbølge. Klær med lysbuerating (AR) og flammehemmende klær er siste forsvarslinje for elektrikere.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Workvigor flammehemmende strikket henley for beskyttelse mot lysbue'
+
+sections:
+  - tagline: 'Faren'
+    heading: 'Hva skjer under en lysbue'
+    paragraphs:
+      - 'En lysbue oppstår når elektrisk strøm går gjennom luften mellom ledere, eller fra en leder til jord. Den kan utløses av utstyrsfeil, utilsiktet berøring eller andre feil i et elektrisk anlegg.'
+      - 'Den resulterende hendelsen gir ekstrem varme, sterkt lys og en trykkbølge — i stand til å forårsake alvorlige brannskader og andre skader på brøkdelen av et sekund. Klær som ikke er flammehemmende kan antenne og smelte mot huden og dermed selv bli en fare.'
+    points:
+      - 'Ekstrem varme og lysbueenergi gir brannskader før arbeideren rekker å reagere'
+      - 'Hverdagslige syntetiske stoffer kan smelte, dryppe og forverre brannskadene'
+      - 'Plagg med lysbuerating antennes ikke og bidrar til å begrense alvorlighetsgraden av brannskader'
+  - tagline: 'Standarder'
+    heading: 'PPE-kategorier etter NFPA 70E'
+    paragraphs:
+      - 'NFPA 70E-standarden kategoriserer personlig verneutstyr etter lysbuerating — den maksimale hendelsesenergien (cal/cm²) et plagg kan motstå før andregrads brannskade oppstår.'
+    points:
+      - 'Kategori 1 — minimum lysbuerating 4 cal/cm²: skjorte og bukse med lysbuerating, visir med lysbuerating'
+      - 'Kategori 2 — minimum lysbuerating 8 cal/cm²: skjorte med lange ermer og bukse med lysbuerating, visir eller hette med lysbuerating'
+      - 'Kategori 3 — minimum lysbuerating 25 cal/cm²: drakt med lysbuerating, hette, hansker og ytterligere beskyttende klær etter behov'
+      - 'Kategori 4 — minimum lysbuerating 40 cal/cm²: komplett drakt med lysbuerating, hette, hansker og annet beskyttende tøy'
+
+cards:
+  title: 'Essensielt verneutstyr mot lysbue'
+  subtitle: 'Et komplett lysbuekit beskytter hele kroppen, ikke bare overkroppen.'
+  items:
+    - title: 'Klær med lysbuerating'
+      description: 'Skjorter, bukser, heldrakter og drakter i flammehemmende materialer, ratet til å motstå lysbueenergi uten å antenne.'
+      icon: 'tabler:shirt'
+    - title: 'Ansikts- og hodebeskyttelse'
+      description: 'Et visir eller en hette med lysbuerating beskytter ansiktet og øynene mot buens sterke lys og varme.'
+      icon: 'tabler:face-mask'
+    - title: 'Håndbeskyttelse'
+      description: 'Isolerende gummihansker med lærbeskyttere verner mot elektrisk støt og brannskader.'
+      icon: 'tabler:hand-stop'
+    - title: 'Fot- og hørselsbeskyttelse'
+      description: 'Lærfottøy beskytter mot elektriske farer og brannskader; ørepropper eller øreklokker beskytter mot støyen fra trykkbølgen.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'Flammehemmende arbeidsklær for lysbuemiljøer'
+  subtitle: 'Flammehemmende skjorter, henleys, bukser og yttertøy fra Workvigor-katalogen.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Skal du spesifisere arbeidsklær med lysbuerating for mannskapet ditt?'
+  subtitle: 'Del din hendelsesenergianalyse eller arbeidsomfang, så hjelper vi deg med å matche stoffer, lysbueratinger og modeller til oppgaven.'
+  button: 'Snakk med teamet vårt'

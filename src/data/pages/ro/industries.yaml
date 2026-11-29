@@ -1,0 +1,36 @@
+hero:
+  tagline: 'Soluții pe industrii'
+  title: 'Îmbrăcăminte de lucru pe industrii'
+  subtitle: 'De la halele industriei generale la laboratoare, echipele de utilități electrice și amplasamentele petroliere și de gaze — fiecare industrie impune cerințe diferite îmbrăcăminții de lucru. Aceste ghiduri corelează riscurile cu articolele de îmbrăcăminte.'
+  image:
+    src: /images/workvigor/products/workvigor-men-pants-wmp1-1.webp
+    alt: 'Pantaloni de lucru Workvigor pentru bărbați, pentru industria generală'
+
+guides_intro:
+  heading: 'Potriviți articolul de îmbrăcăminte cu munca'
+  description: 'Același catalog servește locuri de muncă foarte diferite. Aceste ghiduri descriu prioritățile de echipament individual de protecție ale fiecărei industrii și categoriile Workvigor care le răspund.'
+
+related_guides_title: 'Ghiduri conexe pe industrii'
+
+guides:
+  - title: 'Industria generală'
+    description: 'Riscuri fizice, siguranță chimică, expunere biologică, protecție respiratorie și conformitate cu OSHA pentru munca industrială de zi cu zi.'
+    href: '/industries/general-industry'
+    icon: 'tabler:building-factory-2'
+  - title: 'Laboratoare și manipulare de materiale'
+    description: 'Halate de laborator și mănuși împotriva stropilor chimici, siguranță biologică, protecție radiologică și riscuri mecanice în laboratoare și depozite.'
+    href: '/industries/laboratories-material-handling'
+    icon: 'tabler:flask'
+  - title: 'Utilități electrice'
+    description: 'Mănuși izolate, costume pentru arc electric și îmbrăcăminte FR care îi protejează pe linieri și pe electricieni de șoc electric, arc electric și arsuri.'
+    href: '/industries/electric-utility'
+    icon: 'tabler:bolt'
+  - title: 'Petrol și gaze'
+    description: 'Îmbrăcăminte FR, vizibilitate ridicată, rezistență chimică și articole antistatice pentru operațiunile de foraj, rafinare și producție.'
+    href: '/industries/oil-gas'
+    icon: 'tabler:gas-station'
+
+cta:
+  title: 'Industria dumneavoastră nu apare în listă?'
+  subtitle: 'Catalogul Workvigor servește construcțiile, logistica, domeniul medical, industria ospitalității și multe alte meserii. Spuneți-ne ce face echipa dumneavoastră și vă vom îndruma către modelele potrivite.'
+  button: 'Vorbiți cu echipa noastră'

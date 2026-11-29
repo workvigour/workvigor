@@ -1,0 +1,48 @@
+hero:
+  tagline: 'Programas de segurança'
+  title: 'Guias de Riscos no Local de Trabalho'
+  subtitle: 'Guias práticos sobre os riscos que a sua equipa enfrenta todos os dias — arco elétrico, incêndio repentino, poeiras combustíveis, respingos químicos, metais fundidos e baixa visibilidade — e o vestuário de trabalho que ajuda a proteger contra eles.'
+  image:
+    src: /images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp
+    alt: 'Calças com peitoral impermeáveis de alta visibilidade e resistentes a chamas Workvigor'
+
+guides_intro:
+  heading: 'Compreenda o risco antes de escolher a peça de vestuário'
+  description: 'Cada risco coloca exigências diferentes ao tecido, à construção e à visibilidade. Estes guias explicam o que acontece durante cada evento de risco, quais as normas aplicáveis e o que procurar ao especificar o vestuário de trabalho para a sua equipa.'
+
+related_guides_title: 'Guias de riscos relacionados'
+
+guides:
+  - title: 'Arco Elétrico'
+    description: 'As explosões elétricas produzem calor extremo, luz intensa e uma onda de pressão. Saiba como a roupa com classificação de arco (AR) e as categorias de EPI da NFPA 70E protegem os trabalhadores elétricos.'
+    href: '/hazards/arc-flash'
+    icon: 'tabler:bolt'
+  - title: 'Incêndio Repentino'
+    description: 'Um fogo intenso e súbito causado pela ignição de misturas de combustível e ar. Veja por que razão as peças resistentes a chamas (FR) da NFPA 2112 são essenciais em ambientes de petróleo e gás, químicos e de indústria transformadora.'
+    href: '/hazards/flash-fire'
+    icon: 'tabler:flame'
+  - title: 'Poeiras Combustíveis'
+    description: 'Partículas finas de metal, madeira, carvão, plástico ou produtos alimentares podem inflamar-se e explodir quando dispersas no ar. A roupa FR e com classificação de arco é a última linha de defesa.'
+    href: '/hazards/combustible-dust'
+    icon: 'tabler:cloud-storm'
+  - title: 'Respingos Químicos'
+    description: 'Os produtos químicos corrosivos causam queimaduras graves e lesões oculares em segundos. Macacões, aventais, luvas e proteção facial resistentes a químicos mantêm a pele e os olhos protegidos.'
+    href: '/hazards/chemical-splashes'
+    icon: 'tabler:flask'
+  - title: 'Metais Fundidos'
+    description: 'Temperaturas extremas, calor radiante, faíscas e reações explosivas tornam o trabalho de fundição um dos mais exigentes. A roupa resistente ao calor e a proteção facial são críticas.'
+    href: '/hazards/molten-metals'
+    icon: 'tabler:temperature'
+  - title: 'Alta Visibilidade'
+    description: 'Os trabalhadores que operam perto de trânsito, máquinas e em condições de pouca luz precisam de ser vistos. Compreenda as classes de vestuário de alta visibilidade e quando é exigido cada nível de visibilidade.'
+    href: '/hazards/high-visibility'
+    icon: 'tabler:eye'
+  - title: 'Indústrias Perigosas'
+    description: 'Uma visão geral da seleção de roupa FR e de EPI na indústria química, no petróleo e gás e nos serviços elétricos — onde múltiplos riscos se sobrepõem com frequência.'
+    href: '/hazards/hazardous-industries'
+    icon: 'tabler:alert-triangle'
+
+cta:
+  title: 'Não tem a certeza do risco para o qual está a vestir a sua equipa?'
+  subtitle: 'Fale-nos do local de trabalho e das tarefas que a sua equipa realiza. A nossa equipa ajudará a corresponder os tecidos, as normas e os modelos certos aos riscos existentes no terreno.'
+  button: 'Fale com a nossa equipa'

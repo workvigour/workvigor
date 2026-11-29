@@ -1,0 +1,48 @@
+hero:
+  tagline: 'Sicherheitsprogramme'
+  title: 'Leitfäden zu Gefährdungen am Arbeitsplatz'
+  subtitle: 'Praxisnahe Leitfäden zu den Gefährdungen, denen Ihr Team täglich ausgesetzt ist — Lichtbogenüberschlag, Flash Fire, brennbare Stäube, Chemikalienspritzer, geschmolzene Metalle und geringe Sichtbarkeit — sowie zur Arbeitskleidung, die davor schützt.'
+  image:
+    src: /images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp
+    alt: 'Workvigor schwer entflammbare, wasserdichte Latzhose mit hoher Sichtbarkeit'
+
+guides_intro:
+  heading: 'Die Gefährdung verstehen, bevor Sie die Kleidung auswählen'
+  description: 'Jede Gefährdung stellt unterschiedliche Anforderungen an Gewebe, Verarbeitung und Sichtbarkeit. Diese Leitfäden erklären, was bei jedem Gefährdungsereignis geschieht, welche Normen gelten und worauf Sie bei der Spezifikation von Arbeitskleidung für Ihr Team achten sollten.'
+
+related_guides_title: 'Verwandte Gefährdungsleitfäden'
+
+guides:
+  - title: 'Lichtbogenüberschlag'
+    description: 'Elektrische Explosionen erzeugen extreme Hitze, intensives Licht und eine Druckwelle. Erfahren Sie, wie lichtbogenfeste (AR) Kleidung und die PSA-Kategorien der NFPA 70E Elektrofachkräfte schützen.'
+    href: '/hazards/arc-flash'
+    icon: 'tabler:bolt'
+  - title: 'Flash Fire'
+    description: 'Eine plötzliche, intensive Feuererscheinung aus entzündeten Brennstoff-Luft-Gemischen. Erfahren Sie, warum schwer entflammbare (FR) Kleidung nach NFPA 2112 in der Öl- und Gasindustrie, der Chemie und der Fertigung unverzichtbar ist.'
+    href: '/hazards/flash-fire'
+    icon: 'tabler:flame'
+  - title: 'Brennbare Stäube'
+    description: 'Feine Partikel aus Metall, Holz, Kohle, Kunststoff oder Lebensmitteln können sich in der Luft entzünden und explodieren. FR- und lichtbogenfeste Kleidung ist die letzte Verteidigungslinie.'
+    href: '/hazards/combustible-dust'
+    icon: 'tabler:cloud-storm'
+  - title: 'Chemikalienspritzer'
+    description: 'Ätzende Chemikalien verursachen binnen Sekunden schwere Verätzungen und Augenschäden. Chemikalienbeständige Overalls, Schürzen, Handschuhe und Gesichtsschutz schützen Haut und Augen.'
+    href: '/hazards/chemical-splashes'
+    icon: 'tabler:flask'
+  - title: 'Geschmolzene Metalle'
+    description: 'Extreme Temperaturen, Strahlungswärme, Funken und explosive Reaktionen machen Gießereiarbeit zu einer der anspruchsvollsten Tätigkeiten. Hitzebeständige Kleidung und Gesichtsschutz sind unverzichtbar.'
+    href: '/hazards/molten-metals'
+    icon: 'tabler:temperature'
+  - title: 'Hohe Sichtbarkeit'
+    description: 'Beschäftigte in der Nähe von Verkehr, Maschinen und Arbeiten bei schwachem Licht müssen gesehen werden. Lernen Sie die Warnschutzklassen und die Einsatzbereiche der jeweiligen Sichtbarkeitsstufen kennen.'
+    href: '/hazards/high-visibility'
+    icon: 'tabler:eye'
+  - title: 'Industrien mit Mehrfachgefährdungen'
+    description: 'Ein Überblick über die Auswahl von FR-Kleidung und PSA in der chemischen Industrie, der Öl- und Gasbranche und bei Energieversorgern — wo mehrere Gefährdungen oft zusammen auftreten.'
+    href: '/hazards/hazardous-industries'
+    icon: 'tabler:alert-triangle'
+
+cta:
+  title: 'Sie sind unsicher, für welche Gefährdung Sie einkleiden?'
+  subtitle: 'Beschreiben Sie uns die Baustelle und die Tätigkeiten Ihres Teams. Wir helfen Ihnen, die passenden Gewebe, Normen und Schnitte zu den Gefährdungen vor Ort zu finden.'
+  button: 'Sprechen Sie mit unserem Team'

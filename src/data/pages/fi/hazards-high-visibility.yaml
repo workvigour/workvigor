@@ -1,0 +1,50 @@
+hero:
+  tagline: 'Vaaraopas'
+  title: 'Suojaus heikosta näkyvyydestä'
+  subtitle: 'Erittäin näkyvät vaatteet käyttävät fluoresoivia ja heijastavia materiaaleja tekemään työntekijöistä havaittavia ajoneuvojen ja työkoneiden kuljettajille — erityisesti hämärässä, kelirikossa ja liikkuvien koneiden läheisyydessä.'
+  image:
+    src: /images/workvigor/products/workvigor-men-vest-hi-vis-1.webp
+    alt: 'Workvigorin erittäin näkyvä turvaliivi'
+
+sections:
+  - tagline: 'Vaara'
+    heading: 'Kun näkyminen on turvallisuusjärjestelmä'
+    paragraphs:
+      - 'Törmäysvammat ovat vakavimpia riskejä kaikille liikenteen, raskaiden koneiden tai liikkuvien ajoneuvojen läheisyydessä työskenteleville. Jo kaukaa näkyvä työntekijä antaa kuljettajille arvokkaita sekunteja reagoida.'
+      - 'Erittäin näkyvät vaatteet yhdistävät fluoresoivan pohjamateriaalin — kirkkaan keltaisen tai oranssin — palautuviin heijastinnauhoihin, jotka lähettävät ajovalojen valon takaisin lähteeseensä. Fluoresoiva väri erottuu päivänvalossa; heijastinnauhat tekevät työn yöllä.'
+    points:
+      - 'Fluoresoiva materiaali tuottaa päiväaikaisen havaittavuuden'
+      - 'Palautuvat heijastinnauhat palauttavat ajovalon säteet yöllä'
+      - 'Kriittistä teiden, rautateiden, lentoasemien, varastojen ja työmaiden läheisyydessä'
+  - tagline: 'Suojaus'
+    heading: 'Näkyvien vaatteiden luokat'
+    paragraphs:
+      - 'Erittäin näkyvät vaatteet luokitellaan näkyvän pohjamateriaalin ja heijastusmateriaalin määrän — ja siten tarjotun näkyvyystason — mukaan (esimerkiksi ANSI/ISEA 107 -tyyppisten standardien mukaisesti).'
+    points:
+      - 'Luokka 1 — pienin näkyvyys, liikenteestä eristettyihin pienriskiympäristöihin'
+      - 'Luokka 2 — keskinkertainen näkyvyys, liikkuvia ajoneuvoja sisältäviin ympäristöihin: tietyöt ja vilkkaat julkiset alueet'
+      - 'Luokka 3 — suurin näkyvyys, suuren riskin ympäristöihin: nopeatiet ja hätätehtävät'
+
+cards:
+  title: 'Näkyvän työvaatteen valinta'
+  subtitle: 'Sovita vaate työalueeseen ja valaistusolosuhteisiin.'
+  items:
+    - title: 'Liivit ja t-paidat'
+      description: 'Kevyet luokan 2 perusvaatteet lämpimään säähän sekä varasto- ja tietyöhön.'
+      icon: 'tabler:shirt'
+    - title: 'Hupparit ja takit'
+      description: 'Näkyvä ulkoiluvaatetus pitää työryhmät havaittavina talven läpi ilman vaatimustenmukaisten vaatteiden päälle pukeutumista.'
+      icon: 'tabler:jacket'
+    - title: 'Housut ja hihnatyöolahjukset'
+      description: 'Näkyvät alavartalovaatteet lisäävät heijastuspinta-alaa koko vartalon havaittavuuteen suuren riskin alueilla.'
+      icon: 'tabler:body-scan'
+
+related_products:
+  title: 'Erittäin näkyvät työvaatteet'
+  subtitle: 'Liivit, hupparit, takit ja haalarit Workvigorin näkyvyysvalikoimasta.'
+  category: 'HIGH_VISIBILITY'
+
+cta:
+  title: 'Varustatteko tietyöryhmää tai varastotiimiä?'
+  subtitle: 'Kerro työalue, liikenteen nopeudet ja vuorotunnit — autamme valitsemaan oikean luokan ja mallit jokaiseen vuodenaikaan.'
+  button: 'Puhu tiimimme kanssa'

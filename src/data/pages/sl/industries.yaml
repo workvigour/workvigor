@@ -1,0 +1,36 @@
+hero:
+  tagline: 'Rešitve po panogah'
+  title: 'Delovna obleka po panogah'
+  subtitle: 'Od proizvodnih obratov splošne industrije do laboratorijev, ekip elektroenergetike in lokacij naftne in plinske panoge — vsaka panoga postavlja delovni obleki drugačne zahteve. Ti vodniki preslikajo nevarnosti na oblačila.'
+  image:
+    src: /images/workvigor/products/workvigor-men-pants-wmp1-1.webp
+    alt: 'Workvigor moške delovne hlače za splošno industrijo'
+
+guides_intro:
+  heading: 'Uskladite oblačilo z delom'
+  description: 'Isti katalog služi zelo različnim delom. Ti vodniki opisujejo prednostne naloge osebne zaščitne opreme vsake panoge in katere kategorije Workvigor jim ustrezajo.'
+
+related_guides_title: 'Sorodni vodniki po panogah'
+
+guides:
+  - title: 'Splošna industrija'
+    description: 'Fizikalne nevarnosti, varnost pri delu s kemikalijami, biološka izpostavljenost, zaščita dihal in skladnost z OSHA za vsakdanje industrijsko delo.'
+    href: '/industries/general-industry'
+    icon: 'tabler:building-factory-2'
+  - title: 'Laboratoriji in pretovarjanje'
+    description: 'Laboratorijski plašči in rokavice proti kemičnim brizgom, biološka varnost, radiološka zaščita in mehanske nevarnosti v laboratorijih in skladiščih.'
+    href: '/industries/laboratories-material-handling'
+    icon: 'tabler:flask'
+  - title: 'Elektroenergetika'
+    description: 'Izolacijske rokavice, obleke za obločni blisk in negorljiva oblačila, ki ščitijo elektrodelavce in električarje pred udarom, obločnim bliskom in opeklinami.'
+    href: '/industries/electric-utility'
+    icon: 'tabler:bolt'
+  - title: 'Naftna in plinska industrija'
+    description: 'Negorljiva oblačila, visoka vidnost, odpornost proti kemikalijam in antistatična oblačila za vrtanje, rafiniranje in proizvodnjo.'
+    href: '/industries/oil-gas'
+    icon: 'tabler:gas-station'
+
+cta:
+  title: 'Vaše panoge ni na seznamu?'
+  subtitle: 'Katalog Workvigor služi gradbeništvu, logistiki, zdravstvu, gostinstvu in številnim drugim dejavnostim. Povejte nam, kaj počne vaša ekipa, in usmerili vas bomo k pravim modelom.'
+  button: 'Stopite v stik z našo ekipo'

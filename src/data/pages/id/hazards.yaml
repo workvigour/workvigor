@@ -1,0 +1,48 @@
+hero:
+  tagline: 'Program Keselamatan'
+  title: 'Panduan Bahaya di Tempat Kerja'
+  subtitle: 'Panduan praktis mengenai bahaya yang dihadapi kru Anda setiap hari — busur api (arc flash), kebakaran kilat (flash fire), debu mudah terbakar, percikan bahan kimia, logam cair, dan rendahnya visibilitas — serta pakaian kerja yang membantu melindungi dari semua bahaya tersebut.'
+  image:
+    src: /images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp
+    alt: 'Overall bertali tahan air bervisibilitas tinggi dan tahan api Workvigor'
+
+guides_intro:
+  heading: 'Pahami bahayanya sebelum memilih pakaiannya'
+  description: 'Setiap bahaya menuntut persyaratan yang berbeda terhadap bahan, konstruksi, dan visibilitas. Panduan-panduan ini menjelaskan apa yang terjadi pada setiap peristiwa bahaya, standar mana yang berlaku, dan apa yang perlu diperhatikan saat menentukan spesifikasi pakaian kerja untuk tim Anda.'
+
+related_guides_title: 'Panduan bahaya terkait'
+
+guides:
+  - title: 'Busur Api (Arc Flash)'
+    description: 'Ledakan listrik menghasilkan panas ekstrem, cahaya intens, dan gelombang tekanan yang dahsyat. Pelajari bagaimana pakaian berperingkat busur api (AR) dan kategori APD NFPA 70E melindungi pekerja listrik.'
+    href: '/hazards/arc-flash'
+    icon: 'tabler:bolt'
+  - title: 'Kebakaran Kilat (Flash Fire)'
+    description: 'Kebakaran mendadak dan hebat akibat menyalanya campuran bahan bakar dan udara. Ketahui mengapa pakaian tahan api (FR) NFPA 2112 sangat penting di lingkungan minyak dan gas, kimia, serta manufaktur.'
+    href: '/hazards/flash-fire'
+    icon: 'tabler:flame'
+  - title: 'Debu Mudah Terbakar'
+    description: 'Partikel halus logam, kayu, batu bara, plastik, atau makanan dapat menyala dan meledak saat terdispersi di udara. Pakaian FR dan berperingkat busur api adalah lini pertahanan terakhir.'
+    href: '/hazards/combustible-dust'
+    icon: 'tabler:cloud-storm'
+  - title: 'Percikan Bahan Kimia'
+    description: 'Bahan kimia korosif dapat menyebabkan luka bakar parah dan kerusakan mata dalam hitungan detik. Coverall tahan bahan kimia, celemek, sarung tangan, dan pelindung wajah menjaga kulit serta mata tetap terlindungi.'
+    href: '/hazards/chemical-splashes'
+    icon: 'tabler:flask'
+  - title: 'Logam Cair'
+    description: 'Suhu ekstrem, panas radiasi, percikan api, dan reaksi eksplosif menjadikan pekerjaan pengecoran salah satu yang paling menuntut. Pakaian tahan panas dan pelindung wajah sangat krusial.'
+    href: '/hazards/molten-metals'
+    icon: 'tabler:temperature'
+  - title: 'Visibilitas Tinggi'
+    description: 'Pekerja di dekat lalu lintas, mesin, dan operasi bercahaya redup harus mudah terlihat. Pahami kelas-kelas pakaian visibilitas tinggi dan kapan setiap tingkat visibilitas diperlukan.'
+    href: '/hazards/high-visibility'
+    icon: 'tabler:eye'
+  - title: 'Industri Multi-Bahaya'
+    description: 'Tinjauan pemilihan pakaian FR dan APD di manufaktur kimia, minyak dan gas, serta utilitas listrik — tempat beberapa bahaya sering kali saling tumpang-tindih.'
+    href: '/hazards/hazardous-industries'
+    icon: 'tabler:alert-triangle'
+
+cta:
+  title: 'Belum yakin bahaya mana yang Anda antisipasi?'
+  subtitle: 'Ceritakan kepada kami tentang lokasi kerja dan tugas-tugas yang dijalankan kru Anda. Tim kami akan membantu mencocokkan bahan, standar, dan model yang tepat dengan bahaya yang ada di lapangan.'
+  button: 'Bicara dengan tim kami'

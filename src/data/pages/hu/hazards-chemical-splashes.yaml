@@ -1,0 +1,51 @@
+hero:
+  tagline: 'Útmutató a veszélyekhez'
+  title: 'Védelem vegyszerfröccsenés ellen'
+  subtitle: 'A maró vegyi anyagok másodperceken belül égethetik a bőrt és károsíthatják a szemeket. Laboratóriumokban, vegyipari üzemekben és a gyártásban a vegyiálló ruházat és az arcvédő jelenti a válaszfalat a dolgozó és az anyag között.'
+  image:
+    src: /images/workvigor/products/workvigor-medical-and-nursing-one-pocket-scrub-top-1.webp
+    alt: 'Workvigor védő munkaruha felső vegyszerfröccsenés-veszélyes környezetekhez'
+
+sections:
+  - tagline: 'A veszély'
+    heading: 'A maró vegyi anyagok kockázatai'
+    paragraphs:
+      - 'A vegyszerfröccsenés komoly kockázatot jelent minden olyan környezetben, ahol maró vegyi anyagokat használnak. Az érintkezés súlyos bőrégést, szemkárosodást és maradandó sérülést okozhat — egyes maró anyagok még a fémet is megtámadják, ami tovább növeli a bőrt érő kockázatot.'
+      - 'A laboratóriumok, a vegyipari üzemek és a gyártó létesítmények nap mint nap szembesülnek ezekkel a veszélyekkel. A védelmet a konkrétan használt vegyi anyagokra kell megtervezni, mert egyetlen anyag sem áll ellen minden hatóanyagnak.'
+    points:
+      - 'A maró vegyi anyagok bőrégést és szemkárosodást okoznak'
+      - 'Gyakoriak laboratóriumokban, vegyipari üzemekben és a gyártásban'
+      - 'Az egyéni védőeszköznek meg kell felelnie a konkrétan használt vegyi anyagoknak'
+  - tagline: 'A védelem'
+    heading: 'Vegyi anyagoknak ellenálló egyéni védőeszközök'
+    paragraphs:
+      - 'A vegyszerfröccsenés elleni védelem olyan EVE-ket igényel, amelyek megvédik a bőrt, a szemeket és a légzőrendszert a káros anyagoktól. A fedettség és a tömörség számít: az ujjak a kesztyű fölé érjenek, a ruhadarabok a csizmaszár fölé, a védőszemüveg záródjon a szemek körül.'
+    points:
+      - 'Vegyi anyagoknak ellenálló szövetből készült overálok a teljes test fedéséhez'
+      - 'Kötények és köténynadrágok kiegészítő törzs- és lábvédelemhez'
+      - 'Nitril, neoprén vagy PVC vegyiálló kesztyűk'
+      - 'Védőszemüveg és arcvédő a szemek, az arc és a nyak védelméhez'
+
+cards:
+  title: 'Kiválasztás, illeszkedés és karbantartás'
+  subtitle: 'Az egyéni védőeszköz csak akkor véd, ha helyesen viselik és megfelelően karbantartják.'
+  items:
+    - title: 'Megfelelő illeszkedés'
+      description: 'Az EVE csak megfelelő méretben nyújt maximális védelmet — a csuklónál, bokánál és nyaknál keletkező rések a fröccsenés behatolási pontjai.'
+      icon: 'tabler:ruler'
+    - title: 'Ellenőrzés és karbantartás'
+      description: 'Ellenőrizze rendszeresen az EVE-ket kopás, szakadás és vegyi károsodás szempontjából; szükség szerint cserélje azokat.'
+      icon: 'tabler:eye-check'
+    - title: 'Képzés'
+      description: 'A dolgozóknak képzésre van szükségük az általuk kezelt anyagok vegyi védőeszközeinek használatáról és korlátairól.'
+      icon: 'tabler:school'
+
+related_products:
+  title: 'Védő felsőrészek és köpenyek laboratóriumi és üzemi munkához'
+  subtitle: 'Overálok, laborköpenyek és műtőruha-felsők a Workvigor katalógusából, vegyiálló külső rétegekkel kombinálva.'
+  category: 'MEDICAL_WEAR'
+
+cta:
+  title: 'Laboratóriumot vagy feldolgozóüzemet rendez be?'
+  subtitle: 'Mondja el, mely vegyi anyagokkal dolgozik a csapata, és segítünk megtervezni a réteges védelmet az overáltól a köpenyig.'
+  button: 'Beszéljen csapatunkkal'

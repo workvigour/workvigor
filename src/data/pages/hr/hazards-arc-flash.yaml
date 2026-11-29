@@ -1,0 +1,54 @@
+hero:
+  tagline: 'Vodič o opasnostima'
+  title: 'Zaštita od električnog luka'
+  subtitle: 'Električni luk je električna eksplozija koja oslobađa ekstremnu toplinu, intenzivnu svjetlost i snažan udarni val. Odjeća s ocjenom luka (AR) i nezapaljiva odjeća posljednja su linija obrane za radnike elektrostruke.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Workvigor nezapaljivi pleteni henley za zaštitu od električnog luka'
+
+sections:
+  - tagline: 'Opasnost'
+    heading: 'Što se događa tijekom električnog luka'
+    paragraphs:
+      - 'Do električnog luka dolazi kada električna struja prolazi zrakom između vodiča ili od vodiča prema zemlji. Mogu ga izazvati kvar opreme, slučajni dodir ili druge greške u električnom sustavu.'
+      - 'Nastali događaj stvara ekstremnu toplinu, intenzivnu svjetlost i val tlaka — sposoban u djeliću sekunde izazvati teške opekline i druge ozljede. Odjeća koja nije otporna na plamen može se zapaliti i rastopiti na koži, čime sam odjevni komad postaje opasnost.'
+    points:
+      - 'Ekstremna toplina i energija luka uzrokuju opekline prije nego što radnik stigne reagirati'
+      - 'Svakodnevne sintetičke tkanine mogu se rastopiti, kapati i pogoršati opekline'
+      - 'Komadi s ocjenom luka ne zapaljuju se i pomažu ograničiti težinu opeklina'
+  - tagline: 'Norme'
+    heading: 'Kategorije SOZ prema NFPA 70E'
+    paragraphs:
+      - 'Norma NFPA 70E razvrstava SOZ prema ocjeni luka — maksimalnoj incidentnoj energiji (cal/cm²) koju odjevni komad može podnijeti prije nastanka opekline drugog stupnja.'
+    points:
+      - 'Kategorija 1 — minimalna ocjena luka 4 cal/cm²: košulja i hlače s ocjenom luka, štitnik za lice s ocjenom luka'
+      - 'Kategorija 2 — minimalna ocjena luka 8 cal/cm²: košulja dugih rukava i hlače s ocjenom luka, štitnik za lice ili kapuljača s ocjenom luka'
+      - 'Kategorija 3 — minimalna ocjena luka 25 cal/cm²: odijelo s ocjenom luka, kapuljača, rukavice i dodatna zaštitna odjeća prema potrebi'
+      - 'Kategorija 4 — minimalna ocjena luka 40 cal/cm²: kompletno odijelo s ocjenom luka, kapuljača, rukavice i ostala zaštitna odjeća'
+
+cards:
+  title: 'Neophodna SOZ za električni luk'
+  subtitle: 'Kompletan set za električni luk štiti cijelo tijelo, a ne samo torzo.'
+  items:
+    - title: 'Odjeća s ocjenom luka'
+      description: 'Košulje, hlače, kombinezoni i odijela od nezapaljivih materijala, ocijenjeni za izdržavanje energije luka bez zapaljenja.'
+      icon: 'tabler:shirt'
+    - title: 'Zaštita lica i glave'
+      description: 'Štitnik za lice ili kapuljača s ocjenom luka štiti lice i oči od intenzivne svjetlosti i topline luka.'
+      icon: 'tabler:face-mask'
+    - title: 'Zaštita ruku'
+      description: 'Gumene izolacijske rukavice s kožnim zaštitnicima čuvaju od električnog udara i opeklina.'
+      icon: 'tabler:hand-stop'
+    - title: 'Zaštita stopala i sluha'
+      description: 'Kožna obuća štiti od električnih opasnosti i opeklina; čepići ili slušalice protiv buke štite od zvučnog udara eksplozije.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'FR radna odjeća za okruženja s električnim lukom'
+  subtitle: 'Nezapaljive košulje, henleyji, hlače i gornja odjeća iz Workvigor kataloga.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Specificirate radnu odjeću s ocjenom luka za svoju ekipu?'
+  subtitle: 'Podijelite s nama analizu incidentne energije ili opseg posla, a mi ćemo vam pomoći uskladiti tkanine, ocjene luka i krojeve sa zadatkom.'
+  button: 'Razgovarajte s našim timom'

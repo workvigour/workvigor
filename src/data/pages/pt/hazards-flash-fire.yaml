@@ -1,0 +1,51 @@
+hero:
+  tagline: 'Guia de Riscos'
+  title: 'Proteção contra Incêndio Repentino'
+  subtitle: 'Um incêndio repentino é um fogo súbito e intenso alimentado por uma substância inflamável dispersa. Dura segundos, mas pode causar queimaduras graves — o vestuário resistente a chamas (FR) é o que se interpõe entre um evento sobrevivível e uma lesão que muda uma vida.'
+  image:
+    src: /images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp
+    alt: 'Calças com peitoral de alta visibilidade resistentes a chamas Workvigor para proteção contra incêndio repentino'
+
+sections:
+  - tagline: 'O risco'
+    heading: 'O que é um incêndio repentino'
+    paragraphs:
+      - 'Um incêndio repentino é a ignição súbita de uma mistura de ar e de uma substância inflamável dispersa — poeira, vapor de líquido inflamável ou gás. Caracteriza-se por temperatura elevada, curta duração e uma frente de chama que avança rapidamente.'
+      - 'Os incêndios repentinos representam um risco significativo no petróleo e gás, na indústria transformadora e em qualquer ambiente onde existam materiais inflamáveis. Como a frente de chama avança depressa, a sobrevivência depende muitas vezes daquilo que o trabalhador veste: os tecidos FR autoextinguem-se e não continuam a arder depois de o fogo passar.'
+    points:
+      - 'Temperatura elevada, curta duração, frente de chama rápida'
+      - 'Comum em perfuração, refinação, processamento químico e indústria transformadora'
+      - 'As peças FR autoextinguem-se em vez de continuarem a arder'
+  - tagline: 'Normas'
+    heading: 'NFPA 2112 e vestimenta em camadas'
+    paragraphs:
+      - 'Procure peças conformes à NFPA 2112, a norma que especifica os requisitos de desempenho do vestuário FR utilizado em zonas com risco de incêndio repentino. O vestir em camadas multiplica a proteção: uma camada de base FR por baixo de vestuário exterior FR, com a camada mais exterior também resistente a chamas, oferece a quem veste a melhor hipótese de sair de um evento.'
+    points:
+      - 'Escolha peças certificadas pela NFPA 2112 para ambientes com incêndio repentino'
+      - 'As camadas de base FR acrescentam proteção sob o vestuário exterior FR'
+      - 'A camada mais exterior também deve ser resistente a chamas para máxima proteção'
+      - 'Balaclavas, capuzes, luvas e botas FR protegem a cabeça, o rosto e as extremidades'
+
+cards:
+  title: 'Construir um kit para incêndio repentino'
+  subtitle: 'A proteção é um sistema — cada camada conta.'
+  items:
+    - title: 'Vestuário FR'
+      description: 'Macacões, casacos, calças e camisas em materiais que se autoextinguem quando expostos à chama.'
+      icon: 'tabler:flame'
+    - title: 'Camadas FR'
+      description: 'Camadas de base FR sob vestuário exterior FR para maior isolamento térmico sem acrescentar peso.'
+      icon: 'tabler:stack-2'
+    - title: 'Proteção da cabeça e do rosto'
+      description: 'Balaclavas FR, viseiras faciais e capuzes protegem o rosto e a cabeça da frente de chama.'
+      icon: 'tabler:face-mask'
+
+related_products:
+  title: 'Vestuário de trabalho FR para ambientes com incêndio repentino'
+  subtitle: 'Macacões, camisas, calças e vestuário exterior resistentes a chamas do catálogo Workvigor.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'A vestir uma equipa para o risco de incêndio repentino?'
+  subtitle: 'Fale-nos do seu local de trabalho, dos combustíveis presentes e das tarefas realizadas — nós ajudaremos a construir um kit FR conforme, da camada de base ao vestuário exterior.'
+  button: 'Fale com a nossa equipa'

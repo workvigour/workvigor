@@ -1,0 +1,48 @@
+hero:
+  tagline: 'Munkabiztonsági programok'
+  title: 'Útmutatók a munkahelyi veszélyekhez'
+  subtitle: 'Gyakorlati útmutatók azokhoz a veszélyekhez, amelyekkel csapata nap mint nap szembesül — ívvillám, villanótűz, robbanóképes por, vegyszerfröccsenés, olvadt fémek és gyenge látási viszonyok —, valamint az ezek ellen védelmet nyújtó munkaruházathoz.'
+  image:
+    src: /images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp
+    alt: 'Workvigor lángálló, nagy láthatóságú, vízálló köténynadrág'
+
+guides_intro:
+  heading: 'Ismerje meg a veszélyt, mielőtt kiválasztja a ruhadarabot'
+  description: 'Minden veszély más-más követelményeket támaszt a szövettel, a kivitelezéssel és a láthatósággal szemben. Ezek az útmutatók bemutatják, mi történik az egyes veszélyes események során, mely normák alkalmazandók, és mire kell figyelni a csapat munkaruházatának meghatározásakor.'
+
+related_guides_title: 'Kapcsolódó útmutatók a veszélyekről'
+
+guides:
+  - title: 'Ívvillám'
+    description: 'Az elektromos robbanások extrém hőt, intenzív fényt és nyomáshullámot okoznak. Ismerje meg, hogyan védik az elektromos szakembereket az ívminősítésű (AR) ruházatok és az NFPA 70E EVE-kategóriái.'
+    href: '/hazards/arc-flash'
+    icon: 'tabler:bolt'
+  - title: 'Villanótűz'
+    description: 'A meggyulladt tüzelőanyag-levegő keverékek hirtelen, heves tüze. Tudja meg, miért nélkülözhetetlen az NFPA 2112 szerinti lángálló (FR) ruházat a kőolaj- és földgáziparban, a vegyiparban és a feldolgozóiparban.'
+    href: '/hazards/flash-fire'
+    icon: 'tabler:flame'
+  - title: 'Robbanóképes por'
+    description: 'A fém, fa, szén, műanyag vagy élelmiszer finom részecskéi a levegőben szétoszlatva meggyulladhatnak és robbanhatnak. A lángálló és ívminősítésű ruházat az utolsó védelmi vonal.'
+    href: '/hazards/combustible-dust'
+    icon: 'tabler:cloud-storm'
+  - title: 'Vegyszerfröccsenés'
+    description: 'A maró vegyi anyagok másodperceken belül súlyos égési sérüléseket és szemkárosodást okoznak. A vegyiálló overálok, kötények, kesztyűk és arcvédők tartják védetten a bőrt és a szemeket.'
+    href: '/hazards/chemical-splashes'
+    icon: 'tabler:flask'
+  - title: 'Olvadt fémek'
+    description: 'A szélsőséges hőmérsékletek, a sugárzó hő, a szikrák és a robbanásszerű reakciók az öntodei munkát az egyik legmegterhelőbbé teszik. A hőálló ruházat és az arcvédő kulcsfontosságú.'
+    href: '/hazards/molten-metals'
+    icon: 'tabler:temperature'
+  - title: 'Nagy láthatóság'
+    description: 'A forgalom, a gépek és a gyenge megvilágítású munkaterületek közelében dolgozóknak láthatónak kell lenniük. Ismerje meg a nagy láthatóságú ruhadarabok osztályait, és azt, hogy mikor melyik láthatósági szint szükséges.'
+    href: '/hazards/high-visibility'
+    icon: 'tabler:eye'
+  - title: 'Veszélyes iparágak'
+    description: 'Áttekintés az FR ruházat és az egyéni védőeszközök kiválasztásáról a vegyiparban, a kőolaj- és földgáziparban, valamint a villamosenergia-iparban — ahol több veszély gyakran együttesen jelentkezik.'
+    href: '/hazards/hazardous-industries'
+    icon: 'tabler:alert-triangle'
+
+cta:
+  title: 'Nem biztos benne, melyik veszélyre öltözteti a csapatot?'
+  subtitle: 'Mondja el a munkaterületet és azokat a feladatokat, amelyeket csapata végez. Segítünk a terepen jelenlévő veszélyekhez illő szövetek, normák és fazonok megtalálásában.'
+  button: 'Beszéljen csapatunkkal'

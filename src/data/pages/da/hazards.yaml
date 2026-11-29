@@ -1,0 +1,48 @@
+hero:
+  tagline: 'Sikkerhedsprogrammer'
+  title: 'Guider om arbejdspladsrisici'
+  subtitle: 'Praktiske guider om de risici, dit hold møder hver dag — lysbue, blitzbrand, brændbart støv, kemikaliestænk, smeltede metaller og lav synlighed — og det arbejdstøj, der hjælper med at beskytte mod dem.'
+  image:
+    src: /images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp
+    alt: 'Workvigor flammehæmmende hængselsbukser med høj synlighed og vandtæt konstruktion'
+
+guides_intro:
+  heading: 'Forstå risikoen, før du vælger plagget'
+  description: 'Hver risiko stiller forskellige krav til stof, konstruktion og synlighed. Disse guider forklarer, hvad der sker under hver risikohændelse, hvilke standarder der gælder, og hvad du skal kigge efter, når du specificerer arbejdstøj til dit hold.'
+
+related_guides_title: 'Relaterede risikoguider'
+
+guides:
+  - title: 'Lysbue'
+    description: 'Elektriske eksplosioner giver ekstrem varme, intenst lys og en kraftig trykbølge. Lær hvordan lysbueklassificeret (AR) tøj og kategorierne for personlige værnemidler efter NFPA 70E beskytter elektrikere.'
+    href: '/hazards/arc-flash'
+    icon: 'tabler:bolt'
+  - title: 'Blitzbrand'
+    description: 'En pludselig, intens brand fra antændte brændstof-luft-blandinger. Se hvorfor flammehæmmende (FR) plagg efter NFPA 2112 er afgørende i olie og gas, kemi og fremstilling.'
+    href: '/hazards/flash-fire'
+    icon: 'tabler:flame'
+  - title: 'Brændbart støv'
+    description: 'Fine partikler af metal, træ, kul, plast eller fødevarer kan antænde og eksplodere, når de hvirvles op i luften. Flammehæmmende og lysbueklassificeret tøj er den sidste forsvarslinje.'
+    href: '/hazards/combustible-dust'
+    icon: 'tabler:cloud-storm'
+  - title: 'Kemikaliestænk'
+    description: 'Ætsende kemikalier forårsager alvorlige forbrændinger og øjenskader på sekunder. Kemikaliebestandige overaller, forklæder, handsker og ansigtsbeskyttelse holder hud og øjne beskyttet.'
+    href: '/hazards/chemical-splashes'
+    icon: 'tabler:flask'
+  - title: 'Smeltede metaller'
+    description: 'Ekstreme temperaturer, strålingsvarme, gnister og eksplosive reaktioner gør støbearbejde til noget af det mest krævende. Varmebestandigt tøj og ansigtsbeskyttelse er afgørende.'
+    href: '/hazards/molten-metals'
+    icon: 'tabler:temperature'
+  - title: 'Høj synlighed'
+    description: 'Arbejdere nær trafik, maskiner og arbejde i svagt lys skal kunne ses. Forstå klasserne for højsynlige plagg, og hvornår hvert synlighedsniveau er påkrævet.'
+    href: '/hazards/high-visibility'
+    icon: 'tabler:eye'
+  - title: 'Farlige brancher'
+    description: 'Et overblik over valg af FR-tøj og personlige værnemidler i kemisk fremstilling, olie og gas samt elforsyningen — hvor flere risici ofte overlapper.'
+    href: '/hazards/hazardous-industries'
+    icon: 'tabler:alert-triangle'
+
+cta:
+  title: 'Usikker på, hvilken fare du klæder dit hold til?'
+  subtitle: 'Fortæl os om arbejdspladsen og de opgaver, dit hold udfører. Vores team hjælper dig med at matche de rigtige stoffer, standarder og modeller til risiciene på stedet.'
+  button: 'Tal med vores team'

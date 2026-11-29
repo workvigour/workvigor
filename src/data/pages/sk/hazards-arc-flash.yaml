@@ -1,0 +1,54 @@
+hero:
+  tagline: 'Sprievodca nebezpečenstvami'
+  title: 'Ochrana proti oblúkovému výboju'
+  subtitle: 'Oblúkový výboj je elektrická explózia, ktorá uvoľňuje extrémne teplo, oslnivé svetlo a silnú tlakovú vlnu. Odevy s ochranou proti oblúkovému výboju (AR) a odevy odolné voči plameňu sú pre elektrotechnikov poslednou líniou obrany.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Workvigor pletený henley odolný voči plameňu na ochranu pred oblúkovým výbojom'
+
+sections:
+  - tagline: 'Nebezpečenstvo'
+    heading: 'Čo sa deje pri oblúkovom výboji'
+    paragraphs:
+      - 'K oblúkovému výboju dochádza, keď elektrický prúd prechádza vzduchom medzi vodičmi alebo z vodiča do zeme. Môže ho spustiť porucha zariadenia, neúmyselný kontakt alebo iné chyby v elektrickej sústave.'
+      - 'Výsledná udalosť vytvára extrémne teplo, oslnivé svetlo a tlakovú vlnu — schopnú spôsobiť ťažké popáleniny a ďalšie zranenia v zlomku sekundy. Odev, ktorý nie je odolný voči plameňu, sa môže vznietiť a roztaviť na pokožke — sám sa tým stáva nebezpečenstvom.'
+    points:
+      - 'Extrémne teplo a energia oblúka spôsobujú popáleniny skôr, než pracovník zareaguje'
+      - 'Bežné syntetické tkaniny sa môžu roztaviť, kvapkať a zhoršovať popáleniny'
+      - 'AR odevy sa nevznietia a pomáhajú obmedziť závažnosť popálenín'
+  - tagline: 'Normy'
+    heading: 'Kategórie OOP podľa NFPA 70E'
+    paragraphs:
+      - 'Norma NFPA 70E zaraďuje OOP podľa hodnoty ochrany proti oblúkovému výboju — maximálnej dopadajúcej energie (cal/cm²), ktorú odev znesie pred vznikom popálenia druhého stupňa.'
+    points:
+      - 'Kategória 1 — minimálna hodnota ochrany proti oblúku 4 cal/cm²: AR košeľa a nohavice, AR štít na tvár'
+      - 'Kategória 2 — minimálna hodnota ochrany proti oblúku 8 cal/cm²: AR košeľa s dlhým rukávom a nohavice, štít na tvár alebo AR kapucňa'
+      - 'Kategória 3 — minimálna hodnota ochrany proti oblúku 25 cal/cm²: AR oblek, kapucňa, rukavice a ďalší ochranný odev podľa potreby'
+      - 'Kategória 4 — minimálna hodnota ochrany proti oblúku 40 cal/cm²: kompletný AR oblek, kapucňa, rukavice a ďalší ochranný odev'
+
+cards:
+  title: 'Nevyhnutné OOP proti oblúkovému výboju'
+  subtitle: 'Kompletná výbava proti oblúkovému výboju chráni celé telo, nielen trup.'
+  items:
+    - title: 'Odevy s ochranou proti oblúku'
+      description: 'Košele, nohavice, kombinézy a obleky z materiálov odolných voči plameňu, certifikované zvládnuť energiu oblúka bez vznietenia.'
+      icon: 'tabler:shirt'
+    - title: 'Ochrana tváre a hlavy'
+      description: 'AR štít na tvár alebo kapucňa chráni tvár a oči pred oslnivým svetlom a teplom oblúka.'
+      icon: 'tabler:face-mask'
+    - title: 'Ochrana rúk'
+      description: 'Gumové izolačné rukavice s koženými krytmi chránia pred úrazom elektrickým prúdom a popáleninami.'
+      icon: 'tabler:hand-stop'
+    - title: 'Ochrana nôh a sluchu'
+      description: 'Kožená obuv chráni pred elektrickými rizikami a popáleninami; zátky alebo chrániče sluchu chránia pred hlukom výbuchu.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'FR pracovné odevy do prostredia s oblúkovým výbojom'
+  subtitle: 'Košele, henley, nohavice a vrchné odevy odolné voči plameňu z katalógu Workvigor.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Zadávate tímu AR pracovné odevy?'
+  subtitle: 'Pošlite nám analýzu dopadajúcej energie alebo rozsah prác a pomôžeme vám priradiť tkaniny, hodnoty ochrany proti oblúku a strihy k danej úlohe.'
+  button: 'Kontaktujte náš tím'

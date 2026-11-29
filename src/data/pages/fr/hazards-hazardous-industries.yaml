@@ -1,0 +1,51 @@
+hero:
+  tagline: 'Guide des dangers'
+  title: 'EPI pour les industries à risques'
+  subtitle: 'La chimie, le pétrole et le gaz et les services électriques combinent chacun plusieurs dangers — feu éclair, arc électrique, exposition chimique et blessures mécaniques. Un programme d''EPI doit les couvrir tous à la fois.'
+  image:
+    src: /images/workvigor/products/workvigor-men-hoodie-hi-vis-1.webp
+    alt: 'Sweat à capuche Workvigor haute visibilité résistant aux flammes'
+
+sections:
+  - tagline: 'Le danger'
+    heading: 'Là où les dangers se chevauchent'
+    paragraphs:
+      - 'Dans les industries à risques, la gamme de vêtements résistants aux flammes (FR) et d''équipements de protection individuelle doit être étendue et adaptée pour couvrir simultanément plusieurs risques — thermiques, chimiques, électriques et mécaniques.'
+      - 'Le bon programme commence par une analyse des risques par tâche : ce que le travailleur touche, ce qui peut s''enflammer, ce qui peut éclabousser, ce qui peut percuter. Chaque vêtement et accessoire est ensuite spécifié en fonction de cette liste.'
+    points:
+      - 'Industrie chimique — éclaboussures chimiques, fumées toxiques et risques d''incendie'
+      - 'Pétrole et gaz — feux éclairs, expositions chimiques et risques mécaniques'
+      - 'Services électriques — arcs électriques et brûlures électriques'
+  - tagline: 'La protection'
+    heading: 'Les vêtements FR comme fondation'
+    paragraphs:
+      - 'Les vêtements résistants aux flammes sont la fondation de la plupart des programmes des industries à risques. Les chemises et pantalons FR protègent contre le feu éclair et l''arc électrique ; les combinaisons FR offrent une protection du corps entier dans les environnements à haut risque ; les vestes et salopettes FR étendent la protection par temps extrême.'
+      - 'Sur cette base vestimentaire, des EPI spécifiques à chaque tâche complètent le programme : vêtements de protection chimique, gants et manches anti-coupure, appareils de protection respiratoire, protections oculaires, faciales et auditives.'
+    points:
+      - 'Chemises et pantalons FR — protection quotidienne contre le feu éclair et l''arc électrique'
+      - 'Combinaisons FR — protection du corps entier dans les environnements à haut risque'
+      - 'Vêtements d''extérieur FR — vestes et salopettes pour les conditions météorologiques extrêmes'
+
+cards:
+  title: 'Couches d''EPI spécifiques aux tâches'
+  subtitle: 'Des compléments qui couvrent les risques que les vêtements seuls ne peuvent pas couvrir.'
+  items:
+    - title: 'Vêtements de protection chimique'
+      description: 'Combinaisons, gants et bottes adaptés aux produits chimiques spécifiquement utilisés.'
+      icon: 'tabler:flask'
+    - title: 'Gants et manches anti-coupure'
+      description: 'Protection contre les coupures et les abrasions lors de la manipulation d''objets tranchants et de machines.'
+      icon: 'tabler:hand-stop'
+    - title: 'Protection respiratoire, oculaire et auditive'
+      description: 'Appareils de protection respiratoire, lunettes, écrans faciaux, bouchons et coquilles antibruit contre les fumées, les projections, les débris et le bruit industriel.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'Vêtements de travail FR multi-risques'
+  subtitle: 'Vêtements résistants aux flammes du catalogue Workvigor pour les programmes des industries à risques.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Vous construisez un programme d''EPI multi-risques ?'
+  subtitle: 'Partagez votre analyse des risques ou votre périmètre de travaux : notre équipe vous aidera à assembler la bonne combinaison de vêtements et d''accessoires.'
+  button: 'Parlez à notre équipe'

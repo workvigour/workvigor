@@ -1,0 +1,48 @@
+hero:
+  tagline: 'Ohutusprogrammid'
+  title: 'Töökoha ohtude juhendid'
+  subtitle: 'Praktilised juhendid ohtude kohta, millega teie meeskond iga päev kokku puutub — kaarsähvatus, leeksähvatus, süttiv tolm, kemikaalipritsmed, sulametallid ja piiratud nähtavus — ning töörõivad, mis aitavad nende eest kaitsta.'
+  image:
+    src: /images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp
+    alt: 'Workvigor leegikindlad suure nähtavusega veekindlad rihmapüksid'
+
+guides_intro:
+  heading: 'Mõistke ohtu enne rõiva valikut'
+  description: 'Iga oht esitab kangale, lõikele ja nähtavusele erinevad nõuded. Need juhendid selgitavad, mis iga ohusündmuse ajal juhtub, millised standardid kehtivad ja millele tähelepanu pöörata, kui teie meeskonnale töörõivaid valid.'
+
+related_guides_title: 'Seotud ohtude juhendid'
+
+guides:
+  - title: 'Kaarsähvatus'
+    description: 'Elektriplahvatused vallandavad äärmusliku kuumuse, intensiivse valguse ja lööklaine. Uurige, kuidas kaarekindlad (AR) rõivad ja NFPA 70E isikukaitsevahendite kategooriad kaitsevad elektritöölisi.'
+    href: '/hazards/arc-flash'
+    icon: 'tabler:bolt'
+  - title: 'Leeksähvatus'
+    description: 'Äkiline ja intensiivne tuli süttinud kütuse-õhu segust. Vaadake, miks on NFPA 2112 leegikindlad (FR) rõivad hädavajalikud nafta- ja gaasitööstuses, keemiatööstuses ning tootmises.'
+    href: '/hazards/flash-fire'
+    icon: 'tabler:flame'
+  - title: 'Süttiv tolm'
+    description: 'Metalli, puidu, söe, plasti või toidu peenikesed osakesed võivad õhus levides süttida ja plahvatada. Leegi- ja kaarekindlad rõivad on viimane kaitsebarjäär.'
+    href: '/hazards/combustible-dust'
+    icon: 'tabler:cloud-storm'
+  - title: 'Kemikaalipritsmed'
+    description: 'Söövitavad kemikaalid põhjustavad mõne sekundiga raskeid põletusi ja silmakahjustusi. Kemikaalikindlad ülikonnad, põllud, kindad ja näokaitse hoiavad naha ja silmad kaitstuna.'
+    href: '/hazards/chemical-splashes'
+    icon: 'tabler:flask'
+  - title: 'Sulametallid'
+    description: 'Äärmuslikud temperatuurid, kiirgussoojus, sädemed ja plahvatusohtlikud reaktsioonid muudavad valutöö üheks nõudlikumaks. Kuumuskindlad rõivad ja näokaitse on üliolulised.'
+    href: '/hazards/molten-metals'
+    icon: 'tabler:temperature'
+  - title: 'Suur nähtavus'
+    description: 'Töötajad liikluse, masinate ja hämaras töötamise läheduses peavad olema nähtavad. Tutvuge suure nähtavusega rõivaste klassidega ja sellega, millal iga nähtavustase on nõutav.'
+    href: '/hazards/high-visibility'
+    icon: 'tabler:eye'
+  - title: 'Ohtlikud tööstusharud'
+    description: 'Ülevaade leegikindlatest rõivastest ja isikukaitsevahendite valikust keemiatööstuses, nafta- ja gaasitööstuses ning elektriettevõtetes — kus ohud sageli kattuvad.'
+    href: '/hazards/hazardous-industries'
+    icon: 'tabler:alert-triangle'
+
+cta:
+  title: 'Pole kindel, millise ohu jaoks riietute?'
+  subtitle: 'Rääkige meile tööobjektist ja ülesannetest, mida teie meeskond täidab. Meie meeskond aitab teil sobitada õiged kangad, standardid ja mudelid objektil esinevate ohtudega.'
+  button: 'Võtke meiega ühendust'

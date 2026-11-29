@@ -1,0 +1,54 @@
+hero:
+  tagline: 'Vodič za opasnosti'
+  title: 'Zaštita od električnog luka'
+  subtitle: 'Električni luk je električna eksplozija koja oslobađa ekstremnu toplotu, intenzivnu svetlost i snažan udarni talas. Odeća sa ocenom za luk (AR) i teško zapaljiva odeća poslednja su linija odbrane za elektro-radnike.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Workvigor teško zapaljivi pleteni henley za zaštitu od električnog luka'
+
+sections:
+  - tagline: 'Opasnost'
+    heading: 'Šta se dešava tokom električnog luka'
+    paragraphs:
+      - 'Do električnog luka dolazi kada električna struja prolazi kroz vazduh između provodnika ili od provodnika ka zemlji. Mogu ga izazvati kvar opreme, slučajan kontakt ili drugi kvarovi u elektroenergetskom sistemu.'
+      - 'Takav događaj proizvodi ekstremnu toplotu, intenzivnu svetlost i talas pritiska — u stanju je da za delić sekunde izazove teške opekotine i druge povrede. Odeća koja nije teško zapaljiva može se zapaliti i rastopiti uz kožu, čime sam odevni predmet postaje opasnost.'
+    points:
+      - 'Ekstremna toplota i energija luka izazivaju opekotine pre nego što radnik stigne da reaguje'
+      - 'Svakodnevne sintetičke tkanine mogu se rastopiti, kapati i pogoršati povrede od opekotina'
+      - 'Odevni predmeti sa ocenom za luk se ne pale i pomažu u ograničavanju težine opekotina'
+  - tagline: 'Standardi'
+    heading: 'Kategorije sredstava lične zaštite prema NFPA 70E'
+    paragraphs:
+      - 'Standard NFPA 70E razvrstava sredstva lične zaštite prema oceni za luk — maksimalnoj incidentnoj energiji (cal/cm²) koju odevni predmet može da izdrži pre nastanka opekotine drugog stepena.'
+    points:
+      - 'Kategorija 1 — minimalna ocena za luk 4 cal/cm²: majica i pantalone sa ocenom za luk, štitnik za lice sa ocenom za luk'
+      - 'Kategorija 2 — minimalna ocena za luk 8 cal/cm²: majica dugih rukava i pantalone sa ocenom za luk, štitnik za lice ili hauba sa ocenom za luk'
+      - 'Kategorija 3 — minimalna ocena za luk 25 cal/cm²: odelo sa ocenom za luk, hauba, rukavice i dodatna zaštitna odeća po potrebi'
+      - 'Kategorija 4 — minimalna ocena za luk 40 cal/cm²: kompletno odelo sa ocenom za luk, hauba, rukavice i ostala zaštitna odeća'
+
+cards:
+  title: 'Neophodna sredstva zaštite od električnog luka'
+  subtitle: 'Kompletan pribor za zaštitu od električnog luka štiti celo telo, ne samo torzo.'
+  items:
+    - title: 'Odeća sa ocenom za luk'
+      description: 'Majice, pantalone, kombinezoni i odela od teško zapaljivih materijala, sa ocenom koja garantuje izdržavanje energije luka bez paljenja.'
+      icon: 'tabler:shirt'
+    - title: 'Zaštita lica i glave'
+      description: 'Štitnik za lice ili hauba sa ocenom za luk štiti lice i oči od intenzivne svetlosti i toplote luka.'
+      icon: 'tabler:face-mask'
+    - title: 'Zaštita ruku'
+      description: 'Gumene izolacione rukavice sa kožnim zaštitnicima štite od električnog udara i opekotina.'
+      icon: 'tabler:hand-stop'
+    - title: 'Zaštita stopala i sluha'
+      description: 'Kožna obuća štiti od električnih opasnosti i opekotina; čepići ili naušnici za uši štite od buke eksplozije.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'FR radna odeća za okruženja sa električnim lukom'
+  subtitle: 'Teško zapaljive majice, henleyji, pantalone i gornja odeća iz Workvigor kataloga.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Specificirate radnu odeću sa ocenom za luk za vašu ekipu?'
+  subtitle: 'Podelite sa nama analizu incidentne energije ili obim posla i pomoći ćemo vam da uskladite tkanine, ocene za luk i modele sa zadatkom.'
+  button: 'Razgovarajte sa našim timom'

@@ -1,0 +1,36 @@
+hero:
+  tagline: 'Industrieoplossingen'
+  title: 'Werkkleding per industrie'
+  subtitle: 'Van fabrieksvloeren in de algemene industrie tot laboratoria, ploegen van elektriciteitsbedrijven en olie- en gaslocaties — elke industrie stelt andere eisen aan werkkleding. Deze gidsen koppelen de gevaren aan de kledingstukken.'
+  image:
+    src: /images/workvigor/products/workvigor-men-pants-wmp1-1.webp
+    alt: 'Workvigor heren werkbroek voor de algemene industrie'
+
+guides_intro:
+  heading: 'Stem het kledingstuk af op de functie'
+  description: 'Ditzelfde assortiment bedient zeer verschillende beroepen. Deze gidsen beschrijven de PBM-prioriteiten van elke industrie en welke Workvigor-categorieën daaraan voldoen.'
+
+related_guides_title: 'Gerelateerde industriegidsen'
+
+guides:
+  - title: 'Algemene industrie'
+    description: 'Fysieke gevaren, chemische veiligheid, biologische blootstelling, ademhalingsbescherming en OSHA-naleving voor alledaags industrieel werk.'
+    href: '/industries/general-industry'
+    icon: 'tabler:building-factory-2'
+  - title: 'Laboratoria & materiaalhantering'
+    description: 'Labjassen en handschoenen tegen chemische spatten, biologische veiligheid, radiologische bescherming en mechanische gevaren in laboratoria en magazijnen.'
+    href: '/industries/laboratories-material-handling'
+    icon: 'tabler:flask'
+  - title: 'Elektriciteitsbedrijven'
+    description: 'Geïsoleerde handschoenen, lichtboogpakken en FR-kleding die lijnmonteurs en elektriciens beschermen tegen schok, lichtboog en brandwonden.'
+    href: '/industries/electric-utility'
+    icon: 'tabler:bolt'
+  - title: 'Olie & Gas'
+    description: 'FR-kleding, hoge zichtbaarheid, chemische bestendigheid en antistatische kledingstukken voor boor-, raffinage- en productieactiviteiten.'
+    href: '/industries/oil-gas'
+    icon: 'tabler:gas-station'
+
+cta:
+  title: 'Uw industrie staat er niet bij?'
+  subtitle: 'Het Workvigor assortiment bedient de bouw, logistiek, zorg, horeca en vele andere sectoren. Vertel ons wat uw team doet en wij wijzen u de juiste modellen.'
+  button: 'Praat met ons team'

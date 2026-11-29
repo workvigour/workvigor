@@ -1,0 +1,54 @@
+hero:
+  tagline: 'Ghid de riscuri'
+  title: 'Protecție împotriva arcului electric'
+  subtitle: 'Arcul electric este o explozie electrică care eliberează căldură extremă, lumină intensă și o undă de presiune puternică. Îmbrăcămintea cu clasă de protecție la arc (AR) și cea rezistentă la flacără sunt ultima linie de apărare pentru lucrătorii electricieni.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Tricou henley tricotat rezistent la flacără Workvigor pentru protecția împotriva arcului electric'
+
+sections:
+  - tagline: 'Riscul'
+    heading: 'Ce se întâmplă în timpul unui arc electric'
+    paragraphs:
+      - 'Un arc electric apare atunci când curentul electric trece prin aer între conductori sau de la un conductor către pământ. Poate fi declanșat de o defecțiune a echipamentului, de un contact accidental sau de alte defecte ale unui sistem electric.'
+      - 'Evenimentul rezultat produce căldură extremă, lumină intensă și o undă de presiune — capabile să provoace arsuri grave și alte leziuni într-o fracțiune de secundă. Îmbrăcămintea care nu este rezistentă la flacără se poate aprinde și se poate topi pe piele, transformând articolul de îmbrăcăminte în sine într-un pericol.'
+    points:
+      - 'Căldura extremă și energia arcului provoacă arsuri înainte ca lucrătorul să poată reacționa'
+      - 'Materialele sintetice obișnuite se pot topi, pot picura și pot agrava leziunile prin arsură'
+      - 'Articolele de îmbrăcăminte cu clasă de protecție la arc nu se aprind și ajută la limitarea gravității arsurilor'
+  - tagline: 'Standarde'
+    heading: 'Categoriile de echipament individual de protecție conform NFPA 70E'
+    paragraphs:
+      - 'Standardul NFPA 70E clasifică echipamentul individual de protecție după clasa de protecție la arc — energia incidentă maximă (cal/cm²) pe care un articol de îmbrăcăminte o poate suporta înainte de apariția unei arsuri de gradul doi.'
+    points:
+      - 'Categoria 1 — clasă minimă de protecție la arc 4 cal/cm²: cămașă și pantaloni cu clasă de protecție la arc, vizieră facială cu clasă de protecție la arc'
+      - 'Categoria 2 — clasă minimă de protecție la arc 8 cal/cm²: cămașă cu mânecă lungă și pantaloni cu clasă de protecție la arc, vizieră facială sau glugă cu clasă de protecție la arc'
+      - 'Categoria 3 — clasă minimă de protecție la arc 25 cal/cm²: costum cu clasă de protecție la arc, glugă, mănuși și îmbrăcăminte de protecție suplimentară, după caz'
+      - 'Categoria 4 — clasă minimă de protecție la arc 40 cal/cm²: costum complet cu clasă de protecție la arc, glugă, mănuși și altă îmbrăcăminte de protecție'
+
+cards:
+  title: 'Echipament individual de protecție esențial pentru arc electric'
+  subtitle: 'Un set complet pentru arc electric protejează întregul corp, nu doar trunchiul.'
+  items:
+    - title: 'Îmbrăcăminte cu clasă de protecție la arc'
+      description: 'Cămăși, pantaloni, salopete și costume confecționate din materiale rezistente la flacără, evaluate să reziste energiei arcului fără a se aprinde.'
+      icon: 'tabler:shirt'
+    - title: 'Protecția feței și a capului'
+      description: 'O vizieră facială sau o glugă cu clasă de protecție la arc protejează fața și ochii de lumina intensă și de căldura arcului.'
+      icon: 'tabler:face-mask'
+    - title: 'Protecția mâinilor'
+      description: 'Mănușile izolatoare din cauciuc, purtate cu protectori din piele, apără împotriva șocului electric și a arsurilor.'
+      icon: 'tabler:hand-stop'
+    - title: 'Protecția picioarelor și a auzului'
+      description: 'Încălțămintea din piele protejează împotriva riscurilor electrice și a arsurilor; dopurile de urechi sau căștile antifonate protejează împotriva zgomotului exploziei.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'Îmbrăcăminte de lucru FR pentru medii cu arc electric'
+  subtitle: 'Cămăși, tricouri henley, pantaloni și îmbrăcăminte de exterior rezistente la flacără, din catalogul Workvigor.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Specificați îmbrăcăminte de lucru cu clasă de protecție la arc pentru echipa dumneavoastră?'
+  subtitle: 'Trimiteți-ne analiza energiei incidente sau descrierea lucrării și vă vom ajuta să potriviți țesăturile, clasele de protecție la arc și modelele cu sarcina de lucru.'
+  button: 'Vorbiți cu echipa noastră'

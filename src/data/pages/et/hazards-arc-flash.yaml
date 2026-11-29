@@ -1,0 +1,54 @@
+hero:
+  tagline: 'Ohtude juhend'
+  title: 'Kaitse kaarsähvatuse eest'
+  subtitle: 'Kaarsähvatus on elektriplahvatus, mis vallandab äärmusliku kuumuse, intensiivse valguse ja võimsa lööklaine. Kaarekindlad (AR) ja leegikindlad rõivad on elektritöölistele viimane kaitsebarjäär.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Workvigor leegikindel henley kaarsähvatuse kaitseks'
+
+sections:
+  - tagline: 'Oht'
+    heading: 'Mis juhtub kaarsähvatuse ajal'
+    paragraphs:
+      - 'Kaarsähvatus tekib, kui elektrivool liigub õhu kaudu juhtide vahel või juhist maasse. Selle võivad vallandada seadme rike, juhuslik kokkupuude või muud elektrisüsteemi vead.'
+      - 'Tulemuseks on sündmus, mis tekitab äärmusliku kuumuse, intensiivse valguse ja lööklaine — see suudab murdosa sekundist põhjustada raskeid põletusi ja muid vigastusi. Mittespetsiaalsed sünteetilised rõivad võivad süttida ja nahale sulada, muutudes rõivas ise ohuks.'
+    points:
+      - 'Äärmuslik kuumus ja kaare energia põhjustavad põletusi enne, kui töötaja jõuab reageerida'
+      - 'Tavalised sünteetilised materjalid võivad sulada, tilkuda ja põletusi süvendada'
+      - 'Kaarekindlad rõivad ei sütti ja aitavad piirata põletuste raskust'
+  - tagline: 'Standardid'
+    heading: 'Isikukaitsevahendite kategooriad NFPA 70E järgi'
+    paragraphs:
+      - 'NFPA 70E standard jagab isikukaitsevahendid kaarekaitse hinnangu järgi — maksimaalse insidentenergia (cal/cm²) järgi, mille rõiv talub enne teise astme põletuse tekkimist.'
+    points:
+      - 'Kategooria 1 — minimaalne kaarekaitse hinnang 4 cal/cm²: kaarekindel särk ja püksid, kaarekindel näokaitse'
+      - 'Kategooria 2 — minimaalne kaarekaitse hinnang 8 cal/cm²: kaarekindel pikkade varrukatega särk ja püksid, näokaitse või kaarekindel kapuuts'
+      - 'Kategooria 3 — minimaalne kaarekaitse hinnang 25 cal/cm²: kaarekindel ülikond, kapuuts, kindad ja vajadusel täiendavad kaitserõivad'
+      - 'Kategooria 4 — minimaalne kaarekaitse hinnang 40 cal/cm²: täielik kaarekindel ülikond, kapuuts, kindad ja muud kaitserõivad'
+
+cards:
+  title: 'Hädavajalikud kaarsähvatuse isikukaitsevahendid'
+  subtitle: 'Täielik kaarsähvatuse komplekt kaitseb kogu keha, mitte ainult ülakeha.'
+  items:
+    - title: 'Kaarekindlad rõivad'
+      description: 'Leegikindlatest materjalidest särgid, püksid, ülikonnad ja komplektid, mis taluvad kaare energiat süttimata.'
+      icon: 'tabler:shirt'
+    - title: 'Näo ja pea kaitse'
+      description: 'Kaarekindel näokaitse või kapuuts kaitseb nägu ja silmi kaare intensiivse valguse ja kuumuse eest.'
+      icon: 'tabler:face-mask'
+    - title: 'Käte kaitse'
+      description: 'Kummist isoleerivad kindad nahast kaitsekatetega kaitsevad elektrilöögi ja põletuste eest.'
+      icon: 'tabler:hand-stop'
+    - title: 'Jalgade ja kuulmise kaitse'
+      description: 'Nahast jalatsid kaitsevad elektriohtude ja põletuste eest; kõrvatropid või kõrvaklapid kaitsevad plahvatuse müra eest.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'Leegikindlad töörõivad kaarsähvatuskeskkondadele'
+  subtitle: 'Leegikindlad särgid, henleyd, püksid ja välirõivad Workvigor kataloogist.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Määratlete oma meeskonnale kaarekindlaid töörõivaid?'
+  subtitle: 'Jagage oma insidentenergia analüüs või töö ulatus ja aitame teil sobitada kangad, kaarekaitse hinnangud ning mudelid ülesandega.'
+  button: 'Võtke meiega ühendust'

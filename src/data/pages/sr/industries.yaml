@@ -1,0 +1,36 @@
+hero:
+  tagline: 'Rešenja za industrije'
+  title: 'Radna odeća po industrijama'
+  subtitle: 'Od pogona opšte industrije do laboratorija, ekipa u elektroenergetici i naftnih i gasnih lokacija — svaka industrija postavlja različite zahteve prema radnoj odeći. Ovi vodiči mapiraju opasnosti na odevne predmete.'
+  image:
+    src: /images/workvigor/products/workvigor-men-pants-wmp1-1.webp
+    alt: 'Workvigor muške radne pantalone za opštu industriju'
+
+guides_intro:
+  heading: 'Uskladite odevni predmet sa poslom'
+  description: 'Isti katalog opslužuje vrlo različite poslove. Ovi vodiči opisuju prioritete sredstava lične zaštite svake industrije i koje Workvigor kategorije odgovaraju na njih.'
+
+related_guides_title: 'Povezani vodiči za industrije'
+
+guides:
+  - title: 'Opšta industrija'
+    description: 'Fizičke opasnosti, hemijska bezbednost, biološka izloženost, respiratorna zaštita i usklađenost sa OSHA propisima za svakodnevni industrijski rad.'
+    href: '/industries/general-industry'
+    icon: 'tabler:building-factory-2'
+  - title: 'Laboratorije i rukovanje materijalima'
+    description: 'Laboratorijski mantili i rukavice protiv prskanja hemikalijama, biološka bezbednost, radiološka zaštita i mehaničke opasnosti u laboratorijama i skladištima.'
+    href: '/industries/laboratories-material-handling'
+    icon: 'tabler:flask'
+  - title: 'Elektroenergetika'
+    description: 'Izolacione rukavice, odela za električni luk i FR odeća koja štite radnike na dalekovodima i električare od udara struje, električnog luka i opekotina.'
+    href: '/industries/electric-utility'
+    icon: 'tabler:bolt'
+  - title: 'Naftna i gasna industrija'
+    description: 'FR odeća, visoka vidljivost, otpornost na hemikalije i antistatički odevni predmeti za bušenje, rafinerije i proizvodnju.'
+    href: '/industries/oil-gas'
+    icon: 'tabler:gas-station'
+
+cta:
+  title: 'Vaša industrija nije navedena?'
+  subtitle: 'Workvigor katalog opslužuje građevinarstvo, logistiku, zdravstvo, ugostiteljstvo i mnoge druge delatnosti. Recite nam čime se vaša ekipa bavi i uputićemo vas na prave modele.'
+  button: 'Razgovarajte sa našim timom'

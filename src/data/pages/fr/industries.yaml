@@ -1,0 +1,36 @@
+hero:
+  tagline: 'Solutions par secteur'
+  title: 'Vêtements de travail par secteur'
+  subtitle: 'Des ateliers de l''industrie générale aux laboratoires, en passant par les équipes des services électriques et les sites pétroliers et gaziers — chaque secteur impose des exigences différentes aux vêtements de travail. Ces guides associent les dangers aux vêtements.'
+  image:
+    src: /images/workvigor/products/workvigor-men-pants-wmp1-1.webp
+    alt: 'Pantalons de travail Workvigor pour homme pour l''industrie générale'
+
+guides_intro:
+  heading: 'Associez le vêtement au métier'
+  description: 'Le même catalogue sert des métiers très différents. Ces guides décrivent les priorités d''EPI de chaque secteur et les catégories Workvigor qui y répondent.'
+
+related_guides_title: 'Guides sectoriels associés'
+
+guides:
+  - title: 'Industrie générale'
+    description: 'Risques physiques, sécurité chimique, exposition biologique, protection respiratoire et conformité OSHA pour le travail industriel quotidien.'
+    href: '/industries/general-industry'
+    icon: 'tabler:building-factory-2'
+  - title: 'Laboratoires et manutention'
+    description: 'Blouses et gants contre les éclaboussures chimiques, sécurité biologique, protection radiologique et risques mécaniques dans les laboratoires et les entrepôts.'
+    href: '/industries/laboratories-material-handling'
+    icon: 'tabler:flask'
+  - title: 'Services électriques'
+    description: 'Gants isolants, ensembles anti-arc et vêtements FR qui protègent les monteurs de lignes et les électriciens contre les chocs, l''arc électrique et les brûlures.'
+    href: '/industries/electric-utility'
+    icon: 'tabler:bolt'
+  - title: 'Pétrole et gaz'
+    description: 'Vêtements FR, haute visibilité, résistance chimique et vêtements antistatiques pour les opérations de forage, de raffinage et de production.'
+    href: '/industries/oil-gas'
+    icon: 'tabler:gas-station'
+
+cta:
+  title: 'Votre secteur n''est pas listé ?'
+  subtitle: 'Le catalogue Workvigor sert la construction, la logistique, la santé, l''hôtellerie et bien d''autres métiers. Décrivez-nous l''activité de votre équipe et nous vous orienterons vers les bons modèles.'
+  button: 'Parlez à notre équipe'

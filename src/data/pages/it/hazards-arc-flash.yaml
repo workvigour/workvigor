@@ -1,0 +1,54 @@
+hero:
+  tagline: 'Guida ai pericoli'
+  title: 'Protezione dall''arco elettrico'
+  subtitle: 'Un arco elettrico è un''esplosione elettrica che libera calore estremo, luce intensa e un''onda d''urto potente. L''abbigliamento con protezione dall''arco (AR) e ignifugo è l''ultima linea di difesa per i lavoratori elettrici.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Maglia henley in maglina ignifuga Workvigor per la protezione dall''arco elettrico'
+
+sections:
+  - tagline: 'Il pericolo'
+    heading: 'Cosa accade durante un arco elettrico'
+    paragraphs:
+      - 'Un arco elettrico si verifica quando la corrente passa attraverso l''aria tra conduttori, o da un conduttore verso terra. Può essere innescato da un guasto delle apparecchiature, da un contatto accidentale o da altri difetti di un impianto elettrico.'
+      - 'L''evento che ne risulta produce calore estremo, luce intensa e un''onda di pressione — in grado di causare ustioni gravi e altre lesioni in una frazione di secondo. L''abbigliamento non ignifugo può incendiarsi e fondersi sulla pelle, trasformando il capo stesso in un pericolo.'
+    points:
+      - 'Il calore estremo e l''energia dell''arco causano ustioni prima che il lavoratore possa reagire'
+      - 'I tessuti sintetici comuni possono fondersi, gocciolare e aggravare le ustioni'
+      - 'I capi con protezione dall''arco non si infiammano e aiutano a limitare la gravità delle ustioni'
+  - tagline: 'Norme'
+    heading: 'Categorie di DPI secondo la NFPA 70E'
+    paragraphs:
+      - 'La norma NFPA 70E classifica i DPI in base al grado di protezione dall''arco — l''energia incidente massima (cal/cm²) che un capo può sopportare prima dell''insorgenza di un''ustione di secondo grado.'
+    points:
+      - 'Categoria 1 — grado minimo 4 cal/cm²: camicia e pantaloni con protezione dall''arco, visiera antiarco'
+      - 'Categoria 2 — grado minimo 8 cal/cm²: camicia a maniche lunghe e pantaloni antiarco, visiera o cappuccio con protezione dall''arco'
+      - 'Categoria 3 — grado minimo 25 cal/cm²: tuta antiarco, cappuccio, guanti e ulteriori capi protettivi se necessario'
+      - 'Categoria 4 — grado minimo 40 cal/cm²: tuta integrale antiarco, cappuccio, guanti e altri capi protettivi'
+
+cards:
+  title: 'DPI essenziali per l''arco elettrico'
+  subtitle: 'Un kit completo per l''arco elettrico protegge tutto il corpo, non solo il busto.'
+  items:
+    - title: 'Abbigliamento antiarco'
+      description: 'Camicie, pantaloni, tute e vesti in materiali ignifughi, classificati per resistere all''energia dell''arco senza infiammarsi.'
+      icon: 'tabler:shirt'
+    - title: 'Protezione di viso e testa'
+      description: 'Una visiera o un cappuccio antiarco ripara viso e occhi dalla luce intensa e dal calore dell''arco.'
+      icon: 'tabler:face-mask'
+    - title: 'Protezione delle mani'
+      description: 'Guanti isolanti in gomma con sovraguanti in cuoio proteggono da scosse elettriche e ustioni.'
+      icon: 'tabler:hand-stop'
+    - title: 'Protezione di piedi e udito'
+      description: 'Le calzature in cuoio proteggono dai rischi elettrici e dalle ustioni; gli auricolari o le cuffie proteggono dal rumore dell''esplosione.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'Abbigliamento ignifugo per ambienti a rischio di arco elettrico'
+  subtitle: 'Camicie, maglie henley, pantaloni e capi esterni ignifughi dal catalogo Workvigor.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Stai specificando abbigliamento antiarco per la tua squadra?'
+  subtitle: 'Condividi la tua analisi dell''energia incidente o l''ambito dei lavori e ti aiuteremo ad abbinare tessuti, gradi di protezione dall''arco e modelli all''attività.'
+  button: 'Parla con il nostro team'

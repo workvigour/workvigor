@@ -1,0 +1,48 @@
+hero:
+  tagline: 'Varnostni programi'
+  title: 'Vodniki o nevarnostih na delovnem mestu'
+  subtitle: 'Praktični vodniki o nevarnostih, s katerimi se vaša ekipa srečuje vsak dan — obločni blisk, bliskoviti požar, vnetljiv prah, kemični brizgi, raztaljene kovine in slaba vidnost — ter o delovni obleki, ki pomaga pri zaščiti pred njimi.'
+  image:
+    src: /images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp
+    alt: 'Workvigor negorljive vodonepropustne kombinezonske hlače z visoko vidnostjo'
+
+guides_intro:
+  heading: 'Razumejte nevarnost, preden izberete oblačilo'
+  description: 'Vsaka nevarnost postavlja drugačne zahteve glede tkanine, izdelave in vidnosti. Ti vodniki razlagajo, kaj se zgodi ob vsakem nevarnem dogodku, kateri standardi veljajo in na kaj biti pozoren pri določanju delovne obleke za svojo ekipo.'
+
+related_guides_title: 'Sorodni vodniki o nevarnostih'
+
+guides:
+  - title: 'Obločni blisk'
+    description: 'Električne eksplozije povzročijo skrajno toploto, intenzivno svetlobo in močan udarni val. Izvedite, kako oblačila z oceno proti obločnemu blisku (AR) in kategorije osebne zaščitne opreme po NFPA 70E ščitijo elektrodelavce.'
+    href: '/hazards/arc-flash'
+    icon: 'tabler:bolt'
+  - title: 'Bliskoviti požar'
+    description: 'Nenaden, intenziven požar zaradi vžiga mešanic goriva in zraka. Poglejte, zakaj so negorljiva (FR) oblačila po standardu NFPA 2112 nujna v naftni in plinski industriji, kemiji ter proizvodnji.'
+    href: '/hazards/flash-fire'
+    icon: 'tabler:flame'
+  - title: 'Vnetljiv prah'
+    description: 'Drobni delci kovin, lesa, premoga, plastike ali živil se lahko vžgejo in eksplodirajo, ko se razpršijo v zraku. Negorljiva in obločno ocenjena oblačila so zadnja obrambna linija.'
+    href: '/hazards/combustible-dust'
+    icon: 'tabler:cloud-storm'
+  - title: 'Kemični brizgi'
+    description: 'Korozivne kemikalije v nekaj sekundah povzročijo hude opekline in poškodbe oči. Kemično odporni kombinezoni, predpasniki, rokavice in zaščita obrazu ščitijo kožo in oči.'
+    href: '/hazards/chemical-splashes'
+    icon: 'tabler:flask'
+  - title: 'Raztaljene kovine'
+    description: 'Skrajne temperature, sevalna toplota, iskre in eksplozivne reakcije naredijo livarsko delo med najzahtevnejšimi. Toplotno odporna oblačila in zaščita obrazu sta ključnega pomena.'
+    href: '/hazards/molten-metals'
+    icon: 'tabler:temperature'
+  - title: 'Visoka vidnost'
+    description: 'Delavci v bližini prometa, strojev in del v slabi osvetljenosti morajo biti vidni. Razumejte razrede visokovidnostnih oblačil in kdaj je posamezna raven vidnosti zahtevana.'
+    href: '/hazards/high-visibility'
+    icon: 'tabler:eye'
+  - title: 'Nevarne panoge'
+    description: 'Pregled izbire negorljivih oblačil in osebne zaščitne opreme v kemični proizvodnji, naftni in plinski industriji ter elektroenergetiki — kjer se nevarnosti pogosto prekrivajo.'
+    href: '/hazards/hazardous-industries'
+    icon: 'tabler:alert-triangle'
+
+cta:
+  title: 'Niste prepričani, za katero nevarnost se opreminate?'
+  subtitle: 'Povejte nam o delovnem kraju in nalogah, ki jih vaša ekipa opravlja. Naša ekipa vam bo pomagala uskladiti prave tkanine, standarde in modele z nevarnostmi na terenu.'
+  button: 'Stopite v stik z našo ekipo'

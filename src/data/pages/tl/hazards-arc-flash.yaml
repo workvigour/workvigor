@@ -1,0 +1,54 @@
+hero:
+  tagline: 'Gabay sa Panganib'
+  title: 'Proteksyon laban sa Arc Flash'
+  subtitle: 'Ang arc flash ay isang elektrikal na pagsabog na naglalabas ng matinding init, napakaliwanag na liwanag at malakas na blast. Ang arc-rated (AR) at flame resistant na kasuotan ang huling linya ng depensa ng mga electrical worker.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Workvigor flame resistant knit henley para sa proteksyon laban sa arc flash'
+
+sections:
+  - tagline: 'Ang panganib'
+    heading: 'Ano ang nangyayari sa loob ng arc flash'
+    paragraphs:
+      - 'Nangyayari ang arc flash kapag dumadaan ang kuryente sa hangin sa pagitan ng mga conductor, o mula sa conductor patungo sa lupa. Maaari itong ma-trigger ng pagkasira ng kagamitan, aksidenteng pagkakadikit o iba pang depekto sa sistemang elektrikal.'
+      - 'Ang nagreresultang pangyayari ay lumilikha ng matinding init, matinding liwanag at pressure wave — kayang magdulot ng malalubhang paso at iba pang pinsala sa loob lamang ng isang sandali. Ang hindi flame resistant na kasuotan ay maaaring mag-ignite at matunaw sa balat, kaya ang kasuotan mismo ang nagiging panganib.'
+    points:
+      - 'Ang matinding init at arc energy ay nagdudulot ng paso bago pa makareact ang trabahador'
+      - 'Ang mga karaniwang sintetiko ay maaaring matunaw, tumulo at palalain ang pinsala sa paso'
+      - 'Ang mga arc-rated na kasuotan ay hindi nag-iignite at tumutulong limitahan ang kalubhaan ng paso'
+  - tagline: 'Mga pamantayan'
+    heading: 'Mga kategorya ng PPE ayon sa NFPA 70E'
+    paragraphs:
+      - 'Inuuri ng pamantayang NFPA 70E ang PPE ayon sa arc rating — ang maximum na incident energy (cal/cm²) na kakayanan ng kasuotan bago magsimula ang second-degree burn.'
+    points:
+      - 'Category 1 — minimum arc rating na 4 cal/cm²: arc-rated na shirt at pantalon, arc-rated na face shield'
+      - 'Category 2 — minimum arc rating na 8 cal/cm²: arc-rated na long-sleeve na shirt at pantalon, face shield o arc-rated na hood'
+      - 'Category 3 — minimum arc rating na 25 cal/cm²: arc-rated na suit, hood, gloves at karagdagang protektibong kasuotan kung kinakailangan'
+      - 'Category 4 — minimum arc rating na 40 cal/cm²: kumpletong arc-rated na suit, hood, gloves at iba pang protektibong kasuotan'
+
+cards:
+  title: 'Mahahalagang PPE laban sa arc flash'
+  subtitle: 'Ang kumpletong arc flash kit ay nagpoprotekta sa buong katawan, hindi lang sa torso.'
+  items:
+    - title: 'Arc-rated na kasuotan'
+      description: 'Mga shirt, pantalon, coveralls at suit na gawa sa flame resistant na materyales, na rated na makayanan ang arc energy nang hindi nag-iignite.'
+      icon: 'tabler:shirt'
+    - title: 'Proteksyon ng mukha at ulo'
+      description: 'Ang arc-rated na face shield o hood ay sumasanggalang sa mukha at mata mula sa matinding liwanag at init ng arc.'
+      icon: 'tabler:face-mask'
+    - title: 'Proteksyon ng kamay'
+      description: 'Ang rubber insulating gloves na may leather protectors ay nagpoprotekta laban sa electric shock at paso.'
+      icon: 'tabler:hand-stop'
+    - title: 'Proteksyon ng paa at pandinig'
+      description: 'Ang leather footwear ay nagpoprotekta laban sa mga elektrikal na panganib at paso; ang earplugs o earmuffs ay sumasanggalang laban sa ingay ng blast.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'FR workwear para sa mga kapaligirang may arc flash'
+  subtitle: 'Flame resistant na mga shirt, henley, pantalon at outerwear mula sa Workvigor catalog.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Nagtutukoy ng arc-rated na workwear para sa inyong crew?'
+  subtitle: 'Ibahagi ang inyong incident energy analysis o saklaw ng trabaho at tutulungan namin kayong itugma ang tela, arc rating at estilo sa gawain.'
+  button: 'Makipag-usap sa aming team'

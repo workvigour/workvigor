@@ -1,0 +1,48 @@
+hero:
+  tagline: '安全プログラム'
+  title: '職場のハザードガイド'
+  subtitle: 'アークフラッシュ、フラッシュファイア、可燃性粉塵、化学薬品の飛散、溶融金属、低視認性など、作業員が日常的に直面するハザードと、それらから身を守る作業服について、実践的なガイドで解説します。'
+  image:
+    src: /images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp
+    alt: 'Workvigor 難燃・高視認性・防水ビブオーバーオール'
+
+guides_intro:
+  heading: '作業服を選ぶ前に、ハザードを理解する'
+  description: 'ハザードごとに、生地・縫製・視認性への要求は異なります。これらのガイドでは、各ハザードの発生時に何が起きるか、どの規格が適用されるか、チームの作業服を指定する際に何を確認すべきかを解説します。'
+
+related_guides_title: '関連ハザードガイド'
+
+guides:
+  - title: 'アークフラッシュ'
+    description: '電気的爆発は超高温、強烈な光、爆風を伴います。アーク定格（AR）衣服と NFPA 70E の PPE カテゴリーが電気作業員を守る仕組みを解説します。'
+    href: '/hazards/arc-flash'
+    icon: 'tabler:bolt'
+  - title: 'フラッシュファイア'
+    description: '引火した燃料と空気の混合気が引き起こす、突発的で激しい火災です。石油・ガス、化学、製造の各環境で NFPA 2112 難燃（FR）衣服が不可欠な理由を解説します。'
+    href: '/hazards/flash-fire'
+    icon: 'tabler:flame'
+  - title: '可燃性粉塵'
+    description: '金属、木材、石炭、プラスチック、食品などの微粒子は、空気中に浮遊すると着火・爆発する恐れがあります。FR・アーク定格衣服は最後の防線です。'
+    href: '/hazards/combustible-dust'
+    icon: 'tabler:cloud-storm'
+  - title: '化学薬品の飛散'
+    description: '腐食性薬品は数秒で重度の熱傷や眼的損傷を引き起こします。耐薬品性カバーオール、エプロン、手袋、顔面保護具が皮膚と目を守ります。'
+    href: '/hazards/chemical-splashes'
+    icon: 'tabler:flask'
+  - title: '溶融金属'
+    description: '超高温、輻射熱、火花、爆発的反応により、鋳造作業は最も過酷な業務の一つです。耐熱性衣服と顔面保護具が不可欠です。'
+    href: '/hazards/molten-metals'
+    icon: 'tabler:temperature'
+  - title: '高視認性'
+    description: '交通や機械の近く、低照度環境で作業する作業者は、確実に視認される必要があります。高視認性衣服のクラスと、各視認性レベルが必要とされる場面を解説します。'
+    href: '/hazards/high-visibility'
+    icon: 'tabler:eye'
+  - title: '危険有害産業'
+    description: '化学製造、石油・ガス、電気事業など、複数のハザードが重なり合う分野における FR 衣服・保護具（PPE）選定の概要です。'
+    href: '/hazards/hazardous-industries'
+    icon: 'tabler:alert-triangle'
+
+cta:
+  title: 'どのハザードに合わせた作業服か迷っていますか？'
+  subtitle: '作業現場の状況とチームが行う作業内容をお知らせください。現場のハザードに合わせて、最適な生地、規格、スタイルをご提案します。'
+  button: 'チームに相談する'

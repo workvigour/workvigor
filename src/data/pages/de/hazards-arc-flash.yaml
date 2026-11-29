@@ -1,0 +1,54 @@
+hero:
+  tagline: 'Gefährdungsleitfaden'
+  title: 'Schutz vor Lichtbogenüberschlag'
+  subtitle: 'Ein Lichtbogenüberschlag ist eine elektrische Explosion, die extreme Hitze, intensives Licht und eine gewaltige Druckwelle freisetzt. Lichtbogenfeste (AR) und schwer entflammbare Kleidung ist für Elektrofachkräfte die letzte Verteidigungslinie.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Workvigor schwer entflammbares Strick-Henley für den Schutz vor Lichtbogenüberschlag'
+
+sections:
+  - tagline: 'Die Gefährdung'
+    heading: 'Was bei einem Lichtbogenüberschlag geschieht'
+    paragraphs:
+      - 'Ein Lichtbogenüberschlag tritt auf, wenn elektrischer Strom über die Luft zwischen Leitern oder von einem Leiter gegen Erde fließt. Ausgelöst werden kann er durch Gerätefehler, versehentlichen Kontakt oder andere Störungen in einer elektrischen Anlage.'
+      - 'Das Ereignis erzeugt extreme Hitze, intensives Licht und eine Druckwelle — schwere Verbrennungen und weitere Verletzungen können innerhalb von Sekundenbruchteilen entstehen. Nicht schwer entflammbare Kleidung kann sich entzünden und auf der Haut schmelzen, wodurch das Kleidungsstück selbst zur Gefahr wird.'
+    points:
+      - 'Extreme Hitze und Lichtbogenenergie verursachen Verbrennungen, bevor ein Beschäftigter reagieren kann'
+      - 'Alltägliche Synthetiks können schmelzen, tropfen und Verbrennungen verschlimmern'
+      - 'Lichtbogenfeste Kleidungsstücke entzünden sich nicht und helfen, die Schwere von Verbrennungen zu begrenzen'
+  - tagline: 'Normen'
+    heading: 'PSA-Kategorien nach NFPA 70E'
+    paragraphs:
+      - 'Die Norm NFPA 70E ordnet PSA anhand des Lichtbogenschutzwerts ein — der maximalen Einsatzenergie (cal/cm²), die ein Kleidungsstück aushält, bevor eine Verbrennung zweiten Grades einsetzt.'
+    points:
+      - 'Kategorie 1 — mindestens 4 cal/cm² Lichtbogenschutzwert: lichtbogenfestes Hemd und Hose, lichtbogenfester Gesichtsschutz'
+      - 'Kategorie 2 — mindestens 8 cal/cm² Lichtbogenschutzwert: lichtbogenfestes Langarmhemd und Hose, Gesichtsschutz oder lichtbogenfeste Kapuze'
+      - 'Kategorie 3 — mindestens 25 cal/cm² Lichtbogenschutzwert: lichtbogenfester Anzug, Kapuze, Handschuhe und zusätzliche Schutzbekleidung nach Bedarf'
+      - 'Kategorie 4 — mindestens 40 cal/cm² Lichtbogenschutzwert: vollständiger lichtbogenfester Anzug, Kapuze, Handschuhe und weitere Schutzbekleidung'
+
+cards:
+  title: 'Wesentliche PSA bei Lichtbogenüberschlag'
+  subtitle: 'Ein vollständiger Lichtbogenschutz schützt den ganzen Körper, nicht nur den Rumpf.'
+  items:
+    - title: 'Lichtbogenfeste Kleidung'
+      description: 'Hemden, Hosen, Overalls und Anzüge aus schwer entflammbaren Materialien, die Lichtbogenenergie ohne Entflammung standhalten.'
+      icon: 'tabler:shirt'
+    - title: 'Gesichts- und Kopfschutz'
+      description: 'Ein lichtbogenfestes Gesichtsschutzschild oder eine Kapuze schützt Gesicht und Augen vor dem intensiven Licht und der Hitze des Lichtbogens.'
+      icon: 'tabler:face-mask'
+    - title: 'Handschutz'
+      description: 'Isolierende Gummihandschuhe mit Lederschutzüberzügen schützen vor elektrischem Schlag und Verbrennungen.'
+      icon: 'tabler:hand-stop'
+    - title: 'Fuß- und Gehörschutz'
+      description: 'Lederschuhschutz schützt vor elektrischen Gefahren und Verbrennungen; Gehörschutzstöpsel oder -kapseln schützen vor dem Knall der Druckwelle.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'FR-Arbeitskleidung für Umgebungen mit Lichtbogenüberschlag'
+  subtitle: 'Schwer entflammbare Hemden, Henleys, Hosen und Oberbekleidung aus dem Workvigor-Katalog.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Sie spezifizieren lichtbogenfeste Arbeitskleidung für Ihr Team?'
+  subtitle: 'Teilen Sie uns Ihre Analyse der Einsatzenergie oder den Auftragsumfang mit, und wir helfen Ihnen, Gewebe, Lichtbogenschutzwerte und Schnitte auf die Aufgabe abzustimmen.'
+  button: 'Sprechen Sie mit unserem Team'

@@ -1,0 +1,36 @@
+hero:
+  tagline: 'Tööstusharu lahendused'
+  title: 'Töörõivad tööstusharu järgi'
+  subtitle: 'Üldtööstuse saalidest laboriteni, elektriliini meeskondadeni ja nafta- ning gaasipaikadeni — iga tööstusharu esitab töörõivastele erinevad nõuded. Need juhendid seostavad ohud rõivastega.'
+  image:
+    src: /images/workvigor/products/workvigor-men-pants-wmp1-1.webp
+    alt: 'Workvigor meeste tööpüksid üldtööstusele'
+
+guides_intro:
+  heading: 'Sobitage rõiv tööga'
+  description: 'Sama kataloog teenindab väga erinevaid töid. Need juhendid kirjeldavad iga tööstusharu isikukaitsevahendite prioriteete ja seda, millised Workvigor kategooriad neile vastavad.'
+
+related_guides_title: 'Seotud tööstusharu juhendid'
+
+guides:
+  - title: 'Üldtööstus'
+    description: 'Füüsilised ohud, kemikaalide ohutus, bioloogiline mõju, hingamisteede kaitse ja OSHA nõuetele vastavus igapäevaseks tööstustööks.'
+    href: '/industries/general-industry'
+    icon: 'tabler:building-factory-2'
+  - title: 'Laborid ja materjalikäitlus'
+    description: 'Laborimantlid ja kindad kemikaalipritsmete vastu, bioloogiline ohutus, radioloogiline kaitse ning mehaanilised ohud laborites ja ladudes.'
+    href: '/industries/laboratories-material-handling'
+    icon: 'tabler:flask'
+  - title: 'Elektriettevõte'
+    description: 'Isoleerivad kindad, kaarsähvatuse ülikonnad ja FR rõivad, mis kaitsevad liinitöölisi ja elektrikuid elektrilöögi, kaarsähvatuse ning põletuste eest.'
+    href: '/industries/electric-utility'
+    icon: 'tabler:bolt'
+  - title: 'Nafta ja gaas'
+    description: 'FR rõivad, suur nähtavus, kemikaalikindlus ja antistaatilised rõivad puurimis-, rafineerimis- ja tootmisoperatsioonidele.'
+    href: '/industries/oil-gas'
+    icon: 'tabler:gas-station'
+
+cta:
+  title: 'Teie tööstusharu pole loendis?'
+  subtitle: 'Workvigor kataloog teenindab ehitust, logistikat, tervishoidu, hotellindust ja paljusid muid valdkondi. Öelge meile, mida teie meeskond teeb, ja osutame teile õigetele mudelitele.'
+  button: 'Võtke meiega ühendust'

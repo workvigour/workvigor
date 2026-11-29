@@ -1,0 +1,48 @@
+hero:
+  tagline: 'Programy bezpečnosti'
+  title: 'Príručky k pracovným nebezpečenstvám'
+  subtitle: 'Praktické príručky k nebezpečenstvám, s ktorými sa váš tím stretáva každý deň — oblúkový výboj, náhly požiar, horľavý prach, chemické postriekanie, roztavené kovy a nízka viditeľnosť — a pracovné odevy, ktoré pomáhajú pred nimi chrániť.'
+  image:
+    src: /images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp
+    alt: 'Workvigor vodeodolné nohavice s náprsníkom s vysokou viditeľnosťou odolné voči plameňu'
+
+guides_intro:
+  heading: 'Pochopte nebezpečenstvo skôr, než zvolíte odev'
+  description: 'Každé nebezpečenstvo kladie na tkaninu, konštrukciu a viditeľnosť iné nároky. Tieto príručky vysvetľujú, čo sa počas jednotlivých nebezpečných udalostí deje, ktoré normy platia a na čo sa zamerať pri zadávaní pracovných odevov pre váš tím.'
+
+related_guides_title: 'Súvisiace príručky k nebezpečenstvám'
+
+guides:
+  - title: 'Oblúkový výboj'
+    description: 'Elektrické explózie vytvárajú extrémne teplo, oslnivé svetlo a tlakovú vlnu. Zistite, ako chránia elektrotechnikov odevy s ochranou proti oblúkovému výboju (AR) a kategórie OOP podľa NFPA 70E.'
+    href: '/hazards/arc-flash'
+    icon: 'tabler:bolt'
+  - title: 'Náhly požiar'
+    description: 'Náhly prudký požiar od vzplanutia zmesi paliva a vzduchu. Prečítajte si, prečo sú odevy odolné voči plameňu (FR) podľa NFPA 2112 nevyhnutné v odvetví ropy a plynu, chémie a vo výrobe.'
+    href: '/hazards/flash-fire'
+    icon: 'tabler:flame'
+  - title: 'Horľavý prach'
+    description: 'Jemné častice kovov, dreva, uhlia, plastov či potravín sa rozptýlené vo vzduchu môžu vznietiť a vybuchnúť. Odevy odolné voči plameňu a oblúkovému výboju sú poslednou líniou obrany.'
+    href: '/hazards/combustible-dust'
+    icon: 'tabler:cloud-storm'
+  - title: 'Postriekanie chemikáliami'
+    description: 'Žieravé chemikálie spôsobujú v priebehu sekúnd ťažké popáleniny a poškodenie očí. Kombinézy odolné voči chemikáliám, zásteri, rukavice a ochrana tváre udržia pokožku a oči v bezpečí.'
+    href: '/hazards/chemical-splashes'
+    icon: 'tabler:flask'
+  - title: 'Roztavené kovy'
+    description: 'Extrémne teploty, žiarové teplo, iskry a výbušné reakcie robia zlievárenskú prácu jednou z najnáročnejších. Tepelne odolné odevy a ochrana tváre sú kľúčové.'
+    href: '/hazards/molten-metals'
+    icon: 'tabler:temperature'
+  - title: 'Vysoká viditeľnosť'
+    description: 'Pracovníci v blízkosti dopravy, strojov a v zlých svetelných podmienkach musia byť viditeľní. Pochopte triedy odevov s vysokou viditeľnosťou a to, kedy je potrebná každá úroveň viditeľnosti.'
+    href: '/hazards/high-visibility'
+    icon: 'tabler:eye'
+  - title: 'Nebezpečné odvetvia'
+    description: 'Prehľad výberu FR odevov a OOP v chemickom priemysle, rope a plyne a energetike — tam, kde sa viaceré nebezpečenstvá často prekrývajú.'
+    href: '/hazards/hazardous-industries'
+    icon: 'tabler:alert-triangle'
+
+cta:
+  title: 'Nie ste si istí, na aké nebezpečenstvo sa obliekate?'
+  subtitle: 'Opíšte nám pracovisko a úlohy, ktoré váš tím vykonáva. Pomôžeme vám priradiť správne tkaniny, normy a strihy k nebezpečenstvám v teréne.'
+  button: 'Kontaktujte náš tím'

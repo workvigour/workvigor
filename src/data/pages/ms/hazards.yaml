@@ -1,0 +1,48 @@
+hero:
+  tagline: 'Program Keselamatan'
+  title: 'Panduan Bahaya di Tempat Kerja'
+  subtitle: 'Panduan praktikal tentang bahaya yang dihadapi oleh pasukan anda setiap hari — letusan arka, kebakaran kilat, habuk mudah terbakar, percikan kimia, logam lebur dan kebolehlihatan rendah — serta pakaian kerja yang membantu melindungi daripadanya.'
+  image:
+    src: /images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp
+    alt: 'Seluar bidang tahan api berkebolehlihatan tinggi kalis air Workvigor'
+
+guides_intro:
+  heading: 'Fahami bahaya sebelum memilih pakaian'
+  description: 'Setiap bahaya meletakkan tuntutan berbeza pada fabrik, konstruksi dan kebolehlihatan. Panduan ini menerangkan apa yang berlaku semasa setiap peristiwa bahaya, piawaian yang terpakai, dan perkara yang perlu diberi perhatian apabila menentukan spesifikasi pakaian kerja untuk pasukan anda.'
+
+related_guides_title: 'Panduan bahaya berkaitan'
+
+guides:
+  - title: 'Letusan Arka'
+    description: 'Letupan elektrik menghasilkan haba melampau, cahaya sengit dan gelombang tekanan. Ketahui bagaimana pakaian berperingkat arka (AR) dan kategori PPD NFPA 70E melindungi pekerja elektrik.'
+    href: '/hazards/arc-flash'
+    icon: 'tabler:bolt'
+  - title: 'Kebakaran Kilat'
+    description: 'Kebakaran mendadak dan sengit akibat campuran bahan api-udara yang menyala. Ketahui mengapa pakaian tahan api (FR) menurut NFPA 2112 amat diperlukan dalam persekitaran minyak dan gas, kimia serta pembuatan.'
+    href: '/hazards/flash-fire'
+    icon: 'tabler:flame'
+  - title: 'Habuk Mudah Terbakar'
+    description: 'Partikel halus logam, kayu, arang batu, plastik atau makanan boleh menyala dan meletup apabila tersebar di udara. Pakaian FR dan berperingkat arka merupakan talian pertahanan terakhir.'
+    href: '/hazards/combustible-dust'
+    icon: 'tabler:cloud-storm'
+  - title: 'Percikan Kimia'
+    description: 'Bahan kimia mengakis menyebabkan kelecuran teruk dan kerosakan mata dalam beberapa saat. Pakaian sekeping rintangan kimia, apron, sarung tangan dan pelindung muka sentiasa melindungi kulit dan mata.'
+    href: '/hazards/chemical-splashes'
+    icon: 'tabler:flask'
+  - title: 'Logam Lebur'
+    description: 'Suhu melampau, haba sinaran, percikan bunga api dan tindak balas letupan menjadikan kerja kilang tuang antara yang paling mencabar. Pakaian rintangan haba dan pelindung muka amat kritikal.'
+    href: '/hazards/molten-metals'
+    icon: 'tabler:temperature'
+  - title: 'Kebolehlihatan Tinggi'
+    description: 'Pekerja berhampiran lalu lintas, jentera dan operasi kurang cahaya perlu mudah dilihat. Fahami kelas pakaian berkebolehlihatan tinggi dan bila setiap tahap kebolehlihatan diperlukan.'
+    href: '/hazards/high-visibility'
+    icon: 'tabler:eye'
+  - title: 'Industri Berisiko'
+    description: 'Gambaran keseluruhan pemilihan FR dan PPD merentas pembuatan kimia, minyak dan gas, serta utiliti elektrik — di mana pelbagai bahaya sering bertindan.'
+    href: '/hazards/hazardous-industries'
+    icon: 'tabler:alert-triangle'
+
+cta:
+  title: 'Tidak pasti bahaya yang anda hadapi?'
+  subtitle: 'Ceritakan kepada kami tentang tapak kerja dan tugasan yang dilakukan oleh pasukan anda. Pasukan kami akan membantu memadankan fabrik, piawaian dan gaya yang betul dengan bahaya di lapangan.'
+  button: 'Hubungi pasukan kami'

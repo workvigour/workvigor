@@ -1,0 +1,36 @@
+hero:
+  tagline: 'Toimialaratkaisut'
+  title: 'Työvaatteet toimialan mukaan'
+  subtitle: 'Yleisteollisuuden tuotantohalleista laboratorioihin, sähköverkon työryhmiin ja öljy- ja kaasulaitoksiin — jokainen toimiala asettaa työvaatteille omat vaatimuksensa. Nämä oppaat kytkevät vaarat vaatteisiin.'
+  image:
+    src: /images/workvigor/products/workvigor-men-pants-wmp1-1.webp
+    alt: 'Workvigorin miesten työhousut yleisteollisuuteen'
+
+guides_intro:
+  heading: 'Sovita vaate työhön'
+  description: 'Sama valikoima palvelee hyvin erilaisia töitä. Nämä oppaat kuvaavat kunkin toimialan suojainprioriteetit ja sitä, mitkä Workvigorin kategoriat vastaavat niihin.'
+
+related_guides_title: 'Aiheeseen liittyvät toimialaoppaat'
+
+guides:
+  - title: 'Yleisteollisuus'
+    description: 'Fyysiset vaarat, kemikaliaturvallisuus, biologinen altistus, hengityssuojaus ja OSHA-vaatimustenmukaisuus arkipäivän teollisuustyössä.'
+    href: '/industries/general-industry'
+    icon: 'tabler:building-factory-2'
+  - title: 'Laboratoriot ja materiaalinkäsittely'
+    description: 'Laboratoriotakit ja käsineet kemikaalien roiskeita vastaan, biologinen turvallisuus, säteilysuojaus ja mekaaniset vaarat laboratorioissa ja varastoissa.'
+    href: '/industries/laboratories-material-handling'
+    icon: 'tabler:flask'
+  - title: 'Sähköenergia'
+    description: 'Eristyskäsineet, valokaariasut ja liekinkestävät vaatteet, jotka suojaavat sähköverkon rakentajia ja sähköasentajia sähköiskuilta, valokaarilta ja palovammoilta.'
+    href: '/industries/electric-utility'
+    icon: 'tabler:bolt'
+  - title: 'Öljy ja kaasu'
+    description: 'Liekinkestävät vaatteet, näkyvyys, kemikaalienkesto ja antistaattiset vaatteet poraukseen, jalostukseen ja tuotantotoimintaan.'
+    href: '/industries/oil-gas'
+    icon: 'tabler:gas-station'
+
+cta:
+  title: 'Eikö toimialasi ole listalla?'
+  subtitle: 'Workvigorin valikoima palvelee rakennusalaa, logistiikkaa, terveydenhuoltoa, hotellialaa ja monia muita ammattikuntia. Kerro, mitä työryhmäsi tekee, niin ohjaamme sinut oikeiden mallien luo.'
+  button: 'Puhu tiimimme kanssa'

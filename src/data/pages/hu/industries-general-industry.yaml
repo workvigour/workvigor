@@ -1,0 +1,52 @@
+hero:
+  tagline: 'Iparági útmutató'
+  title: 'Munkaruházat az általános iparhoz'
+  subtitle: 'Az általános iparban az egyéni védőeszközök megvédik a dolgozókat azoktól a veszélyektől, amelyeket műszaki vagy szervezési intézkedésekkel nem lehet teljesen kiküszöbölni — fizikai, vegyi, biológiai és légzési veszélyektől.'
+  image:
+    src: /images/workvigor/products/workvigor-men-pants-wmp1-1.webp
+    alt: 'Workvigor munkanadrág az általános iparhoz'
+
+sections:
+  - tagline: 'Miért fontos az EVE'
+    heading: 'Az EVE szerepe az általános iparban'
+    paragraphs:
+      - 'Az egyéni védőeszköz nélkülözhetetlen az általános iparban, hogy megvédje a dolgozókat azoktól a veszélyektől, amelyeket más biztonsági intézkedésekkel nem lehet teljesen megszüntetni. Ez az utolsó védelmi vonal, amikor a műszaki megoldások és a biztonságos munkavégzési gyakorlat nem elegendő.'
+      - 'A sérülések megelőzésén túl az EVE egészséges és termelékeny munkaerőt tart fenn: a kevesebb sérülés és megbetegedés kevesebb kiesőt jelent, a szabványoknak megfelelő program pedig a vállalkozást is védi, nem csak a dolgozót.'
+    points:
+      - 'Fizikai veszélyek — védősisakok és kesztyűk a leeső tárgyak és éles élek ellen'
+      - 'Vegyszerbiztonság — vegyiálló kesztyűk, kötények és védőszemüvegek az égési és mérgezési sérülések ellen'
+      - 'Biológiai veszélyek — maszkok, kesztyűk és védőruhák ott, ahol fertőző ágensek lehetnek jelen'
+      - 'Légzésvédelem — arcmaszkok és pajzsok a por, a füstök és a gőzök ellen'
+  - tagline: 'Megfelelés'
+    heading: 'Előírások és termelékenység'
+    paragraphs:
+      - 'Az EVE használata segíti a vállalkozásokat a biztonsági előírásoknak és szabványoknak való megfelelésben, amelyeket olyan szervezetek határoznak meg, mint az OSHA — ezzel biztonságos munkakörnyezetet biztosítva és elkerülve a jogi szankciókat.'
+      - 'A sérülések és megbetegedések megelőzésével az EVE egészséges munkaerőt tart fenn, ami közvetlenül javított termelékenységhez és hatékonysághoz vezet.'
+    points:
+      - 'Az OSHA- és iparági biztonsági szabványok teljesítése'
+      - 'Jogi szankciók és kieső idő elkerülése'
+      - 'A tapasztalt csapatok egészségben és munkában tartása'
+
+cards:
+  title: 'Mindennapi általános ipari alapfelszerelés'
+  subtitle: 'Tartós alapdarabok, amelyek rutinná teszik a védőeszköz-viselést.'
+  items:
+    - title: 'Munkanadrágok és ingek'
+      description: 'Robusztus, mindennapi viseletre tervezett alapdarabok, amelyek a mozgást, az ismételt mosást és a valódi igénybevételt bírják.'
+      icon: 'tabler:shirt'
+    - title: 'Overálok'
+      description: 'Teljes testfedés, amely távol tartja a szennyeződéseket az utcai ruházattól és a bőrtől.'
+      icon: 'tabler:body-scan'
+    - title: 'Réteges kiegészítők'
+      description: 'Sapkák, kesztyűk és arcvédők, amelyek feladatvédelmet adnak a mindennapi munkaruházathoz.'
+      icon: 'tabler:backpack'
+
+related_products:
+  title: 'Munkaruházat az általános iparhoz'
+  subtitle: 'Férfi és női munkaruházat, amely az ipari üzemcsarnok mindennapi műszakjaira készült.'
+  category: 'MEN'
+
+cta:
+  title: 'Ipari csapatot szerel fel?'
+  subtitle: 'Legyen szó néhány dolgozóról vagy egy teljes létesítményprogramról, segítünk a tartós mindennapi munkaruházat szabványosításában.'
+  button: 'Beszéljen csapatunkkal'

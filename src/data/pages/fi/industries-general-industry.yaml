@@ -1,0 +1,52 @@
+hero:
+  tagline: 'Toimialaopas'
+  title: 'Yleisteollisuuden työvaatteet'
+  subtitle: 'Yleisteollisuudessa suojaimet suojaavat työntekijöitä vaaroilta, joita ei voida täysin poistaa teknisillä eikä hallinnollisilla torjuntatoimilla — fyysisiltä, kemiallisilta, biologisilta ja hengitysterveyden vaaroilta.'
+  image:
+    src: /images/workvigor/products/workvigor-men-pants-wmp1-1.webp
+    alt: 'Workvigorin yleisteollisuuden työhousut'
+
+sections:
+  - tagline: 'Miksi suojaimet ratkaisevat'
+    heading: 'Suojainten rooli yleisteollisuudessa'
+    paragraphs:
+      - 'Henkilökohtaiset suojaimet ovat yleisteollisuudessa välttämättömät suojaamaan työntekijöitä monenlaisilta vaaroilta, joita muilla turvatoimilla ei voida täysin poistaa. Ne ovat viimeinen puolustuslinja silloin, kun tekniset torjuntatoimet ja turvalliset työskentelytavat eivät riitä.'
+      - 'Vammojen ehkäisyn lisäksi suojaimet pitävät henkilöstön terveenä ja tuottavana: vähemmän vammoja ja sairauksia tarkoittaa vähemmän seisokkia, ja vaatimustenmukainen ohjelma suojaa yritystä yhtä lailla kuin työntekijääkin.'
+    points:
+      - 'Fyysiset vaarat — kypärät ja käsineet putoavia esineitä ja teräviä reunoja vastaan'
+      - 'Kemikaliaturvallisuus — kemikaalienkestävät käsineet, esiliinat ja suojalasit palovammoja ja myrkytystä vastaan'
+      - 'Biologiset vaarat — maskit, käsineet ja asut silloin, jos taudinaiheuttajia voi esiintyä'
+      - 'Hengityssuojaus — kasvomaskit ja -suojat pölyä, huuruja ja höyryjä vastaan'
+  - tagline: 'Vaatimustenmukaisuus'
+    heading: 'Säännöt ja tuottavuus'
+    paragraphs:
+      - 'Suojainten käyttö auttaa yrityksiä täyttämään turvallisuussäännökset ja -standardit, jotka on määritellyt organisaatiot kuten OSHA — se varmistaa turvallisen työympäristön ja välttää oikeudelliset sanktiot.'
+      - 'Estämällä vammoja ja sairauksia suojaimet auttavat ylläpitämään tervettä henkilöstöä, mikä parantaa suoraan tuottavuutta ja tehokkuutta.'
+    points:
+      - 'Täytä OSHA:n ja toimialan turvallisuusstandardit'
+      - 'Vältä oikeudelliset sanktiot ja seisokit'
+      - 'Pidä kokeneet työryhmät terveinä ja töissä'
+
+cards:
+  title: 'Arkipäivän yleisteollisuuden varustus'
+  subtitle: 'Kestävät perusvaatteet, jotka tekevät suojainten käytöstä tottumuksen.'
+  items:
+    - title: 'Työhousut ja -paidat'
+      description: 'Kestävät arkivaatteet, jotka on tehty liikettä, toistuvia pesuja ja rehellistä kulumista varten.'
+      icon: 'tabler:shirt'
+    - title: 'Haalarit'
+      description: 'Koko vartalon kattavuus, joka pitää epäpuhtaudet loitolla arkivaatteista ja iholta.'
+      icon: 'tabler:body-scan'
+    - title: 'Kerrokselliset tarvikkeet'
+      description: 'Lakit, käsineet ja kasvonaamarit, jotka lisäävät tehtäväsuojaa arkityövaatteen päälle.'
+      icon: 'tabler:backpack'
+
+related_products:
+  title: 'Yleisteollisuuden työvaatteet'
+  subtitle: 'Miesten ja naisten työvaatteet teollisuushallin päivittäisiin vuoroihin.'
+  category: 'MEN'
+
+cta:
+  title: 'Varustatteko teollisuustiimiä?'
+  subtitle: 'Muutamasta työntekijästä koko laitoksen ohjelmaan — autamme standardoimaan kestävän arkityövaatetuksen.'
+  button: 'Puhu tiimimme kanssa'

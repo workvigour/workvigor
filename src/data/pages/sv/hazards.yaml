@@ -1,0 +1,48 @@
+hero:
+  tagline: 'Säkerhetsprogram'
+  title: 'Guider om arbetsplatsrisker'
+  subtitle: 'Praktiska guider om riskerna ditt team möter varje dag — ljusbåge, blixtbrand, brandfarligt damm, kemikaliestänk, smälta metaller och låg synbarhet — och arbetskläderna som hjälper till att skydda mot dem.'
+  image:
+    src: /images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp
+    alt: 'Workvigor flamskyddade högvisibla vattentäta hängselskyddsbyxor'
+
+guides_intro:
+  heading: 'Förstå risken innan du väljer plagget'
+  description: 'Varje risk ställer olika krav på tyg, konstruktion och synbarhet. Dessa guider förklarar vad som händer under varje riskhändelse, vilka standarder som gäller och vad du ska tänka på när du specificerar arbetskläder för ditt team.'
+
+related_guides_title: 'Relaterade riskguider'
+
+guides:
+  - title: 'Ljusbåge'
+    description: 'Elektriska explosioner alstrar extrem värme, intensivt ljus och en tryckvåg. Lär dig hur bågklassade (AR) kläder och kategorierna för personlig skyddsutrustning enligt NFPA 70E skyddar elektriker.'
+    href: '/hazards/arc-flash'
+    icon: 'tabler:bolt'
+  - title: 'Blixtbrand'
+    description: 'En plötslig, intensiv brand från antända bränsle-luftblandningar. Se varför flamskyddade (FR) plagg enligt NFPA 2112 är avgörande inom olja och gas, kemi och tillverkning.'
+    href: '/hazards/flash-fire'
+    icon: 'tabler:flame'
+  - title: 'Brandfarligt damm'
+    description: 'Fina partiklar av metall, trä, kol, plast eller livsmedel kan antändas och explodera när de virvlas upp i luften. Flamskyddade och bågklassade kläder är den sista försvarslinjen.'
+    href: '/hazards/combustible-dust'
+    icon: 'tabler:cloud-storm'
+  - title: 'Kemikaliestänk'
+    description: 'Frätande kemikalier orsakar svåra brännskador och ögonskador på sekunder. Kemikalieskyddande overaller, förkläden, handskar och ansiktsskydd skyddar hud och ögon.'
+    href: '/hazards/chemical-splashes'
+    icon: 'tabler:flask'
+  - title: 'Smälta metaller'
+    description: 'Extrema temperaturer, strålningsvärme, gnistor och explosiva reaktioner gör gjuteriarbete till några av de mest krävande uppgifterna. Värmeskyddande kläder och ansiktsskydd är avgörande.'
+    href: '/hazards/molten-metals'
+    icon: 'tabler:temperature'
+  - title: 'Hög synbarhet'
+    description: 'Arbetare nära trafik, maskiner och arbete i svagt ljus behöver synas. Förstå klasserna för högvisibla plagg och när varje synbarhetsnivå krävs.'
+    href: '/hazards/high-visibility'
+    icon: 'tabler:eye'
+  - title: 'Riskfyllda branscher'
+    description: 'En översikt över val av FR-kläder och personlig skyddsutrustning inom kemisk tillverkning, olja och gas samt eldistribution — där flera risker ofta överlappar.'
+    href: '/hazards/hazardous-industries'
+    icon: 'tabler:alert-triangle'
+
+cta:
+  title: 'Osäker på vilken risk du klär för?'
+  subtitle: 'Berätta om arbetsplatsen och de uppgifter ditt team utför. Vårt team hjälper dig att matcha rätt tyger, standarder och modeller till riskerna på plats.'
+  button: 'Prata med vårt team'

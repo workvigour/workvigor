@@ -1,0 +1,54 @@
+hero:
+  tagline: 'Bīstamības ceļvedis'
+  title: 'Aizsardzība pret elektriskā loka sprādzienu'
+  subtitle: 'Elektriskā loka sprādziens ir elektriska eksplozija, kas izplata ārkārtīgu karstumu, spilgtu gaismu un spēcīgu triecienviļņu. Apģērbs ar loka reitingu (AR) un liesmu izturīgs apģērbs ir pēdējā aizsardzības līnija elektrotehnikas darbiniekiem.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Workvigor liesmu izturīgs adīts henley krekls aizsardzībai pret elektriskā loka sprādzienu'
+
+sections:
+  - tagline: 'Bīstamība'
+    heading: 'Kas notiek elektriskā loka sprādziena laikā'
+    paragraphs:
+      - 'Elektriskā loka sprādziens notiek, kad elektriskā strāva plūst pa gaisu starp vadītājiem vai no vadītāja uz zemi. To var izraisīt iekārtas bojājums, nejauša saskare vai cita elektriskās sistēmas kļūme.'
+      - 'Radušais notikums rada ārkārtīgu karstumu, spilgtu gaismu un spiediena viļņu, kas daļas sekundes laikā var izraisīt smagus apdegumus un citus ievainojumus. Apģērbs, kas nav liesmu izturīgs, var aizdegties un izkust uz ādas — tādējādi apģērbs pats kļūst par bīstamību.'
+    points:
+      - 'Ārkārtējs karstums un loka enerģija izraisa apdegumus ātrāk, nekā darbinieks spēj reaģēt'
+      - 'Ikdienas sintētiskie materiāli var izkust, pilēt un pastiprināt apdeguma traumas'
+      - 'Apģērbs ar loka reitingu nedeg un palīdz ierobežot apdeguma smagumu'
+  - tagline: 'Standarti'
+    heading: 'IAL kategorijas saskaņā ar NFPA 70E'
+    paragraphs:
+      - 'NFPA 70E standarts iedala IAL kategorijās pēc loka reitinga — maksimālās iedarbības enerģijas (cal/cm²), ko apģērbs spēj izturēt, iekams sākas otrās pakāpes apdegums.'
+    points:
+      - '1. kategorija — minimālais loka reitings 4 cal/cm²: krekls un bikses ar loka reitingu, sejas aizsargvairogs ar loka reitingu'
+      - '2. kategorija — minimālais loka reitings 8 cal/cm²: krekls ar garām piedurknēm un bikses ar loka reitingu, sejas vairogs vai kapuce ar loka reitingu'
+      - '3. kategorija — minimālais loka reitings 25 cal/cm²: kombinezons ar loka reitingu, kapuce, cimdi un papildu aizsargapģērbs pēc vajadzības'
+      - '4. kategorija — minimālais loka reitings 40 cal/cm²: pilns kombinezons ar loka reitingu, kapuce, cimdi un cits aizsargapģērbs'
+
+cards:
+  title: 'Būtiskie IAL pret elektriskā loka sprādzienu'
+  subtitle: 'Pilnīgs komplekts aizsargā visu ķermeni, ne tikai rumpi.'
+  items:
+    - title: 'Apģērbs ar loka reitingu'
+      description: 'Krekli, bikses, kombinezoni un kostīmi no liesmu izturīgiem materiāliem, kas iztur loka enerģiju, neaizdegjoties.'
+      icon: 'tabler:shirt'
+    - title: 'Sejas un galvas aizsardzība'
+      description: 'Sejas aizsargvairogs vai kapuce ar loka reitingu pasargā seju un acis no loka spilgtās gaismas un karstuma.'
+      icon: 'tabler:face-mask'
+    - title: 'Roku aizsardzība'
+      description: 'Gumijas izolācijas cimdi ar ādas aizsargiem pasargā no elektriskā trieciena un apdegumiem.'
+      icon: 'tabler:hand-stop'
+    - title: 'Kāju un dzirdes aizsardzība'
+      description: 'Ādas apavi aizsargā no elektriskajām bīstamībām un apdegumiem; ausu aizsprosti vai austiņas pasargā no sprādziena trokšņa.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'FR darba apģērbs vidēm ar elektriskā loka risku'
+  subtitle: 'Liesmu izturīgi krekli, henley krekli, bikses un virsdrēbes no Workvigor kataloga.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Izvēlaties darba apģērbu ar loka reitingu savai komandai?'
+  subtitle: 'Dalieties ar savu iedarbības enerģijas analīzi vai darba apjomu, un mēs palīdzēsim sasaistīt audumus, loka reitingus un modeļus ar uzdevumu.'
+  button: 'Sazinieties ar mūsu komandu'

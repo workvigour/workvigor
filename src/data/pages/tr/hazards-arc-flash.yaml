@@ -1,0 +1,54 @@
+hero:
+  tagline: 'Tehlike Rehberi'
+  title: 'Ark Sıçraması Koruması'
+  subtitle: 'Ark sıçraması; aşırı ısı, yoğun ışık ve güçlü bir patlama dalgası açığa çıkaran elektrik patlamasıdır. Ark dereceli (AR) ve alev geciktirici giysiler elektrik işçilerinin son savunma hattıdır.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Ark sıçraması koruması için Workvigor alev geciktirici triko henley'
+
+sections:
+  - tagline: 'Tehlike'
+    heading: 'Bir ark sıçraması sırasında ne olur'
+    paragraphs:
+      - 'Ark sıçraması, elektrik akımının iletkenler arasındaki havadan veya bir iletkenden toprağa geçmesiyle oluşur. Ekipman arızası, kazara temas veya elektrik sistemindeki başka arızalar tarafından tetiklenebilir.'
+      - 'Ortaya çıkan olay; saniyenin çok küçük bir kesrinde ciddi yanıklara ve başka yaralanmalara yol açabilecek ölçüde aşırı ısı, yoğun ışık ve bir basınç dalgası üretir. Alev geciktirici olmayan giysiler tutuşabilir ve cilt üzerinde eriyebilir; böylece giysinin kendisi bir tehlikeye dönüşür.'
+    points:
+      - 'Aşırı ısı ve ark enerjisi, işçi tepki veremeden yanıklara yol açar'
+      - 'Günlük sentetik giysiler eriyip damlayarak yanık yaralarını ağırlaştırabilir'
+      - 'Ark dereceli giysiler tutuşmaz ve yanık şiddetini sınırlamaya yardımcı olur'
+  - tagline: 'Standartlar'
+    heading: 'NFPA 70E''ye göre KKD kategorileri'
+    paragraphs:
+      - 'NFPA 70E standardı, KKD''yi ark derecesine göre sınıflandırır — yani bir giysinin ikinci derece yanık başlangıcından önce dayanabileceği maksimum olay enerjisi (cal/cm²).'
+    points:
+      - 'Kategori 1 — minimum ark derecesi 4 cal/cm²: ark dereceli gömlek ve pantolon, ark dereceli yüz siperliği'
+      - 'Kategori 2 — minimum ark derecesi 8 cal/cm²: ark dereceli uzun kollu gömlek ve pantolon, yüz siperliği veya ark dereceli kukuleta'
+      - 'Kategori 3 — minimum ark derecesi 25 cal/cm²: ark dereceli tulum, kukuleta, eldiven ve gerektiğinde ek koruyucu giysiler'
+      - 'Kategori 4 — minimum ark derecesi 40 cal/cm²: eksiksiz ark dereceli tulum, kukuleta, eldiven ve diğer koruyucu giysiler'
+
+cards:
+  title: 'Temel ark sıçraması KKD''si'
+  subtitle: 'Eksiksiz bir ark sıçraması seti yalnızca gövdeyi değil, tüm vücudu korur.'
+  items:
+    - title: 'Ark dereceli giysiler'
+      description: 'Alev geciktirici malzemelerden üretilmiş, ark enerjisine tutuşmadan dayanan gömlek, pantolon, tulum ve koruma takımları.'
+      icon: 'tabler:shirt'
+    - title: 'Yüz ve baş koruması'
+      description: 'Ark dereceli bir yüz siperliği veya kukuleta, yüzü ve gözleri arkın yoğun ışığından ve ısısından korur.'
+      icon: 'tabler:face-mask'
+    - title: 'El koruması'
+      description: 'Deri koruyucularla kullanılan lastik yalıtımlı eldivenler elektrik çarpmasına ve yanıklara karşı korur.'
+      icon: 'tabler:hand-stop'
+    - title: 'Ayak ve işitme koruması'
+      description: 'Deri ayakkabılar elektrik tehlikelerine ve yanıklara karşı korur; kulak tıkacı veya kulak koruma bandı patlama gürültüsüne karşı korur.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'Ark sıçraması ortamları için FR iş kıyafetleri'
+  subtitle: 'Workvigor kataloğundan alev geciktirici gömlek, henley, pantolon ve dış giyim.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Ekibiniz için ark dereceli iş kıyafeti mi belirliyorsunuz?'
+  subtitle: 'Olay enerjisi analizinizi veya iş kapsamınızı paylaşın; kumaşları, ark derecelerini ve modelleri görevle eşleştirmenize yardımcı olalım.'
+  button: 'Ekibimizle görüşün'

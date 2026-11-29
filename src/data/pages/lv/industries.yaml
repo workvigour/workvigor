@@ -1,0 +1,36 @@
+hero:
+  tagline: 'Nozaru risinājumi'
+  title: 'Darba apģērbs pa nozarēm'
+  subtitle: 'No vispārējās rūpniecības cehiem līdz laboratorijām, elektroenerģētikas komandām un naftas un gāzes objektiem — katra nozare izvirza atšķirīgas prasības darba apģērbam. Šie ceļveži sasaista bīstamības ar apģērbu.'
+  image:
+    src: /images/workvigor/products/workvigor-men-pants-wmp1-1.webp
+    alt: 'Workvigor vīriešu darba bikses vispārējai rūpniecībai'
+
+guides_intro:
+  heading: 'Piemērojiet apģērbu darbam'
+  description: 'Viens un tas pats katalogs kalpo ļoti atšķirīgiem darbiem. Šie ceļveži apraksta katras nozares IAL prioritātes un to, kuras Workvigor kategorijas tām atbild.'
+
+related_guides_title: 'Saistītie nozaru ceļveži'
+
+guides:
+  - title: 'Vispārējā rūpniecība'
+    description: 'Fiziskās bīstamības, ķīmiskā drošība, bioloģiskā iedarbība, elpošanas aizsardzība un OSHA atbilstība ikdienas rūpnieciskajam darbam.'
+    href: '/industries/general-industry'
+    icon: 'tabler:building-factory-2'
+  - title: 'Laboratorijas un materiālu pārvietošana'
+    description: 'Laboratorijas mēteļi un cimdi pret ķīmiskajām šļakatām, bioloģiskā drošība, radiācijas aizsardzība un mehāniskās bīstamības laboratorijās un noliktavās.'
+    href: '/industries/laboratories-material-handling'
+    icon: 'tabler:flask'
+  - title: 'Elektroenerģētika'
+    description: 'Izolējoši cimdi, loka aizsargkombinezoni un FR apģērbs, kas aizsargā līniju montierus un elektriķus no elektriskā trieciena, elektriskā loka un apdegumiem.'
+    href: '/industries/electric-utility'
+    icon: 'tabler:bolt'
+  - title: 'Nafta un gāze'
+    description: 'FR apģērbs, augsta redzamība, ķīmiskā izturība un antistatisks apģērbs urbu darbiem, pārstrādei un ieguvei.'
+    href: '/industries/oil-gas'
+    icon: 'tabler:gas-station'
+
+cta:
+  title: 'Jūsu nozare nav sarakstā?'
+  subtitle: 'Workvigor katalogs kalpo arī būvniecībai, loģistikai, veselības aprūpei, viesmīlības nozarei un daudzām citām profesijām. Pastāstiet, ar ko nodarbojas jūsu komanda, un mēs norādīsim uz pareizajiem modeļiem.'
+  button: 'Sazinieties ar mūsu komandu'

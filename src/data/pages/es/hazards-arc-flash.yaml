@@ -1,0 +1,54 @@
+hero:
+  tagline: 'Guía de peligros'
+  title: 'Protección contra arco eléctrico'
+  subtitle: 'Un arco eléctrico es una explosión eléctrica que libera calor extremo, luz intensa y una poderosa onda de presión. La ropa con clasificación de arco (AR) y resistente a la llama es la última línea de defensa para los trabajadores eléctricos.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Camiseta henley tejida resistente a la llama de Workvigor para protección contra arco eléctrico'
+
+sections:
+  - tagline: 'El peligro'
+    heading: 'Qué ocurre durante un arco eléctrico'
+    paragraphs:
+      - 'Un arco eléctrico se produce cuando la corriente eléctrica atraviesa el aire entre conductores, o de un conductor a tierra. Puede desencadenarse por una falla de equipo, un contacto accidental u otras averías en un sistema eléctrico.'
+      - 'El evento resultante genera calor extremo, luz intensa y una onda de presión — capaz de causar quemaduras graves y otras lesiones en una fracción de segundo. La ropa no resistente a la llama puede encenderse y derretirse sobre la piel, convirtiendo la prenda misma en un peligro.'
+    points:
+      - 'El calor extremo y la energía del arco causan quemaduras antes de que el trabajador pueda reaccionar'
+      - 'Las telas sintéticas cotidianas pueden derretirse, gotear y agravar las quemaduras'
+      - 'Las prendas con clasificación de arco no se encienden y ayudan a limitar la gravedad de las quemaduras'
+  - tagline: 'Normas'
+    heading: 'Categorías de EPP según NFPA 70E'
+    paragraphs:
+      - 'La norma NFPA 70E clasifica el EPP según su clasificación de arco — la energía incidente máxima (cal/cm²) que una prenda puede soportar antes de la aparición de una quemadura de segundo grado.'
+    points:
+      - 'Categoría 1 — clasificación de arco mínima de 4 cal/cm²: camisa y pantalones con clasificación de arco, pantalla facial con clasificación de arco'
+      - 'Categoría 2 — clasificación de arco mínima de 8 cal/cm²: camisa de manga larga y pantalones con clasificación de arco, pantalla facial o capucha con clasificación de arco'
+      - 'Categoría 3 — clasificación de arco mínima de 25 cal/cm²: traje con clasificación de arco, capucha, guantes y ropa de protección adicional según sea necesario'
+      - 'Categoría 4 — clasificación de arco mínima de 40 cal/cm²: traje completo con clasificación de arco, capucha, guantes y otra ropa de protección'
+
+cards:
+  title: 'EPP esencial contra arco eléctrico'
+  subtitle: 'Un kit completo contra arco eléctrico protege todo el cuerpo, no solo el torso.'
+  items:
+    - title: 'Ropa con clasificación de arco'
+      description: 'Camisas, pantalones, overoles y trajes fabricados con materiales resistentes a la llama, clasificados para soportar la energía del arco sin encenderse.'
+      icon: 'tabler:shirt'
+    - title: 'Protección facial y de la cabeza'
+      description: 'Una pantalla facial o capucha con clasificación de arco protege el rostro y los ojos de la luz intensa y el calor del arco.'
+      icon: 'tabler:face-mask'
+    - title: 'Protección de manos'
+      description: 'Los guantes aislantes de caucho con protectores de cuero protegen contra descargas eléctricas y quemaduras.'
+      icon: 'tabler:hand-stop'
+    - title: 'Protección de pies y oídos'
+      description: 'El calzado de cuero protege contra riesgos eléctricos y quemaduras; los tapones o orejeras protegen contra el ruido de la explosión.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'Ropa de trabajo FR para entornos con arco eléctrico'
+  subtitle: 'Camisas, henleys, pantalones y prendas exteriores resistentes a la llama del catálogo de Workvigor.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: '¿Está especificando ropa de trabajo con clasificación de arco para su cuadrilla?'
+  subtitle: 'Comparta su análisis de energía incidente o el alcance del trabajo y le ayudaremos a combinar tejidos, clasificaciones de arco y estilos acordes a la tarea.'
+  button: 'Hable con nuestro equipo'

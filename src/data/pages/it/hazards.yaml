@@ -1,0 +1,48 @@
+hero:
+  tagline: 'Programmi di sicurezza'
+  title: 'Guide ai pericoli sul luogo di lavoro'
+  subtitle: 'Guide pratiche ai pericoli che la tua squadra affronta ogni giorno — arco elettrico, incendio lampo, polveri combustibili, schizzi chimici, metalli fusi e bassa visibilità — e all''abbigliamento da lavoro che aiuta a proteggersi.'
+  image:
+    src: /images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp
+    alt: 'Salopette impermeabili antifiamma ad alta visibilità Workvigor'
+
+guides_intro:
+  heading: 'Comprendi il pericolo prima di scegliere il capo'
+  description: 'Ogni pericolo pone richieste diverse al tessuto, alla costruzione e alla visibilità. Queste guide spiegano cosa accade durante ciascun evento pericoloso, quali norme si applicano e cosa considerare quando si seleziona l''abbigliamento da lavoro per la propria squadra.'
+
+related_guides_title: 'Guide ai pericoli correlate'
+
+guides:
+  - title: 'Arco elettrico'
+    description: 'Le esplosioni elettriche generano calore estremo, luce intensa e un''onda di pressione. Scopri come l''abbigliamento con protezione dall''arco (AR) e le categorie di DPI della NFPA 70E tutelano i lavoratori elettrici.'
+    href: '/hazards/arc-flash'
+    icon: 'tabler:bolt'
+  - title: 'Incendio lampo'
+    description: 'Un incendio improvviso e intenso causato dall''accensione di miscele di combustibile e aria. Scopri perché i capi ignifughi (FR) conformi alla NFPA 2112 sono essenziali negli ambienti oil and gas, chimici e manifatturieri.'
+    href: '/hazards/flash-fire'
+    icon: 'tabler:flame'
+  - title: 'Polveri combustibili'
+    description: 'Particelle fini di metallo, legno, carbone, plastica o alimenti possono incendiarsi ed esplodere quando vengono disperse nell''aria. L''abbigliamento ignifugo e antiarco è l''ultima linea di difesa.'
+    href: '/hazards/combustible-dust'
+    icon: 'tabler:cloud-storm'
+  - title: 'Schizzi chimici'
+    description: 'Le sostanze chimiche corrosive causano gravi ustioni e lesioni oculari in pochi secondi. Tute, grembiuli, guanti e protezioni del volto resistenti agli agenti chimici tengono al sicuro pelle e occhi.'
+    href: '/hazards/chemical-splashes'
+    icon: 'tabler:flask'
+  - title: 'Metalli fusi'
+    description: 'Temperature estreme, calore radiante, scintille e reazioni esplosive rendono il lavoro in fonderia tra i più impegnativi. L''abbigliamento resistente al calore e le protezioni del volto sono fondamentali.'
+    href: '/hazards/molten-metals'
+    icon: 'tabler:temperature'
+  - title: 'Alta visibilità'
+    description: 'Chi lavora vicino al traffico, alle macchine operatrici e in condizioni di scarsa illuminazione deve essere ben visibile. Comprendi le classi dei capi ad alta visibilità e quando è richiesto ciascun livello di visibilità.'
+    href: '/hazards/high-visibility'
+    icon: 'tabler:eye'
+  - title: 'Industrie pericolose'
+    description: 'Una panoramica sulla selezione di capi FR e DPI nella produzione chimica, nel settore oil and gas e nelle aziende elettriche — dove più pericoli spesso si sovrappongono.'
+    href: '/hazards/hazardous-industries'
+    icon: 'tabler:alert-triangle'
+
+cta:
+  title: 'Non sai per quale pericolo scegliere l''abbigliamento?'
+  subtitle: 'Parlaci del luogo di lavoro e delle attività che la tua squadra svolge. Il nostro team ti aiuterà ad abbinare tessuti, norme e modelli giusti ai pericoli presenti sul campo.'
+  button: 'Parla con il nostro team'

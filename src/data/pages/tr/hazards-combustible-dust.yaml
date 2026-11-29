@@ -1,0 +1,52 @@
+hero:
+  tagline: 'Tehlike Rehberi'
+  title: 'Yanıcı Toz Koruması'
+  subtitle: 'Metal, ahşap, kömür, plastik, şeker veya unun ince partikülleri havaya yayıldığında tutuşup patlayabilir. Yanıcı tozun bulunduğu yerlerde alev geciktirici giysiler vazgeçilmez KKD''dir.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Yanıcı toz ortamları için Workvigor alev geciktirici henley'
+
+sections:
+  - tagline: 'Tehlike'
+    heading: 'Toz neden patlayıcıdır'
+    paragraphs:
+      - 'Yanıcı toz; belirli koşullar altında havaya yayıldığında tutuşup patlayabilen ince katı madde partikülleri anlamına gelir. Bu partiküller çok çeşitli malzemelerden gelir — metaller, ahşap, kömür, plastikler ve hatta şeker ile un gibi gıda ürünlerinden.'
+      - 'Toz patlamaları son derece tehlikelidir: yaralanmalara, ölümlere ve büyük maddi hasara yol açarlar. İlk sıra mühendislik kontrollerinde olsa da olay gerçekleştiğinde işçinin giysisi son bariyerdir. Tutuşan veya eriyen bir giysi, kısa süreli bir olayı ciddi yanıklara dönüştürür.'
+    points:
+      - 'İnce bölünmüş her organik veya metal malzeme bir patlamayı besleyebilir'
+      - 'Birincil patlama daha fazla tozu havaya kaldırıp ikincil patlamaları tetikleyebilir'
+      - 'FR ve AR giysiler tutuşmaya direnir ve kendiliğinden söner'
+  - tagline: 'Koruma'
+    heading: 'Yanıcı toz ortamları için KKD'
+    paragraphs:
+      - 'Yanıcı tozdan kaynaklanan flaş yangın veya patlama riskinin bulunduğu yerlerde işçilerin, tutuşmaya dirençli ve kendiliğinden sönen malzemelerden üretilmiş alev geciktirici (FR) giysilere ihtiyacı vardır — yaygın olarak Nomex veya Kevlar karışımları gibi doğal (inherent) ya da işlem görmüş kumaşlar.'
+      - 'Ark sıçraması ve yanıcı toz risklerinin iç içe geçtiği yerlerde — örneğin elektrik dağıtım veya proses tesislerinde — ark sıçraması olaylarına dayanacak şekilde test edilmiş ark dereceli (AR) giysiler, aynı zamanda bir toz olayını da tetikleyebilecek tutuşma kaynağına karşı ek bir koruma katmanı sağlar.'
+    points:
+      - 'FR giysiler, toz patlamasının ısıl tehlikesine karşı korur'
+      - 'Ark sıçraması ve toz tehlikelerinin iç içe geçtiği yerlerde AR giysiler'
+      - 'Solunum ve yüz koruması, havadaki tozun solunmasını önler'
+      - 'FR eldiven, ayakkabı ve baş koruması seti tamamlar'
+
+cards:
+  title: 'Baştan ayağa toz koruması'
+  subtitle: 'Isıl koruma artı toz yalıtımı.'
+  items:
+    - title: 'FR giysiler'
+      description: 'Kendiliğinden sönen Nomex ve Kevlar karışımları gibi kumaşlardan gömlek, pantolon ve tulumlar.'
+      icon: 'tabler:flame'
+    - title: 'Solunum ve yüz koruması'
+      description: 'Toz maskeleri ve yüz koruyucuları, yüksek yoğunluklu alanlarda yanıcı toz partiküllerinin solunmasını önler.'
+      icon: 'tabler:face-mask'
+    - title: 'Baş, el ve ayak koruması'
+      description: 'Üstteki tehlikelere ve elle yapılan işlere karşı baretler, koruyucu siperlikli FR kukuletalar, FR eldivenler ve kaymaz çizmeler.'
+      icon: 'tabler:helmet'
+
+related_products:
+  title: 'Toz tehlikesi olan ortamlar için FR iş kıyafetleri'
+  subtitle: 'Proses, ahşap, metal ve gıda üretimi için Workvigor kataloğundan alev geciktirici giysiler.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Yanıcı toz riskini mi yönetiyorsunuz?'
+  subtitle: 'Ekibinizin hangi malzemelerle çalıştığını bize anlatın; ortama uygun FR giysi ve aksesuarları belirlemenize yardımcı olalım.'
+  button: 'Ekibimizle görüşün'

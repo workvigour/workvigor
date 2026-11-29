@@ -1,0 +1,54 @@
+hero:
+  tagline: 'Vodnik o nevarnostih'
+  title: 'Zaščita pred obločnim bliskom'
+  subtitle: 'Obločni blisk je električna eksplozija, ki sprosti skrajno toploto, intenzivno svetlobo in močan udarni val. Oblačila z oceno proti obločnemu blisku (AR) in negorljiva oblačila so zadnja obrambna linija za elektrodelavce.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Workvigor negorljiva pletena henley majica za zaščito pred obločnim bliskom'
+
+sections:
+  - tagline: 'Nevarnost'
+    heading: 'Kaj se zgodi med obločnim bliskom'
+    paragraphs:
+      - 'Do obločnega bliska pride, ko električni tok steče skozi zrak med prevodniki ali od prevodnika proti tlemi. Sprožijo ga lahko okvara opreme, nenamerni stik ali druge napake v električnem sistemu.'
+      - 'Nastali dogodek ustvari skrajno toploto, intenzivno svetlobo in udarni val — sposoben povzročiti hude opekline in druge poškodbe v delčku sekunde. Oblačila, ki niso negorljiva, se lahko vžgejo, stopijo in prilepijo na kožo, tako da postane oblačilo samo po sebi nevarnost.'
+    points:
+      - 'Skrajna toplota in energija obloka povzročita opekline, preden lahko delavec reagira'
+      - 'Vsakdanje sintetične tkanine se lahko stopijo, kapljajo in poslabšajo opekline'
+      - 'Obločno ocenjena oblačila se ne vžgejo in pomagajo omejiti resnost opekel'
+  - tagline: 'Standardi'
+    heading: 'Kategorije osebne zaščitne opreme po NFPA 70E'
+    paragraphs:
+      - 'Standard NFPA 70E razvršča osebno zaščitno opremo po obločni oceni — največji incidentni energiji (cal/cm²), ki jo oblačilo prenese, preden nastopi opeklina druge stopnje.'
+    points:
+      - 'Kategorija 1 — najmanjša obločna ocena 4 cal/cm²: obločno ocenjena srajca in hlače, obločno ocenjen ščit za obraz'
+      - 'Kategorija 2 — najmanjša obločna ocena 8 cal/cm²: obločno ocenjena srajca z dolgimi rokavi in hlače, ščit za obraz ali obločno ocenjena kapuca'
+      - 'Kategorija 3 — najmanjša obločna ocena 25 cal/cm²: obločno ocenjena obleka, kapuca, rokavice in dodatna zaščitna oblačila po potrebi'
+      - 'Kategorija 4 — najmanjša obločna ocena 40 cal/cm²: popolna obločno ocenjena obleka, kapuca, rokavice in druga zaščitna oblačila'
+
+cards:
+  title: 'Nujna osebna zaščitna oprema za obločni blisk'
+  subtitle: 'Popoln komplet za obločni blisk ščiti celotno telo, ne le trup.'
+  items:
+    - title: 'Obločno ocenjena oblačila'
+      description: 'Srajce, hlače, kombinezoni in obleke iz negorljivih materialov, ocenjeni za prenašanje energije obloka brez vžiga.'
+      icon: 'tabler:shirt'
+    - title: 'Zaščita obraza in glave'
+      description: 'Obločno ocenjen ščit za obraz ali kapuca varuje obraz in oči pred intenzivno svetlobo in toploto obloka.'
+      icon: 'tabler:face-mask'
+    - title: 'Zaščita rok'
+      description: 'Gumene izolacijske rokavice z usnjenimi zaščitniki ščitijo pred električnim udarom in opeklinami.'
+      icon: 'tabler:hand-stop'
+    - title: 'Zaščita stopal in sluha'
+      description: 'Usnjena obutev ščiti pred električnimi nevarnostmi in opeklinami; čepki za ušesa ali ušesni ščitniki pa pred hrupom eksplozije.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'Negorljiva delovna obleka za okolja z obločnim bliskom'
+  subtitle: 'Negorljive srajce, henley majice, hlače in zunanja oblačila iz kataloga Workvigor.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Določate obločno ocenjeno delovno obleko za svojo ekipo?'
+  subtitle: 'Delite z nami svojo analizo incidentne energije ali obseg del in pomagali vam bomo uskladiti tkanine, obločne ocene in modele z nalogo.'
+  button: 'Stopite v stik z našo ekipo'

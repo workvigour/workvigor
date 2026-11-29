@@ -1,0 +1,51 @@
+hero:
+  tagline: 'Průvodce riziky'
+  title: 'OOP pro riziková odvětví'
+  subtitle: 'Chemická výroba, ropný a plynárenský průmysl i energetika kombinují více rizik najednou — náhlý požár, obloukový výboj, chemickou expozici a mechanická zranění. Program OOP musí pokrývat všechna současně.'
+  image:
+    src: /images/workvigor/products/workvigor-men-hoodie-hi-vis-1.webp
+    alt: 'Mikina s vysokou viditelností z ohňovzdorného materiálu Workvigor'
+
+sections:
+  - tagline: 'Riziko'
+    heading: 'Tam, kde se rizika překrývají'
+    paragraphs:
+      - 'V rizikových odvětvích musí být portfolio ohňovzdorných (FR) oděvů a osobních ochranných prostředků rozsáhlé a přizpůsobené tak, aby řešilo více rizik najednou — tepelná, chemická, elektrická i mechanická.'
+      - 'Správný program začíná analýzou rizik podle úkolů: čeho se pracovník dotýká, co se může vznítit, co může postříkat, co může zasáhnout. Každý oděv a doplněk se pak podle tohoto seznamu specifikuje.'
+    points:
+      - 'Chemická výroba — chemické postříkání, jedovaté výpary a požární rizika'
+      - 'Ropný a plynárenský průmysl — náhlé požáry, chemická expozice a mechanická rizika'
+      - 'Energetika — obloukové výboje a popáleniny elektrickým proudem'
+  - tagline: 'Ochrana'
+    heading: 'Ohňovzdorné oděvy jako základ'
+    paragraphs:
+      - 'Ohňovzdorné oděvy jsou základem většiny programů v rizikových odvětvích. Ohňovzdorné košile a kalhoty chrání před náhlým požárem a obloukovým výbojem; ohňovzdorné overaly poskytují ochranu celého těla ve vysoce rizikových prostředích; ohňovzdorné bundy a kalhoty s náhrdelníkem rozšiřují ochranu do extrémního počasí.'
+      - 'Na oděvní základ navazují úkolově specifická OOP, která program doplňují: chemické ochranné oděvy, řezuvzdorné rukavice a návleky, respirátory, ochrana očí a obličeje a ochrana sluchu.'
+    points:
+      - 'Ohňovzdorné košile a kalhoty — každodenní ochrana před náhlým požárem a obloukovým výbojem'
+      - 'Ohňovzdorné overaly — ochrana celého těla ve vysoce rizikových prostředích'
+      - 'Ohňovzdorné svrchní oděvy — bundy a kalhoty s náhrdelníkem do extrémních povětrnostních podmínek'
+
+cards:
+  title: 'Úkolově specifické vrstvy OOP'
+  subtitle: 'Doplňky řešící rizika, která oděvy samy nezvládnou.'
+  items:
+    - title: 'Chemické ochranné oděvy'
+      description: 'Overaly, rukavice a boty odolné vůči konkrétním používaným chemikáliím.'
+      icon: 'tabler:flask'
+    - title: 'Řezuvzdorné rukavice a návleky'
+      description: 'Ochrana před řezy a oděrkami při manipulaci s ostrými předměty a stroji.'
+      icon: 'tabler:hand-stop'
+    - title: 'Ochrana dýchacích cest, očí a sluchu'
+      description: 'Respirátory, brýle, štíty na obličej, špunty a chrániče sluchu proti výparům, ústykům, úlomkům a průmyslovému hluku.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'Vícerizikové ohňovzdorné pracovní oděvy'
+  subtitle: 'Ohňovzdorné oděvy z katalogu Workvigor pro programy v rizikových odvětvích.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Budujete vícerizikový program OOP?'
+  subtitle: 'Svěřte nám svou analýzu rizik nebo rozsah prací a náš tým vám pomůže sestavit správnou kombinaci oděvů a doplňků.'
+  button: 'Promluvte si s naším týmem'

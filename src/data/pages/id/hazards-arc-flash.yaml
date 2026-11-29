@@ -1,0 +1,54 @@
+hero:
+  tagline: 'Panduan Bahaya'
+  title: 'Perlindungan Busur Api'
+  subtitle: 'Busur api (arc flash) adalah ledakan listrik yang melepaskan panas ekstrem, cahaya intens, dan gelombang tekanan yang dahsyat. Pakaian berperingkat busur api (AR) dan tahan api adalah lini pertahanan terakhir bagi pekerja listrik.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Kemeja henley rajut tahan api Workvigor untuk perlindungan busur api'
+
+sections:
+  - tagline: 'Bahayanya'
+    heading: 'Apa yang terjadi saat busur api'
+    paragraphs:
+      - 'Busur api terjadi ketika arus listrik melompat melalui udara di antara konduktor, atau dari konduktor ke tanah. Peristiwa ini dapat dipicu oleh kegagalan peralatan, kontak yang tidak disengaja, atau gangguan lain pada sistem kelistrikan.'
+      - 'Peristiwa yang dihasilkan menghasilkan panas ekstrem, cahaya intens, dan gelombang tekanan — mampu menyebabkan luka bakar parah dan cedera lain dalam sepersekian detik. Pakaian yang tidak tahan api dapat menyala dan meleleh menempel di kulit, sehingga pakaian itu sendiri berubah menjadi sumber bahaya.'
+    points:
+      - 'Panas ekstrem dan energi busur menyebabkan luka bakar sebelum pekerja sempat bereaksi'
+      - 'Pakaian sintetis sehari-hari dapat meleleh, menetes, dan memperparah luka bakar'
+      - 'Pakaian berperingkat busur api tidak mudah menyala dan membantu membatasi keparahan luka bakar'
+  - tagline: 'Standar'
+    heading: 'Kategori APD menurut NFPA 70E'
+    paragraphs:
+      - 'Standar NFPA 70E mengelompokkan APD berdasarkan peringkat busur api — energi insiden maksimum (cal/cm²) yang mampu ditahan sebuah pakaian sebelum terjadinya luka bakar derajat dua.'
+    points:
+      - 'Kategori 1 — peringkat busur api minimal 4 cal/cm²: kemeja dan celana berperingkat busur api, pelindung wajah berperingkat busur api'
+      - 'Kategori 2 — peringkat busur api minimal 8 cal/cm²: kemeja lengan panjang dan celana berperingkat busur api, pelindung wajah atau hood berperingkat busur api'
+      - 'Kategori 3 — peringkat busur api minimal 25 cal/cm²: setelan berperingkat busur api, hood, sarung tangan, dan pakaian pelindung tambahan sesuai kebutuhan'
+      - 'Kategori 4 — peringkat busur api minimal 40 cal/cm²: setelan busur api lengkap, hood, sarung tangan, dan pakaian pelindung lainnya'
+
+cards:
+  title: 'APD busur api yang esensial'
+  subtitle: 'Satu set APD busur api yang lengkap melindungi seluruh tubuh, bukan hanya bagian torso.'
+  items:
+    - title: 'Pakaian berperingkat busur api'
+      description: 'Kemeja, celana, coverall, dan setelan dari bahan tahan api, dengan peringkat untuk menahan energi busur api tanpa menyala.'
+      icon: 'tabler:shirt'
+    - title: 'Pelindung wajah dan kepala'
+      description: 'Pelindung wajah atau hood berperingkat busur api melindungi wajah dan mata dari cahaya serta panas intens busur api.'
+      icon: 'tabler:face-mask'
+    - title: 'Pelindung tangan'
+      description: 'Sarung tangan karet bersifat isolasi dengan pelindung kulit menjaga dari sengatan listrik dan luka bakar.'
+      icon: 'tabler:hand-stop'
+    - title: 'Pelindung kaki dan pendengaran'
+      description: 'Alas kaki kulit melindungi dari bahaya listrik dan luka bakar; penyumbat telinga atau earmuff melindungi dari kebisingan ledakan.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'Pakaian kerja FR untuk lingkungan busur api'
+  subtitle: 'Kemeja, henley, celana, dan pakaian luar tahan api dari katalog Workvigor.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Sedang menentukan spesifikasi pakaian kerja berperingkat busur api untuk kru Anda?'
+  subtitle: 'Bagikan analisis energi insiden atau ruang lingkup pekerjaan Anda, dan kami akan membantu mencocokkan bahan, peringkat busur api, serta model dengan tugasnya.'
+  button: 'Bicara dengan tim kami'

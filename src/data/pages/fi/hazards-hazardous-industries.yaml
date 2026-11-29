@@ -1,0 +1,51 @@
+hero:
+  tagline: 'Vaaraopas'
+  title: 'Suojaimet vaarallisille teollisuudenaloille'
+  subtitle: 'Kemian teollisuus, öljy ja kaasu sekä sähköenergia yhdistävät kukin useita vaaroja — liekkipalo, valokaari, kemikaalialtistus ja mekaaniset vammat. Suojainohjelman on katettava ne kaikki kerralla.'
+  image:
+    src: /images/workvigor/products/workvigor-men-hoodie-hi-vis-1.webp
+    alt: 'Workvigorin erittäin näkyvä liekinkestävä huppari'
+
+sections:
+  - tagline: 'Vaara'
+    heading: 'Siellä, missä vaarat limittyvät'
+    paragraphs:
+      - 'Vaarallisilla teollisuudenaloilla liekinkestävien (FR) vaatteiden ja henkilökohtaisten suojainten valikoiman on oltava laaja ja räätälöity kattamaan useita riskejä kerralla — lämpö-, kemikaali-, sähkö- ja mekaaniset.'
+      - 'Oikea ohjelma alkaa tehtäväkohtaisesta vaara-analyysistä: mitä työntekijä koskee, mitä voi syttyä, mitä voi roiskua, mitä voi osua. Jokainen vaate ja tarvike määritellään sitten tuon luettelon mukaan.'
+    points:
+      - 'Kemian teollisuus — kemikaalien roiskeet, myrkylliset huurut ja palovaarat'
+      - 'Öljy ja kaasu — liekkipalot, kemikaalialtistukset ja mekaaniset vaarat'
+      - 'Sähköenergia — valokaaret ja sähköpolttumat'
+  - tagline: 'Suojaus'
+    heading: 'Liekinkestävä vaatetus perustana'
+    paragraphs:
+      - 'Liekinkestävä vaatetus on useimpien vaarallisten alojen ohjelmien perusta. Liekinkestävät paidat ja housut suojaavat liekkipalolta ja valokaarelta; liekinkestävät haalarit antavat koko vartalon suojan suuren riskin ympäristöissä; liekinkestävät takit ja hihnatyöolahjukset ulottavat suojan äärimmäisiin sääolosuhteisiin.'
+      - 'Vaatetusperustan päälle tehtäväkohtaiset suojaimet täydentävät ohjelman: kemikaalisuojavaatetus, viiltämistä kestävät käsineet ja hihat, hengityssuojaimet, silmä- ja kasvonsuojat sekä kuulosuojaus.'
+    points:
+      - 'Liekinkestävät paidat ja housut — päivittäinen suoja liekkipaloa ja valokaarta vastaan'
+      - 'Liekinkestävät haalarit — koko vartalon suoja suuren riskin ympäristöissä'
+      - 'Liekinkestävät ulkoiluvaatteet — takit ja hihnatyöolahjukset äärimmäisiin sääolosuhteisiin'
+
+cards:
+  title: 'Tehtäväkohtaiset suojainkerrokset'
+  subtitle: 'Lisäsuojaimet vaaroille, joita vaatteet eivät kata.'
+  items:
+    - title: 'Kemikaalisuojavaatetus'
+      description: 'Käytettävien kemikaalien mukaisesti luokitellut haalarit, käsineet ja saappaat.'
+      icon: 'tabler:flask'
+    - title: 'Viiltymistä kestävät käsineet ja hihat'
+      description: 'Suoja viiltoja ja hankaumia vastaan terävien esineiden ja koneiden käsittelyssä.'
+      icon: 'tabler:hand-stop'
+    - title: 'Hengitys-, silmä- ja kuulosuojaus'
+      description: 'Hengityssuojaimet, suojalasit, kasvonsuojat, korvatulpat ja kuulosuojaimet huuruja, roiskeita, sirpaleita ja teollisuusmelua vastaan.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'Monivaarallisten ympäristöjen liekinkestävät työvaatteet'
+  subtitle: 'Liekinkestävät vaatteet Workvigorin valikoimasta vaarallisten teollisuudenalojen ohjelmiin.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Rakennatteko monivaaraista suojainohjelmaa?'
+  subtitle: 'Jaa vaara-analyysisi tai työkuvaus, niin tiimimme auttaa kokoamaan oikean vaate- ja tarvikeyhdistelmän.'
+  button: 'Puhu tiimimme kanssa'

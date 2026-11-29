@@ -1,0 +1,54 @@
+hero:
+  tagline: 'Guide des dangers'
+  title: 'Protection contre l''arc électrique'
+  subtitle: 'Un arc électrique est une explosion électrique qui libère une chaleur extrême, une lumière intense et une puissante onde de souffle. Les vêtements à indice d''arc (AR) et résistants aux flammes constituent la dernière ligne de défense pour les électriciens.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Henley tricoté Workvigor résistant aux flammes pour la protection contre l''arc électrique'
+
+sections:
+  - tagline: 'Le danger'
+    heading: 'Que se passe-t-il lors d''un arc électrique'
+    paragraphs:
+      - 'Un arc électrique se produit lorsque le courant traverse l''air entre des conducteurs, ou entre un conducteur et la terre. Il peut être déclenché par une défaillance d''équipement, un contact accidentel ou d''autres défauts d''un système électrique.'
+      - 'L''événement qui en résulte produit une chaleur extrême, une lumière intense et une onde de pression — capables de provoquer de graves brûlures et d''autres blessures en une fraction de seconde. Les vêtements non résistants aux flammes peuvent s''enflammer et fondre sur la peau, transformant le vêtement lui-même en danger.'
+    points:
+      - 'La chaleur extrême et l''énergie de l''arc provoquent des brûlures avant même que le travailleur puisse réagir'
+      - 'Les fibres synthétiques ordinaires peuvent fondre, couler et aggraver les brûlures'
+      - 'Les vêtements à indice d''arc ne s''enflamment pas et aident à limiter la gravité des brûlures'
+  - tagline: 'Normes'
+    heading: 'Catégories d''EPI selon la norme NFPA 70E'
+    paragraphs:
+      - 'La norme NFPA 70E classe les EPI selon leur indice d''arc — l''énergie incidente maximale (cal/cm²) qu''un vêtement peut supporter avant l''apparition d''une brûlure du deuxième degré.'
+    points:
+      - 'Catégorie 1 — indice d''arc minimal de 4 cal/cm² : chemise et pantalon à indice d''arc, écran facial à indice d''arc'
+      - 'Catégorie 2 — indice d''arc minimal de 8 cal/cm² : chemise à manches longues et pantalon à indice d''arc, écran facial ou cagoule à indice d''arc'
+      - 'Catégorie 3 — indice d''arc minimal de 25 cal/cm² : combinaison à indice d''arc, cagoule, gants et vêtements de protection supplémentaires si nécessaire'
+      - 'Catégorie 4 — indice d''arc minimal de 40 cal/cm² : combinaison complète à indice d''arc, cagoule, gants et autres vêtements de protection'
+
+cards:
+  title: 'EPI essentiels contre l''arc électrique'
+  subtitle: 'Un kit complet contre l''arc électrique protège tout le corps, pas seulement le torse.'
+  items:
+    - title: 'Vêtements à indice d''arc'
+      description: 'Chemises, pantalons, combinaisons et ensembles confectionnés dans des matières résistantes aux flammes, capables de supporter l''énergie d''un arc sans s''enflammer.'
+      icon: 'tabler:shirt'
+    - title: 'Protection du visage et de la tête'
+      description: 'Un écran facial ou une cagoule à indice d''arc protège le visage et les yeux de la lumière intense et de la chaleur de l''arc.'
+      icon: 'tabler:face-mask'
+    - title: 'Protection des mains'
+      description: 'Des gants isolants en caoutchouc avec protecteurs en cuir protègent contre les chocs électriques et les brûlures.'
+      icon: 'tabler:hand-stop'
+    - title: 'Protection des pieds et de l''ouïe'
+      description: 'Les chaussures en cuir protègent contre les risques électriques et les brûlures ; les bouchons ou coquilles antibruit protègent contre le bruit de l''explosion.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'Vêtements de travail FR pour les environnements à risque d''arc électrique'
+  subtitle: 'Chemises, henleys, pantalons et vêtements d''extérieur résistants aux flammes du catalogue Workvigor.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Vous spécifiez des vêtements de travail à indice d''arc pour votre équipe ?'
+  subtitle: 'Partagez votre analyse d''énergie incidente ou votre périmètre de travaux : nous vous aiderons à associer tissus, indices d''arc et modèles à la tâche.'
+  button: 'Parlez à notre équipe'

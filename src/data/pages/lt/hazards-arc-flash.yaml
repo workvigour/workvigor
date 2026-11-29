@@ -1,0 +1,54 @@
+hero:
+  tagline: 'Vadovas apie pavojus'
+  title: 'Apsauga nuo elektros lanko'
+  subtitle: 'Elektros lankas — tai elektros sprogimas, išskiriantis itin aukštą temperatūrą, intensyvią šviesą ir galingą smūgio bangą. Nuo elektros lanko apsauganti (AR) ir nedegi apranga yra paskutinė gynybos linija elektros darbų specialistams.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Workvigor nedegi megzta henley tipo marškiniai apsaugai nuo elektros lanko'
+
+sections:
+  - tagline: 'Pavojus'
+    heading: 'Kas vyksta elektros lanko metu'
+    paragraphs:
+      - 'Elektros lankas atsiranda, kai elektros srovė per orą teka tarp laidininkų arba iš laidininko į žemę. Jį gali sukelti įrangos gedimas, atsitiktinas kontaktas ar kiti elektros sistemos pažeidimai.'
+      - 'Tokios iškrovos metu susidaro itin aukšta temperatūra, intensyvi šviesa ir slėgio banga — per akimirką galinti sukelti sunkius nudegimus ir kitus sužalojimus. Liepsnai neatspari apranga gali užsidegti ir išsilydyti ant odos — pats drabužis virsta pavojumi.'
+    points:
+      - 'Itin aukšta temperatūra ir lanko energija nudegina anksčiau, nei darbuotojas spėja sureaguoti'
+      - 'Kasdieniai sintetiniai drabužiai gali lydytis, lašėti ir sunkinti nudegimus'
+      - 'AR drabužiai neužsidega ir padeda riboti nudegimų sunkumą'
+  - tagline: 'Standartai'
+    heading: 'AAP kategorijos pagal NFPA 70E'
+    paragraphs:
+      - 'NFPA 70E standartas AAP klasifikuoja pagal lanko įvertinimą — didžiausią poveikio energiją (cal/cm²), kurią drabužis atlaiko iki antro laipsnio nudegimo pradžios.'
+    points:
+      - '1 kategorija — mažiausias lanko įvertinimas 4 cal/cm²: AR marškiniai ir kelnės, AR veido skydelis'
+      - '2 kategorija — mažiausias lanko įvertinimas 8 cal/cm²: AR ilgarankoviai marškiniai ir kelnės, veido skydelis ar AR gaubtas'
+      - '3 kategorija — mažiausias lanko įvertinimas 25 cal/cm²: AR kostiumas, gaubtas, pirštinės ir, esant reikalui, papildoma apsauginė apranga'
+      - '4 kategorija — mažiausias lanko įvertinimas 40 cal/cm²: pilnas AR kostiumas, gaubtas, pirštinės ir kita apsauginė apranga'
+
+cards:
+  title: 'Būtinos AAP nuo elektros lanko'
+  subtitle: 'Pilnas elektros lanko apsaugos komplektas saugo visą kūną, o ne tik liemenį.'
+  items:
+    - title: 'Apranga su lanko įvertinimu'
+      description: 'Marškiniai, kelnės, kombinezonai ir kostiumai iš nedegių medžiagų, atlaikantys lanko energiją neužsidegdami.'
+      icon: 'tabler:shirt'
+    - title: 'Veido ir galvos apsauga'
+      description: 'AR veido skydelis ar gaubtas saugo veidą ir akis nuo intensyvios lanko šviesos ir karščio.'
+      icon: 'tabler:face-mask'
+    - title: 'Rankų apsauga'
+      description: 'Guminės izoliuojančios pirštinės su odinėmis apsauginėmis pirštinėmis saugo nuo elektros smūgio ir nudegimų.'
+      icon: 'tabler:hand-stop'
+    - title: 'Pėdų ir klausos apsauga'
+      description: 'Odinė avalynė saugo nuo elektros pavojų ir nudegimų; ausų kištukai ar ausinės apsaugo nuo sprogimo keliamo triukšmo.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'FR darbo apranga elektros lanko aplinkai'
+  subtitle: 'Nedegūs marškiniai, henley tipo marškiniai, kelnės ir viršutinė apranga iš Workvigor katalogo.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Specifikuojate AR darbo aprangą savo komandai?'
+  subtitle: 'Pateikite poveikio energijos analizę ar darbų apimtį — padėsime parinkti audinius, lanko įvertinimus ir modelius pagal užduotį.'
+  button: 'Susisiekite su mūsų komanda'

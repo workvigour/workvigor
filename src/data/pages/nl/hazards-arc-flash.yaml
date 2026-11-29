@@ -1,0 +1,54 @@
+hero:
+  tagline: 'Gevarengids'
+  title: 'Bescherming tegen lichtboog'
+  subtitle: 'Een lichtboog is een elektrische explosie die extreme hitte, fel licht en een krachtige drukgolf vrijmaakt. Lichtboogvaste (AR) en vlamdovende kleding is de laatste verdedigingslinie voor elektrotechnisch personeel.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Workvigor vlamdovende gebreide henley voor bescherming tegen lichtboog'
+
+sections:
+  - tagline: 'Het gevaar'
+    heading: 'Wat er gebeurt bij een lichtboog'
+    paragraphs:
+      - 'Een lichtboog ontstaat wanneer elektrische stroom door de lucht tussen geleiders loopt, of van een geleider naar de aarde. Hij kan worden veroorzaakt door apparatuurstoring, onbedoeld contact of andere fouten in een elektrisch systeem.'
+      - 'De resulterende gebeurtenis produceert extreme hitte, fel licht en een drukgolf — in staat binnen een fractie van een seconde ernstige brandwonden en andere letsels te veroorzaken. Niet-vlamdovende kleding kan vlam vatten en op de huid smelten, waardoor het kledingstuk zelf een gevaar wordt.'
+    points:
+      - 'Extreme hitte en boogenergie veroorzaken brandwonden voordat een werknemer kan reageren'
+      - 'Alledaagse synthetische stoffen kunnen smelten, druipen en brandwonden verergeren'
+      - 'Lichtboogvaste kledingstukken vatten geen vlam en helpen de ernst van brandwonden beperken'
+  - tagline: 'Normen'
+    heading: 'PBM-categorieën volgens NFPA 70E'
+    paragraphs:
+      - 'De norm NFPA 70E deelt PBM in naar arc rating — de maximale incidente energie (cal/cm²) die een kledingstuk kan weerstaan voordat een tweedegraads brandwond ontstaat.'
+    points:
+      - 'Categorie 1 — minimaal arc rating 4 cal/cm²: lichtboogvast shirt en broek, lichtboogvast gelaatsscherm'
+      - 'Categorie 2 — minimaal arc rating 8 cal/cm²: lichtboogvast shirt met lange mouwen en broek, gelaatsscherm of lichtboogvaste kap'
+      - 'Categorie 3 — minimaal arc rating 25 cal/cm²: lichtboogvast pak, kap, handschoenen en aanvullende beschermende kleding indien nodig'
+      - 'Categorie 4 — minimaal arc rating 40 cal/cm²: volledig lichtboogvast pak, kap, handschoenen en overige beschermende kleding'
+
+cards:
+  title: 'Essentiële PBM tegen lichtboog'
+  subtitle: 'Een complete lichtbooguitrusting beschermt het hele lichaam, niet alleen de romp.'
+  items:
+    - title: 'Lichtboogvaste kleding'
+      description: 'Shirts, broeken, overalls en pakken van vlamdovende materialen, beoordeeld om boogenergie te weerstaan zonder te ontbranden.'
+      icon: 'tabler:shirt'
+    - title: 'Gelaats- en hoofdbescherming'
+      description: 'Een lichtboogvast gelaatsscherm of kap beschermt gezicht en ogen tegen het felle licht en de hitte van de lichtboog.'
+      icon: 'tabler:face-mask'
+    - title: 'Handbescherming'
+      description: 'Geïsoleerde rubberen handschoenen met leren beschermers beschermen tegen elektrische schok en brandwonden.'
+      icon: 'tabler:hand-stop'
+    - title: 'Voet- en gehoorbescherming'
+      description: 'Leren schoeisel beschermt tegen elektrische gevaren en brandwonden; oordoppen of gehoorkappen beschermen tegen het geluid van de drukgolf.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'Vlamdovende werkkleding voor lichtboogomgevingen'
+  subtitle: 'Vlamdovende shirts, henleys, broeken en bovenkleding uit het Workvigor assortiment.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Lichtboogvaste werkkleding specificeren voor uw team?'
+  subtitle: 'Deel uw incidente-energieanalyse of werkomschrijving en wij helpen u stoffen, arc ratings en modellen af te stemmen op de taak.'
+  button: 'Praat met ons team'

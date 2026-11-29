@@ -1,0 +1,54 @@
+hero:
+  tagline: 'Útmutató a veszélyekhez'
+  title: 'Védelem ívvillám ellen'
+  subtitle: 'Az ívvillám elektromos robbanás, amely extrém hőt, intenzív fényt és erős nyomáshullámot szabadít fel. Az ívminősítésű (AR) és lángálló ruházat az elektromos szakemberek utolsó védelmi vonala.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Workvigor lángálló kötött henley ívvillám elleni védelemhez'
+
+sections:
+  - tagline: 'A veszély'
+    heading: 'Mi történik ívvillám esetén'
+    paragraphs:
+      - 'Ívvillám akkor következik be, amikor az elektromos áram a levegőn át vezetők között, illetve vezetőről a föld felé áramlik. Kiválthatja berendezés meghibásodása, véletlen érintkezés vagy az elektromos rendszer egyéb hibája.'
+      - 'A keletkező esemény extrém hőt, intenzív fényt és nyomáshullámot okoz — másodperc töredéke alatt is okozva súlyos égési és egyéb sérüléseket. A nem lángálló ruházat meggyulladhat és a bőrre olvadhat, így maga a ruhadarab válik veszélyforrássá.'
+    points:
+      - 'Az extrém hő és az ívenergia a dolgozó reakciója előtt égési sérülést okoz'
+      - 'A mindennapi szintetikus anyagok megolvadhatnak, lecsepeghetnek és ronthatják az égési sérüléseket'
+      - 'Az ívminősítésű ruhadarabok nem gyulladnak meg, és mérséklik az égési sérülések súlyosságát'
+  - tagline: 'Normák'
+    heading: 'EVE-kategóriák az NFPA 70E szerint'
+    paragraphs:
+      - 'Az NFPA 70E szabvány ívminősítés szerint kategorizálja az egyéni védőeszközöket — az incidens energia (cal/cm²) azon maximális értéke szerint, amelyet a ruhadarab a másodfokú égési sérülés kialakulása nélkül elvisel.'
+    points:
+      - '1. kategória — minimum 4 cal/cm² ívminősítés: ívminősítésű ing és nadrág, ívminősítésű arcvédő'
+      - '2. kategória — minimum 8 cal/cm² ívminősítés: ívminősítésű hosszú ujjú ing és nadrág, arcvédő vagy ívminősítésű csuklya'
+      - '3. kategória — minimum 25 cal/cm² ívminősítés: ívminősítésű öltöny, csuklya, kesztyű és további védőruházat szükség szerint'
+      - '4. kategória — minimum 40 cal/cm² ívminősítés: teljes ívminősítésű öltöny, csuklya, kesztyű és egyéb védőruházat'
+
+cards:
+  title: 'Alapvető ívvillám-védőeszközök'
+  subtitle: 'A komplett ívvillám-felszerelés az egész testet védi, nem csak a törzset.'
+  items:
+    - title: 'Ívminősítésű ruházat'
+      description: 'Lángálló anyagokból készült ingek, nadrágok, overálok és öltönyök, amelyek gyulladás nélkül viselik el az ívenergiát.'
+      icon: 'tabler:shirt'
+    - title: 'Arc- és fejvédelem'
+      description: 'Az ívminősítésű arcvédő vagy csuklya megóvja az arcot és a szemeket az ív intenzív fényétől és hőjétől.'
+      icon: 'tabler:face-mask'
+    - title: 'Kézvédelem'
+      description: 'A bőrvédővel viselt szigetelő gumikesztyűk áramütés és égési sérülések ellen védenek.'
+      icon: 'tabler:hand-stop'
+    - title: 'Láb- és hallásvédelem'
+      description: 'A bőr lábbeli elektromos veszélyek és égési sérülések ellen véd; a füldugók vagy fülvédők a robbanás zaja ellen nyújtanak védelmet.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'Lángálló munkaruházat ívvillám-veszélyes környezetekhez'
+  subtitle: 'Lángálló ingek, henley pulóverek, nadrágok és kabátok a Workvigor katalógusából.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Ívminősítésű munkaruházatot írna elő a csapatának?'
+  subtitle: 'Ossza meg velünk az incidens energia elemzését vagy a munka hatókörét, és segítünk a feladathoz illő szövetek, ívminősítések és fazonok kiválasztásában.'
+  button: 'Beszéljen csapatunkkal'

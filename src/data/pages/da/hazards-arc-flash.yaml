@@ -1,0 +1,54 @@
+hero:
+  tagline: 'Risikoguide'
+  title: 'Beskyttelse mod lysbue'
+  subtitle: 'En lysbue er en elektrisk eksplosion, der frigiver ekstrem varme, intenst lys og en kraftig trykbølge. Lysbueklassificeret (AR) og flammehæmmende tøj er den sidste forsvarslinje for elektrikere.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Workvigor flammehæmmende strikket henley til beskyttelse mod lysbue'
+
+sections:
+  - tagline: 'Risikoen'
+    heading: 'Hvad der sker under en lysbue'
+    paragraphs:
+      - 'En lysbue opstår, når elektrisk strøm passerer gennem luften mellem ledere, eller fra en leder til jord. Den kan udløses af fejl på udstyr, utilsigtet berøring eller andre fejl i et elektrisk anlæg.'
+      - 'Hændelsen giver ekstrem varme, intenst lys og en trykbølge — i stand til at forårsage alvorlige forbrændinger og andre kvæstelser på en brøkdel af et sekund. Tøj, der ikke er flammehæmmende, kan antænde og smelte fast på huden og dermed selv blive en risiko.'
+    points:
+      - 'Ekstrem varme og lysbueenergi forårsager forbrændinger, før arbejderen når at reagere'
+      - 'Hverdagsmaterialer af syntetiske fibre kan smelte, dryppe og forværre forbrændingsskader'
+      - 'Lysbueklassificerede plagg antænder ikke og hjælper med at begrænse omfanget af forbrændinger'
+  - tagline: 'Standarder'
+    heading: 'Kategorier for personlige værnemidler efter NFPA 70E'
+    paragraphs:
+      - 'Standarden NFPA 70E inddeler personlige værnemidler i kategorier efter lysbueværdi — den maksimale hændelsesenergi (cal/cm²), et plagg kan modstå, før der opstår en forbrænding af anden grad.'
+    points:
+      - 'Kategori 1 — mindste lysbueværdi 4 cal/cm²: lysbueklassificeret skjorte og bukser, lysbueklassificeret ansigtsskjold'
+      - 'Kategori 2 — mindste lysbueværdi 8 cal/cm²: lysbueklassificeret skjorte med lange ærmer og bukser, ansigtsskjold eller lysbueklassificeret hætte'
+      - 'Kategori 3 — mindste lysbueværdi 25 cal/cm²: lysbueklassificeret dragt, hætte, handsker og yderligere beskyttelsestøj efter behov'
+      - 'Kategori 4 — mindste lysbueværdi 40 cal/cm²: komplet lysbueklassificeret dragt, hætte, handsker og andet beskyttelsestøj'
+
+cards:
+  title: 'Essentielle værnemidler mod lysbue'
+  subtitle: 'Et komplet lysbueudstyr beskytter hele kroppen, ikke kun overkroppen.'
+  items:
+    - title: 'Lysbueklassificeret tøj'
+      description: 'Skjorter, bukser, overaller og dragter i flammehæmmende materialer, klassificeret til at modstå lysbueenergi uden at antænde.'
+      icon: 'tabler:shirt'
+    - title: 'Ansigts- og hovedbeskyttelse'
+      description: 'Et lysbueklassificeret ansigtsskjold eller en hætte beskytter ansigt og øjne mod lysbuens intense lys og varme.'
+      icon: 'tabler:face-mask'
+    - title: 'Håndbeskyttelse'
+      description: 'Isolerende gummihandsker med læderbeskyttere værner mod elektrisk stød og forbrændinger.'
+      icon: 'tabler:hand-stop'
+    - title: 'Fod- og hørelsesbeskyttelse'
+      description: 'Læderfodtøj beskytter mod elektriske farer og forbrændinger; ørepropper eller ørekapper beskytter mod trykbølgestøjen.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'FR-arbejdstøj til miljøer med lysbuerisiko'
+  subtitle: 'Flammehæmmende skjorter, henleys, bukser og overtøj fra Workvigor-kataloget.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Skal du specificere lysbueklassificeret arbejdstøj til dit hold?'
+  subtitle: 'Del din analyse af hændelsesenergien eller opgavens omfang, så hjælper vi dig med at matche stoffer, lysbueværdier og modeller til opgaven.'
+  button: 'Tal med vores team'

@@ -1,0 +1,36 @@
+hero:
+  tagline: 'Řešení pro odvětví'
+  title: 'Pracovní oděvy podle odvětví'
+  subtitle: 'Od provozů všeobecného průmyslu přes laboratoře až po čety energetiky a lokality ropného a plynárenského průmyslu — každé odvětví klade na pracovní oděvy jiné nároky. Tyto průvodce mapují rizika na konkrétní oděvy.'
+  image:
+    src: /images/workvigor/products/workvigor-men-pants-wmp1-1.webp
+    alt: 'Pánské pracovní kalhoty Workvigor pro všeobecný průmysl'
+
+guides_intro:
+  heading: 'Přizpůsobte oděv práci'
+  description: 'Tentýž katalog obsluhuje velmi odlišné profese. Tyto průvodce popisují priority OOP jednotlivých odvětví a kategorie Workvigor, které je řeší.'
+
+related_guides_title: 'Související průvodci odvětvími'
+
+guides:
+  - title: 'Všeobecný průmysl'
+    description: 'Fyzikální rizika, bezpečnost chemie, biologická expozice, ochrana dýchacích cest a soulad s předpisy OSHA pro běžnou průmyslovou práci.'
+    href: '/industries/general-industry'
+    icon: 'tabler:building-factory-2'
+  - title: 'Laboratoře a manipulace s materiálem'
+    description: 'Laboratorní pláště a rukavice proti chemickému postříkání, biologická bezpečnost, radiologická ochrana a mechanická rizika v laboratořích a skladech.'
+    href: '/industries/laboratories-material-handling'
+    icon: 'tabler:flask'
+  - title: 'Energetika'
+    description: 'Izolační rukavice, obleky proti obloukovému výboji a ohňovzdorné oděvy, které chrání pracovníky na vedení a elektrikáře před úrazem proudem, obloukovým výbojem a popáleninami.'
+    href: '/industries/electric-utility'
+    icon: 'tabler:bolt'
+  - title: 'Ropný a plynárenský průmysl'
+    description: 'Ohňovzdorné oděvy, vysoká viditelnost, chemická odolnost a antistatické oděvy pro vrtání, rafinaci a těžbu.'
+    href: '/industries/oil-gas'
+    icon: 'tabler:gas-station'
+
+cta:
+  title: 'Vaše odvětví zde není?'
+  subtitle: 'Katalog Workvigor obsluhuje stavebnictví, logistiku, zdravotnictví, gastronomii i řadu dalších oborů. Popište nám, co vaše týmy dělají, a nasměrujeme vás ke správným stylům.'
+  button: 'Promluvte si s naším týmem'

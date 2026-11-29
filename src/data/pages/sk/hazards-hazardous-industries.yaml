@@ -1,0 +1,51 @@
+hero:
+  tagline: 'Sprievodca nebezpečenstvami'
+  title: 'OOP pre nebezpečné odvetvia'
+  subtitle: 'Chemická výroba, ropa a plyn a energetika kombinujú viaceré nebezpečenstvá — náhly požiar, oblúkový výboj, chemickú expozíciu a mechanické poranenia. Program OOP ich musí pokrývať všetky naraz.'
+  image:
+    src: /images/workvigor/products/workvigor-men-hoodie-hi-vis-1.webp
+    alt: 'Workvigor mikina s vysokou viditeľnosťou odolná voči plameňu'
+
+sections:
+  - tagline: 'Nebezpečenstvo'
+    heading: 'Tam, kde sa nebezpečenstvá prekrývajú'
+    paragraphs:
+      - 'V nebezpečných odvetviach musí byť sortiment odevov odolných voči plameňu (FR) a osobných ochranných prostriedkov rozsiahly a prispôsobený tak, aby riešil viaceré riziká naraz — tepelné, chemické, elektrické a mechanické.'
+      - 'Správny program začína analýzou nebezpečenstiev podľa úloh: čoho sa pracovník dotýka, čo sa môže vznietiť, čo môže postriekať, čo môže udrieť. Každý odev a doplnok sa potom špecifikuje podľa tohto zoznamu.'
+    points:
+      - 'Chemická výroba — postriekanie chemikáliami, toxické výpary a požiarne riziká'
+      - 'Ropa a plyn — náhle požiare, chemická expozícia a mechanické riziká'
+      - 'Energetika — oblúkové výboje a popáleniny elektrickým prúdom'
+  - tagline: 'Ochrana'
+    heading: 'FR odevy ako základ'
+    paragraphs:
+      - 'Odevy odolné voči plameňu sú základom väčšiny programov v nebezpečných odvetviach. FR košele a nohavice chránia pred náhlym požiarom a oblúkovým výbojom; FR kombinézy poskytujú celotelovú ochranu do vysokorizikových prostredí; FR bundy a nohavice s náprsníkom rozširujú ochranu do extrémneho počasia.'
+      - 'Na odevný základ nadväzujú úlohou špecifické OOP, ktoré program dopĺňajú: chemický ochranný odev, rezu odolné rukavice a rukávy, respirátory, ochrana očí a tváre a ochrana sluchu.'
+    points:
+      - 'FR košele a nohavice — denná ochrana pred náhlym požiarom a oblúkovým výbojom'
+      - 'FR kombinézy — celotelová ochrana vo vysokorizikových prostrediach'
+      - 'FR vrchné odevy — bundy a nohavice s náprsníkom do extrémnych poveternostných podmienok'
+
+cards:
+  title: 'Úlohou špecifické vrstvy OOP'
+  subtitle: 'Doplnky, ktoré riešia nebezpečenstvá tam, kde samotné odevy nestačia.'
+  items:
+    - title: 'Chemický ochranný odev'
+      description: 'Kombinézy, rukavice a topánky certifikované proti konkrétnym používaným chemikáliám.'
+      icon: 'tabler:flask'
+    - title: 'Rezu odolné rukavice a rukávy'
+      description: 'Ochrana pred rezmi a odierkami pri manipulácii s ostrými predmetmi a strojmi.'
+      icon: 'tabler:hand-stop'
+    - title: 'Dýchacia, očná a sluchová ochrana'
+      description: 'Respirátory, okuliare, štíty na tvár, zátky a chrániče sluchu proti výparom, striekaniu, úlomkom a priemyselnému hluku.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'Viacrizikové FR pracovné odevy'
+  subtitle: 'Odevy odolné voči plameňu z katalógu Workvigor pre programy v nebezpečných odvetviach.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Budujete viacrizikový program OOP?'
+  subtitle: 'Pošlite nám analýzu nebezpečenstiev alebo rozsah prác a náš tím vám pomôže poskladať správnu kombináciu odevov a doplnkov.'
+  button: 'Kontaktujte náš tím'

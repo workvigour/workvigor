@@ -1,0 +1,51 @@
+hero:
+  tagline: 'Vaaraopas'
+  title: 'Suojaus liekkipalolta'
+  subtitle: 'Liekkipalo on yhtäkkinen, voimakas palo, jonka polttoaineena on leivissä oleva syttyvä aine. Se kestää vain sekunteja, mutta voi aiheuttaa vakavia palovammoja — liekinkestävät (FR) vaatteet ratkaisevat, onko tapahtuma selviytymisen arvoinen vai elämää muuttava.'
+  image:
+    src: /images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp
+    alt: 'Workvigorin liekinkestävät, erittäin näkyvät hihnatyöolahjukset liekkipalon suojaamiseksi'
+
+sections:
+  - tagline: 'Vaara'
+    heading: 'Mikä liekkipalo on'
+    paragraphs:
+      - 'Liekkipalo on ilman ja leivissä olevan syttyvän aineen — pölyn, syttyvän nesteen höyryn tai kaasun — seoksen yhtäkkinen syttyminen. Sitä luonnehtivat korkea lämpötila, lyhyt kesto ja nopeasti liikkuva liekinrintama.'
+      - 'Liekkipalot ovat merkittävä vaara öljy- ja kaasu-alalla, teollisuudessa ja kaikkialla, missä syttyviä materiaaleja esiintyy. Koska liekinrintama etenee nopeasti, selviytyminen riippuu usein siitä, mitä työntekijällä on yllään: liekinkestävät kankaat sammuvat itsestään eivätkä jatka palamista tulen ohitettua.'
+    points:
+      - 'Korkea lämpötila, lyhyt kesto, nopeasti liikkuva liekinrintama'
+      - 'Yleinen porauksessa, jalostuksessa, kemian prosessiteollisuudessa ja valmistusteollisuudessa'
+      - 'Liekinkestävät vaatteet sammuvat itsestään palamisen sijaan'
+  - tagline: 'Standardit'
+    heading: 'NFPA 2112 ja kerrospukeutuminen'
+    paragraphs:
+      - 'Valitse vaatteet, jotka täyttävät NFPA 2112 -standardin vaatimukset liekkipalojen uhkaamilla alueilla käytettävien liekinkestävien vaatteiden suoritusarvoista. Kerrospukeutuminen moninkertaistaa suojan: liekinkestävä pohjakerros liekinkestävien ulkoiluvaatteiden alla, uloimman kerroksen ollessa myös liekinkestävä, antaa käyttäjälle parhaat mahdollisuudet selvitä tapahtumasta.'
+    points:
+      - 'Valitse liekkipaloympäristöihin NFPA 2112 -sertifioitua vaatetus'
+      - 'Liekinkestävät pohjakerrokset lisäävät suojaa liekinkestävien ulkovaatteiden alla'
+      - 'Uloimman kerroksen on oltava liekinkestävä maksimaalisen suojan takaamiseksi'
+      - 'Liekinkestävät kasvonaamarit, huput, käsineet ja saappaat suojaavat päätä, kasvoja ja raajoja'
+
+cards:
+  title: 'Liekkipalovarustuksen kokoaminen'
+  subtitle: 'Suojaus on järjestelmä — jokainen kerros ratkaisee.'
+  items:
+    - title: 'Liekinkestävät vaatteet'
+      description: 'Haalarit, takit, housut ja paidat materiaaleista, jotka sammuvat itsestään liekin koskettaessa.'
+      icon: 'tabler:flame'
+    - title: 'Liekinkestävä kerrospukeutuminen'
+      description: 'Liekinkestävät pohjakerrokset liekinkestävien ulkoiluvaatteiden alla lisäävät lämmöneristystä ilman lisäpainoa.'
+      icon: 'tabler:stack-2'
+    - title: 'Pään ja kasvojen suojaus'
+      description: 'Liekinkestävät kasvonaamarit, kasvonsuojat ja huput suojaavat kasvoja ja päätä liekinrintamalta.'
+      icon: 'tabler:face-mask'
+
+related_products:
+  title: 'Liekinkestävät työvaatteet liekkipaloympäristöihin'
+  subtitle: 'Liekinkestävät haalarit, paidat, housut ja ulkoiluvaatteet Workvigorin valikoimasta.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Puketatteko työryhmän liekkipaloriskiin?'
+  subtitle: 'Kerro työmaasta, esiintyvistä polttoaineista ja tehtävistä — autamme sinua kokoamaan vaatimustenmukaisen liekinkestävän varustuksen pohjakerroksesta ulkoiluvaatteisiin.'
+  button: 'Puhu tiimimme kanssa'

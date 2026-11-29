@@ -1,0 +1,52 @@
+hero:
+  tagline: 'Sprievodca nebezpečenstvami'
+  title: 'Ochrana pred horľavým prachom'
+  subtitle: 'Jemné častice kovov, dreva, uhlia, plastov, cukru či múky sa rozptýlené vo vzduchu môžu vznietiť a vybuchnúť. Všade tam, kde sa vyskytuje horľavý prach, sú odevy odolné voči plameňu nevyhnutným OOP.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Workvigor henley odolný voči plameňu do prostredia s horľavým prachom'
+
+sections:
+  - tagline: 'Nebezpečenstvo'
+    heading: 'Prečo je prach výbušný'
+    paragraphs:
+      - 'Horľavý prach označuje jemné častice tuhých materiálov, ktoré sa za určitých podmienok môžu rozptýliť vo vzduchu, vznietiť a vybuchnúť. Tieto častice pochádzajú zo širokej škály materiálov — kovov, dreva, uhlia, plastov, dokonca aj potravín ako cukor a múka.'
+      - 'Výbuchy prachu sú extrémne nebezpečné: spôsobujú zranenia, úmrtia a veľké majetkové škody. Na prvom mieste sú technické opatrenia, no keď k udalosti dôjde, odev pracovníka je poslednou bariérou. Odev, ktorý sa vznieti alebo roztaví, premení okamžitú udalosť na ťažké popáleniny.'
+    points:
+      - 'Akýkoľvek jemne rozdrvený organický alebo kovový materiál môže živiť výbuch'
+      - 'Prvotný výbuch môže rozvíriť ďalší prach a spustiť sekundárne výbuchy'
+      - 'FR a AR odevy vzdorujú vznieteniu a samy hasnú'
+  - tagline: 'Ochrana'
+    heading: 'OOP do prostredia s horľavým prachom'
+    paragraphs:
+      - 'Tam, kde hrozí náhly požiar alebo výbuch horľavého prachu, potrebujú pracovníci odevy odolné voči plameňu (FR) z materiálov, ktoré vzdorujú vznieteniu a samy hasnú — typicky inherentne odolné alebo chemicky upravené tkaniny, napríklad zmesi s Nomexom alebo Kevlarom.'
+      - 'Tam, kde sa riziká oblúkového výboja a horľavého prachu prekrývajú — napríklad v energetike alebo spracovateľských závodoch — pridávajú odevy s ochranou proti oblúkovému výboju (AR), testované na zvládnutie oblúkového výboja, ďalšiu vrstvu ochrany pred zdrojom vznietenia, ktorý môže spustiť aj udalosť s prachom.'
+    points:
+      - 'FR odevy chránia pred tepelným nebezpečenstvom výbuchu prachu'
+      - 'AR odevy tam, kde sa prekrývajú riziká oblúkového výboja a prachu'
+      - 'Dýchacia a tvárová ochrana bráni vdychovaniu vzdušného prachu'
+      - 'FR rukavice, obuv a ochrana hlavy dopĺňajú výbavu'
+
+cards:
+  title: 'Ochrana pred prachom od hlavy po päty'
+  subtitle: 'Tepelná ochrana plus vylúčenie prachu.'
+  items:
+    - title: 'FR odevy'
+      description: 'Košele, nohavice a kombinézy z tkanín, ktoré samy hasnú, napríklad zo zmesí s Nomexom a Kevlarom.'
+      icon: 'tabler:flame'
+    - title: 'Dýchacia a tvárová ochrana'
+      description: 'Prachové masky a krytia tváre bránia vdychovaniu častíc horľavého prachu v oblastiach s vysokou koncentráciou.'
+      icon: 'tabler:face-mask'
+    - title: 'Ochrana hlavy, rúk a nôh'
+      description: 'Prilby, FR kapucne s ochrannými štítmi, FR rukavice a protišmykové topánky na riziká nad hlavou a pri manipulácii.'
+      icon: 'tabler:helmet'
+
+related_products:
+  title: 'FR pracovné odevy do prostredia s rizikom prachu'
+  subtitle: 'Odevy odolné voči plameňu z katalógu Workvigor pre spracovateľský priemysel, drevo, kovy a výrobu potravín.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Riadite riziko horľavého prachu?'
+  subtitle: 'Napíšte nám, s ktorými materiálmi váš tím pracuje, a pomôžeme vám špecifikovať FR odevy a doplnky do daného prostredia.'
+  button: 'Kontaktujte náš tím'

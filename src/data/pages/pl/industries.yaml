@@ -1,0 +1,36 @@
+hero:
+  tagline: 'Rozwiązania branżowe'
+  title: 'Odzież robocza według branży'
+  subtitle: 'Od hal przemysłu ogólnego, przez laboratoria i ekipy energetyczne, po tereny naftowe i gazownicze — każda branża stawia odzieży roboczej inne wymagania. Te przewodniki przyporządkowują zagrożenia do odpowiedniej odzieży.'
+  image:
+    src: /images/workvigor/products/workvigor-men-pants-wmp1-1.webp
+    alt: 'Męskie spodnie robocze marki Workvigor do przemysłu ogólnego'
+
+guides_intro:
+  heading: 'Dopasuj odzież do pracy'
+  description: 'Ten sam katalog obsługuje bardzo różne stanowiska. Te przewodniki opisują priorytety ŚOI w każdej branży oraz kategorie Workvigor, które na nie odpowiadają.'
+
+related_guides_title: 'Powiązane przewodniki branżowe'
+
+guides:
+  - title: 'Przemysł ogólny'
+    description: 'Zagrożenia fizyczne, bezpieczeństwo chemiczne, narażenie biologiczne, ochrona dróg oddechowych i zgodność z OSHA w codziennej pracy przemysłowej.'
+    href: '/industries/general-industry'
+    icon: 'tabler:building-factory-2'
+  - title: 'Laboratoria i obsługa ładunków'
+    description: 'Fartuchy i rękawice chroniące przed zachlapaniami chemicznymi, bezpieczeństwo biologiczne, ochrona radiologiczna i zagrożenia mechaniczne w laboratoriach i magazynach.'
+    href: '/industries/laboratories-material-handling'
+    icon: 'tabler:flask'
+  - title: 'Energetyka'
+    description: 'Rękawice elektroizolacyjne, zestawy chroniące przed łukiem elektrycznym i odzież FR, które chronią monterów linii i elektryków przed porażeniem prądem, łukiem i oparzeniami.'
+    href: '/industries/electric-utility'
+    icon: 'tabler:bolt'
+  - title: 'Branża naftowa i gazownicza'
+    description: 'Odzież FR, wysoka widoczność, odporność chemiczna i odzież antyelektrostatyczna do wierceń, rafinacji i produkcji.'
+    href: '/industries/oil-gas'
+    icon: 'tabler:gas-station'
+
+cta:
+  title: 'Nie widzisz swojej branży na liście?'
+  subtitle: 'Katalog Workvigor obsługuje budownictwo, logistykę, ochronę zdrowia, hotelarstwo i wiele innych branż. Opowiedz nam, czym zajmuje się Twoja ekipa, a wskażemy właściwe kroje.'
+  button: 'Porozmawiaj z naszym zespołem'

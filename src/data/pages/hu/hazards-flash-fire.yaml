@@ -1,0 +1,51 @@
+hero:
+  tagline: 'Útmutató a veszélyekhez'
+  title: 'Védelem villanótűz ellen'
+  subtitle: 'A villanótűz a szétoszlatott gyúlékony anyag táplálta hirtelen, heves tűz. Csak másodpercekig tart, de súlyos égési sérüléseket okozhat — a lángálló (FR) ruházat az, ami a túlélhető esemény és az életet megváltoztató sérülés közé áll.'
+  image:
+    src: /images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp
+    alt: 'Workvigor lángálló, nagy láthatóságú köténynadrág villanótűz elleni védelemhez'
+
+sections:
+  - tagline: 'A veszély'
+    heading: 'Mi a villanótűz'
+    paragraphs:
+      - 'A villanótűz a levegő és egy szétoszlatott gyúlékony anyag — por, gyúlékony folyadék gőze vagy gáz — keverékének hirtelen meggyulladása. Jellemzői a magas hőmérséklet, a rövid időtartam és a gyorsan mozgó lángfront.'
+      - 'A villanótűz jelentős veszélyt jelent a kőolaj- és földgáziparban, a gyártásban és minden olyan környezetben, ahol gyúlékony anyagok fordulnak elő. Mivel a lángfront gyorsan mozog, a túlélés gyakran a dolgozó ruházatától függ: az FR szövetek maguktól kialusznak, és nem égnek tovább, miután a tűz elvonult.'
+    points:
+      - 'Magas hőmérséklet, rövid időtartam, gyorsan mozgó lángfront'
+      - 'Gyakori a fúrásnál, finomításnál, vegyipari feldolgozásnál és a gyártásban'
+      - 'Az FR ruhadarabok maguktól kialusznak, ahelyett hogy tovább égnének'
+  - tagline: 'Normák'
+    heading: 'NFPA 2112 és a réteges öltözködés'
+    paragraphs:
+      - 'Válasszon olyan ruhadarabokat, amelyek megfelelnek az NFPA 2112 szabványnak — ez írja elő a villanótűz veszélyének kitett területeken használt FR ruhadarabok teljesítménykövetelményeit. A rétegezés többszörözi a védelmet: az FR felsőruházat alatti FR alapréteg — a legkülső réteg szintén lángálló voltával — a legjobb esélyt adja viselőjének arra, hogy sértetlenül megússza az eseményt.'
+    points:
+      - 'Villanótűz-veszélyes környezetben válasszon az NFPA 2112 szerint tanúsított ruhadarabokat'
+      - 'Az FR alaprétegek kiegészítő védelmet adnak az FR külső ruhadarabok alatt'
+      - 'A legkülső rétegnek is lángállónak kell lennie a maximális védelemhez'
+      - 'Az FR balaclavák, csuklyák, kesztyűk és csizmák védik a fejet, az arcot és a végtagokat'
+
+cards:
+  title: 'Villanótűz-felszerelés összeállítása'
+  subtitle: 'A védelem egy rendszer — minden réteg számít.'
+  items:
+    - title: 'Lángálló (FR) ruházat'
+      description: 'Lángnak kitett anyagokból készült, magától kialvó overálok, kabátok, nadrágok és ingek.'
+      icon: 'tabler:flame'
+    - title: 'Réteges FR öltözködés'
+      description: 'FR alaprétegek FR felsőruházat alatt megnövelt hőszigeteléshez, súly növelése nélkül.'
+      icon: 'tabler:stack-2'
+    - title: 'Fej- és arcvédelem'
+      description: 'FR balaclavák, arcvédők és csuklyák óvják az arcot és a fejet a lángfronttól.'
+      icon: 'tabler:face-mask'
+
+related_products:
+  title: 'Lángálló munkaruházat villanótűz-veszélyes környezetekhez'
+  subtitle: 'Lángálló overálok, ingek, nadrágok és felsőruházat a Workvigor katalógusából.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Villanótűz-veszélyre öltözteti a csapatot?'
+  subtitle: 'Mondja el a telephelyét, az ott jelen lévő tüzelőanyagokat és a végzett feladatokat — segítünk szabványoknak megfelelő FR felszerelést összeállítani az alaprétegtől a felsőruházatig.'
+  button: 'Beszéljen csapatunkkal'

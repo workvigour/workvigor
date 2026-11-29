@@ -1,0 +1,51 @@
+hero:
+  tagline: 'Útmutató a veszélyekhez'
+  title: 'EVE-k veszélyes iparágakhoz'
+  subtitle: 'A vegyipar, a kőolaj- és földgázipar, valamint a villamosenergia-ipar egyaránt több veszélyt egyesít — villanótűz, ívvillám, vegyi expozíció és mechanikai sérülés. Az EVE-programnak mindegyiket egyszerre kell lefednie.'
+  image:
+    src: /images/workvigor/products/workvigor-men-hoodie-hi-vis-1.webp
+    alt: 'Workvigor nagy láthatóságú, lángálló munkaruha kapucnis pulóver'
+
+sections:
+  - tagline: 'A veszély'
+    heading: 'Ahol a veszélyek átfedik egymást'
+    paragraphs:
+      - 'A veszélyes iparágakban a lángálló (FR) ruházat és az egyéni védőeszközök portfóliójának átfogónak kell lennie, és egyszerre kell megválaszolnia több kockázatot — a hőit, a vegyit, az elektromosat és a mechanikait.'
+      - 'A jó program feladatalapú veszélyelemzéssel kezdődik: mihez nyúl a dolgozó, mi gyulladhat meg, mi fröccsenhet, mi üthet el. Minden ruhadarabot és kiegészítőt ezután ezzel a listával szemben határoznak meg.'
+    points:
+      - 'Vegyipar — vegyszerfröccsenés, mérgező füstök és tűzveszély'
+      - 'Kőolaj- és földgázipar — villanótűz, vegyi expozíció és mechanikai veszélyek'
+      - 'Villamosenergia-ipar — ívvillámok és elektromos égési sérülések'
+  - tagline: 'A védelem'
+    heading: 'Az FR ruházat mint alap'
+    paragraphs:
+      - 'A lángálló ruházat a legtöbb veszélyes iparági program alapja. Az FR ingek és nadrágok villanótűz és ívvillám ellen védenek; az FR overálok teljes testvédelmet adnak magas kockázatú környezetekhez; az FR kabátok és köténynadrágok a védelmet a szélsőséges időjárásra is kiterjesztik.'
+      - 'A ruházati alapra épülve a feladatspecifikus EVE-k teszik teljessé a programot: vegyivédő ruházat, vágásálló kesztyűk és ujjvédők, légzésvédők, szem- és arcvédelem, valamint hallásvédelem.'
+    points:
+      - 'FR ingek és nadrágok — napi védelem villanótűz és ívvillám ellen'
+      - 'FR overálok — teljes testvédelem magas kockázatú környezetekben'
+      - 'FR felsőruházat — kabátok és köténynadrágok szélsőséges időjárási körülményekhez'
+
+cards:
+  title: 'Feladatspecifikus EVE-rétegek'
+  subtitle: 'Kiegészítők, amelyek azokra a veszélyekre reagálnak, amelyekre a ruhadarabok önmagukban nem.'
+  items:
+    - title: 'Vegyivédő ruházat'
+      description: 'A konkrétan használt vegyi anyagoknak ellenálló overálok, kesztyűk és csizmák.'
+      icon: 'tabler:flask'
+    - title: 'Vágásálló kesztyűk és ujjvédők'
+      description: 'Védelem vágások és horzsolások ellen éles tárgyak és gépek kezelésekor.'
+      icon: 'tabler:hand-stop'
+    - title: 'Légzésvédő, szem- és hallásvédelem'
+      description: 'Légzésvédők, védőszemüvegek, arcvédők, füldugók és fülvédők a füstök, fröccsenések, forgácsok és az ipari zaj ellen.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'Többveszélyes FR munkaruházat'
+  subtitle: 'Lángálló ruhadarabok a Workvigor katalógusából veszélyes iparági programokhoz.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Többveszélyes EVE-programot épít?'
+  subtitle: 'Ossza meg veszélyelemzését vagy a munka hatókörét, és csapatunk segít a megfelelő ruhadarab- és kiegészítő-kombináció összeállításában.'
+  button: 'Beszéljen csapatunkkal'

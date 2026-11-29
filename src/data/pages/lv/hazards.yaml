@@ -1,0 +1,48 @@
+hero:
+  tagline: 'Drošības programmas'
+  title: 'Darba vides bīstamību ceļveži'
+  subtitle: 'Praktiski ceļveži par bīstamībām, ar kurām jūsu komanda saskaras katru dienu — elektriskā loka sprādziens, pēkšņs liesmu uzliesmojums, degtspējīgi putekļi, ķīmiskās šļakatas, izkausēti metāli un zema redzamība — kā arī par darba apģērbu, kas palīdz pret tām aizsargāties.'
+  image:
+    src: /images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp
+    alt: 'Workvigor liesmu izturīgs augstas redzamības ūdensnecaurlaidīgs bikšu kombinezons ar priekšautu'
+
+guides_intro:
+  heading: 'Izprotiet bīstamību, pirms izvēlaties apģērbu'
+  description: 'Katra bīstamība izvirza atšķirīgas prasības audumam, konstrukcijai un redzamībai. Šie ceļveži izskaidro, kas notiek katra bīstamības notikuma laikā, kādi standarti attiecas uz katru no tām un kam pievērst uzmanību, izvēloties darba apģērbu savai komandai.'
+
+related_guides_title: 'Saistītie bīstamību ceļveži'
+
+guides:
+  - title: 'Elektriskā loka sprādziens'
+    description: 'Elektriskie sprādzieni rada ārkārtīgu karstumu, spilgtu gaismu un spiediena viļņu. Uzziniet, kā apģērbs ar loka reitingu (AR) un NFPA 70E IAL kategorijas aizsargā elektrotehnikas darbiniekus.'
+    href: '/hazards/arc-flash'
+    icon: 'tabler:bolt'
+  - title: 'Pēkšņs liesmu uzliesmojums'
+    description: 'Negaidīta, intensīva uguns no aizdegušās degvielas un gaisa maisījuma. Uzziniet, kāpēc NFPA 2112 liesmu izturīgi (FR) apģērbi ir neaizstājami naftas un gāzes, ķīmijas un ražošanas vidēs.'
+    href: '/hazards/flash-fire'
+    icon: 'tabler:flame'
+  - title: 'Degtspējīgi putekļi'
+    description: 'Smalkas metāla, koka, ogļu, plastmasas vai pārtikas daļiņas, izkaisītas gaisā, var aizdegties un eksplodēt. FR un ar loka reitingu (AR) apģērbs ir pēdējā aizsardzības līnija.'
+    href: '/hazards/combustible-dust'
+    icon: 'tabler:cloud-storm'
+  - title: 'Ķīmiskās šļakatas'
+    description: 'Korozīvas ķīmiskās vielas dažu sekunžu laikā izraisa smagus apdegumus un acu bojājumus. Ķīmiski izturīgi kombinezoni, priekšauti, cimdi un sejas aizsardzība aizsargā ādu un acis.'
+    href: '/hazards/chemical-splashes'
+    icon: 'tabler:flask'
+  - title: 'Izkausēti metāli'
+    description: 'Ārkārtīgas temperatūras, siltuma starojums, dzirksteles un sprādzienbīstamas reakcijas padara lietuvju darbu par vienu no visgrūtākajiem. Siltumizturīgs apģērbs un sejas aizsardzība ir izšķiroši svarīga.'
+    href: '/hazards/molten-metals'
+    icon: 'tabler:temperature'
+  - title: 'Augsta redzamība'
+    description: 'Darbiniekiem, kas atrodas tuvu satiksmei, mehānismiem un strādā vājā apgaismojumā, jābūt redzamiem. Uzziniet vairāk par augstas redzamības apģērba klasēm un to, kad nepieciešams katrs redzamības līmenis.'
+    href: '/hazards/high-visibility'
+    icon: 'tabler:eye'
+  - title: 'Bīstamās nozares'
+    description: 'FR un IAL izvēles pārskats ķīmiskajā ražošanā, naftas un gāzes jomā un elektroenerģētikā — tur, kur vairākas bīstamības bieži pārklājas.'
+    href: '/hazards/hazardous-industries'
+    icon: 'tabler:alert-triangle'
+
+cta:
+  title: 'Nezināt, kādai bīstamībai gatavojat apģērbu?'
+  subtitle: 'Pastāstiet mums par darba vietu un uzdevumiem, ko veic jūsu komanda. Mūsu komanda palīdzēs sasaistīt pareizos audumus, standartus un modeļus ar objektā esošajām bīstamībām.'
+  button: 'Sazinieties ar mūsu komandu'

@@ -1,0 +1,48 @@
+hero:
+  tagline: 'Saugos programos'
+  title: 'Vadovai apie pavojus darbo vietoje'
+  subtitle: 'Praktiniai vadovai apie pavojus, su kuriais jūsų komanda susiduria kiekvieną dieną — elektros lankas, žaibiškas gaisras, degiosios dulkės, cheminis aptaškymas, skysti metalai ir prastas matomumas — bei darbo apranga, padedanti nuo jų apsisaugoti.'
+  image:
+    src: /images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp
+    alt: 'Workvigor nedegūs didelio matomumo vandeniui atsparūs petiniai kombinezonai'
+
+guides_intro:
+  heading: 'Prieš rinkdamiesi drabužį, supraskite pavojų'
+  description: 'Kiekvienas pavojus audiniui, konstrukcijai ir matomumui kelia skirtingus reikalavimus. Šiuose vadovuose paaiškinama, kas vyksta per kiekvieną pavojingą įvykį, kokie standartai taikomi ir į ką atkreipti dėmesį, rengiant darbo aprangos specifikaciją savo komandai.'
+
+related_guides_title: 'Susiję pavojų vadovai'
+
+guides:
+  - title: 'Elektros lankas'
+    description: 'Elektros sprogimai išskiria itin aukštą temperatūrą, intensyvią šviesą ir slėgio bangą. Sužinokite, kaip nuo elektros lanko apsauganti (AR) apranga ir NFPA 70E AAP kategorijos saugo elektros darbų specialistus.'
+    href: '/hazards/arc-flash'
+    icon: 'tabler:bolt'
+  - title: 'Žaibiškas gaisras'
+    description: 'Staigi, intensyvi ugnis, kilusi užsidegus degios medžiagos ir oro mišiniui. Sužinokite, kodėl NFPA 2112 nedegūs (FR) drabužiai būtini naftos ir dujų, chemijos bei gamybos aplinkoje.'
+    href: '/hazards/flash-fire'
+    icon: 'tabler:flame'
+  - title: 'Degiosios dulkės'
+    description: 'Smulkios metalo, medienos, anglies, plastiko ar maisto dalelės, išsisklaidžiusios ore, gali užsidegti ir sprogti. FR ir AR apranga yra paskutinė gynybos linija.'
+    href: '/hazards/combustible-dust'
+    icon: 'tabler:cloud-storm'
+  - title: 'Cheminis aptaškymas'
+    description: 'Korozinės cheminės medžiagos per kelias sekundes sukelia sunkius nudegimus ir pažeidžia akis. Atsparūs chemikalams kombinezonai, prijuostės, pirštinės ir veido apsauga saugo odą ir akis.'
+    href: '/hazards/chemical-splashes'
+    icon: 'tabler:flask'
+  - title: 'Skysti metalai'
+    description: 'Itin aukšta temperatūra, spinduliuojama šiluma, kibirkštys ir sprogių reakcijų rizika daro liejyklos darbus vienais iš reikliausių. Atspari šilumai apranga ir veido apsauga yra gyvybiškai svarbi.'
+    href: '/hazards/molten-metals'
+    icon: 'tabler:temperature'
+  - title: 'Didelis matomumas'
+    description: 'Darbuotojai šalia transporto, technikos ir dirbantys prastai apšviestose sąlygomis turi būti matomi. Sužinokite apie didelio matomumo drabužių klases ir kada reikalingas kiekvienas matomumo lygis.'
+    href: '/hazards/high-visibility'
+    icon: 'tabler:eye'
+  - title: 'Pavojingos pramonės šakos'
+    description: 'FR ir AAP parinkimo apžvalga chemijos gamyboje, naftos ir dujų sektoriuje bei energetikoje — ten, kur keli pavojai dažnai persidengia.'
+    href: '/hazards/hazardous-industries'
+    icon: 'tabler:alert-triangle'
+
+cta:
+  title: 'Nežinote, nuo kurio pavojaus rengiate komandą?'
+  subtitle: 'Papasakokite apie darbo objektą ir užduotis, kurias atlieka jūsų komanda. Mūsų specialistai padės parinkti audinius, standartus ir modelius, atitinkančius objekte esančius pavojus.'
+  button: 'Susisiekite su mūsų komanda'

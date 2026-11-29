@@ -1,0 +1,48 @@
+hero:
+  tagline: 'Sikkerhetsprogrammer'
+  title: 'Veiledninger om farer på arbeidsplassen'
+  subtitle: 'Praktiske veiledninger om farene mannskapet ditt møter hver dag — lysbue, brannflate, antennelig støv, kjemikaliepes, smeltet metall og lav siktbarhet — og arbeidsklærne som bidrar til å beskytte mot dem.'
+  image:
+    src: /images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp
+    alt: 'Workvigor flammehemmende høysynlige vanntette selesbukser'
+
+guides_intro:
+  heading: 'Forstå faren før du velger plagg'
+  description: 'Hver fare stiller ulike krav til stoff, konstruksjon og synlighet. Disse veiledningene forklarer hva som skjer under hver farehendelse, hvilke standarder som gjelder, og hva du bør se etter når du spesifiserer arbeidsklær for teamet ditt.'
+
+related_guides_title: 'Relaterte fareveiledninger'
+
+guides:
+  - title: 'Lysbue'
+    description: 'Elektriske eksplosjoner gir ekstrem varme, sterkt lys og trykkbølge. Lær hvordan klær med lysbuerating (AR) og PPE-kategoriene i NFPA 70E beskytter elektrikere.'
+    href: '/hazards/arc-flash'
+    icon: 'tabler:bolt'
+  - title: 'Brannflate'
+    description: 'En plutselig, intens brann fra antent drivstoff-luft-blanding. Se hvorfor flammehemmende (FR) plagg i henhold til NFPA 2112 er uunnværlige i olje og gass, kjemisk industri og produksjonsmiljøer.'
+    href: '/hazards/flash-fire'
+    icon: 'tabler:flame'
+  - title: 'Antennelig støv'
+    description: 'Fine partikler av metall, treverk, kull, plast eller matvarer kan antenne og eksplodere når de virvles opp i luften. FR-klær og klær med lysbuerating er siste forsvarslinje.'
+    href: '/hazards/combustible-dust'
+    icon: 'tabler:cloud-storm'
+  - title: 'Kjemikaliepes'
+    description: 'Etsende kjemikalier forårsaker alvorlige brannskader og øyeskader på sekunder. Kjemikaliemotstandsdyktige heldrakter, forkler, hansker og ansiktsvern holder hud og øyne beskyttet.'
+    href: '/hazards/chemical-splashes'
+    icon: 'tabler:flask'
+  - title: 'Smeltet metall'
+    description: 'Ekstreme temperaturer, strålevarme, gnister og eksplosive reaksjoner gjør støpearbeid til noen av de mest krevende oppgavene. Varmebestandige klær og ansiktsvern er kritisk.'
+    href: '/hazards/molten-metals'
+    icon: 'tabler:temperature'
+  - title: 'Høy siktbarhet'
+    description: 'Arbeidere nær trafikk, maskiner og arbeid i svakt lys må ses. Forstå klassene for høysynlige plagg og når hvert synlighetsnivå er påkrevd.'
+    href: '/hazards/high-visibility'
+    icon: 'tabler:eye'
+  - title: 'Farlige industrier'
+    description: 'En oversikt over valg av FR-klær og personlig verneutstyr innen kjemisk produksjon, olje og gass og kraftforsyning — der flere farer ofte overlapper.'
+    href: '/hazards/hazardous-industries'
+    icon: 'tabler:alert-triangle'
+
+cta:
+  title: 'Usikker på hvilken fare du kler deg for?'
+  subtitle: 'Fortell oss om arbeidsstedet og oppgavene mannskapet ditt utfører. Teamet vårt hjelper deg med å matche riktige stoffer, standarder og modeller til farene på bakken.'
+  button: 'Snakk med teamet vårt'

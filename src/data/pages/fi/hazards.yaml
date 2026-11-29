@@ -1,0 +1,48 @@
+hero:
+  tagline: 'Turvaohjelmat'
+  title: 'Oppaat työpajan vaaroista'
+  subtitle: 'Käytännön oppaat vaaroista, joita työryhmäsi kohtaa päivittäin — valokaari, liekkipalo, syttyvä pöly, kemikaalien roiskeet, sulat metallit ja heikko näkyvyys — sekä työpuvut, jotka auttavat suojautumaan niiltä.'
+  image:
+    src: /images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp
+    alt: 'Workvigorin liekinkestävät, erittäin näkyvät ja vedenpitävät hihnatyöolahjukset'
+
+guides_intro:
+  heading: 'Ymmärrä vaara ennen vaatteen valintaa'
+  description: 'Jokainen vaara asettaa omat vaatimuksensa kankaalle, rakenteelle ja näkyvyydelle. Nämä oppaat selittävät, mitä kunkin vaaratapahtuman aikana tapahtuu, mitkä standardit ovat voimassa ja mihin kannattaa kiinnittää huomiota työvaatteita hankittaessa.'
+
+related_guides_title: 'Aiheeseen liittyvät vaaraoppaat'
+
+guides:
+  - title: 'Valokaari'
+    description: 'Sähköräjähdykset synnyttävät äärimmäistä kuumuutta, voimakasta valoa ja paineaallon. Lue, miten valokaariluokitukset (AR) saaneet vaatteet ja NFPA 70E:n suojaimien luokat suojaavat sähköalan työntekijöitä.'
+    href: '/hazards/arc-flash'
+    icon: 'tabler:bolt'
+  - title: 'Liekkipalo'
+    description: 'Yhtäkkinen, voimakas palo syttyneestä polttoaine-ilmaseoksesta. Katso, miksi NFPA 2112 -liekinkestävät (FR) vaatteet ovat välttämättömiä öljy- ja kaasu-, kemian- ja teollisuusympäristöissä.'
+    href: '/hazards/flash-fire'
+    icon: 'tabler:flame'
+  - title: 'Syttyvä pöly'
+    description: 'Metallin, puun, hiilen, muovin tai elintarvikkeiden hienot hiukkaset voivat syttyä ja räjähtää leijuessaan ilmassa. Liekinkestävät ja valokaariluokitellut vaatteet ovat viimeinen puolustuslinja.'
+    href: '/hazards/combustible-dust'
+    icon: 'tabler:cloud-storm'
+  - title: 'Kemikaalien roiskeet'
+    description: 'Syövyttävät kemikaalit aiheuttavat vakavia palovammoja ja silmävaurioita sekunneissa. Kemikaalienkestävät haalarit, esiliinat, käsineet ja kasvonsuojat pitävät ihon ja silmät suojattuina.'
+    href: '/hazards/chemical-splashes'
+    icon: 'tabler:flask'
+  - title: 'Sulat metallit'
+    description: 'Äärimmäiset lämpötilat, säteilylämpö, kipinät ja räjähtävät reaktiot tekevät valimotyöstä yhden vaativimmista. Lämpöä kestävät vaatteet ja kasvonsuojat ovat kriittisiä.'
+    href: '/hazards/molten-metals'
+    icon: 'tabler:temperature'
+  - title: 'Näkyvyys'
+    description: 'Liikenteen, koneiden ja heikossa valossa työskentelevät on nähtävä. Tutustu näkyvien vaatteiden luokkiin ja siihen, milloin kutakin näkyvyystasoa vaaditaan.'
+    href: '/hazards/high-visibility'
+    icon: 'tabler:eye'
+  - title: 'Vaaralliset teollisuudenalat'
+    description: 'Yleiskatsaus liekinkestävien vaatteiden ja suojainten valintaan kemian-, öljy- ja kaasu- ja sähköalan yrityksissä — joissa useat vaarat usein limittyvät.'
+    href: '/hazards/hazardous-industries'
+    icon: 'tabler:alert-triangle'
+
+cta:
+  title: 'Etkö ole varma, mihin vaaraan pukeudutte?'
+  subtitle: 'Kerro meille työmaasta ja työryhmäsi tehtävistä. Tiimimme auttaa sinua yhdistämään oikeat kankaat, standardit ja mallit työmaan vaaroihin.'
+  button: 'Puhu tiimimme kanssa'

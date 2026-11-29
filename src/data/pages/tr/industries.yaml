@@ -1,0 +1,36 @@
+hero:
+  tagline: 'Sektör Çözümleri'
+  title: 'Sektöre Göre İş Kıyafetleri'
+  subtitle: 'Genel sanayi zeminlerinden laboratuvarlara, elektrik dağıtım ekiplerinden petrol ve gaz sahalarına — her sektör iş kıyafetlerine farklı gereksinimler getirir. Bu rehberler tehlikeleri giysilerle eşleştirir.'
+  image:
+    src: /images/workvigor/products/workvigor-men-pants-wmp1-1.webp
+    alt: 'Genel sanayi için Workvigor erkek iş pantolonu'
+
+guides_intro:
+  heading: 'Giysiyi işle eşleştirin'
+  description: 'Aynı katalog birbirinden çok farklı işlere hizmet eder. Bu rehberler her sektörün KKD önceliklerini ve hangi Workvigor kategorilerinin bu ihtiyaçları karşıladığını anlatır.'
+
+related_guides_title: 'İlgili sektör rehberleri'
+
+guides:
+  - title: 'Genel Sanayi'
+    description: 'Günlük endüstriyel çalışma için fiziksel tehlikeler, kimyasal güvenlik, biyolojik maruziyet, solunum koruması ve OSHA uyumu.'
+    href: '/industries/general-industry'
+    icon: 'tabler:building-factory-2'
+  - title: 'Laboratuvarlar ve Malzeme Taşıma'
+    description: 'Laboratuvarlarda ve depolarda kimyasal sıçramalarına karşı önlükler ve eldivenler, biyolojik güvenlik, radyolojik koruma ve mekanik tehlikeler.'
+    href: '/industries/laboratories-material-handling'
+    icon: 'tabler:flask'
+  - title: 'Elektrik Dağıtım'
+    description: 'Hat işçilerini ve elektrikçileri çarpma, ark sıçraması ve yanıklardan koruyan yalıtımlı eldivenler, ark sıçraması giysileri ve FR kıyafetler.'
+    href: '/industries/electric-utility'
+    icon: 'tabler:bolt'
+  - title: 'Petrol ve Gaz'
+    description: 'Sondaj, rafineri ve üretim operasyonları için FR kıyafetler, yüksek görünürlük, kimyasal dayanım ve antistatik giysiler.'
+    href: '/industries/oil-gas'
+    icon: 'tabler:gas-station'
+
+cta:
+  title: 'Sektörünüz listede yok mu?'
+  subtitle: 'Workvigor kataloğu; inşaat, lojistik, sağlık, turizm ve daha birçok sektöre hizmet verir. Ekibinizin ne yaptığını bize anlatın, sizi doğru modellere yönlendirelim.'
+  button: 'Ekibimizle görüşün'

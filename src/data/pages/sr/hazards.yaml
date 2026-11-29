@@ -1,0 +1,48 @@
+hero:
+  tagline: 'Programi bezbednosti'
+  title: 'Vodiči za opasnosti na radu'
+  subtitle: 'Praktični vodiči kroz opasnosti kojima se vaša ekipa suočava svakog dana — električni luk, blesak plamena, zapaljiva prašina, prskanje hemikalijama, rastopljeni metali i slaba vidljivost — i radna odeća koja pomaže u zaštiti od njih.'
+  image:
+    src: /images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp
+    alt: 'Workvigor teško zapaljive vodootporne pantalone sa tregerima visoke vidljivosti'
+
+guides_intro:
+  heading: 'Razumejte opasnost pre nego što izaberete odevni predmet'
+  description: 'Svaka opasnost postavlja različite zahteve prema tkanini, konstrukciji i vidljivosti. Ovi vodiči objašnjavaju šta se dešava tokom svakog opasnog događaja, koji standardi se primenjuju i na šta obratiti pažnju pri specificiranju radne odeće za vaš tim.'
+
+related_guides_title: 'Povezani vodiči za opasnosti'
+
+guides:
+  - title: 'Električni luk'
+    description: 'Električne eksplozije stvaraju ekstremnu toplotu, intenzivnu svetlost i udarni talas. Saznajte kako odeća sa ocenom za luk (AR) i kategorije sredstava lične zaštite prema NFPA 70E štite elektro-radnike.'
+    href: '/hazards/arc-flash'
+    icon: 'tabler:bolt'
+  - title: 'Blesak plamena'
+    description: 'Nagao i intenzivan požar izazvan paljenjem smeše goriva i vazduha. Pogledajte zašto su teško zapaljivi (FR) odevni predmeti prema NFPA 2112 neophodni u naftnoj i gasnoj industriji, hemijskoj industriji i proizvodnji.'
+    href: '/hazards/flash-fire'
+    icon: 'tabler:flame'
+  - title: 'Zapaljiva prašina'
+    description: 'Sitne čestice metala, drveta, uglja, plastike ili hrane mogu se zapaliti i eksplodirati kada se rasprše u vazduhu. Teško zapaljiva i lukovno ocenjena odeća je poslednja linija odbrane.'
+    href: '/hazards/combustible-dust'
+    icon: 'tabler:cloud-storm'
+  - title: 'Prskanje hemikalijama'
+    description: 'Korozivne hemikalije u nekoliko sekundi izazivaju teške opekotine i oštećenja očiju. Kombinezoni, kecelje, rukavice i zaštita lica otporni na hemikalije štite kožu i oči.'
+    href: '/hazards/chemical-splashes'
+    icon: 'tabler:flask'
+  - title: 'Rastopljeni metali'
+    description: 'Ekstremne temperature, toplotno zračenje, varnice i eksplozivne reakcije čine rad u livaonici jednim od najzahtevnijih. Odeća otporna na toplotu i zaštita lica od su od ključnog značaja.'
+    href: '/hazards/molten-metals'
+    icon: 'tabler:temperature'
+  - title: 'Visoka vidljivost'
+    description: 'Radnici u blizini saobraćaja, mašina i radova pri slaboj svetlosti moraju biti uočljivi. Razumite klase odeće visoke vidljivosti i kada je koji nivo vidljivosti potreban.'
+    href: '/hazards/high-visibility'
+    icon: 'tabler:eye'
+  - title: 'Opasne industrije'
+    description: 'Pregled izbora FR odeće i sredstava lične zaštite u hemijskoj proizvodnji, naftnoj i gasnoj industriji i elektroenergetici — gde se više opasnosti često preklapa.'
+    href: '/hazards/hazardous-industries'
+    icon: 'tabler:alert-triangle'
+
+cta:
+  title: 'Niste sigurni za koju opasnost se oblačite?'
+  subtitle: 'Recite nam više o radilištu i zadacima koje vaša ekipa obavlja. Naš tim će vam pomoći da uskladite odgovarajuće tkanine, standarde i modele sa opasnostima na terenu.'
+  button: 'Razgovarajte sa našim timom'

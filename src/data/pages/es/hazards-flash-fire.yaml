@@ -1,0 +1,51 @@
+hero:
+  tagline: 'Guía de peligros'
+  title: 'Protección contra fuego repentino'
+  subtitle: 'Un fuego repentino es un incendio súbito e intenso alimentado por una sustancia inflamable dispersa. Dura segundos pero puede causar quemaduras graves — la ropa resistente a la llama (FR) es lo que marca la diferencia entre un evento sobrevivible y una lesión que cambia una vida.'
+  image:
+    src: /images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp
+    alt: 'Overoles de peto de alta visibilidad resistentes a la llama de Workvigor para protección contra fuego repentino'
+
+sections:
+  - tagline: 'El peligro'
+    heading: 'Qué es un fuego repentino'
+    paragraphs:
+      - 'Un fuego repentino es la ignición súbita de una mezcla de aire y una sustancia inflamable dispersa — polvo, vapor de líquido inflamable o gas. Se caracteriza por una temperatura alta, una corta duración y un frente de llama que avanza rápidamente.'
+      - 'Los fuegos repentinos son un peligro significativo en el petróleo y el gas, la manufactura y cualquier entorno donde haya materiales inflamables. Como el frente de llama avanza rápido, la supervivencia a menudo depende de lo que lleve puesto el trabajador: los tejidos FR se autoextinguen y no siguen ardiendo después de que pasa el fuego.'
+    points:
+      - 'Temperatura alta, corta duración, frente de llama de avance rápido'
+      - 'Común en perforación, refinación, procesos químicos y manufactura'
+      - 'Las prendas FR se autoextinguen en lugar de seguir ardiendo'
+  - tagline: 'Normas'
+    heading: 'NFPA 2112 y el vestirse en capas'
+    paragraphs:
+      - 'Busque prendas que cumplan con NFPA 2112, la norma que especifica los requisitos de desempeño para prendas FR utilizadas en zonas con riesgo de fuego repentino. Las capas multiplican la protección: una capa base FR bajo prendas exteriores FR, con la capa más externa también resistente a la llama, brinda al usuario la mejor probabilidad de salir caminando de un evento.'
+    points:
+      - 'Elija prendas certificadas según NFPA 2112 para entornos con fuego repentino'
+      - 'Las capas base FR añaden protección bajo las prendas exteriores FR'
+      - 'La capa más externa también debe ser resistente a la llama para máxima protección'
+      - 'Pasamontañas, capuchas, guantes y botas FR protegen la cabeza, el rostro y las extremidades'
+
+cards:
+  title: 'Cómo armar un kit contra fuego repentino'
+  subtitle: 'La protección es un sistema — cada capa importa.'
+  items:
+    - title: 'Ropa FR'
+      description: 'Overoles, chaquetas, pantalones y camisas fabricados con materiales que se autoextinguen al exponerse a la llama.'
+      icon: 'tabler:flame'
+    - title: 'Capas FR'
+      description: 'Capas base FR bajo prendas exteriores FR para mayor aislamiento térmico sin añadir peso.'
+      icon: 'tabler:stack-2'
+    - title: 'Protección de cabeza y rostro'
+      description: 'Pasamontañas FR, pantallas faciales y capuchas protegen el rostro y la cabeza del frente de llama.'
+      icon: 'tabler:face-mask'
+
+related_products:
+  title: 'Ropa de trabajo FR para entornos con fuego repentino'
+  subtitle: 'Overoles, camisas, pantalones y prendas exteriores resistentes a la llama del catálogo de Workvigor.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: '¿Está vistiendo a una cuadrilla para riesgo de fuego repentino?'
+  subtitle: 'Cuéntenos sobre su sitio, los combustibles presentes y las tareas realizadas — le ayudaremos a armar un kit FR conforme a las normas, desde la capa base hasta las prendas exteriores.'
+  button: 'Hable con nuestro equipo'

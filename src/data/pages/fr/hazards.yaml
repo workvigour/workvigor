@@ -1,0 +1,48 @@
+hero:
+  tagline: 'Programmes de sécurité'
+  title: 'Guides sur les dangers en milieu de travail'
+  subtitle: 'Des guides pratiques sur les dangers auxquels vos équipes sont confrontées chaque jour — arc électrique, feu éclair, poussières combustibles, éclaboussures chimiques, métaux en fusion et faible visibilité — et sur les vêtements de travail qui aident à s''en protéger.'
+  image:
+    src: /images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp
+    alt: 'Salopette imperméable haute visibilité Workvigor résistante aux flammes'
+
+guides_intro:
+  heading: 'Comprendre le danger avant de choisir le vêtement'
+  description: 'Chaque danger impose des exigences différentes en matière de tissu, de confection et de visibilité. Ces guides expliquent ce qui se passe lors de chaque événement dangereux, quelles normes s''appliquent et ce qu''il faut rechercher lors de la spécification des vêtements de travail de votre équipe.'
+
+related_guides_title: 'Guides des dangers associés'
+
+guides:
+  - title: 'Arc électrique'
+    description: 'Les explosions électriques produisent une chaleur extrême, une lumière intense et une onde de pression. Découvrez comment les vêtements à indice d''arc (AR) et les catégories d''EPI de la norme NFPA 70E protègent les électriciens.'
+    href: '/hazards/arc-flash'
+    icon: 'tabler:bolt'
+  - title: 'Feu éclair'
+    description: 'Un incendie soudain et intense issu de l''inflammation de mélanges air-combustible. Découvrez pourquoi les vêtements résistants aux flammes (FR) conformes à la norme NFPA 2112 sont essentiels dans les environnements pétroliers et gaziers, chimiques et manufacturiers.'
+    href: '/hazards/flash-fire'
+    icon: 'tabler:flame'
+  - title: 'Poussières combustibles'
+    description: 'Les fines particules de métal, de bois, de charbon, de plastique ou de produits alimentaires peuvent s''enflammer et exploser lorsqu''elles sont en suspension dans l''air. Les vêtements FR et à indice d''arc constituent la dernière ligne de défense.'
+    href: '/hazards/combustible-dust'
+    icon: 'tabler:cloud-storm'
+  - title: 'Éclaboussures chimiques'
+    description: 'Les produits chimiques corrosifs provoquent de graves brûlures et lésions oculaires en quelques secondes. Combinaisons, tabliers, gants et protections faciales résistants aux produits chimiques protègent la peau et les yeux.'
+    href: '/hazards/chemical-splashes'
+    icon: 'tabler:flask'
+  - title: 'Métaux en fusion'
+    description: 'Températures extrêmes, chaleur rayonnante, étincelles et réactions explosives font du travail en fonderie l''un des plus exigeants. Les vêtements résistants à la chaleur et les protections faciales y sont essentiels.'
+    href: '/hazards/molten-metals'
+    icon: 'tabler:temperature'
+  - title: 'Haute visibilité'
+    description: 'Les travailleurs évoluant près de la circulation, des machines et d''opérations en faible luminosité doivent être vus. Comprenez les classes de vêtements haute visibilité et les situations où chaque niveau de visibilité est requis.'
+    href: '/hazards/high-visibility'
+    icon: 'tabler:eye'
+  - title: 'Industries à risques'
+    description: 'Un aperçu de la sélection des vêtements FR et des EPI dans la chimie, le pétrole et le gaz et les services électriques — là où plusieurs dangers se chevauchent souvent.'
+    href: '/hazards/hazardous-industries'
+    icon: 'tabler:alert-triangle'
+
+cta:
+  title: 'Un doute sur le danger pour lequel vous vous équipez ?'
+  subtitle: 'Décrivez-nous votre site et les tâches effectuées par votre équipe. Nous vous aiderons à associer les bons tissus, les bonnes normes et les bons modèles aux dangers présents sur le terrain.'
+  button: 'Parlez à notre équipe'

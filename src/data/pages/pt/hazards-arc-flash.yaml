@@ -1,0 +1,54 @@
+hero:
+  tagline: 'Guia de Riscos'
+  title: 'Proteção contra Arco Elétrico'
+  subtitle: 'Um arco elétrico é uma explosão elétrica que liberta calor extremo, luz intensa e uma poderosa onda de pressão. A roupa com classificação de arco (AR) e resistente a chamas é a última linha de defesa para os trabalhadores elétricos.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Camisa henley de malha resistente a chamas Workvigor para proteção contra arco elétrico'
+
+sections:
+  - tagline: 'O risco'
+    heading: 'O que acontece durante um arco elétrico'
+    paragraphs:
+      - 'Um arco elétrico ocorre quando a corrente elétrica passa pelo ar entre condutores, ou de um condutor para o solo. Pode ser desencadeado por uma falha de equipamento, um contacto acidental ou outras anomalias num sistema elétrico.'
+      - 'O evento resultante produz calor extremo, luz intensa e uma onda de pressão — capaz de causar queimaduras graves e outras lesões numa fração de segundo. A roupa não resistente a chamas pode inflamar-se e derreter sobre a pele, transformando a própria peça num perigo.'
+    points:
+      - 'O calor extremo e a energia do arco causam queimaduras antes de o trabalhador poder reagir'
+      - 'Os sintéticos comuns podem derreter, gotear e agravar as queimaduras'
+      - 'As peças com classificação de arco não se inflamam e ajudam a limitar a gravidade das queimaduras'
+  - tagline: 'Normas'
+    heading: 'Categorias de EPI segundo a NFPA 70E'
+    paragraphs:
+      - 'A norma NFPA 70E classifica os EPI pelo índice de arco — a energia incidente máxima (cal/cm²) que uma peça pode suportar antes do início de uma queimadura de segundo grau.'
+    points:
+      - 'Categoria 1 — índice de arco mínimo de 4 cal/cm²: camisa e calças com classificação de arco, viseira facial com classificação de arco'
+      - 'Categoria 2 — índice de arco mínimo de 8 cal/cm²: camisa de manga comprida e calças com classificação de arco, viseira facial ou capuz com classificação de arco'
+      - 'Categoria 3 — índice de arco mínimo de 25 cal/cm²: fato com classificação de arco, capuz, luvas e vestuário de proteção adicional conforme necessário'
+      - 'Categoria 4 — índice de arco mínimo de 40 cal/cm²: fato completo com classificação de arco, capuz, luvas e restante vestuário de proteção'
+
+cards:
+  title: 'EPI essencial contra arco elétrico'
+  subtitle: 'Um kit completo contra arco elétrico protege todo o corpo, não apenas o tronco.'
+  items:
+    - title: 'Vestuário com classificação de arco'
+      description: 'Camisas, calças, macacões e fatos fabricados em materiais resistentes a chamas, com índice para suportar a energia do arco sem inflamar.'
+      icon: 'tabler:shirt'
+    - title: 'Proteção facial e da cabeça'
+      description: 'Uma viseira facial ou capuz com classificação de arco protege o rosto e os olhos da luz intensa e do calor do arco.'
+      icon: 'tabler:face-mask'
+    - title: 'Proteção das mãos'
+      description: 'Luvas isolantes de borracha com protetores de couro protegem contra o choque elétrico e as queimaduras.'
+      icon: 'tabler:hand-stop'
+    - title: 'Proteção dos pés e da audição'
+      description: 'O calçado de couro protege contra os riscos elétricos e as queimaduras; os tampões ou abafadores auriculares protegem contra o ruído da explosão.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'Vestuário de trabalho FR para ambientes com risco de arco elétrico'
+  subtitle: 'Camisas, henleys, calças e vestuário exterior resistentes a chamas do catálogo Workvigor.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'A especificar vestuário de trabalho com classificação de arco para a sua equipa?'
+  subtitle: 'Partilhe a sua análise de energia incidente ou o âmbito do trabalho e nós ajudaremos a corresponder tecidos, índices de arco e modelos à tarefa.'
+  button: 'Fale com a nossa equipa'

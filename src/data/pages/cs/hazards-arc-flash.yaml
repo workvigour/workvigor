@@ -1,0 +1,54 @@
+hero:
+  tagline: 'Průvodce riziky'
+  title: 'Ochrana před obloukovým výbojem'
+  subtitle: 'Obloukový výboj je elektrický výbuch, který uvolňuje extrémní teplo, intenzivní světlo a mohutnou tlakovou vlnu. Oděvy s ochranou proti obloukovému výboji (AR) a ohňovzdorné oděvy jsou pro elektrotechniky poslední linií obrany.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Ohňovzdorný pletený svetr henley Workvigor s ochranou před obloukovým výbojem'
+
+sections:
+  - tagline: 'Riziko'
+    heading: 'Co se děje při obloukovém výboji'
+    paragraphs:
+      - 'K obloukovému výboji dochází, když elektrický proud prochází vzduchem mezi vodiči nebo z vodiče do země. Vyvolat jej může závada zařízení, náhodný kontakt nebo jiné poruchy elektrického systému.'
+      - 'Výsledná událost produkuje extrémní teplo, intenzivní světlo a tlakovou vlnu — schopnou způsobit těžké popáleniny a další zranění během zlomku sekundy. Oděv bez ohňovzdorných vlastností se může vznítit a roztavit na kůži, čímž se sám stává rizikem.'
+    points:
+      - 'Extrémní teplo a energie oblouku způsobí popáleniny dříve, než stačí pracovník zareagovat'
+      - 'Běžné syntetické materiály se mohou roztavit, odkapávat a zhoršit popáleniny'
+      - 'Obloukově odolné oděvy se nevznítí a pomáhají omezit závažnost popálenin'
+  - tagline: 'Normy'
+    heading: 'Kategorie OOP podle NFPA 70E'
+    paragraphs:
+      - 'Norma NFPA 70E rozděluje OOP podle odolnosti vůči obloukovému výboji — maximální hustoty dopadající energie (cal/cm²), kterou oděv snese bez vzniku popáleniny druhého stupně.'
+    points:
+      - 'Kategorie 1 — minimální ochrana proti oblouku 4 cal/cm²: obloukově odolná košile a kalhoty, obloukově odolný štít na obličej'
+      - 'Kategorie 2 — minimální ochrana proti oblouku 8 cal/cm²: obloukově odolná košile s dlouhým rukávem a kalhoty, štít na obličej nebo obloukově odolná kapuce'
+      - 'Kategorie 3 — minimální ochrana proti oblouku 25 cal/cm²: obloukově odolný oblek, kapuce, rukavice a další ochranný oděv dle potřeby'
+      - 'Kategorie 4 — minimální ochrana proti oblouku 40 cal/cm²: kompletní obloukově odolný oblek, kapuce, rukavice a další ochranný oděv'
+
+cards:
+  title: 'Základní OOP proti obloukovému výboji'
+  subtitle: 'Kompletní sada ochrany před obloukovým výbojem chrání celé tělo, ne jen trup.'
+  items:
+    - title: 'Obloukově odolné oděvy'
+      description: 'Košile, kalhoty, overaly a obleky z ohňovzdorných materiálů, které odolají energii oblouku bez vznícení.'
+      icon: 'tabler:shirt'
+    - title: 'Ochrana obličeje a hlavy'
+      description: 'Obloukově odolný štít nebo kapuce chrání obličej a oči před intenzivním světlem a teplem oblouku.'
+      icon: 'tabler:face-mask'
+    - title: 'Ochrana rukou'
+      description: 'Gumové izolační rukavice s koženými kryty chrání před úrazem elektrickým proudem a popáleninami.'
+      icon: 'tabler:hand-stop'
+    - title: 'Ochrana nohou a sluchu'
+      description: 'Kožená obuv chrání před elektrickými riziky a popáleninami; špunty do uší nebo chrániče sluchu chrání před hlukem výbuchu.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'Ohňovzdorné pracovní oděvy do prostředí s rizikem obloukového výboje'
+  subtitle: 'Ohňovzdorné košile, henley, kalhoty a svrchní oděvy z katalogu Workvigor.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Specifikujete obloukově odolné pracovní oděvy pro svůj tým?'
+  subtitle: 'Sdělte nám analýzu dopadající energie nebo rozsah prací a pomůžeme vám sladit materiály, hodnoty ochrany proti oblouku a styly s daným úkolem.'
+  button: 'Promluvte si s naším týmem'

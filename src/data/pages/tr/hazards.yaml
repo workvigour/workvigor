@@ -1,0 +1,48 @@
+hero:
+  tagline: 'Güvenlik Programları'
+  title: 'İş Yeri Tehlike Rehberleri'
+  subtitle: 'Ekiplerinizin her gün karşılaştığı tehlikelere — ark sıçraması, flaş yangın, yanıcı toz, kimyasal sıçramaları, erimiş metaller ve düşük görünürlüğe — ve bunlara karşı koruyan iş kıyafetlerine ilişkin pratik rehberler.'
+  image:
+    src: /images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp
+    alt: 'Workvigor alev geciktirici, yüksek görünürlüklü, su geçirmez salopet tulum'
+
+guides_intro:
+  heading: 'Giysiyi seçmeden önce tehlikeyi anlayın'
+  description: 'Her tehlike, kumaş, dikim ve görünürlük açısından farklı gereksinimler ortaya koyar. Bu rehberler, her tehlike olayı sırasında ne olduğunu, hangi standartların geçerli olduğunu ve ekibiniz için iş kıyafeti belirlenirken nelere dikkat edilmesi gerektiğini açıklar.'
+
+related_guides_title: 'İlgili tehlike rehberleri'
+
+guides:
+  - title: 'Ark Sıçraması'
+    description: 'Elektrik patlamaları aşırı ısı, yoğun ışık ve güçlü bir basınç dalgası üretir. Ark dereceli (AR) giysilerin ve NFPA 70E KKD kategorilerinin elektrik işçilerini nasıl koruduğunu öğrenin.'
+    href: '/hazards/arc-flash'
+    icon: 'tabler:bolt'
+  - title: 'Flaş Yangın'
+    description: 'Tutuşmuş yakıt-hava karışımlarının beslediği ani ve yoğun bir yangın. NFPA 2112 alev geciktirici (FR) giysilerin petrol ve gaz, kimya ve imalat ortamlarında neden vazgeçilmez olduğunu görün.'
+    href: '/hazards/flash-fire'
+    icon: 'tabler:flame'
+  - title: 'Yanıcı Toz'
+    description: 'Metal, ahşap, kömür, plastik veya gıdadan oluşan ince partiküller havaya yayıldığında tutuşup patlayabilir. FR ve ark dereceli giysiler son savunma hattıdır.'
+    href: '/hazards/combustible-dust'
+    icon: 'tabler:cloud-storm'
+  - title: 'Kimyasal Sıçramaları'
+    description: 'Aşındırıcı kimyasallar saniyeler içinde ciddi yanıklara ve göz hasarına yol açar. Kimyasala dayanıklı tulumlar, önlükler, eldivenler ve yüz koruması cildi ve gözleri korur.'
+    href: '/hazards/chemical-splashes'
+    icon: 'tabler:flask'
+  - title: 'Erimiş Metaller'
+    description: 'Aşırı sıcaklıklar, radyan ısı, kıvılcımlar ve patlayıcı tepkimeler döküm işlerini en zorlu işlerden biri yapar. Isıya dayanıklı giysiler ve yüz koruması hayati önem taşır.'
+    href: '/hazards/molten-metals'
+    icon: 'tabler:temperature'
+  - title: 'Yüksek Görünürlük'
+    description: 'Trafik, makineler ve düşük ışıklı operasyonlar yakınında çalışanların görülmesi gerekir. Yüksek görünürlüklü giysi sınıflarını ve her görünürlük düzeyinin ne zaman gerekli olduğunu anlayın.'
+    href: '/hazards/high-visibility'
+    icon: 'tabler:eye'
+  - title: 'Tehlikeli Sektörler'
+    description: 'Kimya imalatı, petrol ve gaz ile elektrik dağıtım sektörlerinde — birden fazla tehlikenin çoğu zaman iç içe geçtiği alanlarda — FR ve KKD seçimine genel bir bakış.'
+    href: '/hazards/hazardous-industries'
+    icon: 'tabler:alert-triangle'
+
+cta:
+  title: 'Hangi tehlikeye göre giydireceğinizden emin değil misiniz?'
+  subtitle: 'İş alanınızı ve ekibinizin gerçekleştirdiği görevleri bize anlatın. Ekibimiz, kumaşları, standartları ve modelleri sahada karşılaştığınız tehlikelerle eşleştirmenize yardımcı olacaktır.'
+  button: 'Ekibimizle görüşün'

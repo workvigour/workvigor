@@ -1,0 +1,36 @@
+hero:
+  tagline: 'Bransjeløsninger'
+  title: 'Arbeidsklær etter bransje'
+  subtitle: 'Fra gulv i generell industri til laboratorier, kraftlinjemannskap og olje- og gassanlegg — hver bransje stiller ulike krav til arbeidsklærne. Disse veiledningene kobler farene til plaggene.'
+  image:
+    src: /images/workvigor/products/workvigor-men-pants-wmp1-1.webp
+    alt: 'Workvigor herrebukser i arbeidstøy for generell industri'
+
+guides_intro:
+  heading: 'Match plagget til jobben'
+  description: 'Den samme katalogen betjener svært ulike jobber. Disse veiledningene beskriver verneutstyrprioritetene i hver bransje og hvilke Workvigor-kategorier som oppfyller dem.'
+
+related_guides_title: 'Relaterte bransjeveiledninger'
+
+guides:
+  - title: 'Generell industri'
+    description: 'Fysiske farer, kjemikalie sikkerhet, biologisk eksponering, åndedrettsvern og OSHA-etterlevelse for hverdagslig industriarbeid.'
+    href: '/industries/general-industry'
+    icon: 'tabler:building-factory-2'
+  - title: 'Laboratorier & Materialhåndtering'
+    description: 'Labfrakker og hansker mot kjemikaliepes, biologisk sikkerhet, radiologisk beskyttelse og mekaniske farer i laboratorier og lagre.'
+    href: '/industries/laboratories-material-handling'
+    icon: 'tabler:flask'
+  - title: 'Kraftforsyning'
+    description: 'Isolerende hansker, lysbuedrakter og FR-klær som beskytter linje- og elektrikermannskap mot støt, lysbue og brannskader.'
+    href: '/industries/electric-utility'
+    icon: 'tabler:bolt'
+  - title: 'Olje & Gass'
+    description: 'FR-klær, høy siktbarhet, kjemikaliemotstand og antistatiske plagg til boring, raffinering og produksjonsoperasjoner.'
+    href: '/industries/oil-gas'
+    icon: 'tabler:gas-station'
+
+cta:
+  title: 'Står ikke din bransje på listen?'
+  subtitle: 'Workvigor-katalogen betjener bygg og anlegg, logistikk, helse, hotell og næringsliv og mange andre fag. Fortell oss hva mannskapet ditt gjør, så peker vi deg mot riktige modeller.'
+  button: 'Snakk med teamet vårt'

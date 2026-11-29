@@ -1,0 +1,36 @@
+hero:
+  tagline: 'Brancheløsninger'
+  title: 'Arbejdstøj efter branche'
+  subtitle: 'Fra produktionsgulve i generel industri til laboratorier, hold i elforsyningen og olie- og gasanlæg — hver branche stiller forskellige krav til arbejdstøjet. Disse guider kobler farerne til tøjet.'
+  image:
+    src: /images/workvigor/products/workvigor-men-pants-wmp1-1.webp
+    alt: 'Workvigor arbejdsbukser til herrer til generel industri'
+
+guides_intro:
+  heading: 'Match plagget til jobbet'
+  description: 'Det samme katalog betjener vidt forskellige jobs. Disse guider beskriver hver branches prioriteringer for personlige værnemidler, og hvilke Workvigor-kategorier der opfylder dem.'
+
+related_guides_title: 'Relaterede brancheguider'
+
+guides:
+  - title: 'Generel industri'
+    description: 'Fysiske farer, kemikalisikkerhed, biologisk eksponering, åndedrætsbeskyttelse og OSHA-overholdelse til hverdagens industrielle arbejde.'
+    href: '/industries/general-industry'
+    icon: 'tabler:building-factory-2'
+  - title: 'Laboratorier & materialehåndtering'
+    description: 'Laborkittler og handsker mod kemikaliestænk, biologisk sikkerhed, radiologisk beskyttelse og mekaniske farer i laboratorier og lagre.'
+    href: '/industries/laboratories-material-handling'
+    icon: 'tabler:flask'
+  - title: 'Elforsyning'
+    description: 'Isolerende handsker, lysbuedragter og FR-tøj, der beskytter linjemontører og elektrikere mod stød, lysbue og forbrændinger.'
+    href: '/industries/electric-utility'
+    icon: 'tabler:bolt'
+  - title: 'Olie & Gas'
+    description: 'FR-tøj, høj synlighed, kemikaliebestandighed og antistatiske plagg til boring, raffinering og produktion.'
+    href: '/industries/oil-gas'
+    icon: 'tabler:gas-station'
+
+cta:
+  title: 'Er din branche ikke på listen?'
+  subtitle: 'Workvigor-kataloget betjener bygge og anlæg, logistik, sundhedsvæsen, hotel- og restaurationsbranchen og mange andre fag. Fortæl os, hvad dit hold laver, så viser vi dig de rigtige modeller.'
+  button: 'Tal med vores team'

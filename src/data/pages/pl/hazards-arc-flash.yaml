@@ -1,0 +1,54 @@
+hero:
+  tagline: 'Przewodnik po zagrożeniu'
+  title: 'Ochrona przed łukiem elektrycznym'
+  subtitle: 'Łuk elektryczny to wybuch elektryczny uwalniający ekstremalne ciepło, intensywne światło i potężną falę uderzeniową. Odzież o określonym wskaźniku łukowym (AR) i odzież ognioodporna to ostatnia linia obrony dla pracowników elektryków.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Ognioodporna dzianinowa koszula henley marki Workvigor do ochrony przed łukiem elektrycznym'
+
+sections:
+  - tagline: 'Zagrożenie'
+    heading: 'Co dzieje się podczas łuku elektrycznego'
+    paragraphs:
+      - 'Do łuku elektrycznego dochodzi, gdy prąd elektryczny przepływa przez powietrze między przewodami lub od przewodu do ziemi. Może go wywołać awaria urządzenia, przypadkowy kontakt lub inne usterki w instalacji elektrycznej.'
+      - 'Samo zdarzenie wytwarza ekstremalne ciepło, intensywne światło i falę ciśnieniową — zdolną w ułamku sekundy spowodować ciężkie oparzenia i inne urazy. Odzież nieodporna na płomień może się zapalić i stopić na skórze, sama stając się zagrożeniem.'
+    points:
+      - 'Ekstremalne ciepło i energia łuku powodują oparzenia, zanim pracownik zdąży zareagować'
+      - 'Codzienne tkaniny syntetyczne mogą się topić, kapać i pogłębiać urazy oparzeniowe'
+      - 'Odzież o określonym wskaźniku łukowym nie zapala się i pomaga ograniczyć ciężkość oparzeń'
+  - tagline: 'Normy'
+    heading: 'Kategorie ŚOI wg NFPA 70E'
+    paragraphs:
+      - 'Norma NFPA 70E klasyfikuje ŚOI według wskaźnika ochrony łukowej — maksymalnej energii incydentalnej (cal/cm²), jaką wyrób może wytrzymać bez wystąpienia oparzenia drugiego stopnia.'
+    points:
+      - 'Kategoria 1 — minimalny wskaźnik łukowy 4 cal/cm²: koszula i spodnie o wskaźniku łukowym, przyłbica o wskaźniku łukowym'
+      - 'Kategoria 2 — minimalny wskaźnik łukowy 8 cal/cm²: koszula z długim rękawem i spodnie o wskaźniku łukowym, przyłbica lub kaptur o wskaźniku łukowym'
+      - 'Kategoria 3 — minimalny wskaźnik łukowy 25 cal/cm²: kombinezon o wskaźniku łukowym, kaptur, rękawice i dodatkowa odzież ochronna w razie potrzeby'
+      - 'Kategoria 4 — minimalny wskaźnik łukowy 40 cal/cm²: pełny kombinezon o wskaźniku łukowym, kaptur, rękawice i pozostała odzież ochronna'
+
+cards:
+  title: 'Niezbędne ŚOI na wypadek łuku elektrycznego'
+  subtitle: 'Kompletny zestaw ochronny na łuk elektryczny chroni całe ciało, nie tylko tułów.'
+  items:
+    - title: 'Odzież o wskaźniku łukowym'
+      description: 'Koszule, spodnie, kombinezony i zestawy wykonane z materiałów ognioodpornych, o określonym wskaźniku wytrzymałości na energię łuku bez zapłonu.'
+      icon: 'tabler:shirt'
+    - title: 'Ochrona twarzy i głowy'
+      description: 'Przyłbica lub kaptur o wskaźniku łukowym osłania twarz i oczy przed intensywnym światłem i ciepłem łuku.'
+      icon: 'tabler:face-mask'
+    - title: 'Ochrona rąk'
+      description: 'Elektroizolacyjne rękawice gumowe ze skórzanymi nakładkami chronią przed porażeniem prądem i oparzeniami.'
+      icon: 'tabler:hand-stop'
+    - title: 'Ochrona stóp i słuchu'
+      description: 'Obuwie skórzane chroni przed zagrożeniami elektrycznymi i oparzeniami; zatyczki lub nauszniki chronią przed hałasem wybuchu.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'Odzież robocza FR do środowisk z ryzykiem łuku elektrycznego'
+  subtitle: 'Ognioodporne koszule, henley, spodnie i odzież wierzchnia z katalogu Workvigor.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Dobierasz swojej ekipie odzież o wskaźniku łukowym?'
+  subtitle: 'Prześlij nam analizę energii incydentalnej lub zakres prac, a pomożemy dobrać tkaniny, wskaźniki łukowe i kroje do zadania.'
+  button: 'Porozmawiaj z naszym zespołem'

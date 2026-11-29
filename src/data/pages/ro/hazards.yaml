@@ -1,0 +1,48 @@
+hero:
+  tagline: 'Programe de siguranță'
+  title: 'Ghiduri privind riscurile la locul de muncă'
+  subtitle: 'Ghiduri practice despre riscurile cu care echipa dumneavoastră se confruntă în fiecare zi — arc electric, incendiu fulger, praf combustibil, stropi chimici, metale topite și vizibilitate scăzută — și despre îmbrăcămintea de lucru care ajută la protecția împotriva lor.'
+  image:
+    src: /images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp
+    alt: 'Salopetă cu pieptar impermeabilă, rezistentă la flacără și de vizibilitate ridicată Workvigor'
+
+guides_intro:
+  heading: 'Înțelegeți riscul înainte de a alege articolul de îmbrăcăminte'
+  description: 'Fiecare risc impune cerințe diferite privind țesătura, construcția și vizibilitatea. Aceste ghiduri explică ce se întâmplă în timpul fiecărui eveniment periculos, ce standarde se aplică și la ce trebuie să fiți atenți atunci când specificați îmbrăcămintea de lucru pentru echipa dumneavoastră.'
+
+related_guides_title: 'Ghiduri conexe privind riscurile'
+
+guides:
+  - title: 'Arc electric'
+    description: 'Exploziile electrice produc căldură extremă, lumină intensă și o undă de presiune puternică. Aflați cum protejează îmbrăcămintea cu clasă de protecție la arc (AR) și categoriile de echipament individual de protecție NFPA 70E lucrătorii electricieni.'
+    href: '/hazards/arc-flash'
+    icon: 'tabler:bolt'
+  - title: 'Incendiu fulger'
+    description: 'Un incendiu brusc și intens, cauzat de aprinderea amestecurilor de combustibil și aer. Aflați de ce articolele de îmbrăcăminte rezistente la flacără, conforme NFPA 2112, sunt esențiale în mediile petroliere și de gaze, chimice și de producție.'
+    href: '/hazards/flash-fire'
+    icon: 'tabler:flame'
+  - title: 'Praf combustibil'
+    description: 'Particulele fine de metal, lemn, cărbune, plastic sau produse alimentare se pot aprinde și pot exploda atunci când sunt dispersate în aer. Îmbrăcămintea FR și cea cu clasă de protecție la arc sunt ultima linie de apărare.'
+    href: '/hazards/combustible-dust'
+    icon: 'tabler:cloud-storm'
+  - title: 'Stropi chimici'
+    description: 'Substanțele chimice corozive provoacă arsuri grave și leziuni oculare în câteva secunde. Salopetele rezistente la substanțe chimice, șorțurile, mănușile și protecția feții mențin pielea și ochii protejați.'
+    href: '/hazards/chemical-splashes'
+    icon: 'tabler:flask'
+  - title: 'Metale topite'
+    description: 'Temperaturile extreme, căldura radiantă, scânteile și reacțiile explozive fac din lucrul în turnătorie unul dintre cele mai solicitante. Îmbrăcămintea rezistentă la căldură și protecția feții sunt esențiale.'
+    href: '/hazards/molten-metals'
+    icon: 'tabler:temperature'
+  - title: 'Vizibilitate ridicată'
+    description: 'Lucrătorii din apropierea traficului, a utilajelor și a operațiunilor în condiții de lumină scăzută trebuie să fie observați cu ușurință. Înțelegeți clasele articolelor de îmbrăcăminte de vizibilitate ridicată și situațiile în care este necesar fiecare nivel de vizibilitate.'
+    href: '/hazards/high-visibility'
+    icon: 'tabler:eye'
+  - title: 'Industrii periculoase'
+    description: 'O prezentare generală a selecției de îmbrăcăminte FR și de echipament individual de protecție în producția chimică, în petrol și gaze și în utilitățile electrice — acolo unde mai multe riscuri se suprapun adesea.'
+    href: '/hazards/hazardous-industries'
+    icon: 'tabler:alert-triangle'
+
+cta:
+  title: 'Nu știți pentru ce risc vă echipați?'
+  subtitle: 'Spuneți-ne cum este amplasamentul și ce sarcini îndeplinește echipa dumneavoastră. Echipa noastră vă va ajuta să potriviți țesăturile, standardele și modelele potrivite cu riscurile de pe teren.'
+  button: 'Vorbiți cu echipa noastră'

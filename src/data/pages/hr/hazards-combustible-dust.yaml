@@ -1,0 +1,52 @@
+hero:
+  tagline: 'Vodič o opasnostima'
+  title: 'Zaštita od zapaljive prašine'
+  subtitle: 'Fine čestice metala, drva, ugljena, plastike, šećera ili brašna mogu se zapaliti i eksplodirati kada se rasprše u zraku. Tamo gdje je prisutna zapaljiva prašina, nezapaljiva odjeća nužna je SOZ.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Workvigor nezapaljivi henley za okruženja sa zapaljivom prašinom'
+
+sections:
+  - tagline: 'Opasnost'
+    heading: 'Zašto je prašina eksplozivna'
+    paragraphs:
+      - 'Zapaljiva prašina označava fine čestice krutih materijala koje se pod određenim uvjetima mogu zapaliti i eksplodirati kada su raspršene u zraku. Te čestice potječu iz vrlo širokog raspona materijala — metala, drva, ugljena, plastike, pa čak i prehrambenih proizvoda poput šećera i brašna.'
+      - 'Eksplozije prašine iznimno su opasne: uzrokuju ozljede, smrt i veliku materijalnu štetu. Tehničke mjere zaštite dolaze na prvo mjesto, ali kada do događaja dođe, odjeća radnika posljednja je prepreka. Odjevni komad koji se zapali ili rastopi pretvara trenutan događaj u teške opekline.'
+    points:
+      - 'Svaki sitno isitnjeni organski ili metalni materijal može rasplamsati eksploziju'
+      - 'Primarna eksplozija može podignuti dodatnu prašinu u zrak i izazvati sekundarne eksplozije'
+      - 'FR i AR komadi odolijevaju zapaljenju i sami se gase'
+  - tagline: 'Zaštita'
+    heading: 'SOZ za okruženja sa zapaljivom prašinom'
+    paragraphs:
+      - 'Tamo gdje postoji rizik od bljeska plamena ili eksplozije zapaljive prašine, radnici trebaju nezapaljivu (FR) odjeću od materijala koji odolijevaju zapaljenju i sami se gase — u pravilu inherentno nezapaljive ili tretirane tkanine poput mješavina Nomexa ili Kevlara.'
+      - 'Tamo gdje se rizici električnog luka i zapaljive prašine preklapaju — primjerice u elektroprivredi ili prerađivačkim postrojenjima — odjeća s ocjenom luka (AR), ispitana na izdržavanje događaja električnog luka, dodaje dodatni sloj zaštite od izvora paljenja koji može pokrenuti i događaj s prašinom.'
+    points:
+      - 'FR odjeća štiti od toplinske opasnosti eksplozije prašine'
+      - 'AR odjeća tamo gdje se opasnosti električnog luka i prašine preklapaju'
+      - 'Zaštita dišnog sustava i lica sprječava udisanje zračne prašine'
+      - 'FR rukavice, obuća i zaštita glave upotpunjuju set'
+
+cards:
+  title: 'Zaštita od prašine od glave do pete'
+  subtitle: 'Toplinska zaštita uz zadržavanje prašine.'
+  items:
+    - title: 'FR odjeća'
+      description: 'Košulje, hlače i kombinezoni od samogasivih tkanina poput mješavina Nomexa i Kevlara.'
+      icon: 'tabler:flame'
+    - title: 'Zaštita dišnog sustava i lica'
+      description: 'Maske i prekrivači lica sprječavaju udisanje čestica zapaljive prašine u područjima visoke koncentracije.'
+      icon: 'tabler:face-mask'
+    - title: 'Zaštita glave, ruku i stopala'
+      description: 'Kacige, FR kapuljače sa zaštitnim štitnicima, FR rukavice i protuklizne čizme za opasnosti iznad glave i zadatke rukovanja.'
+      icon: 'tabler:helmet'
+
+related_products:
+  title: 'FR radna odjeća za okruženja s opasnošću prašine'
+  subtitle: 'Nezapaljivi komadi iz Workvigor kataloga za preradu, drvo, metale i prehrambenu proizvodnju.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Upravljate rizikom zapaljive prašine?'
+  subtitle: 'Recite nam s kojim materijalima vaša ekipa radi, a mi ćemo vam pomoći specificirati FR odjeću i dodatke za to okruženje.'
+  button: 'Razgovarajte s našim timom'

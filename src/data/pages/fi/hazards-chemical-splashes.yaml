@@ -1,0 +1,51 @@
+hero:
+  tagline: 'Vaaraopas'
+  title: 'Suojaus kemikaalien roiskeilta'
+  subtitle: 'Syövyttävät kemikaalit voivat polttaa ihoa ja vahingoittaa silmiä sekunneissa. Laboratorioissa, kemian prosessiteollisuudessa ja valmistusteollisuudessa kemikaalienkestävät vaatteet ja kasvonsuojat muodostavat esteen työntekijän ja aineen väliin.'
+  image:
+    src: /images/workvigor/products/workvigor-medical-and-nursing-one-pocket-scrub-top-1.webp
+    alt: 'Workvigorin suojavaatetuspaita kemikaaliroiskeiden ympäristöihin'
+
+sections:
+  - tagline: 'Vaara'
+    heading: 'Syövyttävien kemikaalien riskit'
+    paragraphs:
+      - 'Kemikaalien roiskeet aiheuttavat vakavia riskejä kaikkialla, jossa syövyttäviä kemikaaleja käytetään. Kosketus voi aiheuttaa vakavia palovammoja, silmävaurioita ja pysyviä vammoja — jotkin syövyttävät aineet jopa syövyttävät metallia, mikä asettaa ihon vielä suurempaan vaaraan.'
+      - 'Laboratoriot, kemian prosessilaitokset ja teollisuuslaitokset kohtaavat nämä vaarat päivittäin. Suojaus on suunniteltava käytettävien kemikaalien mukaan, koska mikään yksittäinen materiaali ei kestä kaikkia aineita.'
+    points:
+      - 'Syövyttävät kemikaalit aiheuttavat palovammoja ja silmävaurioita'
+      - 'Yleisiä laboratorioissa, kemian laitoksilla ja teollisuudessa'
+      - 'Suojainten on vastattava käytettäviä kemikaaleja'
+  - tagline: 'Suojaus'
+    heading: 'Kemikaalienkestävät suojaimet'
+    paragraphs:
+      - 'Suojaus kemikaalien roiskeilta vaatii suojaimia, jotka eristävät ihon, silmät ja hengitystiet haitallisilta aineilta. Kattavuus ja tiiviys ratkaisevat: hihat käsineiden päälle, vaatteet saappaiden varsien päälle, tiiviit suojalasit silmien ympärille.'
+    points:
+      - 'Kemikaalienkestävistä kankaista valmistetut haalarit koko vartalon kattavuuteen'
+      - 'Esiliinat ja rintaliivit lisäsuojaksi vartalolle ja jaloille'
+      - 'Kemikaalienkestävät käsineet nitriilistä, neopreenista tai PVC:stä'
+      - 'Suojalasit sekä kasvonsuojat silmille, kasvoille ja kaulalle'
+
+cards:
+  title: 'Valinta, istuvuus ja huolto'
+  subtitle: 'Suojaimet toimivat vain, jos niitä käytetään oikein ja pidetään kunnossa.'
+  items:
+    - title: 'Oikea istuvuus'
+      description: 'Suojainten on istuttava oikein antaakseen maksimaalisen suojan — raot ranteissa, nilkoissa ja kaulassa ovat roiskeiden sisääntuloreittejä.'
+      icon: 'tabler:ruler'
+    - title: 'Tarkastus ja huolto'
+      description: 'Tarkista suojaimet säännöllisesti kulumisen, repeämien ja kemikaalien aiheuttamien vaurioiden varalta; korvaa ne tarvittaessa.'
+      icon: 'tabler:eye-check'
+    - title: 'Koulutus'
+      description: 'Työntekijöille on annettava koulutusta käsittelemiensä aineiden kemikaalisuojainten käytöstä ja rajoituksista.'
+      icon: 'tabler:school'
+
+related_products:
+  title: 'Suojapaidat ja takit laboratorio- ja tuotantotyöhön'
+  subtitle: 'Haalarit, laboratoriotakit ja hoitopaidat Workvigorin valikoimasta, jotka sopivat yhteen kemikaalienkestävien ulkokerrosten kanssa.'
+  category: 'MEDICAL_WEAR'
+
+cta:
+  title: 'Varustatteko laboratoriota tai tuotantotilaa?'
+  subtitle: 'Kerro, millä kemikaaleilla tiimisi työskentelee, niin autamme suunnittelemaan kerroksellisen suojauksen haalareista takkeihin.'
+  button: 'Puhu tiimimme kanssa'

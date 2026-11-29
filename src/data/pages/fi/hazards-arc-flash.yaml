@@ -1,0 +1,53 @@
+hero:
+  tagline: 'Vaaraopas'
+  title: 'Suojaus valokaarelta'
+  subtitle: 'Valokaari on sähköräjähdys, joka vapauttaa äärimmäistä kuumuutta, voimakasta valoa ja voimakkaan paineaallon. Valokaariluokitellut (AR) ja liekinkestävät vaatteet ovat sähköalan työntekijän viimeinen puolustuslinja.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Workvigorin liekinkestävä neulepaita valokaarisuojausta varten'
+
+sections:
+  - tagline: 'Vaara'
+    heading: 'Mitä valokaaressa tapahtuu'
+    paragraphs:
+      - 'Valokaari syntyy, kun sähkövirta kulkee ilman kautta johtimien välillä tai johtimesta maahan. Sen voi laukaista laitevika, vahingossa tapahtuva kosketus tai muu häiriö sähköjärjestelmässä.'
+      - 'Tapahtuma tuottaa äärimmäistä kuumuutta, voimakasta valoa ja paineaallon — se voi aiheuttaa vakavia palovammoja ja muita vammoja sekunnin murto-osassa. Liekinkestämättömät vaatteet voivat syttyä ja sulautua iholle, jolloin vaate itsessään muuttuu vaaraksi.'
+    points:
+      - 'Äärimmäinen kuumuus ja valokaarienergia aiheuttavat palovammoja ennen kuin työntekijä ehtii reagoida'
+      - 'Tavalliset synteettiset kankaat voivat sulaa, valua ja pahentaa palovammoja'
+      - 'Valokaariluokitellut vaatteet eivät syty ja auttavat rajoittamaan palovamman vaikeutta'
+  - tagline: 'Standardit'
+    heading: 'Suojainten luokat NFPA 70E:n mukaan'
+    paragraphs:
+      - 'NFPA 70E -standardi luokittelee suojaimet valokaariluokituksen mukaan — suurin tapahtumaenergia (cal/cm²), jonka vaate kestää ennen toisen asteen palovamman syntymistä.'
+    points:
+      - 'Luokka 1 — vähimmäisvalokaariluokitus 4 cal/cm²: valokaariluokiteltu paita ja housut, valokaariluokiteltu kasvonsuoja'
+      - 'Luokka 2 — vähimmäisvalokaariluokitus 8 cal/cm²: valokaariluokiteltu pitkähihainen paita ja housut, kasvonsuoja tai valokaariluokiteltu huppu'
+      - 'Luokka 3 — vähimmäisvalokaariluokitus 25 cal/cm²: valokaariluokiteltu asu, huppu, käsineet ja tarvittaessa lisäsuojavaatteet'
+      - 'Luokka 4 — vähimmäisvalokaariluokitus 40 cal/cm²: täysi valokaariluokiteltu asu, huppu, käsineet ja muut suojavaatteet'
+
+cards:
+  title: 'Välttämättömät valokaarisuojaimet'
+  subtitle: 'Täydellinen valokaarisuojavarusteisto suojaa koko kehoa, ei vain vartaloa.'
+  items:
+    - title: 'Valokaariluokitellut vaatteet'
+      description: 'Liekinkestävistä materiaaleista valmistetut paidat, housut, haalarit ja asut, jotka kestävät valokaarienergiaa syttymättä.'
+      icon: 'tabler:shirt'
+    - title: 'Kasvojen ja pään suojaus'
+      description: 'Valokaariluokiteltu kasvonsuoja tai huppu suojaa kasvoja ja silmiä valokaaren voimakkaalta valolta ja kuumuudelta.'
+      icon: 'tabler:face-mask'
+    - title: 'Käsien suojaus'
+      description: 'Kumieristyskäsineet nahkaisine suojineen antavat suojan sähköiskuja ja palovammoja vastaan.'
+      icon: 'tabler:hand-stop'
+    - title: 'Jalkojen ja kuulon suojaus'
+      description: 'Nahkajalkineet suojaavat sähkövaaroilta ja palovammoilta; korvatulpat tai kuulokset suojaavat räjähdyksen melulta.'
+
+related_products:
+  title: 'Liekinkestävät työvaatteet valokaariympäristöihin'
+  subtitle: 'Liekinkestävät paidat, neulepaidat, housut ja ulkoiluvaatteet Workvigorin valikoimasta.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Hankitko valokaariluokiteltuja työvaatteita työryhmällesi?'
+  subtitle: 'Jaa tapahtumaenergia-analyysisi tai työkuvaus, niin autamme sinua valitsemaan tehtävään sopivat kankaat, valokaariluokitukset ja mallit.'
+  button: 'Puhu tiimimme kanssa'

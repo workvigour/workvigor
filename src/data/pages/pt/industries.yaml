@@ -1,0 +1,36 @@
+hero:
+  tagline: 'Soluções por Setor'
+  title: 'Vestuário de Trabalho por Setor'
+  subtitle: 'Dos pavimentos da indústria geral aos laboratórios, às equipas de serviços elétricos e aos campos de petróleo e gás — cada setor coloca exigências diferentes ao vestuário de trabalho. Estes guias relacionam os riscos com as peças de vestuário.'
+  image:
+    src: /images/workvigor/products/workvigor-men-pants-wmp1-1.webp
+    alt: 'Calças de trabalho de homem Workvigor para a indústria geral'
+
+guides_intro:
+  heading: 'Corresponder a peça de vestuário à função'
+  description: 'O mesmo catálogo serve profissões muito diferentes. Estes guias descrevem as prioridades de EPI de cada setor e quais as categorias Workvigor que lhes respondem.'
+
+related_guides_title: 'Guias de setor relacionados'
+
+guides:
+  - title: 'Indústria Geral'
+    description: 'Riscos físicos, segurança química, exposição biológica, proteção respiratória e conformidade com a OSHA para o trabalho industrial do dia a dia.'
+    href: '/industries/general-industry'
+    icon: 'tabler:building-factory-2'
+  - title: 'Laboratórios e Manuseamento de Materiais'
+    description: 'Jalecos e luvas contra respingos químicos, segurança biológica, proteção radiológica e perigos mecânicos em laboratórios e armazéns.'
+    href: '/industries/laboratories-material-handling'
+    icon: 'tabler:flask'
+  - title: 'Serviços Elétricos'
+    description: 'Luvas isolantes, fatos de arco elétrico e roupa FR que protegem os técnicos de linhas elétricas e os eletricistas contra choques, arcos elétricos e queimaduras.'
+    href: '/industries/electric-utility'
+    icon: 'tabler:bolt'
+  - title: 'Petróleo e Gás'
+    description: 'Roupa FR, alta visibilidade, resistência química e peças antiestáticas para operações de perfuração, refinação e produção.'
+    href: '/industries/oil-gas'
+    icon: 'tabler:gas-station'
+
+cta:
+  title: 'O seu setor não está na lista?'
+  subtitle: 'O catálogo Workvigor serve a construção, a logística, a saúde, a hotelaria e muitas outras atividades. Diga-nos o que a sua equipa faz e nós indicaremos os modelos certos.'
+  button: 'Fale com a nossa equipa'

@@ -1,0 +1,51 @@
+hero:
+  tagline: 'Ohtude juhend'
+  title: 'Isikukaitsevahendid ohtlikeks tööstusharudele'
+  subtitle: 'Keemiatootmine, nafta ja gaas ning elektriettevõtted ühendavad kõik mitu ohtu — leeksähvatus, kaarsähvatus, kemikaalide mõju ja mehaanilised vigastused. Isikukaitsevahendite programm peab need kõik korraga katma.'
+  image:
+    src: /images/workvigor/products/workvigor-men-hoodie-hi-vis-1.webp
+    alt: 'Workvigor suure nähtavusega leegikindel töörõivaste hoodie'
+
+sections:
+  - tagline: 'Oht'
+    heading: 'Kus ohud kattuvad'
+    paragraphs:
+      - 'Ohtlikes tööstusharudes peab leegikindlate (FR) rõivaste ja isikukaitsevahendite valik olema lai ja kohandatud, et katta korraga mitut riski — soojus-, keemia-, elektri- ja mehaanilist.'
+      - 'Õige programm algab ülesandepõhisest ohuanalüüsist: mida töötaja puudutab, mis võib süttida, mis võib pritsida, mis võib lüüa. Iga rõivas ja tarvik määratletakse seejärel selle loendi järgi.'
+    points:
+      - 'Keemiatootmine — kemikaalipritsmed, mürgised aurud ja tuleohud'
+      - 'Nafta ja gaas — leeksähvatused, kemikaalide mõju ja mehaanilised ohud'
+      - 'Elektriettevõtted — kaarsähvatused ja elektrist põhjustatud põletused'
+  - tagline: 'Kaitse'
+    heading: 'FR rõivad kui alus'
+    paragraphs:
+      - 'Leegikindel riietus on enamiku ohtlike tööstusharude programmide alus. FR särgid ja püksid kaitsevad leeksähvatuse ja kaarsähvatuse eest; FR ülikonnad annavad kogu keha kaitse suure riskiga keskkondades; FR jakid ja rihmapüksid laiendavad kaitse äärmuslikesse ilmastikuoludesse.'
+      - 'Rõivaalusele lisatakse ülesandepõhised isikukaitsevahendid: keemiakaitserõivad, lõikekindlad kindad ja varrukad, respiraatorid, silma- ja näokaitse ning kuulmiskaitse.'
+    points:
+      - 'FR särgid ja püksid — igapäevane kaitse leeksähvatuse ja kaarsähvatuse eest'
+      - 'FR ülikonnad — kogu keha kaitse suure riskiga keskkondades'
+      - 'FR välirõivad — jakid ja rihmapüksid äärmuslikeks ilmastikuoludeks'
+
+cards:
+  title: 'Ülesandepõhised kaitsekihid'
+  subtitle: 'Lisandkihid ohtude jaoks, mida rõivad üksi ei suuda katta.'
+  items:
+    - title: 'Keemiakaitserõivad'
+      description: 'Ülikonnad, kindad ja saapad, mis on hinnatud kasutusel olevate kemikaalide suhtes.'
+      icon: 'tabler:flask'
+    - title: 'Lõikekindlad kindad ja varrukad'
+      description: 'Kaitse lõikude ja hõõrdumise eest teravate esemete ning masinatega töötamisel.'
+      icon: 'tabler:hand-stop'
+    - title: 'Hingamisteede, silmade ja kuulmise kaitse'
+      description: 'Respiraatorid, prillid, näokilbid, kõrvatropid ja kõrvaklapid aurude, pritsmete, prahi ning tööstusmüra vastu.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'Mitme ohuga FR töörõivad'
+  subtitle: 'Leegikindlad rõivad Workvigor kataloogist ohtlike tööstusharude programmidele.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Koostate mitme ohuga isikukaitsevahendite programmi?'
+  subtitle: 'Jagage oma ohuanalüüs või töö ulatus ja meie meeskond aitab teil panna kokku õige rõivaste ja tarvikute koosluse.'
+  button: 'Võtke meiega ühendust'

@@ -1,0 +1,36 @@
+hero:
+  tagline: 'Iparági megoldások'
+  title: 'Munkaruházat iparáganként'
+  subtitle: 'Az általános ipari üzemcsarnokoktól a laboratóriumokon, villamosenergia-ipari csapatokon és kőolaj- és földgázipari telepeken át — minden iparág más-más követelményeket támaszt a munkaruházattal szemben. Ezek az útmutatók a veszélyekhez rendelik a ruhadarabokat.'
+  image:
+    src: /images/workvigor/products/workvigor-men-pants-wmp1-1.webp
+    alt: 'Workvigor férfi munkanadrág az általános iparhoz'
+
+guides_intro:
+  heading: 'Válassza a ruhadarabot a munkához'
+  description: 'Ugyanaz a katalógus nagyon különböző munkákat szolgál ki. Ezek az útmutatók bemutatják az egyes iparágak EVE-prioritásait, és azt, hogy mely Workvigor kategóriák felelnek meg nekik.'
+
+related_guides_title: 'Kapcsolódó iparági útmutatók'
+
+guides:
+  - title: 'Általános ipar'
+    description: 'Fizikai veszélyek, vegyszerbiztonság, biológiai expozíció, légzésvédelem és OSHA-megfelelés a mindennapi ipari munkához.'
+    href: '/industries/general-industry'
+    icon: 'tabler:building-factory-2'
+  - title: 'Laboratóriumok és anyagmozgatás'
+    description: 'Laborköpenyek és kesztyűk a vegyszerfröccsenés ellen, biológiai biztonság, radiológiai védelem és mechanikai veszélyek laboratóriumokban és raktárakban.'
+    href: '/industries/laboratories-material-handling'
+    icon: 'tabler:flask'
+  - title: 'Villamosenergia-ipar'
+    description: 'Szigetelő kesztyűk, ívvillám-öltönyök és lángálló ruházat, amelyek a hálózati szerelőket és villanyszerelőket védik az áramütés, az ívvillám és az égési sérülések ellen.'
+    href: '/industries/electric-utility'
+    icon: 'tabler:bolt'
+  - title: 'Kőolaj- és földgázipar'
+    description: 'Lángálló ruházat, nagy láthatóság, vegyiállóság és antisztatikus ruhadarabok fúrási, finomítási és termelési műveletekhez.'
+    href: '/industries/oil-gas'
+    icon: 'tabler:gas-station'
+
+cta:
+  title: 'Nem találja az iparágát?'
+  subtitle: 'A Workvigor katalógus kiszolgálja az építőipart, a logisztikát, az egészségügyet, a vendéglátást és sok más szakmát. Mondja el, mit csinál a csapata, és eligazítjuk a megfelelő fazonokhoz.'
+  button: 'Beszéljen csapatunkkal'

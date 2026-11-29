@@ -1,0 +1,54 @@
+hero:
+  tagline: 'Riskguide'
+  title: 'Skydd mot ljusbåge'
+  subtitle: 'En ljusbåge är en elektrisk explosion som frigör extrem värme, intensivt ljus och en kraftig tryckvåg. Bågklassade (AR) och flamskyddade kläder är den sista försvarslinjen för elektriker.'
+  image:
+    src: /images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp
+    alt: 'Workvigor flamskyddad stickad henley för skydd mot ljusbåge'
+
+sections:
+  - tagline: 'Risken'
+    heading: 'Vad som händer vid en ljusbåge'
+    paragraphs:
+      - 'En ljusbåge uppstår när elektrisk ström går genom luften mellan ledare, eller från en ledare till jord. Den kan utlösas av utrustningsfel, oavsiktlig beröring eller andra fel i ett elektriskt system.'
+      - 'Den resulterande händelsen alstrar extrem värme, intensivt ljus och en tryckvåg — i stånd att orsaka svåra brännskador och andra skador inom en bråkdel av en sekund. Kläder som inte är flamskyddade kan antändas och smälta fast på huden och därmed själva bli en risk.'
+    points:
+      - 'Extrem värme och bågenergi orsakar brännskador innan arbetaren hinner reagera'
+      - 'Vanliga syntetmaterial kan smälta, droppa och förvärra brännskador'
+      - 'Bågklassade plagg antänds inte och bidrar till att begränsa brännskadans svårighetsgrad'
+  - tagline: 'Standarder'
+    heading: 'Kategorier för personlig skyddsutrustning enligt NFPA 70E'
+    paragraphs:
+      - 'Standarden NFPA 70E kategoriserar personlig skyddsutrustning efter bågvärde — den maximala incidentenergin (cal/cm²) ett plagg tål innan en brännskada av andra graden uppstår.'
+    points:
+      - 'Kategori 1 — lägsta bågvärde 4 cal/cm²: bågklassad skjorta och byxa, bågklassat ansiktsskydd'
+      - 'Kategori 2 — lägsta bågvärde 8 cal/cm²: bågklassad skjorta med långa ärmar och byxor, ansiktsskydd eller bågklassad huva'
+      - 'Kategori 3 — lägsta bågvärde 25 cal/cm²: bågklassad dräkt, huva, handskar och ytterligare skyddskläder vid behov'
+      - 'Kategori 4 — lägsta bågvärde 40 cal/cm²: komplett bågklassad dräkt, huva, handskar och övriga skyddskläder'
+
+cards:
+  title: 'Grundläggande skyddsutrustning vid ljusbåge'
+  subtitle: 'Ett komplett skyddspaket mot ljusbåge skyddar hela kroppen, inte bara bålen.'
+  items:
+    - title: 'Bågklassade kläder'
+      description: 'Skjortor, byxor, overaller och dräkter av flamskyddande material, klassade att tåla bågenergi utan att antändas.'
+      icon: 'tabler:shirt'
+    - title: 'Ansikts- och huvudskydd'
+      description: 'Ett bågklassat ansiktsskydd eller en huva skyddar ansikte och ögon mot ljusbågens intensiva ljus och värme.'
+      icon: 'tabler:face-mask'
+    - title: 'Handskydd'
+      description: 'Isolerande gummihandskar med läderskydd skyddar mot elektrisk chock och brännskador.'
+      icon: 'tabler:hand-stop'
+    - title: 'Fot- och hörselskydd'
+      description: 'Läderskor skyddar mot elektriska risker och brännskador; öronproppar eller hörselkåpor skyddar mot tryckvågens buller.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'FR-arbetskläder för miljöer med ljusbågsrisk'
+  subtitle: 'Flamskyddade skjortor, henleys, byxor och ytterplagg från Workvigors sortiment.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: 'Ska du specificera bågklassade arbetskläder för ditt team?'
+  subtitle: 'Dela din incidentenergianalys eller arbetsbeskrivning så hjälper vi dig att matcha tyger, bågvärden och modeller till uppgiften.'
+  button: 'Prata med vårt team'

@@ -1,0 +1,36 @@
+hero:
+  tagline: 'Branchenlösungen'
+  title: 'Arbeitskleidung nach Branche'
+  subtitle: 'Von Werkhallen der allgemeinen Industrie über Labore und Energieversorger bis zu Öl- und Gasanlagen — jede Branche stellt andere Anforderungen an Arbeitskleidung. Diese Leitfäden ordnen die Gefährdungen den passenden Kleidungsstücken zu.'
+  image:
+    src: /images/workvigor/products/workvigor-men-pants-wmp1-1.webp
+    alt: 'Workvigor Arbeitshose für Herren für die allgemeine Industrie'
+
+guides_intro:
+  heading: 'Das Kleidungsstück zur Aufgabe passen'
+  description: 'Dieselbe Kollektion bedient sehr unterschiedliche Tätigkeiten. Diese Leitfäden beschreiben die PSA-Prioritäten jeder Branche und zeigen, welche Workvigor-Kategorien sie erfüllen.'
+
+related_guides_title: 'Verwandte Branchenleitfäden'
+
+guides:
+  - title: 'Allgemeine Industrie'
+    description: 'Physische Gefährdungen, Chemikaliensicherheit, biologische Exposition, Atemschutz und OSHA-Konformität für die tägliche Industriearbeit.'
+    href: '/industries/general-industry'
+    icon: 'tabler:building-factory-2'
+  - title: 'Labore & Materialhandhabung'
+    description: 'Laborkittel und Handschuhe gegen Chemikalienspritzer, biologische Sicherheit, Strahlenschutz und mechanische Gefährdungen in Laboren und Lagern.'
+    href: '/industries/laboratories-material-handling'
+    icon: 'tabler:flask'
+  - title: 'Elektrische Energieversorgung'
+    description: 'Isolierende Handschuhe, Lichtbogenanzüge und FR-Kleidung, die Linienarbeiter und Elektrofachkräfte vor Stromschlag, Lichtbogenüberschlag und Verbrennungen schützen.'
+    href: '/industries/electric-utility'
+    icon: 'tabler:bolt'
+  - title: 'Öl & Gas'
+    description: 'FR-Kleidung, hohe Sichtbarkeit, Chemikalienbeständigkeit und antistatische Kleidung für Bohr-, Raffinerie- und Produktionsbetriebe.'
+    href: '/industries/oil-gas'
+    icon: 'tabler:gas-station'
+
+cta:
+  title: 'Ihre Branche ist nicht aufgeführt?'
+  subtitle: 'Die Workvigor-Kollektion bedient das Bauwesen, die Logistik, das Gesundheitswesen, das Gastgewerbe und viele weitere Gewerke. Beschreiben Sie uns die Tätigkeiten Ihres Teams, und wir zeigen Ihnen die passenden Schnitte.'
+  button: 'Sprechen Sie mit unserem Team'

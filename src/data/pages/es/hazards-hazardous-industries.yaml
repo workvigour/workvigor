@@ -1,0 +1,51 @@
+hero:
+  tagline: 'Guía de peligros'
+  title: 'EPP para industrias peligrosas'
+  subtitle: 'La manufactura química, el petróleo y el gas, y los servicios eléctricos combinan múltiples peligros — fuego repentino, arco eléctrico, exposición química y lesiones mecánicas. Un programa de EPP debe cubrirlos todos a la vez.'
+  image:
+    src: /images/workvigor/products/workvigor-men-hoodie-hi-vis-1.webp
+    alt: 'Sudadera con capucha de alta visibilidad y resistente a la llama de Workvigor'
+
+sections:
+  - tagline: 'El peligro'
+    heading: 'Donde los peligros se superponen'
+    paragraphs:
+      - 'En las industrias peligrosas, la cartera de ropa resistente a la llama (FR) y equipo de protección personal debe ser amplia y estar adaptada para abordar múltiples riesgos a la vez — térmicos, químicos, eléctricos y mecánicos.'
+      - 'El programa correcto comienza con un análisis de peligros basado en tareas: qué toca el trabajador, qué puede encenderse, qué puede salpicar, qué puede golpear. Cada prenda y accesorio se especifica luego contra esa lista.'
+    points:
+      - 'Manufactura química — salpicaduras químicas, humos tóxicos y peligros de incendio'
+      - 'Petróleo y gas — fuegos repentinos, exposiciones químicas y peligros mecánicos'
+      - 'Servicios eléctricos — arcos eléctricos y quemaduras eléctricas'
+  - tagline: 'La protección'
+    heading: 'La ropa FR como fundamento'
+    paragraphs:
+      - 'La ropa resistente a la llama es el fundamento de la mayoría de los programas para industrias peligrosas. Las camisas y pantalones FR protegen contra el fuego repentino y el arco eléctrico; los overoles FR brindan protección de todo el cuerpo en entornos de alto riesgo; las chaquetas y petos FR extienden la protección a climas extremos.'
+      - 'Sobre el fundamento de las prendas, el EPP específico para cada tarea completa el programa: ropa de protección química, guantes y mangas anticorte, respiradores, protección ocular y facial, y protección auditiva.'
+    points:
+      - 'Camisas y pantalones FR — protección diaria contra fuego repentino y arco eléctrico'
+      - 'Overoles FR — protección de todo el cuerpo en entornos de alto riesgo'
+      - 'Prendas exteriores FR — chaquetas y petos para condiciones climáticas extremas'
+
+cards:
+  title: 'Capas de EPP específicas por tarea'
+  subtitle: 'Complementos que abordan los peligros que las prendas no pueden.'
+  items:
+    - title: 'Ropa de protección química'
+      description: 'Overoles, guantes y botas clasificados contra los químicos específicos en uso.'
+      icon: 'tabler:flask'
+    - title: 'Guantes y mangas anticorte'
+      description: 'Protección contra cortes y abrasiones al manipular objetos filosos y maquinaria.'
+      icon: 'tabler:hand-stop'
+    - title: 'Protección respiratoria, ocular y auditiva'
+      description: 'Respiradores, gafas de seguridad, pantallas faciales, tapones y orejeras contra humos, salpicaduras, residuos y ruido industrial.'
+      icon: 'tabler:ear'
+
+related_products:
+  title: 'Ropa de trabajo FR multi-peligro'
+  subtitle: 'Prendas resistentes a la llama del catálogo de Workvigor para programas en industrias peligrosas.'
+  category: 'FLAME_RESISTANCE'
+
+cta:
+  title: '¿Está construyendo un programa de EPP multi-peligro?'
+  subtitle: 'Comparta su análisis de peligros o el alcance del trabajo y nuestro equipo le ayudará a ensamblar la combinación correcta de prendas y accesorios.'
+  button: 'Hable con nuestro equipo'

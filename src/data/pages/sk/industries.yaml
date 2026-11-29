@@ -1,0 +1,36 @@
+hero:
+  tagline: 'Riešenia pre odvetvia'
+  title: 'Pracovné odevy podľa odvetvia'
+  subtitle: 'Od prevádzok všeobecného priemyslu cez laboratóriá až po tímy elektrickej energetiky a lokality ropy a plynu — každé odvetvie kladie na pracovné odevy iné nároky. Tieto príručky priraďujú nebezpečenstvá k odevom.'
+  image:
+    src: /images/workvigor/products/workvigor-men-pants-wmp1-1.webp
+    alt: 'Workvigor pánske pracovné nohavice pre všeobecný priemysel'
+
+guides_intro:
+  heading: 'Priraďte odev k práci'
+  description: 'Ten istý katalóg obsluhuje veľmi odlišné práce. Tieto príručky opisujú priority OOP jednotlivých odvetví a ktoré kategórie Workvigor im vychádzajú v ústrety.'
+
+related_guides_title: 'Súvisiace príručky k odvetviam'
+
+guides:
+  - title: 'Všeobecný priemysel'
+    description: 'Fyzikálne nebezpečenstvá, chemická bezpečnosť, biologická expozícia, dýchacia ochrana a súlad s OSHA pri každodennej priemyselnej práci.'
+    href: '/industries/general-industry'
+    icon: 'tabler:building-factory-2'
+  - title: 'Laboratóriá a manipulácia s materiálom'
+    description: 'Laboratórne plášte a rukavice proti postriekaniu chemikáliami, biologická bezpečnosť, radiačná ochrana a mechanické nebezpečenstvá v laboratóriách a skladoch.'
+    href: '/industries/laboratories-material-handling'
+    icon: 'tabler:flask'
+  - title: 'Elektrická energetika'
+    description: 'Izolačné rukavice, obleky proti oblúkovému výboju a FR odevy, ktoré chránia montérov vedení a elektrikárov pred úrazom elektrickým prúdom, oblúkovým výbojom a popáleninami.'
+    href: '/industries/electric-utility'
+    icon: 'tabler:bolt'
+  - title: 'Ropa a plyn'
+    description: 'FR odevy, vysoká viditeľnosť, odolnosť voči chemikáliám a antistatické odevy pre vŕtanie, rafináciu a ťažbu.'
+    href: '/industries/oil-gas'
+    icon: 'tabler:gas-station'
+
+cta:
+  title: 'Vaše odvetvie tu nie je?'
+  subtitle: 'Katalóg Workvigor obsluhuje stavebníctvo, logistiku, zdravotníctvo, pohostinstvo a mnohé ďalšie odbory. Napíšte nám, čo váš tím robí, a nasmerujeme vás k správnym strihom.'
+  button: 'Kontaktujte náš tím'
