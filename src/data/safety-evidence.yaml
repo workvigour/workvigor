@@ -1,0 +1,548 @@
+meta:
+  purpose: >-
+    Safety Evidence Registry - every certification / standard / arc-rating / compliance claim in product
+    content must be registered here with its evidence status. Claims without evidence are not published (docx
+    3.8).
+  policy:
+    - >-
+      supplier_claimed: the claim appears in the original Workvigor store product page (scrape source); no
+      certificate on file yet.
+    - 'verified: certificate or test report on file. No product has this status yet.'
+    - 'restricted: claim must NOT be published. No product content may carry a restricted claim.'
+  sources:
+    supplier_pages: scripts/workvigor-scrape/products.jsonl - original Workvigor store product pages
+  review_owner: unassigned
+  last_reviewed: '2026-12-01'
+products:
+  fr-fleece-gloves:
+    claims:
+      - token: NFPA 70E-2021
+        as_published: >-
+          ctivity, and safety, all while ensuring compliance with the NFPA 70e-2021 standard and OSHA 29 CFR
+          Part 1926."],"desc":"Workvigor's A
+        standard: Standard referenced in supplier copy; no certificate or test report on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+      - token: COMPLIANCE
+        as_published: >-
+          ed efficiency, productivity, and safety, all while ensuring compliance with the NFPA 70e-2021
+          standard and OSHA 29 CFR Part 1926."
+        standard: Compliance wording in supplier copy; no named certificate or audit on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+      - token: OSHA
+        as_published: >-
+          ile ensuring compliance with the NFPA 70e-2021 standard and OSHA 29 CFR Part
+          1926."],"desc":"Workvigor's Arc Rated FR Fleece
+        standard: Regulation referenced in supplier copy; no documentation on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+  men-s-long-sleeve-work-shirt:
+    claims:
+      - token: CAT 2
+        as_published: >-
+          "oil-gas","manufacturing"],"fabric":"","keyFeatures":["This CAT 2 AR/FR work shirt was designed
+          especially for hard work, wit
+        standard: PPE Category per NFPA 70E as referenced in supplier copy; arc-rating test report not on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+      - token: NFPA 2112
+        as_published: >-
+          ets make moving, bending and working a little bit easier.","NFPA® 2112 compliant."],"desc":"This CAT
+          2 AR/FR work shirt was design
+        standard: Standard referenced in supplier copy; no certificate or test report on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+      - token: COMPLIANT
+        as_published: >-
+          ving, bending and working a little bit easier.","NFPA® 2112 compliant."],"desc":"This CAT 2 AR/FR
+          work shirt was designed especia
+        standard: Compliance wording in supplier copy; no named certificate or audit on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+  workvigor-balaclava-with-face-mask:
+    claims:
+      - token: CAT 2
+        as_published: >-
+          il-gas","manufacturing"],"fabric":"","keyFeatures":["With a CAT 2 arc rating, an extra long neck
+          skirt and a double-layer in
+        standard: PPE Category per NFPA 70E as referenced in supplier copy; arc-rating test report not on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+      - token: ARC RATING
+        as_published: >-
+          ","manufacturing"],"fabric":"","keyFeatures":["With a CAT 2 arc rating, an extra long neck skirt and
+          a double-layer in the face ar
+        standard: Arc rating referenced in supplier copy; numeric ATPV/cal-cm2 test report not on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+  workvigor-bandana-head-tie:
+    claims:
+      - token: CAT 1
+        as_published: >-
+          ring"],"fabric":"","keyFeatures":["Made for hard work, this CAT 1 FR bandana / Head Tie is specially
+          sized to fit beneath a h
+        standard: PPE Category per NFPA 70E as referenced in supplier copy; arc-rating test report not on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+  workvigor-fr-hi-visibility-waterproof-bib-overalls:
+    claims:
+      - token: CAT 2
+        as_published: >-
+          alls are fully waterproof to keep you dry and visible, plus CAT 2 AR/FR protection ensures you're
+          not compromising your safet
+        standard: PPE Category per NFPA 70E as referenced in supplier copy; arc-rating test report not on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+  workvigor-fr-hood-with-protective-shield:
+    claims:
+      - token: CAT 4
+        as_published: >-
+          "oil-gas","manufacturing"],"fabric":"","keyFeatures":["This CAT 4 FR/AR hood is the ultimate in
+          protection for those exposed
+        standard: PPE Category per NFPA 70E as referenced in supplier copy; arc-rating test report not on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+  workvigor-fr-knit-balaclava:
+    claims:
+      - token: CAT 2
+        as_published: >-
+          ","oil-gas","manufacturing"],"fabric":"","keyFeatures":["FR CAT 2 FR/AR balaclava offers protection
+          and comfort in one with s
+        standard: PPE Category per NFPA 70E as referenced in supplier copy; arc-rating test report not on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+  workvigor-fr-lab-coat:
+    claims:
+      - token: CAT 1
+        as_published: >-
+          -gas","manufacturing"],"fabric":"","keyFeatures":["It has a CAT 1 arc rating and is NFPA® 2112
+          compliant.","A lapel collar an
+        standard: PPE Category per NFPA 70E as referenced in supplier copy; arc-rating test report not on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+      - token: NFPA 2112
+        as_published: >-
+          fabric":"","keyFeatures":["It has a CAT 1 arc rating and is NFPA® 2112 compliant.","A lapel collar
+          and hemmed sleeves give a profe
+        standard: Standard referenced in supplier copy; no certificate or test report on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+      - token: ARC RATING
+        as_published: >-
+          "manufacturing"],"fabric":"","keyFeatures":["It has a CAT 1 arc rating and is NFPA® 2112
+          compliant.","A lapel collar and hemmed sl
+        standard: Arc rating referenced in supplier copy; numeric ATPV/cal-cm2 test report not on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+      - token: COMPLIANT
+        as_published: >-
+          "keyFeatures":["It has a CAT 1 arc rating and is NFPA® 2112 compliant.","A lapel collar and hemmed
+          sleeves give a professional ap
+        standard: Compliance wording in supplier copy; no named certificate or audit on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+  workvigor-fr-welding-overall:
+    claims:
+      - token: CAT 2
+        as_published: >-
+          "","keyFeatures":[],"desc":"Our FR Welding Overall provides CAT 2 FR/AR protection with added
+          features like hemmed sleeves wi
+        standard: PPE Category per NFPA 70E as referenced in supplier copy; arc-rating test report not on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+  workvigor-lightweight-nomex-fr-hard-hat-liner:
+    claims:
+      - token: CAT 3
+        as_published: >-
+          s","manufacturing"],"fabric":"","keyFeatures":["Lightweight CAT 3 AR/FR hard hat liner provides cold
+          weather insulation speci
+        standard: PPE Category per NFPA 70E as referenced in supplier copy; arc-rating test report not on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+  workvigor-men-s-fr-knit-henley:
+    claims:
+      - token: CAT 2
+        as_published: >-
+          "oil-gas","manufacturing"],"fabric":"","keyFeatures":["This CAT 2 AR/FR, NFPA® 2112 compliant,
+          lightweight henley is a casual
+        standard: PPE Category per NFPA 70E as referenced in supplier copy; arc-rating test report not on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+      - token: NFPA 2112
+        as_published: >-
+          nufacturing"],"fabric":"","keyFeatures":["This CAT 2 AR/FR, NFPA® 2112 compliant, lightweight henley
+          is a casual, comfortable and
+        standard: Standard referenced in supplier copy; no certificate or test report on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+      - token: COMPLIANT
+        as_published: >-
+          "],"fabric":"","keyFeatures":["This CAT 2 AR/FR, NFPA® 2112 compliant, lightweight henley is a
+          casual, comfortable and stylish pa
+        standard: Compliance wording in supplier copy; no named certificate or audit on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+  workvigor-men-s-fr-lab-coat-with-knit-cuffs:
+    claims:
+      - token: CAT 1
+        as_published: >-
+          at is designed for functionality, comfort and safety with a CAT 1 arc rating and is also NFPA® 2112
+          compliant.","Plus it come
+        standard: PPE Category per NFPA 70E as referenced in supplier copy; arc-rating test report not on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+      - token: NFPA 2112
+        as_published: >-
+          ity, comfort and safety with a CAT 1 arc rating and is also NFPA® 2112 compliant.","Plus it comes
+          equipped with rib knit cuffs to
+        standard: Standard referenced in supplier copy; no certificate or test report on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+      - token: ARC RATING
+        as_published: >-
+          designed for functionality, comfort and safety with a CAT 1 arc rating and is also NFPA® 2112
+          compliant.","Plus it comes equipped
+        standard: Arc rating referenced in supplier copy; numeric ATPV/cal-cm2 test report not on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+      - token: COMPLIANT
+        as_published: >-
+          t and safety with a CAT 1 arc rating and is also NFPA® 2112 compliant.","Plus it comes equipped with
+          rib knit cuffs to keep you p
+        standard: Compliance wording in supplier copy; no named certificate or audit on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+  workvigor-men-s-fr-mobility-overall:
+    claims:
+      - token: CAT 2
+        as_published: >-
+          ity","oil-gas","manufacturing"],"fabric":"","keyFeatures":["CAT 2 AR/FR protection and NFPA® 2112
+          compliant, with eleven tota
+        standard: PPE Category per NFPA 70E as referenced in supplier copy; arc-rating test report not on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+      - token: NFPA 2112
+        as_published: >-
+          ng"],"fabric":"","keyFeatures":["CAT 2 AR/FR protection and NFPA® 2112 compliant, with eleven total
+          pockets allow for maximum stor
+        standard: Standard referenced in supplier copy; no certificate or test report on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+      - token: COMPLIANT
+        as_published: >-
+          c":"","keyFeatures":["CAT 2 AR/FR protection and NFPA® 2112 compliant, with eleven total pockets
+          allow for maximum storage and co
+        standard: Compliance wording in supplier copy; no named certificate or audit on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+  workvigor-men-s-fr-overall-with-reflective-trim:
+    claims:
+      - token: CAT 2
+        as_published: >-
+          idweight classic coverall with reflective striping provides CAT 2 FR/AR protection with convenient
+          features to help you work
+        standard: PPE Category per NFPA 70E as referenced in supplier copy; arc-rating test report not on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+  workvigor-men-s-nomex-fr-jean-pant:
+    claims:
+      - token: NFPA 2112
+        as_published: >-
+          "oil-gas","manufacturing"],"fabric":"","keyFeatures":["This NFPA® 2112 compliant lightweight jean
+          pant offers a classic look that
+        standard: Standard referenced in supplier copy; no certificate or test report on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+      - token: COMPLIANT
+        as_published: >-
+          manufacturing"],"fabric":"","keyFeatures":["This NFPA® 2112 compliant lightweight jean pant offers a
+          classic look that will also
+        standard: Compliance wording in supplier copy; no named certificate or audit on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+  workvigor-men-s-relaxed-excel-fr-jean:
+    claims:
+      - token: CAT 2
+        as_published: >-
+          gas","manufacturing"],"fabric":"denim","keyFeatures":["This CAT 2 AR/FR denim jean is NFPA® 2112
+          compliant.","It provides a r
+        standard: PPE Category per NFPA 70E as referenced in supplier copy; arc-rating test report not on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+      - token: NFPA 2112
+        as_published: >-
+          ric":"denim","keyFeatures":["This CAT 2 AR/FR denim jean is NFPA® 2112 compliant.","It provides a
+          relaxed fit with classic five-po
+        standard: Standard referenced in supplier copy; no certificate or test report on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+      - token: COMPLIANT
+        as_published: >-
+          ","keyFeatures":["This CAT 2 AR/FR denim jean is NFPA® 2112 compliant.","It provides a relaxed fit
+          with classic five-pocket jean
+        standard: Compliance wording in supplier copy; no named certificate or audit on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+  workvigor-molten-metal-enhanced-visibility-work-coat:
+    claims:
+      - token: CAT 2
+        as_published: >-
+          reflective striping for enhanced visibility."],"desc":"This CAT2 FR/AR Work Coat is specifically
+          designed for those who enco
+        standard: PPE Category per NFPA 70E as referenced in supplier copy; arc-rating test report not on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+  workvigor-molten-metal-work-coat:
+    claims:
+      - token: CAT 2
+        as_published: >-
+          ed gripper closure and hemmed gored sleeves."],"desc":"This CAT2 FR/AR Work Coat is specifically
+          designed for those who enco
+        standard: PPE Category per NFPA 70E as referenced in supplier copy; arc-rating test report not on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+  workvigor-molten-metal-work-pant:
+    claims:
+      - token: CAT 2
+        as_published: >-
+          "oil-gas","manufacturing"],"fabric":"","keyFeatures":["This CAT 2 FR/AT Work Pant is specifically
+          designed for those who enco
+        standard: PPE Category per NFPA 70E as referenced in supplier copy; arc-rating test report not on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+  workvigor-women-s-fr-lab-coat-with-knit-cuffs:
+    claims:
+      - token: CAT 1
+        as_published: >-
+          at is designed for functionality, comfort and safety with a CAT 1 arc rating and is also NFPA® 2112
+          compliant.","Plus it come
+        standard: PPE Category per NFPA 70E as referenced in supplier copy; arc-rating test report not on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+      - token: NFPA 2112
+        as_published: >-
+          ity, comfort and safety with a CAT 1 arc rating and is also NFPA® 2112 compliant.","Plus it comes
+          equipped with rib knit cuffs to
+        standard: Standard referenced in supplier copy; no certificate or test report on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+      - token: ARC RATING
+        as_published: >-
+          designed for functionality, comfort and safety with a CAT 1 arc rating and is also NFPA® 2112
+          compliant.","Plus it comes equipped
+        standard: Arc rating referenced in supplier copy; numeric ATPV/cal-cm2 test report not on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending
+      - token: COMPLIANT
+        as_published: >-
+          t and safety with a CAT 1 arc rating and is also NFPA® 2112 compliant.","Plus it comes equipped with
+          rib knit cuffs to keep you p
+        standard: Compliance wording in supplier copy; no named certificate or audit on file
+        certification_status: supplier_claimed
+        certification_provider: ''
+        certificate_number: ''
+        test_report: ''
+        verified_date: ''
+        source: supplier_pages
+        review_status: pending

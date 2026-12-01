@@ -42,9 +42,39 @@ cards:
 related_products:
   title: 'High visibility workwear'
   subtitle: 'Vests, hoodies, jackets and overalls from the Workvigor hi-vis catalog.'
-  category: 'HIGH_VISIBILITY'
+  category: 'high-visibility'
 
 cta:
   title: 'Kitting out a road crew or warehouse team?'
   subtitle: 'Tell us the work zone, traffic speeds and shift hours — we will help you pick the right class and styles for every season.'
   button: 'Talk to our team'
+
+faq:
+  title: 'High visibility FAQ'
+  items:
+    - question: 'What is the difference between Class 1, 2 and 3 hi-vis garments?'
+      answer: >-
+        Performance classes under ANSI/ISEA 107 type standards are set by the amount of fluorescent background
+        material and retroreflective banding. Class 1 provides the lowest conspicuity for low-risk areas,
+        Class 2 adds visibility for work near traffic, and Class 3 provides the highest full-body visibility for
+        high-speed roadways and emergency response.
+    - question: 'When is high visibility clothing required?'
+      answer: >-
+        Requirements come from your site risk assessment and the regulations that apply to the work. In the
+        United States, roadway work commonly requires garments meeting ANSI/ISEA 107 performance Class 2 or
+        higher, with Class 3 for higher-speed or night work.
+    - question: 'Do hi-vis garments work at night?'
+      answer: >-
+        Only because of the retroreflective bands. Fluorescent background material improves daytime conspicuity,
+        while the retroreflective bands return light from headlights back toward the driver at night. A garment
+        needs both, and the bands must be kept clean to stay effective.
+
+safety_disclaimer: >-
+  Workwear and protective clothing must be selected based on the specific hazards, exposure conditions,
+  applicable standards, and workplace risk assessment. Garments alone may not provide complete protection
+  against all hazards. Consult qualified safety professionals and applicable regulations before selecting PPE.
+
+review:
+  reviewed_date: '2026-12-01'
+  review_status: 'approved'
+  scope: 'Educational hazard guide; ANSI/ISEA 107 class definitions checked against the published standard. No product certification claims.'

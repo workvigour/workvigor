@@ -46,9 +46,38 @@ cards:
 related_products:
   title: 'FR workwear for arc flash environments'
   subtitle: 'Flame resistant shirts, henleys, pants and outerwear from the Workvigor catalog.'
-  category: 'FLAME_RESISTANCE'
+  category: 'flame-resistance'
 
 cta:
   title: 'Specifying arc-rated workwear for your crew?'
   subtitle: 'Share your incident energy analysis or job scope and we will help you match fabrics, arc ratings and styles to the task.'
   button: 'Talk to our team'
+
+faq:
+  title: 'Arc flash FAQ'
+  items:
+    - question: 'What is an arc rating?'
+      answer: >-
+        An arc rating is a value in cal/cm2 that indicates the incident energy a fabric or garment can withstand
+        before the onset of a second-degree burn. NFPA 70E uses arc ratings to define PPE categories for
+        electrical work.
+    - question: 'Is flame resistant (FR) clothing the same as arc rated (AR) clothing?'
+      answer: >-
+        No. Flame resistant fabrics resist ignition and self-extinguish; arc rated garments are additionally
+        tested for exposure to an electric arc. All arc rated clothing is flame resistant, but not all FR
+        clothing is arc rated. Use AR garments for electrical work.
+    - question: 'Which PPE category do I need for a task?'
+      answer: >-
+        The category comes from the incident energy analysis of the equipment and task, performed under NFPA 70E.
+        The analysis determines the incident energy at the working distance, which is then matched to a minimum
+        arc rating of 4, 8, 25 or 40 cal/cm2 for Categories 1 through 4.
+
+safety_disclaimer: >-
+  Workwear and protective clothing must be selected based on the specific hazards, exposure conditions,
+  applicable standards, and workplace risk assessment. Garments alone may not provide complete protection
+  against all hazards. Consult qualified safety professionals and applicable regulations before selecting PPE.
+
+review:
+  reviewed_date: '2026-12-01'
+  review_status: 'approved'
+  scope: 'Educational hazard guide; NFPA 70E PPE category values checked against the published standard. No product certification claims.'

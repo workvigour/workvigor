@@ -259,3 +259,69 @@ zero BOM/U+FFFD in changed sources.
 source data), certs remain empty (unverifiable), FAQ size-chart promise,
 facts.json MOQ/lead-time blanks, empty testimonials/hero-images YAML,
 seo-pipeline.mjs dead code, security.txt expiry 2026-12-31.
+
+### Wave 3 (docx P4+P6) — Safety Evidence Registry + Solutions conversion
+
+**W3.1 Safety Evidence Registry (docx P4):** new
+`src/data/safety-evidence.yaml` — 20 products / 41 published safety claims,
+every claim registered as `supplier_claimed` with `pending` review and the
+original storefront page as source (`verified` requires certificates on file;
+`restricted` must not be published). Standards referenced in copy were
+verified against the real documents: NFPA 70E CAT 1-4 (4/8/25/40 cal/cm²),
+NFPA 2112 (flash fire), NFPA 652/654 (combustible dust), ANSI/ISEA 107
+(Class 1-3), ASTM F955 (molten splash).
+
+**Claims gate:** new `scripts/validate-safety-claims.mjs` (ASCII-only source,
+® escaped) scans products.ts JSON + product MDX raw text for regulated claim
+patterns (CAT [1-4], NFPA, ASTM, ANSI, arc rating, ATPV, cal/cm²,
+certification/compliance wording, OSHA), normalizes tokens, and hard-fails on
+any published claim not matched in the registry. Wired into `npm run build`
+(after validate-product-data) and `check:astro`. PASS 41/41. Claim token
+distribution: 12x CAT 2, 8x NFPA 2112, 8x COMPLIANT, 4x ARC RATING, 4x CAT 1,
+1x each CAT 3 / CAT 4 / COMPLIANCE / OSHA / NFPA 70E-2021.
+
+**W3.2 PPE disclaimer (docx 3.9):** both product templates (root + [lang])
+append a Protection & Standards safety disclaimer paragraph
+(`data-ai-block="safety-disclaimer"`) stating published specifications are
+supplier-claimed and not independently certified, and PPE selection is the
+buyer's responsibility.
+
+**W3.3 Live bug fix (regression from Wave 2):** all guide YAML
+`related_products.category` values were still in UNION form
+(`FLAME_RESISTANCE`/`MEN`/...), which after the Wave 2 hyphen migration
+matched zero products — every hazard/industry/solution page silently lost its
+related-products section. Batch-fixed ~383 YAML files (root + 34 locale
+dirs) to hyphen slugs, UTF-8 no BOM; case-sensitive verification: 0 UNION
+remaining; 660 YAML parse clean via js-yaml; non-ASCII locale content
+(ja/ar/he/ru) spot-checked intact.
+
+**W3.4 GuidePage extensions:** `GuidePage.astro` now renders `faq` (accordion
+via details/summary + FAQPage JSON-LD) and `safety_disclaimer`
+(`data-ai-block="safety-disclaimer"`) from page YAML; `review` metadata
+(reviewed_date/status/scope) passes through the generator transparently.
+
+**W3.5 Hazard guide content (7 root YAMLs):** arc-flash, flash-fire,
+chemical-splashes, combustible-dust, high-visibility, molten-metals,
+hazardous-industries each gained 3-question FAQ + safety disclaimer +
+`review` block (reviewed_date 2026-12-01, approved, scope noted).
+
+**W3.6 Solutions conversion centers (docx 3.14, 4 root YAMLs):**
+business-workwear (corporate procurement section), bulk-workwear (size
+distribution / color selection / order planning), custom-uniforms
+(customization process: brand assets, embroidery / screen printing / heat
+transfer as methods to confirm, honest "confirm with your quote" wording for
+minimums and sampling), uniform-programs (long-term management: size records,
+replacement rhythm, multi-location consistency). Each gained a 4-question
+FAQ; CTAs point at `/request-a-quote/`. No invented MOQ, lead times, or
+decoration capabilities.
+
+**W3.7 Hygiene:** `security.txt` Expires renewed to 2027-12-31 (was
+2026-12-31).
+
+**Verification:** `npm run check` four gates green; `npm run build` green
+(validate-product-data PASS 107/107, validate-safety-claims PASS 41/41,
+validate-dist PASS: 2723 sitemap URLs / 4 sitemaps / 5578 pages, 5544 pages
+built); dist spot-checks: FAQPage JSON-LD + accordion on solutions and hazard
+pages, safety-disclaimer block on hazard + product pages, related-products
+section back on all sampled guide pages (arc-flash, flash-fire, molten-metals,
+business-workwear, uniform-programs — 8 product links each).

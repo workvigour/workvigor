@@ -44,9 +44,38 @@ cards:
 related_products:
   title: 'FR workwear for dust-hazard environments'
   subtitle: 'Flame resistant garments from the Workvigor catalog for processing, wood, metals and food production.'
-  category: 'FLAME_RESISTANCE'
+  category: 'flame-resistance'
 
 cta:
   title: 'Managing combustible dust risk?'
   subtitle: 'Tell us which materials your crew handles and we will help you specify FR clothing and accessories for the environment.'
   button: 'Talk to our team'
+
+faq:
+  title: 'Combustible dust FAQ'
+  items:
+    - question: 'What conditions cause a dust explosion?'
+      answer: >-
+        A dust explosion needs five elements together: combustible dust as fuel, oxygen, an ignition source,
+        dispersion of the dust into a cloud, and confinement. Removing any one of these breaks the chain, which
+        is why engineering controls such as dust collection and housekeeping come first.
+    - question: 'Which standards cover combustible dust safety?'
+      answer: >-
+        In the United States, NFPA 652 establishes the fundamental requirements for managing combustible dust
+        hazards, complemented by industry-specific standards such as NFPA 654. OSHA enforces dust hazards under
+        its general duty and housekeeping provisions.
+    - question: 'Does FR clothing prevent dust explosions?'
+      answer: >-
+        No. FR clothing does not prevent an explosion; engineering controls and dust management do. FR garments
+        protect the worker by resisting ignition and self-extinguishing if a flash fire occurs, so the clothing
+        does not become a continuing source of burns.
+
+safety_disclaimer: >-
+  Workwear and protective clothing must be selected based on the specific hazards, exposure conditions,
+  applicable standards, and workplace risk assessment. Garments alone may not provide complete protection
+  against all hazards. Consult qualified safety professionals and applicable regulations before selecting PPE.
+
+review:
+  reviewed_date: '2026-12-01'
+  review_status: 'approved'
+  scope: 'Educational hazard guide; dust explosion elements and NFPA 652/654 references checked. No product certification claims.'

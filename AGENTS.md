@@ -122,6 +122,22 @@ functions/             # Cloudflare Pages Functions middleware (locale + R2 asse
   before astro build + in `check:astro`) re-derives products.ts via esbuild and
   cross-checks it against the MDX frontmatter (11 shared fields, slug sets,
   taxonomy slugs, category labels, image files, U+FFFD). It hard-fails on drift.
+- **Safety Evidence Registry (Wave 3):** `src/data/safety-evidence.yaml` registers
+  every safety/compliance claim published on the site (20 products / 41 claims,
+  status `supplier_claimed` with `pending` review — sourced from the original
+  storefront scrape; `verified` requires certificates on file, `restricted`
+  claims must not be published).
+- **Claims gate:** `scripts/validate-safety-claims.mjs` scans products.ts +
+  product MDX for regulated claim patterns (CAT ratings, NFPA/ASTM/ANSI/OSHA,
+  arc rating, ATPV, cal/cm², certification/compliance wording) and hard-fails
+  on any claim not matched in the registry. Runs in `npm run build` (after
+  validate-product-data) and `check:astro`. New safety claims go into the
+  registry first (`--init` regenerates the skeleton).
+- **Guide page safety blocks (Wave 3):** `GuidePage.astro` renders `faq`
+  (accordion + FAQPage JSON-LD), `safety_disclaimer`
+  (`data-ai-block="safety-disclaimer"`) and passes through `review` metadata
+  from the page YAML. Hazard guide YAMLs set all three; product templates
+  include a PPE disclaimer via the `safety-disclaimer` data-ai-block.
 - **Product facets:** `src/components/widgets/ProductFacets.astro` adds client-side
   5-facet filtering (category/gender/type/protection/hazard) to `/products/`;
   it is progressive enhancement only — no new URLs, so no sitemap/robots impact.
@@ -181,8 +197,8 @@ validate-links, users, github-token.
 
 After changes, always verify:
 
-1. `npm run build` succeeds (validate-product-data PASS + validate-dist PASS in the
-   output)
+1. `npm run build` succeeds (validate-product-data PASS + validate-safety-claims
+   PASS + validate-dist PASS in the output)
 2. `npm run check` passes (astro check + ESLint + Prettier + i18n check)
 3. dist scan: zero occurrences of retired brand spellings
 4. If product data changed: `node scripts/generate-workvigor-data.mjs --no-images`

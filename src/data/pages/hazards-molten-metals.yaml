@@ -44,9 +44,37 @@ cards:
 related_products:
   title: 'FR workwear for foundry and hot work'
   subtitle: 'Flame resistant garments from the Workvigor catalog for high-temperature environments.'
-  category: 'FLAME_RESISTANCE'
+  category: 'flame-resistance'
 
 cta:
   title: 'Outfitting a foundry crew?'
   subtitle: 'Tell us which metals you pour and the tasks involved — we will help you select FR garments and accessories for the heat.'
   button: 'Talk to our team'
+
+faq:
+  title: 'Molten metal FAQ'
+  items:
+    - question: 'What kind of fabric sheds molten splash?'
+      answer: >-
+        Heavier flame resistant fabrics that char rather than melt, such as aramid blends, are used around
+        molten metal because they resist ignition and shed splash. Test methods such as ASTM F955 evaluate how
+        fabrics respond to contact with molten substances.
+    - question: 'Why should I avoid synthetic base layers in a foundry?'
+      answer: >-
+        Synthetic fibers such as polyester can melt and drip onto the skin when exposed to extreme heat,
+        worsening burns. Foundry workers should wear FR or natural fiber base layers under FR outer garments.
+    - question: 'What PPE is needed beyond clothing?'
+      answer: >-
+        A foundry kit adds a face shield and safety goggles, heat resistant gloves, hearing protection against
+        process noise, and spats or leggings to keep splash out of boots. Ventilation and fume control protect
+        against hazardous emissions in melting and pouring areas.
+
+safety_disclaimer: >-
+  Workwear and protective clothing must be selected based on the specific hazards, exposure conditions,
+  applicable standards, and workplace risk assessment. Garments alone may not provide complete protection
+  against all hazards. Consult qualified safety professionals and applicable regulations before selecting PPE.
+
+review:
+  reviewed_date: '2026-12-01'
+  review_status: 'approved'
+  scope: 'Educational hazard guide; ASTM F955 reference checked against the published test method. No product certification claims.'

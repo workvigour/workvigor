@@ -43,9 +43,38 @@ cards:
 related_products:
   title: 'Multi-hazard FR workwear'
   subtitle: 'Flame resistant garments from the Workvigor catalog for hazardous-industry programs.'
-  category: 'FLAME_RESISTANCE'
+  category: 'flame-resistance'
 
 cta:
   title: 'Building a multi-hazard PPE program?'
   subtitle: 'Share your hazard analysis or job scope and our team will help you assemble the right garment and accessory mix.'
   button: 'Talk to our team'
+
+faq:
+  title: 'Multi-hazard PPE FAQ'
+  items:
+    - question: 'How do I start building a multi-hazard PPE program?'
+      answer: >-
+        Start with a task-based hazard analysis: list what each worker touches, what can ignite, what can
+        splash and what can strike. Specify each garment and accessory against that list rather than buying
+        generic PPE, and review the program whenever a process or material changes.
+    - question: 'Can one garment protect against multiple hazards?'
+      answer: >-
+        Some flame resistant garments address more than one thermal hazard when they carry the relevant
+        ratings, for example garments suited to both flash fire and arc flash exposure. Chemical exposure
+        requires dedicated chemical resistant barriers on top of the garment layer.
+    - question: 'What belongs in a hazardous-industry clothing kit?'
+      answer: >-
+        A typical kit combines FR shirts, pants or coveralls as the foundation, chemical protective layers and
+        gloves where chemicals are present, cut resistant gloves and sleeves for handling tasks, and eye, face,
+        hearing and respiratory protection appropriate to the process.
+
+safety_disclaimer: >-
+  Workwear and protective clothing must be selected based on the specific hazards, exposure conditions,
+  applicable standards, and workplace risk assessment. Garments alone may not provide complete protection
+  against all hazards. Consult qualified safety professionals and applicable regulations before selecting PPE.
+
+review:
+  reviewed_date: '2026-12-01'
+  review_status: 'approved'
+  scope: 'Educational hazard guide; general multi-hazard PPE guidance only. No product certification claims.'

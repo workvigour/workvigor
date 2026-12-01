@@ -10,7 +10,7 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "node scripts/generate-data-json.mjs && node scripts/_gen-uiall.cjs && node scripts/_gen-pages.cjs && node scripts/gen-icon-svgs.cjs && node scripts/generate-image-dimensions.mjs && node scripts/validate-product-data.mjs && astro build && node scripts/version-asset-urls.mjs && node scripts/mirror-root-en.mjs && node scripts/normalize-internal-links.mjs && node scripts/generate-fallback-redirects.mjs && node scripts/fold-untranslated-canonical.mjs && node scripts/generate-sitemaps.mjs && node scripts/validate-dist.mjs && node scripts/clean-public-assets.mjs && node scripts/generate-ai-corpus.mjs",
+    "build": "node scripts/generate-data-json.mjs && node scripts/_gen-uiall.cjs && node scripts/_gen-pages.cjs && node scripts/gen-icon-svgs.cjs && node scripts/generate-image-dimensions.mjs && node scripts/validate-product-data.mjs && node scripts/validate-safety-claims.mjs && astro build && node scripts/version-asset-urls.mjs && node scripts/mirror-root-en.mjs && node scripts/normalize-internal-links.mjs && node scripts/generate-fallback-redirects.mjs && node scripts/fold-untranslated-canonical.mjs && node scripts/generate-sitemaps.mjs && node scripts/validate-dist.mjs && node scripts/clean-public-assets.mjs && node scripts/generate-ai-corpus.mjs",
     "build:all": "npm run build",
     "build:r2": "node scripts/fast-upload-r2.mjs",
     "deploy": "npm run build && npx wrangler pages deploy dist/ --project-name workvigor",
@@ -30,7 +30,7 @@
     "preview": "astro preview",
     "astro": "astro",
     "check": "npm run check:astro && npm run check:eslint && npm run check:prettier && npm run check:i18n",
-    "check:astro": "node scripts/generate-data-json.mjs && node scripts/_gen-uiall.cjs && node scripts/_gen-pages.cjs && node scripts/validate-product-data.mjs && astro check",
+    "check:astro": "node scripts/generate-data-json.mjs && node scripts/_gen-uiall.cjs && node scripts/_gen-pages.cjs && node scripts/validate-product-data.mjs && node scripts/validate-safety-claims.mjs && astro check",
     "check:eslint": "eslint .",
     "check:prettier": "prettier --check .",
     "check:i18n": "node scripts/check-translations.mjs --json --fail",

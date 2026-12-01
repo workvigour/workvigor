@@ -43,9 +43,38 @@ cards:
 related_products:
   title: 'Protective tops and coats for lab and plant work'
   subtitle: 'Coveralls, lab coats and scrub tops from the Workvigor catalog that pair with chemical resistant outer layers.'
-  category: 'MEDICAL_WEAR'
+  category: 'medical-wear'
 
 cta:
   title: 'Outfitting a lab or processing floor?'
   subtitle: 'Tell us which chemicals your team handles and we will help you plan layered protection from coveralls to coats.'
   button: 'Talk to our team'
+
+faq:
+  title: 'Chemical splash FAQ'
+  items:
+    - question: 'Which glove material should I use for chemical handling?'
+      answer: >-
+        It depends on the chemical. Nitrile, neoprene and PVC each resist different substances and none resists
+        everything. Select gloves from the manufacturer chemical resistance data for the specific chemicals in
+        use, and check the safety data sheet for each substance.
+    - question: 'Do fabric lab coats protect against chemical splashes?'
+      answer: >-
+        Fabric lab coats offer only limited, short-term splash protection. For routine handling of corrosive
+        chemicals, pair them with chemical resistant aprons, sleeves or coveralls, and remove any contaminated
+        garment immediately.
+    - question: 'What PPE is needed beyond clothing?'
+      answer: >-
+        Chemical splash protection is a system: sealed goggles plus face shield for the eyes and face,
+        chemical resistant gloves with sleeves overlapped over the cuffs, and garments worn over boot tops so
+        no skin path is exposed.
+
+safety_disclaimer: >-
+  Workwear and protective clothing must be selected based on the specific hazards, exposure conditions,
+  applicable standards, and workplace risk assessment. Garments alone may not provide complete protection
+  against all hazards. Consult qualified safety professionals and applicable regulations before selecting PPE.
+
+review:
+  reviewed_date: '2026-12-01'
+  review_status: 'approved'
+  scope: 'Educational hazard guide; material guidance limited to widely documented glove materials. No product certification claims.'

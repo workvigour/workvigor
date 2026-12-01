@@ -43,9 +43,37 @@ cards:
 related_products:
   title: 'FR workwear for flash fire environments'
   subtitle: 'Flame resistant coveralls, shirts, pants and outerwear from the Workvigor catalog.'
-  category: 'FLAME_RESISTANCE'
+  category: 'flame-resistance'
 
 cta:
   title: 'Dressing a crew for flash fire risk?'
   subtitle: 'Tell us about your site, the fuels present and the tasks performed — we will help you build a compliant FR kit from base layer to outerwear.'
   button: 'Talk to our team'
+
+faq:
+  title: 'Flash fire FAQ'
+  items:
+    - question: 'What is NFPA 2112?'
+      answer: >-
+        NFPA 2112 is the standard that specifies minimum performance requirements for flame resistant garments
+        used to protect against flash fire in areas at risk of such events. Garments for flash fire environments
+        are commonly selected against this standard.
+    - question: 'How is a flash fire different from an arc flash?'
+      answer: >-
+        A flash fire is the ignition of a dispersed flammable substance such as vapor, gas or dust. An arc flash
+        is an electrical explosion between conductors. The protective standards differ: flash fire garments are
+        specified against NFPA 2112, while electrical work uses arc rated garments selected under NFPA 70E.
+    - question: 'Can I wear a non-FR base layer under an FR shirt?'
+      answer: >-
+        No. Synthetic base layers such as polyester can melt onto the skin in a thermal event. Wear FR base
+        layers, or at minimum non-melting natural fiber underlayers, beneath FR outer garments.
+
+safety_disclaimer: >-
+  Workwear and protective clothing must be selected based on the specific hazards, exposure conditions,
+  applicable standards, and workplace risk assessment. Garments alone may not provide complete protection
+  against all hazards. Consult qualified safety professionals and applicable regulations before selecting PPE.
+
+review:
+  reviewed_date: '2026-12-01'
+  review_status: 'approved'
+  scope: 'Educational hazard guide; NFPA 2112 reference checked against the published standard. No product certification claims.'
