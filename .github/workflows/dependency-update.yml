@@ -1,25 +1,28 @@
 name: Dependency Update
 
 # Manual dependency-update pipeline for environments where the local machine
-# cannot reach the npm registry. Runs on GitHub's network instead:
-#   npm ci -> npm update (dependabot-covered packages) -> check -> build
-#   -> commit lockfile -> push to main -> dispatch Build & Deploy + SEO gate.
+# cannot reach the npm registry. Runs on GitHub's network instead.
+#
+# Current mode: bisect the dependabot pin set. Three parallel probe jobs each
+# install one dependency subset and run check:astro with a problem matcher
+# (annotations readable via the public check-runs API) plus a step summary
+# (log tail). If all probes pass, the consolidate job installs the full pin
+# set, runs the complete check + build, commits and pushes to main, then
+# re-dispatches Build & Deploy and the SEO gate (GITHUB_TOKEN pushes do not
+# trigger push-event workflows; workflow_dispatch is the exception).
 #
 # Notes:
-# - Pushes made with GITHUB_TOKEN do not trigger `push`-event workflows
-#   (recursion guard), so deploy.yml / seo-gate.yml are re-triggered
-#   explicitly via workflow_dispatch (the documented exception).
 # - Never run `npm install` / `npm update` locally; use this workflow.
+# - Pin list = exact versions from dependabot PRs #1-#13 (npm set).
+#   @typescript-eslint/eslint-plugin / typescript-eslint stay at 8.70.0
+#   (no dependabot PR covers them).
 #
 # Trigger (two equivalent ways):
 #   1. Web UI: Actions -> Dependency Update -> Run workflow (branch: main)
-#   2. Git only (no API token needed) - push an empty commit to the
-#      dedicated trigger branch:
-#        git checkout -b ci/dependency-update
-#        git commit --allow-empty -m "trigger"
-#        git push origin ci/dependency-update
-#        git checkout main && git branch -D ci/dependency-update
-# The job always operates on main (checkout ref: main), never the trigger
+#   2. Git only (no API token needed):
+#        git push --force origin main:ci/dependency-update
+#      The branch sha must change for the push event to fire.
+# The jobs always operate on main (checkout ref: main), never the trigger
 # branch itself.
 
 on:
@@ -41,30 +44,113 @@ env:
   NODE_OPTIONS: --max-old-space-size=6144
 
 jobs:
-  update-and-push:
-    name: npm update + verify + push
+  inert-set:
+    name: probe A: inert deps
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
         with:
-          # Always operate on main, even when triggered via the
-          # ci/dependency-update branch (whose only purpose is to fire
-          # this workflow without an API token).
           ref: main
-
       - uses: actions/setup-node@v7
         with:
           node-version: ${{ env.NODE_VERSION }}
           cache: npm
-
       - run: npm ci
+      - run: echo "::add-matcher::.github/problem-matchers/astro-check.json"
+      - name: Install inert set
+        run: >-
+          npm install eslint@10.16.0 globals@17.14.0 @tailwindcss/postcss@4.3.5
+          @iconify-json/tabler@1.2.47 @typescript-eslint/parser@8.74.0
+          @cloudflare/workers-types@5.20261125.1
+      - name: check:astro (inert set)
+        run: |
+          set +e
+          npm run check:astro > check.log 2>&1
+          code=$?
+          set -e
+          {
+            echo "## check:astro (inert set) exit=$code"
+            echo '```'
+            tail -c 15000 check.log
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit $code
 
-      - name: Pin dependabot-PR versions (each individually CI-green)
-        # Exact versions from open dependabot PRs #1-#13 (npm ones only).
-        # npm install (not npm update) so we get precisely these versions,
-        # each of which already passed full CI on its dependabot branch.
-        # @typescript-eslint/eslint-plugin / typescript-eslint stay at 8.70.0
-        # (no dependabot PR covers them; PR #2 tested parser 8.74.0 with them).
+  tailwind-merge-probe:
+    name: probe B: tailwind-merge
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+      - run: npm ci
+      - run: echo "::add-matcher::.github/problem-matchers/astro-check.json"
+      - name: Install tailwind-merge
+        run: npm install tailwind-merge@3.7.1
+      - name: check:astro (tailwind-merge 3.7.1)
+        run: |
+          set +e
+          npm run check:astro > check.log 2>&1
+          code=$?
+          set -e
+          {
+            echo "## check:astro (tailwind-merge 3.7.1) exit=$code"
+            echo '```'
+            tail -c 15000 check.log
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit $code
+
+  astro-core-probe:
+    name: probe C: astro mdx/remark/check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+      - run: npm ci
+      - run: echo "::add-matcher::.github/problem-matchers/astro-check.json"
+      - name: Install astro core set
+        run: >-
+          npm install @astrojs/mdx@8.1.6 @astrojs/markdown-remark@7.3.10
+          @astrojs/check@0.9.12
+      - name: check:astro (mdx + markdown-remark + astrojs/check)
+        run: |
+          set +e
+          npm run check:astro > check.log 2>&1
+          code=$?
+          set -e
+          {
+            echo "## check:astro (mdx + markdown-remark + astrojs/check) exit=$code"
+            echo '```'
+            tail -c 15000 check.log
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit $code
+
+  consolidate:
+    name: full pin set + build + push
+    needs: [inert-set, tailwind-merge-probe, astro-core-probe]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+      - run: npm ci
+      - run: echo "::add-matcher::.github/problem-matchers/astro-check.json"
+      - name: Install full dependabot pin set
         run: >-
           npm install
           @astrojs/mdx@8.1.6
@@ -77,24 +163,18 @@ jobs:
           eslint@10.16.0
           @tailwindcss/postcss@4.3.5
           @iconify-json/tabler@1.2.47
-
       - name: Typecheck (astro check + data gates)
         run: npm run check:astro
-
       - name: Lint (eslint)
         run: npm run check:eslint
-
       - name: Formatting (prettier)
         run: npm run check:prettier
-
       - name: i18n completeness
         run: npm run check:i18n
-
       - name: Build (validate-dist hard gate included)
         run: npm run build
         env:
           PUBLIC_TURNSTILE_SITE_KEY: ${{ secrets.TURNSTILE_SITE_KEY }}
-
       - name: Commit and push manifest + lockfile
         id: pushlock
         run: |
@@ -109,7 +189,6 @@ jobs:
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
-
       - name: Dispatch Build & Deploy
         if: steps.pushlock.outputs.changed == 'true'
         uses: actions/github-script@v9
@@ -121,7 +200,6 @@ jobs:
               workflow_id: 'deploy.yml',
               ref: 'main',
             });
-
       - name: Dispatch SEO / GEO gate
         if: steps.pushlock.outputs.changed == 'true'
         uses: actions/github-script@v9
