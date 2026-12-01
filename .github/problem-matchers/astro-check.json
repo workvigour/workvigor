@@ -19,7 +19,6 @@
       "pattern": [
         {
           "regexp": "^((?:[A-Za-z]*Error|ERR_[A-Z_]+): .+)$",
-          "severity": "error",
           "message": 1
         }
       ]
@@ -29,7 +28,6 @@
       "pattern": [
         {
           "regexp": "^(npm error .+)$",
-          "severity": "error",
           "message": 1
         }
       ]
