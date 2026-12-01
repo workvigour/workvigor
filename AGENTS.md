@@ -85,11 +85,11 @@ functions/             # Cloudflare Pages Functions middleware (locale + R2 asse
 8. `mirror-root-en.mjs` — mirror English root pages to `/en/`
 9. `normalize-internal-links.mjs` — canonicalise every internal href in `dist/`
 10. `generate-fallback-redirects.mjs` — `dist/_redirects` (news/rss fallbacks)
-11. `generate-sitemaps.mjs` — per-locale sitemaps
-12. `validate-dist.mjs` — dist gate: links, assets, meta (hard-fails)
-13. `fold-untranslated-canonical.mjs` — untranslated non-EN pages fold to their EN canonical (noindex + canonical → EN)
+11. `fold-untranslated-canonical.mjs` — untranslated non-EN pages fold to their EN canonical (canonical → EN; page stays `index, follow`)
+12. `generate-sitemaps.mjs` — per-locale sitemaps (excludes noindex, word-gate failures and non-self-canonical pages)
+13. `validate-dist.mjs` — dist gate: links, assets, meta (hard-fails)
 14. `clean-public-assets.mjs` — drop `dist/images` + `dist/files` (served by R2)
-15. `generate-ai-corpus.mjs` — AI knowledge corpus → `dist/ai-corpus/`
+15. `generate-ai-corpus.mjs` — AI knowledge corpus → `dist/ai-corpus/`; also emits `dist/llms-full.txt` (unabridged EN content, served at `/llms-full.txt`)
 
 ### Product System
 

@@ -109,7 +109,7 @@ const t = (key: string) => getUiForLang(lang)?.[key] || '';
     modal.querySelector('[data-quick-view-link]')!.setAttribute('href', `/products/${slug}`);
     modal
       .querySelector('[data-quick-view-contact]')!
-      .setAttribute('href', `/contact?product=${encodeURIComponent(data.title || slug)}`);
+      .setAttribute('href', `/request-a-quote?product=${encodeURIComponent(data.title || slug)}`);
 
     modal.classList.remove('hidden');
     modal.classList.add('flex');

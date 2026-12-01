@@ -1,7 +1,7 @@
 ---
 import '~/assets/styles/tailwind.css';
 
-import { I18N, SITE_SETTINGS } from 'astrowind:config';
+import { I18N } from 'astrowind:config';
 
 import CommonMeta from '~/components/common/CommonMeta.astro';
 import Favicons from '~/components/Favicons.astro';
@@ -11,11 +11,8 @@ import Metadata from '~/components/common/Metadata.astro';
 import Analytics from '~/components/common/Analytics.astro';
 import BasicScripts from '~/components/common/BasicScripts.astro';
 import AIChat from '~/components/widgets/AIChat.astro';
-import JsonLd from '~/components/common/JsonLd.astro';
 import AiSignal from '~/components/common/AiSignal.astro';
-import { getAboutSchema } from '~/lib/geo-seo/intent';
-import { ENTITY_TEXT } from '~/lib/jsonld-en';
-import { ldList, ldText } from '~/lib/jsonld-l10n';
+import { buildGraph } from '~/utils/schema-graph';
 
 // Comment the line below to disable View Transitions
 import { ClientRouter } from 'astro:transitions';
@@ -26,7 +23,6 @@ import langData from '~/data/site/languages.yaml';
 import { defaultLang, setLang } from '~/i18n/config';
 import { getLangFromUrl, removeLang, localizePath } from '~/i18n/utils';
 import { isRootOnlyRoute as isRootOnlyRouteFn } from '~/i18n/root-only';
-import facts from '~/config/facts.json';
 // P1-D：只为完整本地化并毕业的语言背书（cs 2026-09-27、sv/da/el/no/ru 2026-09-28、nl/fi/pl/ar/pt 2026-09-28、ja 2026-09-29、bg/et/he/hr/hu/id/ko/lt/lv/ms/ro/sk/sl/sr/th/tl/tr 2026-10-19 毕业，清单见 TECH.md §16.4），其余语言整体 noindex（见 seo-suppress.json）
 const FULLY_LOCALIZED = [
   'en',
@@ -74,8 +70,6 @@ const { textDirection: defaultTextDir } = I18N;
 
 const seo = await getSeoSettings();
 
-const orgName = seo.organizationName || SITE_SETTINGS.organization?.name || SITE_SETTINGS.siteName;
-
 const siteUrlTrimmed = seo.siteUrl.replace(/\/+$/, '');
 
 const enabledLangs = (Array.isArray(langData) ? langData : []).filter((l: any) => l.enabled !== false);
@@ -109,115 +103,29 @@ const isRootOnlyRoute = isRootOnlyRouteFn(pathWithoutLang);
     <link rel="preconnect" href="https://assets.workvigor.com" crossorigin />
 
     {
-      !isRootOnlyRoute &&
-        enabledLangs
-          .filter((l: any) => FULLY_LOCALIZED.includes(l.locale))
-          .map((l: any) => (
-            <link
-              rel="alternate"
-              hreflang={l.locale}
-              href={`${siteUrlTrimmed}${localizePath(pathWithoutLang, l.locale)}`}
-            />
-          ))
+      !isRootOnlyRoute && (
+        <>
+          {enabledLangs
+            .filter((l: any) => FULLY_LOCALIZED.includes(l.locale))
+            .map((l: any) => (
+              <link
+                rel="alternate"
+                hreflang={l.locale}
+                href={`${siteUrlTrimmed}${localizePath(pathWithoutLang, l.locale)}`}
+              />
+            ))}
+          <link
+            rel="alternate"
+            hreflang="x-default"
+            href={`${siteUrlTrimmed}${localizePath(pathWithoutLang, defaultLang)}`}
+          />
+        </>
+      )
     }
-    <link
-      rel="alternate"
-      hreflang="x-default"
-      href={`${siteUrlTrimmed}${localizePath(pathWithoutLang, defaultLang)}`}
-    />
 
     {
       !disableGlobalLd && (
-        <>
-          <JsonLd
-            type="Organization"
-            data={{
-              name: facts.brand.name,
-              alternateName: ldText(ENTITY_TEXT.alternateName, currentLang),
-              url: seo.siteUrl,
-              logo: facts.logo.url,
-              image: facts.logo.url,
-              description: ldText(ENTITY_TEXT.description, currentLang),
-              slogan: ldText(ENTITY_TEXT.slogan, currentLang),
-              foundingDate: String(facts.brand.foundingYear),
-              foundingLocation: {
-                '@type': 'Place',
-                name: ldText(ENTITY_TEXT.foundingLocation, currentLang),
-                address: {
-                  '@type': 'PostalAddress',
-                  streetAddress: ldText(ENTITY_TEXT.streetAddress, currentLang),
-                  addressLocality: ldText(ENTITY_TEXT.addressLocality, currentLang),
-                  addressRegion: ldText(ENTITY_TEXT.addressRegion, currentLang),
-                  postalCode: facts.factory.postalCode,
-                  addressCountry: facts.factory.country,
-                },
-              },
-              numberOfEmployees: {
-                '@type': 'QuantitativeValue',
-                minValue: facts.factory.workforceMin,
-                maxValue: facts.factory.workforceMax,
-              },
-              parentOrganization: {
-                '@type': 'Organization',
-                name: facts.brand.legalName,
-              },
-              brand: {
-                '@type': 'Brand',
-                name: facts.brand.name,
-              },
-              founder: {
-                '@type': 'Person',
-                name: facts.founder.name,
-                jobTitle: ldText(ENTITY_TEXT.founderJobTitle, currentLang),
-                url: `${seo.siteUrl}/about`,
-              },
-              knowsAbout: ldList(ENTITY_TEXT.knowsAbout, currentLang),
-              industry: ldList(ENTITY_TEXT.industry, currentLang),
-              areaServed: ldList(facts.reach.regions, currentLang),
-              email: facts.contact.email,
-              telephone: facts.contact.primaryPhone,
-              sameAs: [
-                facts.social.linkedin,
-                facts.social.youtube,
-                facts.social.x,
-                facts.social.instagram,
-                facts.social.facebook,
-              ].filter(Boolean),
-            }}
-          />
-          <JsonLd
-            type="Person"
-            data={{
-              name: facts.founder.name,
-              givenName: 'David',
-              familyName: 'Chen',
-              jobTitle: ldText(ENTITY_TEXT.founderJobTitle, currentLang),
-              description: ldText(ENTITY_TEXT.founderDescription, currentLang),
-              url: `${seo.siteUrl}/about`,
-              knowsAbout: ldList(ENTITY_TEXT.founderKnowsAbout, currentLang),
-              affiliation: { '@type': 'Organization', name: facts.brand.name, url: seo.siteUrl },
-              worksFor: { '@type': 'Organization', name: facts.brand.name },
-            }}
-          />
-          <JsonLd
-            type="WebSite"
-            data={{
-              name: SITE_SETTINGS.siteName || orgName,
-              url: seo.siteUrl,
-              description: ldText(ENTITY_TEXT.websiteDescription, currentLang),
-              inLanguage: currentLang,
-              about: getAboutSchema(pathname, currentLang),
-              potentialAction: {
-                '@type': 'SearchAction',
-                target: {
-                  '@type': 'EntryPoint',
-                  urlTemplate: `${siteUrlTrimmed}/search?q={search_term_string}`,
-                },
-                'query-input': 'required name=search_term_string',
-              },
-            }}
-          />
-        </>
+        <script is:inline type="application/ld+json" set:html={JSON.stringify(buildGraph([], currentLang))} />
       )
     }
 

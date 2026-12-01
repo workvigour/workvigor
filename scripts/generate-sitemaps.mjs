@@ -41,6 +41,10 @@ function distSeo(urlPath) {
     const html = readFileSync(path.join(DIST, urlPath.replace(/^\//, ''), 'index.html'), 'utf8');
     const robots = html.match(/<meta[^>]+name=["']robots["'][^>]*>/i)?.[0] ?? '';
     const noindex = /noindex/i.test(robots);
+    const canonicalHref = html.match(/<link[^>]+rel=["']canonical["'][^>]*>/i)?.[0] ?? '';
+    const canonical = canonicalHref.match(/href=["']([^"']+)["']/i)?.[1] ?? '';
+    const canonicalPath = canonical ? normalizePath(canonical) : '';
+    const selfCanonical = !canonicalPath || canonicalPath === urlPath;
     const body = html.split('</head>')[1] || '';
     const main = body.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] || body;
     const stripped = main
@@ -55,11 +59,12 @@ function distSeo(urlPath) {
     const count = (re) => (stripped.match(re) || []).length;
     out = {
       noindex,
+      selfCanonical,
       words: latin + Math.ceil(cjk / 2),
       struct: count(/<h[23]\b/gi) + count(/<li\b/gi) + count(/<table\b/gi) + count(/<p\b/gi),
     };
   } catch {
-    out = { noindex: false, words: Infinity, struct: Infinity };
+    out = { noindex: false, selfCanonical: true, words: Infinity, struct: Infinity };
   }
   MEASURE_CACHE.set(urlPath, out);
   return out;
@@ -173,6 +178,7 @@ function collectPages() {
     if (cm && !COMPARE_ALLOWLIST.has(cm[1])) continue;
     const seo = distSeo(p);
     if (seo.noindex) continue; // 渲染侧已 noindex（显式/正则/词数任一来源）→ 不进 sitemap
+    if (!seo.selfCanonical) continue; // canonical 指向他页（fold 后的重复页）→ 不进 sitemap
     if (!passesWordGate(p)) continue; // 词数兜底（译文页可按结构保留率借英文源实质）
     if (seen.has(p)) continue;
     seen.add(p);

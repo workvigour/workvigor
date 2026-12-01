@@ -58,6 +58,18 @@ export function organizationNode(lang = 'en') {
     slogan: ldText(ENTITY_TEXT.slogan, lang), // 单一事实源，两处不再打架
     description: ldText(ENTITY_TEXT.description, lang),
     foundingDate: String(facts.brand.foundingYear),
+    foundingLocation: {
+      '@type': 'Place',
+      name: ldText(ENTITY_TEXT.foundingLocation, lang),
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: ldText(ENTITY_TEXT.streetAddress, lang),
+        addressLocality: ldText(ENTITY_TEXT.addressLocality, lang),
+        addressRegion: ldText(ENTITY_TEXT.addressRegion, lang),
+        postalCode: facts.factory.postalCode,
+        addressCountry: facts.factory.country,
+      },
+    },
 
     // 光栅 logo，短边 ≥112px（Google 要求）。原来指向 favicon.svg 不合规。
     logo: {
@@ -128,6 +140,11 @@ export function organizationNode(lang = 'en') {
 
     // 修掉被字符串管道破坏的两条，并补全标准号
     knowsAbout: ldList(ENTITY_TEXT.knowsAbout, lang),
+
+    // 顶层联系方式与 contactPoint 并存（Google 文档两者都接受），保留原有的顶层信号
+    email: facts.contact.email,
+    telephone: facts.contact.primaryPhone,
+    industry: ldList(ENTITY_TEXT.industry, lang),
 
     brand: { '@id': ID.brand },
     founder: { '@id': ID.founder },
@@ -277,6 +294,7 @@ export function buildGraph(extra: object[] = [], lang = 'en') {
         '@id': ID.website,
         url: `${SITE}/`,
         name: facts.brand.name,
+        description: ldText(ENTITY_TEXT.websiteDescription, lang),
         publisher: { '@id': ID.org },
         inLanguage: lang,
         potentialAction: {
@@ -297,6 +315,9 @@ export function buildGraph(extra: object[] = [], lang = 'en') {
         '@id': ID.founder,
         name: facts.founder.name,
         jobTitle: ldText(ENTITY_TEXT.founderJobTitle, lang),
+        description: ldText(ENTITY_TEXT.founderDescription, lang),
+        url: `${SITE}/about/`,
+        knowsAbout: ldList(ENTITY_TEXT.founderKnowsAbout, lang),
         worksFor: { '@id': ID.org },
         // 删掉了原来的 birthPlace / nationality：与专业权威无关，
         // 反而像在堆砌属性。改用 alumniOf / hasCredential 才是 E-E-A-T 想要的。

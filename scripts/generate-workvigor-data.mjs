@@ -91,8 +91,32 @@ const CATEGORY_UNION = {
   accessories: 'ACCESSORIES',
 };
 
-function assignCategory(name) {
+const CATEGORY_OVERRIDES = {
+  'comfort-knit-t-shirt': 'flame-resistance',
+  'high-performance-tactical-polo': 'men',
+  'short-sleeve-basic-work-shirt': 'men',
+  'workvigor-men-s-fr-overall-with-reflective-trim': 'flame-resistance',
+  gl1016: 'accessories',
+  'cut-resistant-gloves': 'accessories',
+  'workvigor-molten-metal-enhanced-visibility-work-coat': 'flame-resistance',
+  'workvigor-fr-lab-coat': 'flame-resistance',
+  'workvigor-women-s-fr-lab-coat-with-knit-cuffs': 'flame-resistance',
+  'workvigor-men-s-fr-lab-coat-with-knit-cuffs': 'flame-resistance',
+  'workvigor-women-s-fr-cp-lab-coat': 'flame-resistance',
+  'workvigor-fr-cp-disposable-overall': 'flame-resistance',
+  'workvigor-women-sun-hoodie-wwh1': 'women',
+  'workvigor-women-work-hoodie-wwh2': 'women',
+  'workvigor-women-work-hoodie-wwh3': 'women',
+  'workvigor-women-long-sleeve-shirt-wwls1': 'women',
+  'workvigor-women-long-sleeve-shirt-wwls2': 'women',
+  'workvigor-men-wind-jacket-wmj4': 'men',
+  'workvigor-men-hoodie-and-vest': 'men',
+  'workvigor-men-coverall-with-knee-pads-wmc1': 'men',
+};
+
+function assignCategory(slug, name) {
   const n = name;
+  if (CATEGORY_OVERRIDES[slug]) return CATEGORY_OVERRIDES[slug];
   if (chefSet.has(n)) return 'chefwear';
   if (medicalSet.has(n)) return 'medical-wear';
   if (/hi[- ]?vis|high[- ]visibility|enhanced visibility|reflective/i.test(n)) return 'high-visibility';
@@ -259,7 +283,7 @@ const catalog = rawProducts.map((p) => {
   const rawSlug = p.slug;
   const slug = normalizeSlug(p.slug);
   const name = normalizeName(p.dom.name || slug);
-  const category = assignCategory(name);
+  const category = assignCategory(slug, name);
   const price = cleanPrice(p.dom.price);
   const desc = normalizeText(p.dom.descriptionText || '').trim();
   const summary = firstSentence(desc) || `${name} from Workvigor.`;

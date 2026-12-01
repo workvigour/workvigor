@@ -139,7 +139,7 @@ const siblings = (hub?.guides ?? []).filter((g: any) => g.href !== currentHref).
     <h2 class="text-3xl md:text-4xl font-semibold leading-tight">{cta.title}</h2>
     <p class="mt-6 max-w-3xl mx-auto text-lg text-white/80 leading-relaxed">{cta.subtitle}</p>
     <a
-      href={lh('/contact/')}
+      href={lh(cta.href || '/request-a-quote/')}
       class="mt-8 inline-flex items-center gap-2 px-8 py-3.5 bg-[#E87524] text-white font-semibold rounded-xl hover:bg-[#CF6417] transition-colors"
     >
       {cta.button}

@@ -7,6 +7,7 @@ import JsonLd from '~/components/common/JsonLd.astro';
 import Icon from '~/components/ui/Icon.astro';
 import { languages as langMap } from '~/i18n/config';
 import { getUiForLang } from '~/i18n/generated/ui-all';
+import { HOME_META } from '~/i18n/home-meta';
 import { getLocalizedProducts } from '~/utils/product-i18n';
 import { buildGraph } from '~/utils/schema-graph';
 
@@ -169,15 +170,16 @@ const faqs = [
 
 const faqLd = faqs.map((f) => ({ question: f.question, answer: f.answer }));
 
+const homeMeta = HOME_META[lang || 'en'];
 const metadata = {
-  title: `Workvigor — Professional Workwear, Uniforms & Safety Apparel`,
-  description: SITE?.description,
+  title: homeMeta?.title || 'Workvigor — Professional Workwear, Uniforms & Safety Apparel',
+  description: homeMeta?.description || SITE?.description,
 };
 ---
 
 <Layout metadata={metadata} disableGlobalLd>
   <JsonLd type="FAQPage" faqs={faqLd} />
-  <script is:inline type="application/ld+json" set:html={JSON.stringify(buildGraph())} />
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(buildGraph([], lang))} />
 
   {/* Hero */}
   <section class="relative overflow-hidden bg-slate-950 text-white">
@@ -348,7 +350,7 @@ const metadata = {
                 <p class="mt-1 text-sm text-gray-500 dark:text-slate-400 line-clamp-2">{p.desc}</p>
                 <div class="mt-4">
                   <a
-                    href={L(`/contact?product=${encodeURIComponent(p.name)}`)}
+                    href={L(`/request-a-quote?product=${encodeURIComponent(p.name)}`)}
                     class="block text-center px-4 py-2 bg-primary text-white text-sm font-semibold rounded-lg hover:bg-primary/90 transition-colors"
                   >
                     {t('product.requestQuote', 'Request a Quote')}

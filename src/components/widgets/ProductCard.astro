@@ -19,7 +19,7 @@ const t = (key: string) => getUiForLang(lang)?.[key] || '';
 const image = (await findImage(product.image)) as ImageMetadata | string | undefined;
 const langPrefix = lang && lang !== 'en' ? `/${lang}` : '';
 const link = `${langPrefix}${getPermalink(product.permalink, 'product')}`;
-const contactLink = `${langPrefix}/contact?product=${encodeURIComponent(product.title)}`;
+const contactLink = `${langPrefix}/request-a-quote?product=${encodeURIComponent(product.title)}`;
 ---
 
 <article

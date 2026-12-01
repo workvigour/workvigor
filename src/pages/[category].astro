@@ -34,7 +34,10 @@ if (!activeCategory) {
   Astro.redirect('/404');
 }
 
-const CATEGORY_COPY: Record<string, { title: string; description: string; h1: string; subtitle: string }> = {
+const CATEGORY_COPY: Record<
+  string,
+  { title: string; description: string; h1: string; subtitle: string; body?: string[]; points?: string[] }
+> = {
   men: {
     title: `Men's Workwear — Shirts, Pants, Overalls & Outerwear | ${SITE.name}`,
     description: `Men's work shirts, work pants, overalls, hoodies and jackets built for industrial, trade and field work. Workvigor quality from a 20+ year workwear manufacturer.`,
@@ -46,6 +49,16 @@ const CATEGORY_COPY: Record<string, { title: string; description: string; h1: st
     description: `Women's workwear with a true women's fit — work pants, shirts, hoodies, jeans and lab coats. Workvigor quality from a 20+ year workwear manufacturer.`,
     h1: "Women's Workwear — Real Fit, Real Durability",
     subtitle: 'Workwear patterned for a women\u2019s silhouette without giving up work-grade fabrics and construction.',
+    body: [
+      'Workvigor women\u2019s workwear is patterned for a woman\u2019s frame rather than a scaled-down men\u2019s block — work pants, work shirts, jeans, hoodies, outerwear and lab coats cut with the right rise, waist-to-hip ratio and sleeve length. The fabrics and construction are the same work-grade twills, denims and knits used across the Workvigor line, so a true women\u2019s fit never means a lighter-duty garment.',
+      'Fit is a safety and productivity issue, not just comfort. Pants that sit correctly at the waist do not need constant adjustment, cuffs that finish at the right length stay clear of moving equipment, and shirts without excess fabric at the chest and waist are less likely to snag. In lab-coat and hi-vis duty, correctly placed panels and trim keep coverage where it belongs through a full range of motion.',
+      'For teams running mixed men\u2019s and women\u2019s uniform programs, the women\u2019s line lets you source one program with consistent quality and sizing across both. Use the quote link to price a coordinated order for your whole crew.',
+    ],
+    points: [
+      'Work pants, jeans, shirts, hoodies, outerwear and lab coats in true women\u2019s patterning',
+      'The same work-grade fabrics and reinforced construction as the men\u2019s line',
+      'Fits into combined men\u2019s + women\u2019s uniform programs',
+    ],
   },
   'high-visibility': {
     title: `High Visibility Workwear — Hi-Vis Vests, Hoodies & Outerwear | ${SITE.name}`,
@@ -53,6 +66,16 @@ const CATEGORY_COPY: Record<string, { title: string; description: string; h1: st
     h1: 'High Visibility Workwear — Stay Seen, Stay Safe',
     subtitle:
       'Fluorescent fabrics for daylight, retroreflective trim for headlights — hi-vis garments for roadside, warehouse, utility and low-light operations.',
+    body: [
+      'Effective high-visibility clothing relies on two mechanisms working together. Fluorescent color — neon yellow-green or neon orange — makes the wearer conspicuous in daylight, dawn and overcast conditions. Retroreflective tape returns light from headlights and other artificial sources back toward its source, keeping crews visible at night. A hi-vis garment needs both: fluorescent-only gear disappears after dark, while reflective-only trim does little in daylight.',
+      'The Workvigor hi-vis range covers the layers a crew actually wears: vests for warm-weather and indoor duty, hi-vis tees, hoodies and sweatshirts for cooler conditions, and jackets and overalls for winter. Retroreflective trim runs around the torso and across the shoulders and limbs so the human silhouette stays recognizable from multiple angles — drivers and equipment operators identify a person by shape, not just a patch of bright color.',
+      'Typical deployments include roadside and highway maintenance, traffic control and parking operations, warehouse and dock work around forklifts and trucks, utility and construction crews, and emergency response. Hi-vis garments work best as the outermost layer: keep them clean, because dirt and grime reduce both fluorescence and retroreflectivity, and retire garments once the trim is worn or delaminating. If your site requires a specific hi-vis performance standard, verify the garment\u2019s labeling before ordering.',
+    ],
+    points: [
+      'Fluorescent fabrics for daylight plus retroreflective trim for low light and headlights',
+      'Vests, tees, hoodies, sweatshirts, jackets and overalls for layered, year-round use',
+      'Built for roadside, traffic control, warehouse, utility and emergency-response duty',
+    ],
   },
   'flame-resistance': {
     title: `Flame Resistant Workwear — FR Shirts, Pants & Overalls | ${SITE.name}`,
@@ -74,6 +97,16 @@ const CATEGORY_COPY: Record<string, { title: string; description: string; h1: st
     h1: 'Chefwear — Built for Professional Kitchens',
     subtitle:
       'Chef coats, pants, aprons and hats that stand up to heat, spills and long service shifts while keeping the kitchen hygienic.',
+    body: [
+      'A professional kitchen uniform has to do three jobs at once: protect the wearer from heat, steam and spills, support kitchen hygiene by being easy to change and launder, and present a clean, professional face to guests in open kitchens. Workvigor chefwear — chef coats, cook shirts, chef pants, aprons and headwear — is built around that triple duty.',
+      'The double-breasted chef coat is the classic barrier layer: a substantial woven front that shields the chest and arms from spatter and heat, with its signature reversible closure so a soiled front panel can be turned inside when the chef faces the pass. Loose, ventilated chef pants keep air moving around a hot line, and aprons act as a swappable outer barrier that takes the brunt of the mess — change the apron between stations rather than the whole uniform.',
+      'Hygiene runs on laundering: kitchen uniforms are washed frequently and hot, so the line is sewn for repeated commercial laundering with durable seams and colorfast fabrics. Light-colored coats and aprons make spills obvious, so soiled gear gets changed instead of working a shift dirty.',
+    ],
+    points: [
+      'Chef coats, cook shirts, ventilated chef pants, aprons and hats',
+      'Heat- and spill-shielding coat fronts with reversible double-breasted closure',
+      'Sewn for frequent, hot commercial laundering',
+    ],
   },
   accessories: {
     title: `Workwear Accessories — Hats, Gloves, Socks & Face Coverings | ${SITE.name}`,
@@ -138,6 +171,23 @@ const categoryGraph = {
         {copy ? copy.subtitle : `Workvigor ${urlSlug} \u2014 professional workwear built for the job.`}
       </p>
     </header>
+
+    {
+      copy?.body && copy.body.length > 0 && (
+        <div class="mb-10 md:mb-12 max-w-3xl mx-auto space-y-4 text-gray-600 dark:text-slate-300">
+          {copy.body.map((p) => (
+            <p class="leading-relaxed">{p}</p>
+          ))}
+          {copy.points && copy.points.length > 0 && (
+            <ul class="list-disc pl-6 space-y-1.5 pt-1">
+              {copy.points.map((pt) => (
+                <li>{pt}</li>
+              ))}
+            </ul>
+          )}
+        </div>
+      )
+    }
 
     {
       categories.length > 0 && (

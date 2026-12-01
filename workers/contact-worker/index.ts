@@ -161,12 +161,25 @@ function sanitize(value: unknown, maxLen = 2000): string {
 
 interface ParsedSubmission {
   fields: Record<
-    'firstName' | 'lastName' | 'companyName' | 'address' | 'zip' | 'country' | 'email' | 'tel' | 'subject' | 'message',
+    | 'firstName'
+    | 'lastName'
+    | 'companyName'
+    | 'address'
+    | 'zip'
+    | 'country'
+    | 'email'
+    | 'tel'
+    | 'subject'
+    | 'message'
+    | 'orderVolume'
+    | 'customization'
+    | 'productInterest',
     string
   >;
   locale: string;
   turnstileToken: string;
   honeypotFilled: boolean;
+  consent: string;
   file: File | null;
   fileError: string | null;
 }
@@ -208,10 +221,14 @@ async function parseSubmission(request: Request): Promise<ParsedSubmission | nul
       tel: s(raw.tel, 60),
       subject: s(raw.subject, 200),
       message: s(raw.message, 4000),
+      orderVolume: s(raw.orderVolume, 200),
+      customization: s(raw.customization, 200),
+      productInterest: s(raw.productInterest, 400),
     },
     locale: typeof raw.locale === 'string' ? raw.locale.slice(0, 10) : 'en',
     turnstileToken: typeof raw.turnstileToken === 'string' ? raw.turnstileToken.slice(0, 4096) : '',
     honeypotFilled: typeof raw.email_confirm === 'string' && raw.email_confirm.trim() !== '',
+    consent: typeof raw.consent === 'string' ? raw.consent.slice(0, 10) : '',
     file,
     fileError: null,
   };
@@ -324,7 +341,7 @@ export default {
         email: fields.email.toLowerCase(),
         whatsapp: fields.tel,
         businessType: 'other',
-        quantity: 'unsure',
+        quantity: fields.orderVolume || 'unsure',
         requirements: fields.message,
         subject: fields.subject,
         message: fields.message,
@@ -332,6 +349,10 @@ export default {
         zip: fields.zip,
         tel: fields.tel,
         logoKey,
+        orderVolume: fields.orderVolume,
+        customization: fields.customization,
+        productInterest: fields.productInterest,
+        consent: parsed.consent,
         status: 'new',
         locale: parsed.locale,
         ip,

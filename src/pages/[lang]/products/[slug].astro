@@ -90,25 +90,25 @@ const productCrumbs = [
 
 const specRows = product.specs ?? [];
 const productCompliance = getProductCompliance(product.category);
+const mdxSpecs: Array<{ name: string; value: string }> = (
+  product.specs?.map((s: { label?: string; value?: string }) => ({ name: s.label || '', value: s.value || '' })) ?? []
+).filter((s) => s.name && s.value);
+const mdxSpecNames = new Set(mdxSpecs.map((s) => s.name.toLowerCase()));
 const specEntries: Array<{ name: string; value: string }> = [
+  ...mdxSpecs,
   ...(rec?.ai_specs
     ? Object.entries(rec.ai_specs)
-        .filter(([, v]) => v)
+        .filter(([k, v]) => v && !mdxSpecNames.has(k.toLowerCase()))
         .map(([k, v]) => ({ name: k, value: String(v) }))
     : []),
-  ...(product.specs?.map((s: { label?: string; value?: string }) => ({ name: s.label || '', value: s.value || '' })) ??
-    []),
-]
-  .filter((s) => s.name && s.value)
-  .slice(0, 16);
+].slice(0, 16);
 
 const productExtraData: Record<string, unknown> = {
   award: productCompliance.certs.map((c) => c.label),
   material: productCompliance.materialCompliance.join(', '),
-  additionalProperty: specEntries.map((s) => ({ '@type': 'PropertyValue', name: s.name, value: s.value })),
   potentialAction: {
     '@type': 'QuoteAction',
-    target: `${String(url).replace(/\/+$/, '')}/request-quotation`,
+    target: `${SITE.site}/request-a-quote/`,
     name: 'Request a Quote',
   },
 };
@@ -131,7 +131,7 @@ const productExtraData: Record<string, unknown> = {
         '@type': 'Offer',
         availability: product.inStock === false ? 'https://schema.org/OutOfStock' : 'https://schema.org/InStock',
         businessFunction: 'https://schema.org/Sell',
-        url: `${SITE.site}/request-quotation/`,
+        url: `${SITE.site}/request-a-quote/`,
         ...(product.price?.amount
           ? {
               price: product.price.amount,
@@ -360,14 +360,14 @@ const productExtraData: Record<string, unknown> = {
           {/* CTA Buttons */}
           <div class="flex flex-col sm:flex-row gap-3 pt-2">
             <a
-              href={`/${lang}/contact?product=${encodeURIComponent(product.title)}`}
+              href={`/${lang}/request-a-quote?product=${encodeURIComponent(product.title)}`}
               class="inline-flex items-center justify-center gap-2 px-8 py-3.5 bg-gray-900 dark:bg-slate-700 text-white font-semibold rounded-full hover:bg-gray-800 dark:hover:bg-slate-600 transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5 text-sm"
             >
               <Icon name="tabler:message-circle" class="w-5 h-5" />
               {t('product.oemQuote') || 'Request a Quote'}
             </a>
             <a
-              href={`/${lang}/contact?product=${encodeURIComponent(product.title)}&sample=1`}
+              href={`/${lang}/request-a-quote?product=${encodeURIComponent(product.title)}&sample=1`}
               class="inline-flex items-center justify-center gap-2 px-8 py-3.5 border-2 border-gray-200 dark:border-slate-600 text-gray-700 dark:text-slate-300 font-medium rounded-full hover:border-gray-300 dark:hover:border-slate-500 hover:bg-gray-50 dark:hover:bg-slate-800 transition-all text-sm"
             >
               {t('product.customSample') || 'Get a Sample'}
@@ -676,13 +676,13 @@ const productExtraData: Record<string, unknown> = {
       </p>
       <div class="flex flex-wrap items-center justify-center gap-4">
         <a
-          href={`/${lang}/contact?product=${encodeURIComponent(product.title)}`}
+          href={`/${lang}/request-a-quote?product=${encodeURIComponent(product.title)}`}
           class="inline-flex items-center gap-2 px-8 py-4 bg-white text-gray-900 font-semibold rounded-full hover:bg-gray-100 transition-all shadow-xl hover:shadow-2xl hover:-translate-y-0.5"
         >
           {t('product.oemQuote') || 'Request a Quote'}
         </a>
         <a
-          href={`/${lang}/contact?product=${encodeURIComponent(product.title)}&sample=1`}
+          href={`/${lang}/request-a-quote?product=${encodeURIComponent(product.title)}&sample=1`}
           class="inline-flex items-center gap-2 px-8 py-4 border-2 border-white/30 text-white font-medium rounded-full hover:bg-white/10 transition-all"
         >
           {t('product.customSample') || 'Get a Sample'}

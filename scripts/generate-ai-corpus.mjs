@@ -2,6 +2,8 @@
 // Emits dist/ai-corpus/<locale>.json (one per language) + dist/ai-corpus.json
 // (manifest with per-locale hashes). ai-worker fetches these at runtime to
 // (re)embed the Cloudflare Vectorize index and to serve keyword fallbacks.
+// Also emits dist/llms-full.txt — the unabridged English site content for
+// LLM consumption (llmstxt.org convention), served at /llms-full.txt.
 import { mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 
@@ -184,6 +186,7 @@ function main() {
   const byLocale = new Map(LANGS.map((l) => [l, []]));
   const skipped = { enMirror: 0, prefix: 0, redirect: 0, noindex: 0, folded: 0, thin: 0 };
   const pagesIndexed = Object.fromEntries(LANGS.map((l) => [l, 0]));
+  const llmsFull = [];
 
   for (const file of files) {
     const rel = path.relative(DIST, file).replaceAll('\\', '/');
@@ -231,6 +234,9 @@ function main() {
         type,
       });
     });
+    if (locale === 'en') {
+      llmsFull.push({ url, title, text: lines.join('\n') });
+    }
     pagesIndexed[locale]++;
   }
 
@@ -270,6 +276,33 @@ function main() {
 
   writeFileSync(OUT_MANIFEST, JSON.stringify(manifest), 'utf8');
   if (oversize) process.exit(1);
+
+  // llms-full.txt — 全量英文站内容（llmstxt.org 约定：不删节的完整正文）。
+  // robots.txt 与 geo-score 引用该文件；内容由 dist 提取，保证与站点同步。
+  const SITE = 'https://workvigor.com';
+  const llmsFullTxt = [
+    '# Workvigor — Full Site Content (llms-full.txt)',
+    '',
+    `> Unabridged English content from ${SITE}, generated at build time from the published pages.`,
+    `> Company: Workvigor (VATRAD GROUP CO., LTD) — professional workwear manufacturer.`,
+    `> Pages: ${llmsFull.length}`,
+    '',
+  ];
+  for (const page of llmsFull) {
+    llmsFullTxt.push(
+      `## ${page.title}`,
+      '',
+      `URL: ${SITE}${page.url === '/' ? '/' : page.url}`,
+      '',
+      page.text,
+      '',
+      '---',
+      ''
+    );
+  }
+  const llmsBytes = Buffer.byteLength(llmsFullTxt.join('\n'), 'utf8');
+  writeFileSync(path.join(DIST, 'llms-full.txt'), llmsFullTxt.join('\n'), 'utf8');
+  console.log(`[ai-corpus] llms-full.txt: ${llmsFull.length} pages, ${(llmsBytes / 1048576).toFixed(2)} MiB`);
 
   console.log(
     `[ai-corpus] ${manifest.locales.length} locales, ${totalChunks} chunks, ${(totalBytes / 1048576).toFixed(1)} MiB total`

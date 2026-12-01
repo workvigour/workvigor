@@ -3,7 +3,6 @@ export const prerender = true;
 
 import Layout from '~/layouts/PageLayout.astro';
 import ContactUs from '~/components/widgets/Contact.astro';
-import JsonLd from '~/components/common/JsonLd.astro';
 import { SITE } from 'astrowind:config';
 import { getPageContent, setPageContentData } from '~/i18n/page-content';
 import __contactData from '~/i18n/generated/pages/contact.ts';
@@ -82,19 +81,6 @@ const metadata = {
 ---
 
 <Layout metadata={metadata}>
-  <JsonLd
-    type="Organization"
-    data={{
-      name: SITE.name,
-      url: 'https://workvigor.com',
-      contactPoint: {
-        '@type': 'ContactPoint',
-        telephone: '+1-279-213-1111',
-        contactType: 'customer service',
-        availableLanguage: ['English'],
-      },
-    }}
-  />
   <section class="bg-gradient-to-br from-[#172B40] via-[#24425F] to-[#0E1A2B] text-white py-20 px-6">
     <div class="max-w-6xl mx-auto text-center">
       <span class="text-sm font-semibold tracking-widest uppercase text-orange-200"

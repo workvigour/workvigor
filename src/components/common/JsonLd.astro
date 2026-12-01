@@ -216,6 +216,7 @@ if (type === 'Organization') {
       : {}),
     brand: { '@type': 'Brand', name: product.brandName || name },
     ...mfg,
+    ...(data || {}),
   };
 } else if (type === 'FAQPage' && faqs && faqs.length > 0) {
   schema = {

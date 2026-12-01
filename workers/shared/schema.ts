@@ -119,6 +119,10 @@ export const inquiry = sqliteTable('inquiry', {
   zip: text('zip').notNull().default(''),
   tel: text('tel').notNull().default(''),
   logoKey: text('logo_key'),
+  orderVolume: text('order_volume').notNull().default(''),
+  customization: text('customization').notNull().default(''),
+  productInterest: text('product_interest').notNull().default(''),
+  consent: text('consent').notNull().default(''),
   status: text('status').notNull().default('new'), // InquiryStatus
   locale: text('locale').notNull().default('en'),
   ip: text('ip'),

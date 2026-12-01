@@ -36,20 +36,20 @@ The docx plan's core diagnoses are confirmed and now precisely located: product 
 
 Root cause: `assignCategory()` (generator lines 94-106) uses Wix-collection-page membership + regex priority order; **default fallback is `accessories`**.
 
-| Product | Current category | Should be | Why |
-|---|---|---|---|
-| comfort-knit-t-shirt | accessories | flame-resistance | FR blend (69/25/6 polyoxadiazole), description says "Flame resistant" — fell through to default |
-| high-performance-tactical-polo | accessories | men | lived in `copy-of-men`/`copy-of-polos`, not consulted → default |
-| short-sleeve-basic-work-shirt | accessories | men | same default-fallback |
-| workvigor-men-s-fr-overall-with-reflective-trim | high-visibility | flame-resistance | CAT 2 FR; `reflective` regex outranks FR check |
-| gl1016 (acrylic sports gloves) | flame-resistance | accessories/gloves | zero FR properties |
-| cut-resistant-gloves | flame-resistance | accessories/gloves | cut-resistant ≠ FR |
-| workvigor-molten-metal-enhanced-visibility-work-coat | high-visibility | flame-resistance | molten-metal FR coat, CAT 2 in text |
-| FR lab coats ×5 (fr-lab-coat, *-knit-cuffs ×2, fr-cp-lab-coat, fr-cp-disposable-overall) | medical-wear | flame-resistance | CAT 1 / NFPA 2112 safety garments; medical set checked before FR |
-| WMJ4 wind jacket, WWH1 sun hoodie, WWH2/WWH3 work hoodies, WWLS1/WWLS2 shirts, hoodie-and-vest, coverall WMC1 | flame-resistance | men/women | on Wix "chemical-splash" page; **no FR claims in any description** |
-| workvigor-4-pcs-hospital-bed-sheets-set | medical-wear | (review) | bed sheets, not a garment |
-| workstyle-shop-apron | chefwear | (review) | "Shop Apron", denim |
-| Taxonomy inconsistencies | — | — | socks gendered (men/women) vs hats/beanies → accessories; bandana → FR vs neckerchief → chefwear; `men-hats-*` slugs in accessories |
+| Product                                                                                                       | Current category | Should be          | Why                                                                                                                                 |
+| ------------------------------------------------------------------------------------------------------------- | ---------------- | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| comfort-knit-t-shirt                                                                                          | accessories      | flame-resistance   | FR blend (69/25/6 polyoxadiazole), description says "Flame resistant" — fell through to default                                     |
+| high-performance-tactical-polo                                                                                | accessories      | men                | lived in `copy-of-men`/`copy-of-polos`, not consulted → default                                                                     |
+| short-sleeve-basic-work-shirt                                                                                 | accessories      | men                | same default-fallback                                                                                                               |
+| workvigor-men-s-fr-overall-with-reflective-trim                                                               | high-visibility  | flame-resistance   | CAT 2 FR; `reflective` regex outranks FR check                                                                                      |
+| gl1016 (acrylic sports gloves)                                                                                | flame-resistance | accessories/gloves | zero FR properties                                                                                                                  |
+| cut-resistant-gloves                                                                                          | flame-resistance | accessories/gloves | cut-resistant ≠ FR                                                                                                                  |
+| workvigor-molten-metal-enhanced-visibility-work-coat                                                          | high-visibility  | flame-resistance   | molten-metal FR coat, CAT 2 in text                                                                                                 |
+| FR lab coats ×5 (fr-lab-coat, *-knit-cuffs ×2, fr-cp-lab-coat, fr-cp-disposable-overall)                      | medical-wear     | flame-resistance   | CAT 1 / NFPA 2112 safety garments; medical set checked before FR                                                                    |
+| WMJ4 wind jacket, WWH1 sun hoodie, WWH2/WWH3 work hoodies, WWLS1/WWLS2 shirts, hoodie-and-vest, coverall WMC1 | flame-resistance | men/women          | on Wix "chemical-splash" page; **no FR claims in any description**                                                                  |
+| workvigor-4-pcs-hospital-bed-sheets-set                                                                       | medical-wear     | (review)           | bed sheets, not a garment                                                                                                           |
+| workstyle-shop-apron                                                                                          | chefwear         | (review)           | "Shop Apron", denim                                                                                                                 |
+| Taxonomy inconsistencies                                                                                      | —                | —                  | socks gendered (men/women) vs hats/beanies → accessories; bandana → FR vs neckerchief → chefwear; `men-hats-*` slugs in accessories |
 
 ### 1.3 Missing structured data (all 107 products)
 
@@ -75,12 +75,12 @@ Sizes, colors, fabric composition, care instructions, size charts, SKU (scraped 
 
 ### 2.1 Critical
 
-| # | Issue | Location |
-|---|---|---|
-| T1 | **33 dead hreflang targets** on `/customer-support/` and `/shipping-returns/` (35-tag clusters, no `[lang]` routes). Layout never checks localized page existence. | `Layout.astro:111-127` |
-| T2 | **Sitemap contains non-self-canonical URLs** — sitemaps generated (step 11) before fold (step 13); filter never checks canonical. E.g. `/fr/women/` in sitemap with canonical → `/women/`. | `generate-sitemaps.mjs:160-182`, build order |
-| T3 | **All 34 localized homepages: hardcoded EN title/description** (`[lang]/index.astro:172-175`), EN JSON-LD (`buildGraph()` never passed `lang`), canonical-folded to `/`. Locale homepages are EN duplicates in the wild. | `[lang]/index.astro`, `schema-graph.ts:270-311` |
-| T4 | **3 core EN category pages excluded from every sitemap** by the 400-word gate while rendering `index,follow`: `/women/` (386 words), `/chefwear/` (379), `/high-visibility/` (260). Also missing from `ai-sitemap.xml`'s own intended 13 sections (only 9 survive). | `generate-sitemaps.mjs:74-84,238-252` |
+| #   | Issue                                                                                                                                                                                                                                                               | Location                                        |
+| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- |
+| T1  | **33 dead hreflang targets** on `/customer-support/` and `/shipping-returns/` (35-tag clusters, no `[lang]` routes). Layout never checks localized page existence.                                                                                                  | `Layout.astro:111-127`                          |
+| T2  | **Sitemap contains non-self-canonical URLs** — sitemaps generated (step 11) before fold (step 13); filter never checks canonical. E.g. `/fr/women/` in sitemap with canonical → `/women/`.                                                                          | `generate-sitemaps.mjs:160-182`, build order    |
+| T3  | **All 34 localized homepages: hardcoded EN title/description** (`[lang]/index.astro:172-175`), EN JSON-LD (`buildGraph()` never passed `lang`), canonical-folded to `/`. Locale homepages are EN duplicates in the wild.                                            | `[lang]/index.astro`, `schema-graph.ts:270-311` |
+| T4  | **3 core EN category pages excluded from every sitemap** by the 400-word gate while rendering `index,follow`: `/women/` (386 words), `/chefwear/` (379), `/high-visibility/` (260). Also missing from `ai-sitemap.xml`'s own intended 13 sections (only 9 survive). | `generate-sitemaps.mjs:74-84,238-252`           |
 
 ### 2.2 High / Medium
 
@@ -118,16 +118,16 @@ Sizes, colors, fabric composition, care instructions, size charts, SKU (scraped 
 
 ## 5. Conversion Paths
 
-| # | Gap | Severity |
-|---|---|---|
-| C1 | **RFQ B2B fields dropped server-side** — `orderVolume`, `customization`, `productInterest`, `consent` never parsed/stored/emailed; D1 hardcodes `quantity:'unsure'`, `businessType:'other'` (`contact-worker/index.ts:162-217,326-327`) | Critical |
-| C2 | **GuidePage CTA mismatch** — every "Request a quote" button on 25 guide pages links `/contact/` (hardcoded `GuidePage.astro:142`), bypassing the RAQ funnel | High |
-| C3 | Product CTAs → `/contact?product=…`, not `/request-a-quote/`; three competing quote entry points, no unified funnel | High |
-| C4 | No published pricing, MOQ, or lead times (`facts.json` commercial fields blank) | Medium |
-| C5 | Zero trust evidence: no testimonials, no case studies, empty certifications, generic "Quality & Warranty" block | Medium |
-| C6 | RAQ page is thin (4-line YAML) — no per-style quantity matrix, deadline, delivery terms, sample flow ("Get a Sample" = contact form + `&sample=1`) | Medium |
-| C7 | FAQ promises per-product size charts that don't exist | Medium |
-| C8 | No buyer-side accounts or quote tracking (login/register gate admin only) | Low (by design, for now) |
+| #   | Gap                                                                                                                                                                                                                                     | Severity                 |
+| --- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------ |
+| C1  | **RFQ B2B fields dropped server-side** — `orderVolume`, `customization`, `productInterest`, `consent` never parsed/stored/emailed; D1 hardcodes `quantity:'unsure'`, `businessType:'other'` (`contact-worker/index.ts:162-217,326-327`) | Critical                 |
+| C2  | **GuidePage CTA mismatch** — every "Request a quote" button on 25 guide pages links `/contact/` (hardcoded `GuidePage.astro:142`), bypassing the RAQ funnel                                                                             | High                     |
+| C3  | Product CTAs → `/contact?product=…`, not `/request-a-quote/`; three competing quote entry points, no unified funnel                                                                                                                     | High                     |
+| C4  | No published pricing, MOQ, or lead times (`facts.json` commercial fields blank)                                                                                                                                                         | Medium                   |
+| C5  | Zero trust evidence: no testimonials, no case studies, empty certifications, generic "Quality & Warranty" block                                                                                                                         | Medium                   |
+| C6  | RAQ page is thin (4-line YAML) — no per-style quantity matrix, deadline, delivery terms, sample flow ("Get a Sample" = contact form + `&sample=1`)                                                                                      | Medium                   |
+| C7  | FAQ promises per-product size charts that don't exist                                                                                                                                                                                   | Medium                   |
+| C8  | No buyer-side accounts or quote tracking (login/register gate admin only)                                                                                                                                                               | Low (by design, for now) |
 
 Consistency verified clean: info@workvigor.com / +1-279-213-1111 / Montclair CA address / VATRAD GROUP CO., LTD match across facts.json, contact/about/faqs and templates (though RAQ/contact templates hardcode rather than read facts.json).
 
@@ -176,12 +176,12 @@ Consistency verified clean: info@workvigor.com / +1-279-213-1111 / Montclair CA 
 
 ## 8. Proposed Sequencing (supersedes docx M1 pending approval)
 
-| Wave | Items | Est. |
-|---|---|---|
-| Wave 0 (P0 hotfix) | Register items 1-4 | 1-2 days |
-| Wave 1 (SEO correctness) | Items 5-10 | 2-3 days |
-| Wave 2 (docx P2) | Product data model + category taxonomy rework, batch 2e and further translation paused until done | 1-2 weeks |
-| Wave 3 (docx P4+P6) | Safety Evidence Registry + Solutions conversion centers | 1-2 weeks |
+| Wave                     | Items                                                                                             | Est.      |
+| ------------------------ | ------------------------------------------------------------------------------------------------- | --------- |
+| Wave 0 (P0 hotfix)       | Register items 1-4                                                                                | 1-2 days  |
+| Wave 1 (SEO correctness) | Items 5-10                                                                                        | 2-3 days  |
+| Wave 2 (docx P2)         | Product data model + category taxonomy rework, batch 2e and further translation paused until done | 1-2 weeks |
+| Wave 3 (docx P4+P6)      | Safety Evidence Registry + Solutions conversion centers                                           | 1-2 weeks |
 
 Batch 2e (facility-maintenance) and any further language expansion remain **paused** per docx §6.6 until Wave 2 lands.
 
