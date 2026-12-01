@@ -1,0 +1,96 @@
+name: Dependency Update
+
+# Manual dependency-update pipeline for environments where the local machine
+# cannot reach the npm registry. Runs on GitHub's network instead:
+#   npm ci -> npm update (dependabot-covered packages) -> check -> build
+#   -> commit lockfile -> push to main -> dispatch Build & Deploy + SEO gate.
+#
+# Notes:
+# - Pushes made with GITHUB_TOKEN do not trigger `push`-event workflows
+#   (recursion guard), so deploy.yml / seo-gate.yml are re-triggered
+#   explicitly via workflow_dispatch (the documented exception).
+# - Never run `npm install` / `npm update` locally; use this workflow.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dependency-update
+  cancel-in-progress: false
+
+env:
+  NODE_VERSION: "22"
+  # Large generated translation files push tsc/astro-check past the default
+  # V8 heap on CI runners (same as deploy.yml).
+  NODE_OPTIONS: --max-old-space-size=6144
+
+jobs:
+  update-and-push:
+    name: npm update + verify + push
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+
+      - run: npm ci
+
+      - name: Update dependabot-covered dependencies
+        run: >-
+          npm update @iconify-json/tabler @tailwindcss/postcss eslint
+          @astrojs/markdown-remark tailwind-merge @cloudflare/workers-types
+          @astrojs/check globals @typescript-eslint/parser
+          @typescript-eslint/eslint-plugin typescript-eslint @astrojs/mdx
+
+      - name: Lint + typecheck + prettier + i18n
+        run: npm run check
+
+      - name: Build (validate-dist hard gate included)
+        run: npm run build
+        env:
+          PUBLIC_TURNSTILE_SITE_KEY: ${{ secrets.TURNSTILE_SITE_KEY }}
+
+      - name: Commit and push lockfile
+        id: pushlock
+        run: |
+          git config user.name "dev"
+          git config user.email "dev@workvigor.local"
+          git add package-lock.json
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Lockfile already up to date - nothing to push."
+          else
+            git commit -m "deps: npm update (dependabot-covered packages)"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Dispatch Build & Deploy
+        if: steps.pushlock.outputs.changed == 'true'
+        uses: actions/github-script@v9
+        with:
+          script: |
+            await github.rest.actions.createWorkflowDispatch({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              workflow_id: 'deploy.yml',
+              ref: 'main',
+            });
+
+      - name: Dispatch SEO / GEO gate
+        if: steps.pushlock.outputs.changed == 'true'
+        uses: actions/github-script@v9
+        with:
+          script: |
+            await github.rest.actions.createWorkflowDispatch({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              workflow_id: 'seo-gate.yml',
+              ref: 'main',
+            });
