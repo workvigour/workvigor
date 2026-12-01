@@ -3,19 +3,23 @@ name: Dependency Update
 # Manual dependency-update pipeline for environments where the local machine
 # cannot reach the npm registry. Runs on GitHub's network instead.
 #
-# Current mode: bisect the dependabot pin set. Three parallel probe jobs each
-# install one dependency subset and run check:astro with a problem matcher
-# (annotations readable via the public check-runs API) plus a step summary
-# (log tail). If all probes pass, the consolidate job installs the full pin
-# set, runs the complete check + build, commits and pushes to main, then
-# re-dispatches Build & Deploy and the SEO gate (GITHUB_TOKEN pushes do not
-# trigger push-event workflows; workflow_dispatch is the exception).
+# Current mode: bisect the astro-core subset (probe C failure). Three parallel
+# single-package probes install one package each and run check:astro with a
+# problem matcher (astro errors, crash lines and npm errors all become
+# annotations readable via the public check-runs API). The consolidate job
+# (needs all probes green) installs the full dependabot pin set, runs the
+# complete check + build, commits and pushes to main, then re-dispatches
+# Build & Deploy and the SEO gate (GITHUB_TOKEN pushes do not trigger
+# push-event workflows; workflow_dispatch is the exception).
 #
 # Notes:
 # - Never run `npm install` / `npm update` locally; use this workflow.
 # - Pin list = exact versions from dependabot PRs #1-#13 (npm set).
 #   @typescript-eslint/eslint-plugin / typescript-eslint stay at 8.70.0
 #   (no dependabot PR covers them).
+# - Already exonerated by earlier probes: eslint/globals/@tailwindcss/postcss/
+#   @iconify-json/tabler/@typescript-eslint/parser/@cloudflare/workers-types
+#   (probe A, green) and tailwind-merge (probe B, green).
 #
 # Trigger (two equivalent ways):
 #   1. Web UI: Actions -> Dependency Update -> Run workflow (branch: main)
@@ -44,8 +48,8 @@ env:
   NODE_OPTIONS: --max-old-space-size=6144
 
 jobs:
-  inert-set:
-    name: "probe A: inert deps"
+  mdx-probe:
+    name: "probe C1: astrojs/mdx 8.1.6"
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -57,27 +61,24 @@ jobs:
           cache: npm
       - run: npm ci
       - run: echo "::add-matcher::.github/problem-matchers/astro-check.json"
-      - name: Install inert set
-        run: >-
-          npm install eslint@10.16.0 globals@17.14.0 @tailwindcss/postcss@4.3.5
-          @iconify-json/tabler@1.2.47 @typescript-eslint/parser@8.74.0
-          @cloudflare/workers-types@5.20261125.1
-      - name: check:astro (inert set)
+      - name: Install @astrojs/mdx
+        run: npm install @astrojs/mdx@8.1.6
+      - name: check:astro (@astrojs/mdx 8.1.6)
         run: |
           set +e
           npm run check:astro > check.log 2>&1
           code=$?
           set -e
           {
-            echo "## check:astro (inert set) exit=$code"
+            echo "## check:astro (@astrojs/mdx 8.1.6) exit=$code"
             echo '```'
             tail -c 15000 check.log
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
           exit $code
 
-  tailwind-merge-probe:
-    name: "probe B: tailwind-merge"
+  remark-probe:
+    name: "probe C2: markdown-remark 7.3.10"
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -89,24 +90,24 @@ jobs:
           cache: npm
       - run: npm ci
       - run: echo "::add-matcher::.github/problem-matchers/astro-check.json"
-      - name: Install tailwind-merge
-        run: npm install tailwind-merge@3.7.1
-      - name: check:astro (tailwind-merge 3.7.1)
+      - name: Install @astrojs/markdown-remark
+        run: npm install @astrojs/markdown-remark@7.3.10
+      - name: check:astro (@astrojs/markdown-remark 7.3.10)
         run: |
           set +e
           npm run check:astro > check.log 2>&1
           code=$?
           set -e
           {
-            echo "## check:astro (tailwind-merge 3.7.1) exit=$code"
+            echo "## check:astro (@astrojs/markdown-remark 7.3.10) exit=$code"
             echo '```'
             tail -c 15000 check.log
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
           exit $code
 
-  astro-core-probe:
-    name: "probe C: astro mdx/remark/check"
+  astrocheck-probe:
+    name: "probe C3: astrojs/check 0.9.12"
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -118,18 +119,16 @@ jobs:
           cache: npm
       - run: npm ci
       - run: echo "::add-matcher::.github/problem-matchers/astro-check.json"
-      - name: Install astro core set
-        run: >-
-          npm install @astrojs/mdx@8.1.6 @astrojs/markdown-remark@7.3.10
-          @astrojs/check@0.9.12
-      - name: check:astro (mdx + markdown-remark + astrojs/check)
+      - name: Install @astrojs/check
+        run: npm install @astrojs/check@0.9.12
+      - name: check:astro (@astrojs/check 0.9.12)
         run: |
           set +e
           npm run check:astro > check.log 2>&1
           code=$?
           set -e
           {
-            echo "## check:astro (mdx + markdown-remark + astrojs/check) exit=$code"
+            echo "## check:astro (@astrojs/check 0.9.12) exit=$code"
             echo '```'
             tail -c 15000 check.log
             echo '```'
@@ -137,8 +136,8 @@ jobs:
           exit $code
 
   consolidate:
-    name: full pin set + build + push
-    needs: [inert-set, tailwind-merge-probe, astro-core-probe]
+    name: "full pin set + build + push"
+    needs: [mdx-probe, remark-probe, astrocheck-probe]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7

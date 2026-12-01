@@ -13,6 +13,26 @@
           "message": 6
         }
       ]
+    },
+    {
+      "owner": "crash-lines",
+      "pattern": [
+        {
+          "regexp": "^((?:[A-Za-z]*Error|ERR_[A-Z_]+): .+)$",
+          "severity": "error",
+          "message": 1
+        }
+      ]
+    },
+    {
+      "owner": "npm-errors",
+      "pattern": [
+        {
+          "regexp": "^(npm error .+)$",
+          "severity": "error",
+          "message": 1
+        }
+      ]
     }
   ]
 }
