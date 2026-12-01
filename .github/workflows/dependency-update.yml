@@ -10,9 +10,22 @@ name: Dependency Update
 #   (recursion guard), so deploy.yml / seo-gate.yml are re-triggered
 #   explicitly via workflow_dispatch (the documented exception).
 # - Never run `npm install` / `npm update` locally; use this workflow.
+#
+# Trigger (two equivalent ways):
+#   1. Web UI: Actions -> Dependency Update -> Run workflow (branch: main)
+#   2. Git only (no API token needed) - push an empty commit to the
+#      dedicated trigger branch:
+#        git checkout -b ci/dependency-update
+#        git commit --allow-empty -m "trigger"
+#        git push origin ci/dependency-update
+#        git checkout main && git branch -D ci/dependency-update
+# The job always operates on main (checkout ref: main), never the trigger
+# branch itself.
 
 on:
   workflow_dispatch:
+  push:
+    branches: [ci/dependency-update]
 
 permissions:
   contents: write
@@ -33,6 +46,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          # Always operate on main, even when triggered via the
+          # ci/dependency-update branch (whose only purpose is to fire
+          # this workflow without an API token).
+          ref: main
 
       - uses: actions/setup-node@v7
         with:
