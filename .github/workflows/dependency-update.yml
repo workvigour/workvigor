@@ -69,6 +69,11 @@ jobs:
           npm run check:astro > check.log 2>&1
           code=$?
           set -e
+          if [ $code -ne 0 ]; then
+            grep -v '^[[:space:]]*$' check.log | tail -10 | cut -c1-240 | while IFS= read -r line; do
+              echo "::error::${line}"
+            done
+          fi
           {
             echo "## check:astro (@astrojs/mdx 8.1.6) exit=$code"
             echo '```'
@@ -134,6 +139,89 @@ jobs:
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
           exit $code
+
+  consolidate-no-mdx:
+    # mdx 8.1.x requires the astro-7.4-era internal-helpers (0.13) and breaks
+    # check:astro on the current astro 7.3.2 stack, so this path ships the
+    # other 9 dependabot pins and defers PR #1 (mdx) until astro is updated.
+    name: "9-pin set (no mdx) + build + push"
+    needs: [mdx-probe, remark-probe, astrocheck-probe]
+    if: >-
+      always() &&
+      needs.remark-probe.result == 'success' &&
+      needs.astrocheck-probe.result == 'success' &&
+      needs.mdx-probe.result == 'failure'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+      - run: npm ci
+      - run: echo "::add-matcher::.github/problem-matchers/astro-check.json"
+      - name: Install dependabot pin set without mdx
+        run: >-
+          npm install
+          @typescript-eslint/parser@8.74.0
+          globals@17.14.0
+          @astrojs/check@0.9.12
+          @cloudflare/workers-types@5.20261125.1
+          tailwind-merge@3.7.1
+          @astrojs/markdown-remark@7.3.10
+          eslint@10.16.0
+          @tailwindcss/postcss@4.3.5
+          @iconify-json/tabler@1.2.47
+      - name: Typecheck (astro check + data gates)
+        run: npm run check:astro
+      - name: Lint (eslint)
+        run: npm run check:eslint
+      - name: Formatting (prettier)
+        run: npm run check:prettier
+      - name: i18n completeness
+        run: npm run check:i18n
+      - name: Build (validate-dist hard gate included)
+        run: npm run build
+        env:
+          PUBLIC_TURNSTILE_SITE_KEY: ${{ secrets.TURNSTILE_SITE_KEY }}
+      - name: Commit and push manifest + lockfile
+        id: pushlock
+        run: |
+          git config user.name "dev"
+          git config user.email "dev@workvigor.local"
+          git add package.json package-lock.json
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Lockfile already up to date - nothing to push."
+          else
+            git commit -m "deps: bump dependabot-covered packages (PRs #2-#13, mdx deferred to astro 7.4)"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Dispatch Build & Deploy
+        if: steps.pushlock.outputs.changed == 'true'
+        uses: actions/github-script@v9
+        with:
+          script: |
+            await github.rest.actions.createWorkflowDispatch({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              workflow_id: 'deploy.yml',
+              ref: 'main',
+            });
+      - name: Dispatch SEO / GEO gate
+        if: steps.pushlock.outputs.changed == 'true'
+        uses: actions/github-script@v9
+        with:
+          script: |
+            await github.rest.actions.createWorkflowDispatch({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              workflow_id: 'seo-gate.yml',
+              ref: 'main',
+            });
 
   consolidate:
     name: "full pin set + build + push"
