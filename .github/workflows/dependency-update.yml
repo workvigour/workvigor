@@ -3,24 +3,22 @@ name: Dependency Update
 # Manual dependency-update pipeline for environments where the local machine
 # cannot reach the npm registry. Runs on GitHub's network instead.
 #
-# Current mode: bisect the astro-core subset (probe C failure). Three parallel
-# single-package probes install one package each and run check:astro with a
-# problem matcher (astro errors, crash lines and npm errors all become
-# annotations readable via the public check-runs API). The consolidate job
-# (needs all probes green) installs the full dependabot pin set, runs the
-# complete check + build, commits and pushes to main, then re-dispatches
-# Build & Deploy and the SEO gate (GITHUB_TOKEN pushes do not trigger
-# push-event workflows; workflow_dispatch is the exception).
+# Current mode: three parallel single-package probes smoke-test the riskiest
+# pins (@astrojs/mdx, @astrojs/markdown-remark, @astrojs/check) on top of the
+# current lockfile; the consolidate job (needs all probes green) installs the
+# full dependabot pin set, runs the complete check + build, commits and pushes
+# to main, then re-dispatches Build & Deploy and the SEO gate (GITHUB_TOKEN
+# pushes do not trigger push-event workflows; workflow_dispatch is the
+# exception).
 #
 # Notes:
 # - Never run `npm install` / `npm update` locally; use this workflow.
-# - Pin list = exact versions from dependabot PRs (cycle 1: #1-#13; cycle 2: #5
-#   refresh, workers-types 5.20261128.1).
+# - Pin list = exact versions from dependabot PRs. Cycles landed: #1-#13
+#   (incl. @astrojs/mdx 8.1.6) and the #5 refresh (workers-types
+#   5.20261128.1). Update this list (and the consolidate commit message)
+#   each cycle.
 #   @typescript-eslint/eslint-plugin / typescript-eslint stay at 8.70.0
 #   (no dependabot PR covers them).
-# - Already exonerated by earlier probes: eslint/globals/@tailwindcss/postcss/
-#   @iconify-json/tabler/@typescript-eslint/parser/@cloudflare/workers-types
-#   (probe A, green) and tailwind-merge (probe B, green).
 #
 # Trigger (two equivalent ways):
 #   1. Web UI: Actions -> Dependency Update -> Run workflow (branch: main)
@@ -141,89 +139,6 @@ jobs:
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
           exit $code
-
-  consolidate-no-mdx:
-    # mdx 8.1.x requires the astro-7.4-era internal-helpers (0.13) and breaks
-    # check:astro on the current astro 7.3.2 stack, so this path ships the
-    # other 9 dependabot pins and defers PR #1 (mdx) until astro is updated.
-    name: "9-pin set (no mdx) + build + push"
-    needs: [mdx-probe, remark-probe, astrocheck-probe]
-    if: >-
-      always() &&
-      needs.remark-probe.result == 'success' &&
-      needs.astrocheck-probe.result == 'success' &&
-      needs.mdx-probe.result == 'failure'
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-        with:
-          ref: main
-      - uses: actions/setup-node@v7
-        with:
-          node-version: ${{ env.NODE_VERSION }}
-          cache: npm
-      - run: npm ci
-      - run: echo "::add-matcher::.github/problem-matchers/astro-check.json"
-      - name: Install dependabot pin set without mdx
-        run: >-
-          npm install
-          @typescript-eslint/parser@8.74.0
-          globals@17.14.0
-          @astrojs/check@0.9.12
-          @cloudflare/workers-types@5.20261128.1
-          tailwind-merge@3.7.1
-          @astrojs/markdown-remark@7.3.10
-          eslint@10.16.0
-          @tailwindcss/postcss@4.3.5
-          @iconify-json/tabler@1.2.47
-      - name: Typecheck (astro check + data gates)
-        run: npm run check:astro
-      - name: Lint (eslint)
-        run: npm run check:eslint
-      - name: Formatting (prettier)
-        run: npm run check:prettier
-      - name: i18n completeness
-        run: npm run check:i18n
-      - name: Build (validate-dist hard gate included)
-        run: npm run build
-        env:
-          PUBLIC_TURNSTILE_SITE_KEY: ${{ secrets.TURNSTILE_SITE_KEY }}
-      - name: Commit and push manifest + lockfile
-        id: pushlock
-        run: |
-          git config user.name "dev"
-          git config user.email "dev@workvigor.local"
-          git add package.json package-lock.json
-          if git diff --cached --quiet; then
-            echo "changed=false" >> "$GITHUB_OUTPUT"
-            echo "Lockfile already up to date - nothing to push."
-          else
-            git commit -m "deps: bump dependabot-covered packages (PRs #2-#13, mdx deferred to astro 7.4)"
-            git push
-            echo "changed=true" >> "$GITHUB_OUTPUT"
-          fi
-      - name: Dispatch Build & Deploy
-        if: steps.pushlock.outputs.changed == 'true'
-        uses: actions/github-script@v9
-        with:
-          script: |
-            await github.rest.actions.createWorkflowDispatch({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              workflow_id: 'deploy.yml',
-              ref: 'main',
-            });
-      - name: Dispatch SEO / GEO gate
-        if: steps.pushlock.outputs.changed == 'true'
-        uses: actions/github-script@v9
-        with:
-          script: |
-            await github.rest.actions.createWorkflowDispatch({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              workflow_id: 'seo-gate.yml',
-              ref: 'main',
-            });
 
   consolidate:
     name: "full pin set + build + push"

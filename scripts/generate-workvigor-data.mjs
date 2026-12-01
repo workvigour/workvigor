@@ -28,7 +28,21 @@ console.log(`products: ${rawProducts.length}, categories: ${rawCategories.length
 // Brand normalization: the Wix source used "WorkVigour" / "WorkStylePlus" /
 // "work-style-plus" spellings; the brand is uniformly "Workvigor" everywhere.
 const BRAND_TEXT_RE = /work[\s_-]*vigour|work[\s_-]*style[\s_-]*plus/gi;
-const normalizeText = (s) => String(s || '').replace(BRAND_TEXT_RE, 'Workvigor');
+// Scrape typo fixes (audit §1.4): the Wix source text contains literal typos;
+// fixing them here keeps regeneration stable (products.ts + MDX stay in sync).
+const TYPO_FIXES = [
+  [/Cap&\s*/g, 'Cap & '],
+  [/-WWH1s\b/g, '-WWH1 is'],
+  [/WWST2has\b/g, 'WWST2 has'],
+  [/%\s+%/g, '%'],
+  [/compfortable/gi, 'comfortable'],
+  // The scrape glues the brand to the next word ("WorkVigourhat",
+  // "WorkVigourMen", "WorkStylePlusneckwear"); after brand replacement these
+  // become "Workvigorhat" etc. Insert the missing space.
+  [/Workvigor(?=[A-Za-z])/g, 'Workvigor '],
+];
+const normalizeText = (s) =>
+  TYPO_FIXES.reduce((t, [re, rep]) => t.replace(re, rep), String(s || '').replace(BRAND_TEXT_RE, 'Workvigor'));
 
 const normalizeSlug = (s) =>
   String(s || '')

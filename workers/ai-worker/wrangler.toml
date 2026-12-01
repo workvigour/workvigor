@@ -18,8 +18,10 @@ crons = ["0 3 * * *"]
 [vars]
 SITE_ORIGIN = "https://workvigor.com"
 # Locales that get vectors in Vectorize. Workers Free stores 5M dimensions total
-# (4,882 vectors at 1024 dims); en+de+es is 3,684 chunks ≈ 3.77M dims. Every other
-# locale answers from the keyword fallback. Widen only on Workers Paid.
+# (≈4,882 vectors at 1024 dims). The current en+de+es corpus is ≈880 chunks
+# (en 737 / de 59 / es 81, measured 2026-12-02; drifts with site content) ≈
+# 0.9M dims. Every other locale answers from the keyword fallback. Widen only
+# on Workers Paid.
 INDEX_LOCALES = "en,de,es"
 
 [ai]

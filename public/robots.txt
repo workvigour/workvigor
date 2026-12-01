@@ -1,14 +1,11 @@
-﻿# Workvigor — GEO-friendly robots.txt（P0 修订版）
+﻿# Workvigor — GEO-friendly robots.txt
 #
 # 实测结论（04_verify_cloudflare_robots.py，2026-08-08）：
 #   ✅ Cloudflare 未注入 Managed robots.txt 阻断块（自有内容起始于 byte 0）
 #   ✅ 12 个 AI/搜索爬虫真实 UA 请求首页均 HTTP 200，内容与浏览器 100% 一致
-# llms.txt 为 llmstxt.org 规范格式；llms-full.txt 由构建链 generate-ai-corpus.mjs
-# 从 dist/ 全量英文页面生成（不再手工维护，体积随站点内容变化）。
-#   ❌ 唯一问题：/internal/ 未 Disallow，"Social Engine v4.0" 内部工具页可被任意爬虫抓取
-#
-# 本版相对线上版的改动只有一处：给所有 User-agent 组补 Disallow: /internal/ 和 /login/
-# 其余部分（AI 爬虫全面 opt-in、Content-Signal、Sitemap 与 LLM-TXT 声明）保持不变。
+# llms.txt 为 llmstxt.org 规范格式（手工维护）；llms-full.txt 由构建链
+# generate-ai-corpus.mjs 从 dist/ 全量英文页面生成（不再手工维护，体积随站点内容变化）。
+# /internal/（内部 SEO 工具页）与 /login/ 已在所有 User-agent 组 Disallow（P0-6）。
 #
 # ⚠️ 每次改动 Cloudflare 面板后，务必重跑 04_verify_cloudflare_robots.py
 #    Managed robots.txt 若被开启，会在本文件"上方"注入阻断块，仓库里看不出来。
