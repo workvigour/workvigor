@@ -81,15 +81,6 @@ const CATEGORY_LABELS = {
   chefwear: 'Chefwear',
   accessories: 'Accessories',
 };
-const CATEGORY_UNION = {
-  men: 'MEN',
-  women: 'WOMEN',
-  'high-visibility': 'HIGH_VISIBILITY',
-  'flame-resistance': 'FLAME_RESISTANCE',
-  'medical-wear': 'MEDICAL_WEAR',
-  chefwear: 'CHEFWEAR',
-  accessories: 'ACCESSORIES',
-};
 
 const CATEGORY_OVERRIDES = {
   'comfort-knit-t-shirt': 'flame-resistance',
@@ -278,6 +269,170 @@ const COPY = {
   },
 };
 
+// ---------- structured attribute derivation (from scrape text only) ----------
+// Product type: ordered rules, first match wins (name weighted ahead of description).
+const PRODUCT_TYPE_RULES = [
+  [/\bbed ?sheets?\b/i, 'bed sheets'],
+  [/\bneckerchief\b/i, 'neckerchief'],
+  [/\bbib aprons?\b/i, 'bib apron'],
+  [/\bwaist aprons?\b/i, 'waist apron'],
+  [/\baprons?\b/i, 'apron'],
+  [/\blab coats?\b/i, 'lab coat'],
+  [/\bcoveralls?\b|\bboiler ?suits?\b/i, 'coverall'],
+  [/\bib overalls?\b/i, 'bib overall'],
+  [/\boveralls?\b/i, 'bib overall'],
+  [/\bchef coats?\b/i, 'chef coat'],
+  [/\bchef pants?\b/i, 'chef pants'],
+  [/\bchef hats?\b|\btoques?\b/i, 'chef hat'],
+  [/\bscrubs?\b/i, 'scrub'],
+  [/\bhenleys?\b/i, 'henley'],
+  [/\bpolos?\b/i, 'polo shirt'],
+  [/\bhoodies?\b/i, 'hoodie'],
+  [/\bsweatshirts?\b/i, 'sweatshirt'],
+  [/\bsweaters?\b|\bpullovers?\b/i, 'sweater'],
+  [/\bshackets?\b/i, 'shacket'],
+  [/\bwindbreakers?\b/i, 'jacket'],
+  [/\brain shells?\b|\bshells?\b/i, 'jacket'],
+  [/\bwork coats?\b/i, 'work coat'],
+  [/\bjackets?\b/i, 'jacket'],
+  [/\bvests?\b/i, 'vest'],
+  [/\bt-?shirts?\b|\btees?\b/i, 't-shirt'],
+  [/\btank ?tops?\b/i, 'tank top'],
+  [/\bwork shirts?\b|\bshirts?\b/i, 'work shirt'],
+  [/\bjeans?\b/i, 'jeans'],
+  [/\bshorts?\b/i, 'shorts'],
+  [/\bpants?\b|\btrousers?\b/i, 'work pants'],
+  [/\bbalaclavas?\b/i, 'balaclava'],
+  [/\bface masks?\b|\bface coverings?\b/i, 'face covering'],
+  [/\bbeanies?\b/i, 'beanie'],
+  [/\bbandanas?\b/i, 'bandana'],
+  [/\bgloves?\b/i, 'gloves'],
+  [/\bsocks?\b/i, 'socks'],
+  [/\bhoods?\b/i, 'hood'],
+  [/\btrucker hats?\b|\bhats?\b|\bcaps?\b/i, 'cap'],
+];
+
+function deriveProductType(name, desc) {
+  for (const [re, label] of PRODUCT_TYPE_RULES) {
+    if (re.test(name)) return label;
+  }
+  for (const [re, label] of PRODUCT_TYPE_RULES) {
+    if (re.test(desc)) return label;
+  }
+  return '';
+}
+
+function deriveGender(name, desc) {
+  const text = `${name} ${desc}`;
+  const w = /\bwomen\b|\bwomen's\b|\bladies\b/i.test(text);
+  const m = /\bmen\b|\bmen's\b/i.test(text);
+  if (w && !m) return 'women';
+  if (m && !w) return 'men';
+  return 'unisex';
+}
+
+const PROTECTION_RULES = [
+  [
+    'flame-resistant',
+    /\bFR\b|flame[- ]?resist|fire[- ]?resist|\bNomex\b|NFPA\s*2112|arc[- ]?rated|arc rating|\bAR\/FR\b|\bCAT [12]\b|molten metal/i,
+  ],
+  ['arc-rated', /arc[- ]?rated|arc rating|\bAR\/FR\b|\bCAT [12]\b|cal\/cm/i],
+  ['chemical-splash', /chemical|\bFR\/CP\b|\bCP\b/i],
+  ['high-visibility', /hi[- ]?vis|high[- ]?visibility|enhanced visibility|reflective/i],
+  ['cut-resistant', /cut[- ]?resist/i],
+  ['tear-resistant', /tear[- ]?resist/i],
+  ['anti-static', /anti[- ]?static|static[- ]control/i],
+  ['water-resistant', /\bDWR\b|water[- ]?repell|water[- ]?resist/i],
+  ['waterproof', /waterproof/i],
+  ['uv-protection', /\bUPF\b|UV protection|built[- ]in UV/i],
+  ['insect-repellent', /insect/i],
+  ['molten-metal', /molten metal/i],
+];
+const deriveProtection = (name, desc) =>
+  PROTECTION_RULES.filter(([, re]) => re.test(`${name} ${desc}`)).map(([slug]) => slug);
+
+function deriveHazards(name, desc, protection) {
+  const text = `${name} ${desc}`;
+  const h = new Set();
+  if (protection.includes('arc-rated')) h.add('arc-flash');
+  if (/NFPA\s*2112/.test(text)) h.add('flash-fire');
+  if (protection.includes('chemical-splash')) h.add('chemical-splash');
+  if (/molten metal/i.test(text)) h.add('molten-metal-splash');
+  if (protection.includes('high-visibility')) h.add('low-visibility');
+  if (protection.includes('cut-resistant')) h.add('cuts');
+  return [...h];
+}
+
+// Industry slugs match the /industries/{slug}/ pages (src/data/pages/industries-*.yaml).
+const INDUSTRY_RULES = [
+  ['electric-utility', /electric utilit|utility|lineman|linemen|electrician/i],
+  ['oil-gas', /\boil\b|\bgas\b|refiner|petrochem|\bdrilling\b/i],
+  ['construction', /construction|contractor|job ?site|roadside|\broad\b|traffic/i],
+  ['warehouse-logistics', /warehouse|logistic|distribution|forklift/i],
+  ['manufacturing', /weld|manufactur|industrial|factory/i],
+  ['laboratories-material-handling', /laborator|\blab\b|medical|hospital|clinic|nurse|patient/i],
+  ['automotive', /automotive|mechanic|garage/i],
+  ['facility-maintenance', /facility|maintenance|technician|\bHVAC\b/i],
+];
+// Defaults mirror the per-category audience claims (COPY.*.audience) — no new facts.
+const INDUSTRY_DEFAULTS = {
+  'flame-resistance': ['electric-utility', 'oil-gas', 'manufacturing'],
+  'high-visibility': ['construction', 'warehouse-logistics'],
+  'medical-wear': ['laboratories-material-handling'],
+};
+function deriveIndustries(name, desc, category) {
+  const text = `${name} ${desc}`;
+  const found = INDUSTRY_RULES.filter(([, re]) => re.test(text)).map(([slug]) => slug);
+  return [...new Set([...found, ...(INDUSTRY_DEFAULTS[category] || [])])];
+}
+
+function deriveFabric(desc) {
+  if (!desc) return '';
+  const pct = desc.match(/\d{1,3}%[^.;\n]{0,60}/g);
+  if (pct && pct.length) {
+    return pct
+      .slice(0, 2)
+      .map((s) =>
+        s
+          .replace(/\s+/g, ' ')
+          .replace(/[, ]+(blend|construction|fabric)\s*$/i, '')
+          .trim()
+      )
+      .join(', ');
+  }
+  const m = desc.match(
+    /\b(modacrylic|polyoxadiazole|aramid|Kevlar|Nomex|denim|softshell|fleece|canvas|twill|duck cloth|cowhide|leather|mesh|spandex|elastane)\b/i
+  );
+  return m ? m[0].toLowerCase() : '';
+}
+
+const FEATURE_RE =
+  /pocket|reinforc|stitch|seam|zip|snap|cuff|collar|hood|sleeve|breathab|wicking|moisture|stretch|insulat|lining|knee pad|adjustable|reflective|gusset|ventilat|mesh|UPF|arc rating|CAT \d|NFPA|double.?layer|taped|thumb|hem|articulated|raglan/i;
+function deriveKeyFeatures(desc) {
+  if (!desc) return [];
+  const sentences = desc
+    .replace(/\s+/g, ' ')
+    .split(/(?<=[.!?])\s+/)
+    .map((s) => s.trim())
+    .filter((s) => s.length > 20 && s.length <= 220 && FEATURE_RE.test(s));
+  return sentences.slice(0, 4);
+}
+
+const PROTECTION_LABELS = {
+  'flame-resistant': 'flame resistant',
+  'arc-rated': 'arc rated',
+  'chemical-splash': 'chemical splash',
+  'high-visibility': 'high visibility',
+  'cut-resistant': 'cut resistant',
+  'tear-resistant': 'tear resistant',
+  'anti-static': 'anti-static',
+  'water-resistant': 'water resistant',
+  waterproof: 'waterproof',
+  'uv-protection': 'UV protection',
+  'insect-repellent': 'insect repellent',
+  'molten-metal': 'molten metal',
+};
+
 // ---------- build catalog ----------
 const catalog = rawProducts.map((p) => {
   const rawSlug = p.slug;
@@ -287,6 +442,13 @@ const catalog = rawProducts.map((p) => {
   const price = cleanPrice(p.dom.price);
   const desc = normalizeText(p.dom.descriptionText || '').trim();
   const summary = firstSentence(desc) || `${name} from Workvigor.`;
+  const productType = deriveProductType(name, desc);
+  const gender = deriveGender(name, desc);
+  const protection = deriveProtection(name, desc);
+  const hazards = deriveHazards(name, desc, protection);
+  const industries = deriveIndustries(name, desc, category);
+  const fabric = deriveFabric(desc);
+  const keyFeatures = deriveKeyFeatures(desc);
   return {
     rawSlug,
     slug,
@@ -296,6 +458,13 @@ const catalog = rawProducts.map((p) => {
     comparePrice: cleanPrice(p.dom.comparePrice),
     desc,
     summary,
+    productType,
+    gender,
+    protection,
+    hazards,
+    industries,
+    fabric,
+    keyFeatures,
     images: p.sitemapImages || [],
     ogDesc: normalizeText(p.dom.ogDesc || '') || null,
     optionsText: normalizeText(p.dom.optionsText || '') || null,
@@ -379,7 +548,13 @@ const records = catalog.map((c) => {
   const label = CATEGORY_LABELS[c.category];
   const copy = COPY[c.category];
   const descClean = c.desc || `${c.name} \u2014 ${label} from Workvigor.`;
-  const definition = `${c.name} is ${/^[aeiou]/i.test(label) ? 'an' : 'a'} ${label} product from Workvigor, the workwear and uniform brand backed by 20+ years of industry experience.`;
+  const typeLabel = c.productType || label.toLowerCase();
+  const indefArticle = /^[aeiou]/i.test(typeLabel) ? 'an' : 'a';
+  const protectionLabels = c.protection.map((p) => PROTECTION_LABELS[p] || p);
+  // Standardized product TLDR definition (docx P3 3.6 template).
+  let definition = `${c.name} is ${indefArticle} ${typeLabel} from Workvigor, designed for ${copy.useCases[0].toLowerCase()}`;
+  if (protectionLabels.length) definition += `, with ${protectionLabels.join(' and ')} protection`;
+  definition += '. Workvigor is the workwear and uniform brand backed by 20+ years of industry experience.';
   const howItWorks = c.desc
     ? c.desc
     : `Workvigor builds this ${label.toLowerCase()} style with work-grade materials and construction for daily professional use.`;
@@ -389,14 +564,14 @@ const records = catalog.map((c) => {
     name: ${tsStr(c.name)},
     image: ${tsStr(c.localImages && c.localImages[0] ? c.localImages[0] : '')},
     gallery: ${JSON.stringify(c.localImages || [])},
-    category: '${CATEGORY_UNION[c.category]}',
-    region: ['US', 'EU'],
-    skill: 'professional',
-    environment: ['workplace'],
-    water_condition: [],
-    safety_level: '${['high-visibility', 'flame-resistance', 'medical-wear'].includes(c.category) ? 'high' : 'medium'}',
-    use_case: ${JSON.stringify(copy.useCases)},
-    safety_rules: [],
+    category: '${c.category}',
+    productType: ${tsStr(c.productType)},
+    gender: '${c.gender}',
+    protection: ${JSON.stringify(c.protection)},
+    hazards: ${JSON.stringify(c.hazards)},
+    industries: ${JSON.stringify(c.industries)},
+    fabric: ${tsStr(c.fabric)},
+    keyFeatures: ${JSON.stringify(c.keyFeatures)},
     desc: ${tsStr(descClean)},
     definition: ${tsStr(definition)},
     problem: ${tsStr(copy.problem)},
@@ -414,33 +589,33 @@ const records = catalog.map((c) => {
   },`;
 });
 
-const productsTs = `export interface ProductRecord {
+const productsTs = `export type ProductCategorySlug =
+  | 'men'
+  | 'women'
+  | 'high-visibility'
+  | 'flame-resistance'
+  | 'medical-wear'
+  | 'chefwear'
+  | 'accessories';
+
+export interface ProductRecord {
   id: string;
   name: string;
   image: string;
   gallery: string[];
-  category:
-    | 'MEN'
-    | 'WOMEN'
-    | 'HIGH_VISIBILITY'
-    | 'FLAME_RESISTANCE'
-    | 'MEDICAL_WEAR'
-    | 'CHEFWEAR'
-    | 'ACCESSORIES';
-  region: string[];
-  skill: 'beginner' | 'intermediate' | 'advanced' | 'professional';
-  environment: string[];
-  water_condition: string[];
-  safety_level: 'low' | 'medium' | 'high';
-  use_case: string[];
-  safety_rules: string[];
+  category: ProductCategorySlug;
+  productType: string;
+  gender: 'men' | 'women' | 'unisex';
+  protection: string[];
+  hazards: string[];
+  industries: string[];
+  fabric: string;
+  keyFeatures: string[];
   desc: string;
   definition: string;
   problem: string;
   howItWorks: string;
   audience: string;
-  best_for_business?: ('clubs' | 'resorts' | 'entrepreneurs')[];
-  business_recommendation?: string;
   ai_use_cases: string[];
   ai_specs: Record<string, string>;
   ai_comparison: string;
@@ -448,6 +623,10 @@ const productsTs = `export interface ProductRecord {
 }
 
 // Generated from the Workvigor Wix store catalog (scripts/generate-workvigor-data.mjs).
+// Structured attributes (productType/gender/protection/hazards/industries/fabric)
+// are derived from the scraped product text only — no unverifiable claims.
+// Kept in sync with src/content/products/*.mdx frontmatter; drift fails the build
+// via scripts/validate-product-data.mjs.
 export const products: ProductRecord[] = [
 ${records.join('\n')}
 ];
@@ -464,6 +643,7 @@ for (const f of fs.readdirSync(mdxDir)) {
 console.log('cleared old MDX files');
 
 const yamlStr = (s) => `'${String(s).replace(/'/g, "''")}'`;
+const yamlList = (items) => items.map((i) => `  - ${yamlStr(i)}`).join('\n');
 
 for (const c of catalog) {
   const label = CATEGORY_LABELS[c.category];
@@ -475,6 +655,24 @@ for (const c of catalog) {
     .join('\n');
   const bodyDesc = c.desc || '';
   const priceStr = c.price ? `$${c.price}` : 'Contact us';
+  const fitLabel = c.gender === 'men' ? "Men's fit" : c.gender === 'women' ? "Women's fit" : 'Unisex';
+  const protectionLabels = c.protection.map((p) => PROTECTION_LABELS[p] || p);
+  const extraSpecs = [
+    ...(c.productType ? [{ label: 'Product Type', value: c.productType }] : []),
+    { label: 'Fit', value: fitLabel },
+    ...(c.fabric ? [{ label: 'Fabric', value: c.fabric }] : []),
+    ...(protectionLabels.length ? [{ label: 'Protection', value: protectionLabels.join(', ') }] : []),
+    ...(c.industries.length ? [{ label: 'Industries', value: c.industries.join(', ') }] : []),
+  ];
+  const specs = [
+    { label: 'Category', value: label },
+    { label: 'Brand', value: 'Workvigor' },
+    { label: 'Price', value: priceStr },
+    { label: 'Availability', value: 'In stock' },
+    ...extraSpecs,
+  ]
+    .map((s) => `  - label: ${yamlStr(s.label)}\n    value: ${yamlStr(s.value)}`)
+    .join('\n');
   const mdx = `---
 publishDate: 2026-11-28
 title: ${yamlStr(c.name)}
@@ -482,18 +680,13 @@ summary: ${yamlStr(c.summary)}
 description: ${yamlStr(c.desc || c.summary)}
 image: ${mainImg}
 ${gallery ? `gallery:\n${gallery}\n` : ''}category: ${c.category}
-tags:
+productType: ${yamlStr(c.productType)}
+gender: ${c.gender}
+${c.protection.length ? `protection:\n${yamlList(c.protection)}\n` : ''}${c.hazards.length ? `hazards:\n${yamlList(c.hazards)}\n` : ''}${c.industries.length ? `industries:\n${yamlList(c.industries)}\n` : ''}${c.fabric ? `fabric: ${yamlStr(c.fabric)}\n` : ''}${c.keyFeatures.length ? `keyFeatures:\n${yamlList(c.keyFeatures)}\n` : ''}tags:
   - Workvigor
   - ${yamlStr(label)}
 specs:
-  - label: Category
-    value: ${yamlStr(label)}
-  - label: Brand
-    value: Workvigor
-  - label: Price
-    value: ${yamlStr(priceStr)}
-  - label: Availability
-    value: In stock
+${specs}
 ${c.price ? `price:\n  amount: '${c.price}'\n  currency: USD\n` : ''}inStock: true
 featured: ${featured.has(c.slug)}
 metadata:

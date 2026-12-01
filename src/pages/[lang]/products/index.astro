@@ -4,6 +4,7 @@ export const prerender = true;
 import merge from 'lodash.merge';
 import Layout from '~/layouts/PageLayout.astro';
 import ProductCard from '~/components/widgets/ProductCard.astro';
+import ProductFacets from '~/components/widgets/ProductFacets.astro';
 import WidgetWrapper from '~/components/ui/WidgetWrapper.astro';
 import Icon from '~/components/ui/Icon.astro';
 
@@ -93,6 +94,8 @@ const metadata = merge(
       )
     }
 
+    <ProductFacets products={products} />
+
     {
       filteredProducts.length === 0 ? (
         <div class="text-center py-16 text-muted dark:text-slate-400">
@@ -103,13 +106,31 @@ const metadata = merge(
           </a>
         </div>
       ) : (
-        <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div id="product-grid" class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {filteredProducts.map((p) => (
-            <ProductCard product={p} lang={lang} />
+            <div
+              class="grid"
+              data-product-item
+              data-category={p.category || ''}
+              data-gender={p.gender || 'unisex'}
+              data-type={p.productType || ''}
+              data-protection={(p.protection || []).join('|')}
+              data-hazard={(p.hazards || []).join('|')}
+            >
+              <ProductCard product={p} lang={lang} />
+            </div>
           ))}
         </div>
       )
     }
+
+    <div id="product-facet-empty" class="hidden text-center py-16 text-muted dark:text-slate-400">
+      <Icon name="tabler:package-off" class="w-12 h-12 mx-auto mb-4" />
+      <p class="text-lg">{t('product.noResults') || 'No products match the selected filters.'}</p>
+      <p class="text-sm text-gray-400 dark:text-slate-500 mt-1">
+        {t('product.tryReset') || 'Try resetting the filters above.'}
+      </p>
+    </div>
   </section>
 
   <section class="sr-only" data-ai-block="definition" aria-hidden="true">

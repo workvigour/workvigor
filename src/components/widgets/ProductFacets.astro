@@ -1,0 +1,129 @@
+---
+/**
+ * Client-side 5-facet product filter (category / fit / type / protection / hazard).
+ * Pure progressive enhancement: the page renders the full grid server-side (no
+ * filter-specific URLs, nothing new for crawlers to index); this bar only toggles
+ * visibility of [data-product-item] wrappers.
+ */
+import type { Product } from '~/types';
+import { HAZARD_LABELS, PROTECTION_LABELS, PRODUCT_CATEGORY_LABELS } from '~/utils/categories';
+
+export interface Props {
+  products: Product[];
+}
+
+const { products } = Astro.props;
+
+const byCount = (a: [string, number], b: [string, number]) => b[1] - a[1] || a[0].localeCompare(b[0]);
+const tally = (vals: string[]) =>
+  [...vals.reduce((m, v) => m.set(v, (m.get(v) ?? 0) + 1), new Map<string, number>()).entries()]
+    .filter(([v]) => v)
+    .sort(byCount) as Array<[string, number]>;
+
+const categoryOptions = tally(products.map((p) => p.category ?? '')).map(([v, n]) => ({
+  value: v,
+  label: PRODUCT_CATEGORY_LABELS[v as keyof typeof PRODUCT_CATEGORY_LABELS] || v,
+  count: n,
+}));
+const genderOptions = tally(products.map((p) => p.gender ?? 'unisex')).map(([v, n]) => ({
+  value: v,
+  label: v === 'men' ? "Men's" : v === 'women' ? "Women's" : 'Unisex',
+  count: n,
+}));
+const typeOptions = tally(products.map((p) => p.productType ?? '')).map(([v, n]) => ({
+  value: v,
+  label: v.charAt(0).toUpperCase() + v.slice(1),
+  count: n,
+}));
+const protectionOptions = tally(products.flatMap((p) => p.protection ?? [])).map(([v, n]) => ({
+  value: v,
+  label: PROTECTION_LABELS[v] || v,
+  count: n,
+}));
+const hazardOptions = tally(products.flatMap((p) => p.hazards ?? [])).map(([v, n]) => ({
+  value: v,
+  label: HAZARD_LABELS[v] || v,
+  count: n,
+}));
+---
+
+<div id="product-facets" class="flex flex-wrap items-end justify-center gap-3 mb-10" data-total={products.length}>
+  {
+    [
+      { key: 'category', label: 'Category', options: categoryOptions },
+      { key: 'gender', label: 'Fit', options: genderOptions },
+      { key: 'type', label: 'Product type', options: typeOptions },
+      { key: 'protection', label: 'Protection', options: protectionOptions },
+      { key: 'hazard', label: 'Hazard', options: hazardOptions },
+    ]
+      .filter((f) => f.options.length > 0)
+      .map((f) => (
+        <label class="flex flex-col gap-1">
+          <span class="text-[10px] font-semibold uppercase tracking-wider text-gray-400 dark:text-slate-500">
+            {f.label}
+          </span>
+          <select
+            data-facet={f.key}
+            class="bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-700 rounded-lg px-3 py-2 text-sm text-gray-700 dark:text-slate-200 min-w-[9rem]"
+          >
+            <option value="">All ({products.length})</option>
+            {f.options.map((o) => (
+              <option value={o.value}>
+                {o.label} ({o.count})
+              </option>
+            ))}
+          </select>
+        </label>
+      ))
+  }
+  <button
+    type="button"
+    data-facet-clear
+    class="px-4 py-2 text-sm font-medium text-gray-500 dark:text-slate-400 hover:text-gray-800 dark:hover:text-slate-200 border border-transparent hover:border-gray-200 dark:hover:border-slate-700 rounded-lg transition-colors"
+  >
+    Reset filters
+  </button>
+  <span class="text-sm text-gray-400 dark:text-slate-500 pb-2">
+    <span data-facet-count>{products.length}</span> styles
+  </span>
+</div>
+
+<script>
+  (() => {
+    const bar = document.getElementById('product-facets');
+    if (!bar) return;
+    const items = Array.from(document.querySelectorAll<HTMLElement>('[data-product-item]'));
+    const selects = Array.from(bar.querySelectorAll<HTMLSelectElement>('select[data-facet]'));
+    const countEl = bar.querySelector<HTMLElement>('[data-facet-count]');
+    const emptyEl = document.getElementById('product-facet-empty');
+    const grid = document.getElementById('product-grid');
+
+    function apply() {
+      const active: Record<string, string> = {};
+      selects.forEach((s) => {
+        if (s.value) active[s.dataset.facet || ''] = s.value;
+      });
+      let shown = 0;
+      items.forEach((it) => {
+        const ok = Object.entries(active).every(([k, v]) => {
+          const val = it.dataset[k] || '';
+          return val.split('|').includes(v);
+        });
+        it.style.display = ok ? '' : 'none';
+        if (ok) shown++;
+      });
+      if (countEl) countEl.textContent = String(shown);
+      if (emptyEl) emptyEl.classList.toggle('hidden', shown !== 0);
+      if (grid) grid.classList.toggle('hidden', shown === 0);
+    }
+
+    selects.forEach((s) => s.addEventListener('change', apply));
+    const clear = bar.querySelector<HTMLElement>('[data-facet-clear]');
+    if (clear)
+      clear.addEventListener('click', () => {
+        selects.forEach((s) => (s.value = ''));
+        apply();
+      });
+    apply();
+  })();
+</script>

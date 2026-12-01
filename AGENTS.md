@@ -107,6 +107,24 @@ functions/             # Cloudflare Pages Functions middleware (locale + R2 asse
 - Content images: `public/images/workvigor/guides/` (14 page-hero webp, one per
   guide/team page) and `public/images/workvigor/news/` (8 post webp, referenced by
   the `image` frontmatter in `src/content/news/*.mdx`); same R2 upload path.
+- **Structured fields (Wave 2):** the generator derives, from scrape text only —
+  never invented — `productType` (38-rule ordered match), `gender`
+  (women/men/unisex), `protection` (slug list, e.g. `flame-resistant`), `hazards`,
+  `industries` (only the 9 existing industry-page slugs), `fabric`, `keyFeatures`.
+  These land in products.ts records, MDX frontmatter and MDX `specs` rows.
+- **Category slugs are hyphen form** (`flame-resistance`, `high-visibility`,
+  `medical-wear`) everywhere: MDX frontmatter, products.ts, sitemap, URLs.
+- **Shared taxonomy:** `src/utils/categories.ts` (no astro imports — safe to
+  `esbuild`-eval) exports `PRODUCT_CATEGORY_LABELS`, `INDUSTRY_LABELS`,
+  `HAZARD_LABELS`, `PROTECTION_LABELS`; `src/utils/products.ts` re-exports the
+  category labels. UI code must use these, not hand-written label copies.
+- **Drift gate:** `scripts/validate-product-data.mjs` (runs in `npm run build`
+  before astro build + in `check:astro`) re-derives products.ts via esbuild and
+  cross-checks it against the MDX frontmatter (11 shared fields, slug sets,
+  taxonomy slugs, category labels, image files, U+FFFD). It hard-fails on drift.
+- **Product facets:** `src/components/widgets/ProductFacets.astro` adds client-side
+  5-facet filtering (category/gender/type/protection/hazard) to `/products/`;
+  it is progressive enhancement only — no new URLs, so no sitemap/robots impact.
 
 ### JSON-LD Entity Hub
 
@@ -163,9 +181,11 @@ validate-links, users, github-token.
 
 After changes, always verify:
 
-1. `npm run build` succeeds (validate-dist PASS in the output)
+1. `npm run build` succeeds (validate-product-data PASS + validate-dist PASS in the
+   output)
 2. `npm run check` passes (astro check + ESLint + Prettier + i18n check)
 3. dist scan: zero occurrences of retired brand spellings
 4. If product data changed: `node scripts/generate-workvigor-data.mjs --no-images`
-   first, then build (regenerates products.ts + MDX + image renames consistently)
+   first, then build (regenerates products.ts + MDX + image renames consistently;
+   validate-product-data then guards against products.ts/MDX drift)
 5. Commit with `git -c user.name=dev -c user.email=dev@workvigor.local commit`

@@ -14,6 +14,7 @@ import Tldr from '~/components/common/Tldr.astro';
 import TrustBadges from '~/components/common/TrustBadges.astro';
 
 import { findRelatedProducts, getStaticPathsProduct, CATEGORY_SLUG_TO_URL } from '~/utils/products';
+import { HAZARD_LABELS, INDUSTRY_LABELS, PROTECTION_LABELS } from '~/utils/categories';
 import type { Product } from '~/types';
 import { findImage } from '~/utils/images';
 import { SITE } from 'astrowind:config';
@@ -112,6 +113,25 @@ const productExtraData: Record<string, unknown> = {
     name: 'Request a Quote',
   },
 };
+
+// Structured attributes (all derived from scraped product text — no fabricated claims).
+const protectionLabels = (rec?.protection ?? []).map((p) => PROTECTION_LABELS[p] || p);
+const hazardLabels = (rec?.hazards ?? []).map((h) => HAZARD_LABELS[h] || h);
+const industryLinks = (rec?.industries ?? [])
+  .map((slug) => ({ slug, title: INDUSTRY_LABELS[slug] || '' }))
+  .filter((i) => i.title);
+const fitLabel = rec?.gender === 'men' ? "Men's fit" : rec?.gender === 'women' ? "Women's fit" : 'Unisex';
+const quickFacts: Array<{ label: string; value: string }> = [
+  { label: 'Category', value: product.categoryLabel || '' },
+  ...(rec?.productType ? [{ label: 'Product Type', value: rec.productType }] : []),
+  { label: 'Fit', value: fitLabel },
+  ...(rec?.fabric ? [{ label: 'Fabric', value: rec.fabric }] : []),
+  ...(protectionLabels.length ? [{ label: 'Protection', value: protectionLabels.join(', ') }] : []),
+  ...(product.price?.amount
+    ? [{ label: 'Price', value: `$${product.price.amount} ${product.price.currency || 'USD'}` }]
+    : []),
+  { label: 'Availability', value: product.inStock === false ? 'Made to order' : 'In stock' },
+].filter((f) => f.value);
 ---
 
 <ProductLayout metadata={metadata} breadcrumbs={productCrumbs}>
@@ -306,6 +326,19 @@ const productExtraData: Record<string, unknown> = {
             }
           </div>
 
+          {/* Protection Badges */}
+          {
+            protectionLabels.length > 0 && (
+              <div class="flex flex-wrap gap-2">
+                {protectionLabels.map((p) => (
+                  <span class="px-3 py-1.5 bg-amber-50 dark:bg-amber-900/30 text-amber-700 dark:text-amber-300 text-xs font-medium rounded-full">
+                    {p}
+                  </span>
+                ))}
+              </div>
+            )
+          }
+
           {/* Tags */}
           {
             product.tags && product.tags.length > 0 && (
@@ -378,13 +411,44 @@ const productExtraData: Record<string, unknown> = {
     </div>
   </section>
 
+  {/* Quick Facts (docx P3 section 02) */}
+  {
+    rec && quickFacts.length > 0 && (
+      <section
+        class="bg-gray-50/50 dark:bg-slate-900/50 border-b border-gray-100 dark:border-slate-800"
+        data-ai-block="quick-facts"
+      >
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-8 md:py-10">
+          <h2 class="text-xs font-semibold uppercase tracking-wider text-sky-600 dark:text-sky-400 mb-4">
+            {t('product.quickFacts') || 'Quick Facts'}
+          </h2>
+          <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
+            {quickFacts.map((f) => (
+              <div class="bg-white dark:bg-slate-800 rounded-xl border border-gray-200 dark:border-slate-700 p-4">
+                <div class="text-[10px] font-semibold uppercase tracking-wider text-gray-400 dark:text-slate-500 mb-1">
+                  {f.label}
+                </div>
+                <div class="text-sm font-medium text-gray-900 dark:text-slate-200">{f.value}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    )
+  }
+
   {/* TLDR (AI-crawlable) */}
   {
     rec && (
       <section class="max-w-7xl mx-auto px-4 sm:px-6 -mt-1 relative z-10">
         <Tldr
           summary={rec.definition}
-          points={[`${rec.audience}`, `Use cases: ${rec.ai_use_cases.slice(0, 3).join(', ')}`]}
+          points={[
+            `${rec.audience}`,
+            ...(rec.fabric ? [`Fabric: ${rec.fabric}`] : []),
+            ...(protectionLabels.length ? [`Protection: ${protectionLabels.join(', ')}`] : []),
+            `Use cases: ${rec.ai_use_cases.slice(0, 3).join(', ')}`,
+          ]}
         />
       </section>
     )
@@ -454,6 +518,30 @@ const productExtraData: Record<string, unknown> = {
     )
   }
 
+  {/* Key Features (docx P3 section 04) */}
+  {
+    rec && rec.keyFeatures.length > 0 && (
+      <section
+        class="bg-white dark:bg-slate-950 border-b border-gray-100 dark:border-slate-800"
+        data-ai-block="key-features"
+      >
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 py-10 md:py-14">
+          <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-6">
+            {t('product.keyFeatures') || 'Key Features'}
+          </h2>
+          <div class="space-y-3">
+            {rec.keyFeatures.map((kf) => (
+              <div class="flex items-start gap-3 p-4 rounded-xl bg-gray-50 dark:bg-slate-800/50 border border-gray-100 dark:border-slate-700">
+                <Icon name="tabler:circle-check" class="w-5 h-5 mt-0.5 text-sky-500 flex-shrink-0" />
+                <p class="text-sm text-gray-700 dark:text-slate-300 leading-relaxed">{kf}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    )
+  }
+
   {/* Use Cases */}
   {
     rec && rec.ai_use_cases.length > 0 && (
@@ -473,6 +561,44 @@ const productExtraData: Record<string, unknown> = {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+    )
+  }
+
+  {/* Applications & Industries (docx P3 section 06) */}
+  {
+    rec && (industryLinks.length > 0 || rec.ai_use_cases.length > 0) && (
+      <section
+        class="bg-gray-50/50 dark:bg-slate-900/50 border-b border-gray-100 dark:border-slate-800"
+        data-ai-block="applications"
+      >
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-10 md:py-14">
+          <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-4">
+            {t('product.applications') || 'Applications & Industries'}
+          </h2>
+          <p class="text-base text-gray-600 dark:text-slate-400 leading-relaxed mb-6">
+            {rec?.audience ?? product.summary ?? product.description}
+          </p>
+          {industryLinks.length > 0 && (
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              {industryLinks.map((i) => (
+                <a
+                  href={`${langPrefix}/industries/${i.slug}/`}
+                  class="group flex items-center justify-between gap-3 p-4 rounded-xl bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-700 hover:border-sky-400 dark:hover:border-sky-600 transition-colors"
+                >
+                  <div>
+                    <div class="text-sm font-semibold text-gray-900 dark:text-slate-100">{i.title}</div>
+                    <div class="text-xs text-gray-400 dark:text-slate-500 mt-0.5">Industry guide</div>
+                  </div>
+                  <Icon
+                    name="tabler:arrow-right"
+                    class="w-4 h-4 text-gray-300 dark:text-slate-600 group-hover:text-sky-500 transition-colors"
+                  />
+                </a>
+              ))}
+            </div>
+          )}
         </div>
       </section>
     )
@@ -560,17 +686,25 @@ const productExtraData: Record<string, unknown> = {
     )
   }
 
-  {/* Materials & Construction */}
+  {/* Fabric & Construction (docx P3 section 05) */}
   {
     rec && rec.ai_specs && (
       <section class="bg-gray-50/50 dark:bg-slate-900/50 border-b border-gray-100 dark:border-slate-800">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 py-10 md:py-14">
           <span class="text-xs font-semibold uppercase tracking-wider text-sky-600 dark:text-sky-400 mb-2 block">
-            {t('product.specifications') || 'Construction'}
+            {t('product.construction') || 'Construction'}
           </span>
           <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-6">
-            {t('product.specifications') || 'Materials & Construction'}
+            {t('product.fabricConstruction') || 'Fabric & Construction'}
           </h2>
+          {rec.fabric && (
+            <div class="mb-6 bg-white dark:bg-slate-800 rounded-xl border border-gray-200 dark:border-slate-700 p-5">
+              <div class="text-xs font-semibold uppercase tracking-wider text-gray-400 dark:text-slate-500 mb-1">
+                Fabric
+              </div>
+              <div class="text-base font-medium text-gray-900 dark:text-slate-200">{rec.fabric}</div>
+            </div>
+          )}
           <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
             {Object.entries(rec.ai_specs)
               .filter(([k]) => !['length', 'width', 'height', 'weight', 'max_load', 'pressure', 'warranty'].includes(k))
@@ -584,6 +718,50 @@ const productExtraData: Record<string, unknown> = {
                 </div>
               ))}
           </div>
+        </div>
+      </section>
+    )
+  }
+
+  {/* Protection & Standards (docx P3 section 07) */}
+  {
+    (protectionLabels.length > 0 || hazardLabels.length > 0) && (
+      <section
+        class="bg-gray-50/50 dark:bg-slate-900/50 border-b border-gray-100 dark:border-slate-800"
+        data-ai-block="protection"
+      >
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-10 md:py-14">
+          <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-slate-100 mb-6">
+            {t('product.protectionStandards') || 'Protection & Standards'}
+          </h2>
+          {protectionLabels.length > 0 && (
+            <div class="flex flex-wrap gap-2 mb-6">
+              {protectionLabels.map((p) => (
+                <span class="px-3 py-1.5 bg-amber-50 dark:bg-amber-900/30 text-amber-700 dark:text-amber-300 text-sm font-medium rounded-full">
+                  {p}
+                </span>
+              ))}
+            </div>
+          )}
+          {hazardLabels.length > 0 && (
+            <div class="mb-6">
+              <p class="text-xs font-semibold uppercase tracking-wider text-gray-400 dark:text-slate-500 mb-2">
+                {t('product.designedForHazards') || 'Designed for these hazards'}
+              </p>
+              <div class="flex flex-wrap gap-2">
+                {hazardLabels.map((h) => (
+                  <span class="px-3 py-1.5 bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-700 text-gray-700 dark:text-slate-300 text-sm rounded-full">
+                    {h}
+                  </span>
+                ))}
+              </div>
+            </div>
+          )}
+          <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">
+            Protection attributes are taken from the product's published specifications. Standards markings stated in
+            the product description (such as arc ratings or NFPA compliance) apply only where listed. Request the test
+            documentation for your compliance file before ordering.
+          </p>
         </div>
       </section>
     )
@@ -665,6 +843,41 @@ const productExtraData: Record<string, unknown> = {
     )
   }
 
+  {/* Related Industry Guides (docx P3 section 11) */}
+  {
+    industryLinks.length > 0 && (
+      <section class="bg-gray-50/50 dark:bg-slate-900/50 border-b border-gray-100 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10 md:py-14">
+          <div class="flex items-center justify-between mb-6">
+            <h2 class="text-xl md:text-2xl font-bold tracking-tight text-gray-900 dark:text-slate-100">
+              {t('product.relatedIndustryGuides') || 'Related Industry Guides'}
+            </h2>
+            <a
+              href={`${langPrefix}/industries/`}
+              class="text-sm font-medium text-primary dark:text-blue-400 hover:underline shrink-0"
+            >
+              {t('product.allIndustries') || 'All industries'}
+            </a>
+          </div>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            {industryLinks.map((i) => (
+              <a
+                href={`${langPrefix}/industries/${i.slug}/`}
+                class="group flex items-center justify-between gap-3 p-4 rounded-xl bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-700 hover:border-sky-400 dark:hover:border-sky-600 transition-colors"
+              >
+                <div class="text-sm font-semibold text-gray-900 dark:text-slate-100">{i.title}</div>
+                <Icon
+                  name="tabler:arrow-right"
+                  class="w-4 h-4 text-gray-300 dark:text-slate-600 group-hover:text-sky-500 transition-colors"
+                />
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
+    )
+  }
+
   {/* Final CTA */}
   <section class="bg-gray-900 dark:bg-slate-800">
     <div class="max-w-3xl mx-auto px-4 sm:px-6 py-14 md:py-18 text-center">
@@ -725,7 +938,19 @@ const productExtraData: Record<string, unknown> = {
         </div>
         <div data-ai-block="use-case">
           <p>Use cases: {rec.ai_use_cases.join('; ')}</p>
-          <p>Skill level: {rec.skill}</p>
+          <p>Product type: {rec.productType}</p>
+          <p>Fit: {fitLabel}</p>
+        </div>
+        <div data-ai-block="attributes">
+          <p>Protection: {rec.protection.join(', ')}</p>
+          <p>Hazards: {rec.hazards.join(', ')}</p>
+          <p>Industries: {rec.industries.join(', ')}</p>
+          <p>Fabric: {rec.fabric}</p>
+        </div>
+        <div data-ai-block="key-features">
+          {rec.keyFeatures.map((kf) => (
+            <p>{kf}</p>
+          ))}
         </div>
         <div data-ai-block="specification">
           {Object.entries(rec.ai_specs).map(([k, v]) => (

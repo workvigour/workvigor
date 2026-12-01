@@ -2,16 +2,7 @@ import { getCollection, render, type CollectionEntry } from 'astro:content';
 import type { Product, ProductCategory } from '~/types';
 import { APP_PRODUCTS } from 'astrowind:config';
 import { cleanSlug, PRODUCT_PERMALINK_PATTERN } from './permalinks';
-
-const PRODUCT_CATEGORY_LABELS: Record<ProductCategory, string> = {
-  men: "Men's Workwear",
-  women: "Women's Workwear",
-  'high-visibility': 'High Visibility',
-  'flame-resistance': 'Flame Resistance',
-  'medical-wear': 'Medical Wear',
-  chefwear: 'Chefwear',
-  accessories: 'Accessories',
-};
+import { PRODUCT_CATEGORY_LABELS } from './categories';
 
 export const productCategoryLabels = PRODUCT_CATEGORY_LABELS;
 
@@ -38,13 +29,17 @@ const getNormalizedProduct = async (product: CollectionEntry<'product'>): Promis
     featured = false,
     draft = false,
     metadata = {},
-    environment = [],
-    water_condition = [],
+    productType = '',
+    gender = 'unisex',
+    protection = [],
+    hazards = [],
+    industries = [],
+    fabric = '',
+    keyFeatures = [],
     definition,
     problem,
     howItWorks,
     audience,
-    skill,
     ai_use_cases = [],
     ai_comparison,
     ai_faq = [],
@@ -84,13 +79,17 @@ const getNormalizedProduct = async (product: CollectionEntry<'product'>): Promis
     metadata,
     Content,
     readingTime: remarkPluginFrontmatter?.readingTime,
-    environment,
-    water_condition,
+    productType,
+    gender,
+    protection,
+    hazards,
+    industries,
+    fabric,
+    keyFeatures,
     definition,
     problem,
     howItWorks,
     audience,
-    skill,
     ai_use_cases,
     ai_comparison,
     ai_faq,

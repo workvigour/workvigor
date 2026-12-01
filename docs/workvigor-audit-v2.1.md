@@ -190,3 +190,72 @@ Batch 2e (facility-maintenance) and any further language expansion remain **paus
 ## 9. Approval Checkpoint
 
 Per the plan, Phase 2 begins only after explicit approval. Recommended first action on approval: create branch `workvigor-geo-v2-1-audit` → commit this audit → tag `AUDIT-BASELINE` → execute Wave 0.
+
+---
+
+## 10. Execution Log
+
+### Wave 0 + Wave 1 — shipped (commit `ca0d9fb`, all three workflows green)
+
+W0.1-W0.4 (category reclassification with D1 migration 0004, JSON-LD fixes,
+root-only hreflang, build reorder) and W1.5-W1.10 (language home metadata,
+three category pages word-gate, single buildGraph, llms-full.txt, unified CTA).
+
+### Wave 2 (docx P2+P3) — shipped this wave
+
+**Live bug found and fixed:** `[lang]/[category].astro` lowercased the UNION
+category (`FLAME_RESISTANCE` -> `flame_resistance`) and could never match the
+hyphen `activeCategory`, so multi-word locale category pages rendered 0 products
+(/de/flame-resistance, /de/high-visibility, /de/medical-wear). Fixed at the data
+layer: products.ts categories are now emitted in hyphen form, the single
+remaining UNION consumer matches automatically. Post-fix dist counts: FR 26,
+hi-vis 5, medical 6 cards.
+
+**Product data model (docx P2):**
+
+- Generator (`scripts/generate-workvigor-data.mjs`) now derives structured fields
+  from scrape text only (no invented facts): `productType` (38 ordered rules,
+  107/107 coverage), `gender` (women 22 / men 41 / unisex 44), `protection`
+  (10 distinct values; flame-resistant 28, arc-rated 17, high-visibility 7),
+  `hazards` (6), `industries` (only the 9 existing industry-page slugs;
+  category defaults mirror audience claims), `fabric` (43/107 with real blend
+  data), `keyFeatures` (91/107).
+- products.ts emits the new Workvigor-native `ProductRecord` interface (category
+  in hyphen slug form; `CATEGORY_UNION` and watersports fields removed). MDX
+  frontmatter gains 7 optional fields + expanded `specs` rows.
+- New shared taxonomy module `src/utils/categories.ts` (eval-safe, no astro
+  imports): category/industry/hazard/protection labels; re-exported via
+  `src/utils/products.ts`.
+- `src/types.d.ts` Product interface and `content.config.ts` product schema
+  updated to the new field set (environment/water_condition/skill removed).
+
+**Drift gate:** new `scripts/validate-product-data.mjs` (esbuild-evals
+products.ts + categories.ts, parses MDX with gray-matter) validates slug sets,
+11 shared fields, taxonomy slugs, category label consistency, image files and
+U+FFFD. Wired into `npm run build` (after image dimensions, before astro build)
+and `check:astro`. PASS 107/107.
+
+**Product page template (docx P3, 12-section, root + [lang]):** Quick Facts,
+Key Features, Applications & Industries (industry-guide link cards), Protection
+& Standards (protection + hazard chips with honest sourcing note), Fabric &
+Construction (replaces Materials & Construction), Related Industry Guides,
+protection badges in hero (replacing watersports environment tags), fabric +
+protection in TLDR points. Skill-level card removed; hidden AI blocks
+(use-case/attributes/key-features) rewritten to the new data model.
+
+**Product listing:** new `src/components/widgets/ProductFacets.astro` adds
+client-side 5-facet filtering (category/gender/type/protection/hazard) with
+counts and reset, wired into root + [lang] `/products/`. Progressive
+enhancement only: no new URLs, sitemap/robots unaffected.
+
+**Verification:** `npm run check` four gates green (astro check 0 errors,
+ESLint 0, Prettier 0, i18n PASS); `npm run build` green (validate-product-data
+PASS, validate-dist PASS: 2576 sitemap URLs / 4 sitemaps / 5578 pages); dist
+spot-checks confirm new sections on EN + JA product pages, facets on EN + DE
+`/products/`, ItemList JSON-LD on category pages, zero retired brand spellings,
+zero BOM/U+FFFD in changed sources.
+
+**Known deferred (Wave 3+ candidates):** Fit & Sizing section (no size-chart
+source data), certs remain empty (unverifiable), FAQ size-chart promise,
+facts.json MOQ/lead-time blanks, empty testimonials/hero-images YAML,
+seo-pipeline.mjs dead code, security.txt expiry 2026-12-31.
