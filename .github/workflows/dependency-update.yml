@@ -59,32 +59,53 @@ jobs:
 
       - run: npm ci
 
-      - name: Update dependabot-covered dependencies
+      - name: Pin dependabot-PR versions (each individually CI-green)
+        # Exact versions from open dependabot PRs #1-#13 (npm ones only).
+        # npm install (not npm update) so we get precisely these versions,
+        # each of which already passed full CI on its dependabot branch.
+        # @typescript-eslint/eslint-plugin / typescript-eslint stay at 8.70.0
+        # (no dependabot PR covers them; PR #2 tested parser 8.74.0 with them).
         run: >-
-          npm update @iconify-json/tabler @tailwindcss/postcss eslint
-          @astrojs/markdown-remark tailwind-merge @cloudflare/workers-types
-          @astrojs/check globals @typescript-eslint/parser
-          @typescript-eslint/eslint-plugin typescript-eslint @astrojs/mdx
+          npm install
+          @astrojs/mdx@8.1.6
+          @typescript-eslint/parser@8.74.0
+          globals@17.14.0
+          @astrojs/check@0.9.12
+          @cloudflare/workers-types@5.20261125.1
+          tailwind-merge@3.7.1
+          @astrojs/markdown-remark@7.3.10
+          eslint@10.16.0
+          @tailwindcss/postcss@4.3.5
+          @iconify-json/tabler@1.2.47
 
-      - name: Lint + typecheck + prettier + i18n
-        run: npm run check
+      - name: Typecheck (astro check + data gates)
+        run: npm run check:astro
+
+      - name: Lint (eslint)
+        run: npm run check:eslint
+
+      - name: Formatting (prettier)
+        run: npm run check:prettier
+
+      - name: i18n completeness
+        run: npm run check:i18n
 
       - name: Build (validate-dist hard gate included)
         run: npm run build
         env:
           PUBLIC_TURNSTILE_SITE_KEY: ${{ secrets.TURNSTILE_SITE_KEY }}
 
-      - name: Commit and push lockfile
+      - name: Commit and push manifest + lockfile
         id: pushlock
         run: |
           git config user.name "dev"
           git config user.email "dev@workvigor.local"
-          git add package-lock.json
+          git add package.json package-lock.json
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "Lockfile already up to date - nothing to push."
           else
-            git commit -m "deps: npm update (dependabot-covered packages)"
+            git commit -m "deps: bump dependabot-covered packages (PRs #1-#13 npm set)"
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
