@@ -6,6 +6,7 @@
 // Usage: node scripts/generate-workvigor-data.mjs [--no-images]
 import fs from 'node:fs';
 import path from 'node:path';
+import { spawnSync } from 'node:child_process';
 
 const ROOT = process.cwd();
 const DIR = path.join(ROOT, 'scripts', 'workvigor-scrape');
@@ -642,7 +643,19 @@ for (const f of fs.readdirSync(mdxDir)) {
 }
 console.log('cleared old MDX files');
 
-const yamlStr = (s) => `'${String(s).replace(/'/g, "''")}'`;
+// YAML scalar emission matching prettier's canonical style (the regenerated
+// MDX must pass `prettier --check` and strict YAML parsers alike):
+//   - contains a newline or a single quote -> JSON.stringify (valid YAML 1.2
+//     double-quoted scalar; prettier's preferred form for such strings, and
+//     the only lossless form for multi-line values)
+//   - otherwise -> single-quoted house style
+// NOTE: an opening single quote with continuation lines at column 0 is INVALID
+// YAML (strict parsers reject it with "deficient indentation"); never emit
+// multi-line single-quoted scalars.
+const yamlStr = (s) => {
+  const str = String(s);
+  return str.includes('\n') || str.includes("'") ? JSON.stringify(str) : `'${str}'`;
+};
 const yamlList = (items) => items.map((i) => `  - ${yamlStr(i)}`).join('\n');
 
 for (const c of catalog) {
@@ -711,4 +724,14 @@ Workvigor designs and manufactures professional workwear and uniforms backed by 
   fs.writeFileSync(path.join(mdxDir, `${c.slug}.mdx`), mdx);
 }
 console.log('wrote', catalog.length, 'MDX files to src/content/products/');
+
+// Normalize MDX output with the project's pinned prettier so generated files
+// always pass `prettier --check` (frontmatter quoting + 120-col markdown body).
+const prettierBin = path.join(ROOT, 'node_modules', 'prettier', 'bin', 'prettier.cjs');
+const fmt = spawnSync(process.execPath, [prettierBin, '--write', path.join('src', 'content', 'products')], {
+  stdio: 'inherit',
+});
+if (fmt.error || fmt.status !== 0) {
+  throw new Error('prettier normalization of generated MDX failed');
+}
 console.log('DONE');
