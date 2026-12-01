@@ -39,7 +39,7 @@ export const faqs: FaqRecord[] = [
     id: 'womens-fit',
     question: 'Do you carry women’s workwear, not just smaller men’s sizes?',
     answer:
-      'Yes. We stock dedicated women’s styles — work pants, tops and uniforms cut for a women’s fit — alongside our men’s line. Each product page lists its own size chart, so order by the measurements for that specific style.',
+      'Yes. We stock dedicated women’s styles — work pants, tops and uniforms cut for a women’s fit — alongside our men’s line. Ask us for the size chart of the style you are considering, and order by the measurements for that specific style.',
     category: 'product',
     relatedProducts: [],
     relatedGuides: [],
@@ -48,7 +48,7 @@ export const faqs: FaqRecord[] = [
     id: 'choose-size',
     question: 'How do I choose the right size?',
     answer:
-      'Each product page includes a size chart for that style. Measure your waist, hips, chest and inseam as the chart directs, and compare with the listed measurements rather than ordering your usual size from another brand. If you are between sizes or layer underneath, size up. For sizing questions, contact our support team before ordering — we reply within one business day.',
+      'Start with our Workwear Size Guide, then ask us for the size chart of the style you are considering. Measure your waist, hips, chest and inseam and compare with the chart’s measurements rather than ordering your usual size from another brand. If you are between sizes or layer underneath, size up. For sizing questions, contact our support team before ordering — we reply within one business day.',
     category: 'product',
     relatedProducts: [],
     relatedGuides: [],
@@ -147,7 +147,7 @@ export const faqs: FaqRecord[] = [
     id: 'exchange-size',
     question: 'Can I exchange an item for a different size?',
     answer:
-      'Yes. If the fit is not right, contact us within the return window and we will arrange an exchange for the correct size, subject to stock availability. Reviewing the size chart on the product page before ordering helps avoid the round trip.',
+      'Yes. If the fit is not right, contact us within the return window and we will arrange an exchange for the correct size, subject to stock availability. Checking the size chart for the style with us before ordering helps avoid the round trip.',
     category: 'ordering',
     relatedProducts: [],
     relatedGuides: [],
