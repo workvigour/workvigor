@@ -167,6 +167,18 @@ function detectLocale(request: Request): string {
   return DEFAULT_LANG;
 }
 
+// Automated clients (search/AI crawlers, link checkers, CLI fetchers) select
+// URLs from sitemaps/hreflang themselves; a geo/Accept-Language 302 would
+// hide the canonical default page from them (audit §2). Only interactive
+// browser navigation gets locale auto-detection.
+const CRAWLER_UA_RE =
+  /bot|crawler|spider|scrapy|slurp|bingpreview|facebookexternalhit|ia_archiver|lighthouse|headless|curl|wget|python-requests|httpclient|node-fetch|go-http-client|okhttp|libwww-perl|java\/\d/i;
+
+function isCrawler(request: Request): boolean {
+  const ua = (request.headers.get('user-agent') || '').trim();
+  return ua === '' || CRAWLER_UA_RE.test(ua);
+}
+
 function setSecurityHeaders(response: Response): Response {
   const headers = new Headers(response.headers);
   headers.set('X-Content-Type-Options', 'nosniff');
@@ -208,7 +220,7 @@ export const onRequest: (...args: any[]) => any = async (context) => {
     }
   }
 
-  if (!hasLangPrefix) {
+  if (!hasLangPrefix && !isCrawler(request)) {
     const detected = detectLocale(request);
     if (detected !== DEFAULT_LANG) {
       const dest = pathname === '/' || pathname === '' ? `/${detected}/` : `/${detected}${pathname}`;

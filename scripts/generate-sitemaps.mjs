@@ -286,7 +286,14 @@ function main() {
   writeFileSync(path.join(PUBLIC, 'sitemap-products.xml'), productsXml);
 
   // 单一 sitemap 入口（robots.txt 指向 sitemap-index.xml；gate 汇总时跳过 sitemapindex）
-  const INDEX_FILES = ['sitemap-entity.xml', 'ai-sitemap.xml', 'knowledge-sitemap.xml', 'sitemap-products.xml'];
+  // sitemap-news.xml 由 news-worker 动态生成（D1），不落 dist——线上已验证 200。
+  const INDEX_FILES = [
+    'sitemap-entity.xml',
+    'ai-sitemap.xml',
+    'knowledge-sitemap.xml',
+    'sitemap-products.xml',
+    'sitemap-news.xml',
+  ];
   const indexXml =
     `<?xml version="1.0" encoding="UTF-8"?>\n` +
     `<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
