@@ -1,4 +1,4 @@
-import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
@@ -222,12 +222,12 @@ function classify(urlPath) {
   return { type: 'page', entity: urlPath.replace(/^\/+/, '').replace(/\/$/, '') || 'index' };
 }
 
-function entityXml(pages) {
+function entityXml(shardPages, allPages) {
   const rows = [];
-  for (const p of pages) {
+  for (const p of shardPages) {
     const { type, entity } = classify(p);
     rows.push(
-      `  <url>\n    <loc>${BASE}${p}</loc>${hreflangLinks(p, pages)}\n    <x:entity>${entity}</x:entity>\n    <x:type>${type}</x:type>\n    <priority>${PRIORITY_BY_TYPE[type] || '0.5'}</priority>\n  </url>`
+      `  <url>\n    <loc>${BASE}${p}</loc>${hreflangLinks(p, allPages)}\n    <x:entity>${entity}</x:entity>\n    <x:type>${type}</x:type>\n    <priority>${PRIORITY_BY_TYPE[type] || '0.5'}</priority>\n  </url>`
     );
   }
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:x="https://workvigor.com/geo" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${rows.join('\n')}\n</urlset>\n`;
@@ -266,9 +266,29 @@ function main() {
   const pages = collectPages();
   const isEn = (p) => !/^\/[a-z]{2}\//.test(p);
 
-  const entity = entityXml(pages);
-  writeFileSync(path.join(DIST, 'sitemap-entity.xml'), entity);
-  writeFileSync(path.join(PUBLIC, 'sitemap-entity.xml'), entity);
+  // 审计 §2：单一 sitemap-entity.xml 曾达 ~19MB；按语言分片为
+  // sitemap-entity-<locale>.xml（根路径页归 en 片）。每片只含该语言的
+  // <url>，但 hreflang alternates 仍对照全量页面判定存在性。
+  const shards = new Map();
+  for (const p of pages) {
+    const locale = /^\/([a-z]{2})\//.exec(p)?.[1] ?? 'en';
+    if (!shards.has(locale)) shards.set(locale, []);
+    shards.get(locale).push(p);
+  }
+  const entityShardFiles = [];
+  for (const locale of [...shards.keys()].sort()) {
+    const name = `sitemap-entity-${locale}.xml`;
+    const xml = entityXml(shards.get(locale), pages);
+    writeFileSync(path.join(DIST, name), xml);
+    writeFileSync(path.join(PUBLIC, name), xml);
+    entityShardFiles.push(name);
+  }
+  // 清理历史构建遗留的单体 sitemap-entity.xml（public/ 内的残留会被 astro
+  // 原样拷进 dist/，既陈旧又会随内容演进造成 gate 误报）
+  for (const dir of [DIST, PUBLIC]) {
+    const legacy = path.join(dir, 'sitemap-entity.xml');
+    if (existsSync(legacy)) rmSync(legacy);
+  }
 
   const ai = AI_TOP_SECTIONS.filter((u) => pages.includes(u));
   const aiXml = simpleXml(ai, 'monthly', pages);
@@ -288,7 +308,7 @@ function main() {
   // 单一 sitemap 入口（robots.txt 指向 sitemap-index.xml；gate 汇总时跳过 sitemapindex）
   // sitemap-news.xml 由 news-worker 动态生成（D1），不落 dist——线上已验证 200。
   const INDEX_FILES = [
-    'sitemap-entity.xml',
+    ...entityShardFiles,
     'ai-sitemap.xml',
     'knowledge-sitemap.xml',
     'sitemap-products.xml',
@@ -303,7 +323,7 @@ function main() {
   writeFileSync(path.join(PUBLIC, 'sitemap-index.xml'), indexXml);
 
   console.log(
-    `[sitemaps] entity=${pages.length} ai=${ai.length} knowledge=${knowledge.length} products=${products.length}`
+    `[sitemaps] entity=${pages.length} in ${entityShardFiles.length} shards ai=${ai.length} knowledge=${knowledge.length} products=${products.length}`
   );
 }
 

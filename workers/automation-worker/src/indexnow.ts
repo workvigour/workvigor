@@ -6,18 +6,28 @@ interface Env {
 
 const INDEXNOW_API = 'https://api.indexnow.org/indexnow';
 
-async function fetchSitemapUrls(sitemapUrl: string): Promise<string[]> {
+// Fetches a sitemap URL. A sitemapindex (e.g. sitemap-index.xml) is followed
+// one level deep so the page URLs of every child sitemap are collected — the
+// entity sitemap ships as per-locale shards listed only in the index.
+async function fetchSitemapUrls(sitemapUrl: string, depth = 0): Promise<string[]> {
   const urls: string[] = [];
+  if (depth > 1) return urls;
   try {
     const res = await fetch(sitemapUrl);
     if (!res.ok) return urls;
     const xml = await res.text();
     const locMatches = xml.match(/<loc>([^<]+)<\/loc>/g);
-    if (locMatches) {
+    if (!locMatches) return urls;
+    if (/<sitemapindex/i.test(xml)) {
       for (const m of locMatches) {
-        const url = m.replace(/<\/?loc>/g, '');
-        if (url) urls.push(url);
+        const child = m.replace(/<\/?loc>/g, '');
+        if (child) urls.push(...(await fetchSitemapUrls(child, depth + 1)));
       }
+      return urls;
+    }
+    for (const m of locMatches) {
+      const url = m.replace(/<\/?loc>/g, '');
+      if (url) urls.push(url);
     }
   } catch {
     /* ignore */

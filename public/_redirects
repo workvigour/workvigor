@@ -1,0 +1,7 @@
+# Hand-written Pages rules. Astro copies this file to dist/ at build time and
+# scripts/generate-fallback-redirects.mjs keeps it ahead of its generated block.
+
+# The monolithic /sitemap-entity.xml was split into per-locale shards
+# (sitemap-entity-<locale>.xml, all listed in /sitemap-index.xml). Keep the
+# old URL alive for crawlers that still hold it.
+/sitemap-entity.xml /sitemap-index.xml 301

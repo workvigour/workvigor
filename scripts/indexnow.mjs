@@ -1,8 +1,9 @@
 // IndexNow ping (audit item 19). Reads the published key file from dist/ and
-// submits the full URL list from sitemap-entity.xml (≤ 10,000 URLs per call).
+// submits the full URL list from the per-locale sitemap-entity-<locale>.xml
+// shards (≤ 10,000 URLs per call).
 // Run AFTER deploy so the URLs are live:
 //   npm run indexnow
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
@@ -24,13 +25,19 @@ async function main() {
     process.exit(1);
   }
 
-  const entityXml = path.join(DIST, 'sitemap-entity.xml');
-  if (!existsSync(entityXml)) {
-    console.error('[indexnow] sitemap-entity.xml missing — run after astro build');
+  const entityShards = readdirSync(DIST)
+    .filter((f) => /^sitemap-entity-[a-z]{2}\.xml$/.test(f))
+    .sort();
+  if (entityShards.length === 0) {
+    console.error('[indexnow] no sitemap-entity-<locale>.xml shards — run after astro build');
     process.exit(1);
   }
-  const xml = readFileSync(entityXml, 'utf8');
-  const urlList = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  const urlSet = new Set();
+  for (const f of entityShards) {
+    const xml = readFileSync(path.join(DIST, f), 'utf8');
+    for (const m of xml.matchAll(/<loc>([^<]+)<\/loc>/g)) urlSet.add(m[1]);
+  }
+  const urlList = [...urlSet];
   if (urlList.length > MAX_URLS) {
     console.warn(`[indexnow] ${urlList.length} URLs — truncating to ${MAX_URLS}`);
   }

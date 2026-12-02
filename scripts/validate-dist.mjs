@@ -10,7 +10,9 @@ import path from 'node:path';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const DIST = path.join(ROOT, 'dist');
-const SITEMAPS = ['sitemap-entity.xml', 'ai-sitemap.xml', 'knowledge-sitemap.xml', 'sitemap-products.xml'];
+const SITEMAPS = ['ai-sitemap.xml', 'knowledge-sitemap.xml', 'sitemap-products.xml'];
+// generate-sitemaps 按语言分片输出 sitemap-entity-<locale>.xml，运行时发现
+const ENTITY_SHARD_RE = /^sitemap-entity-[a-z]{2}\.xml$/;
 const EXCLUDE_EXACT = new Set(['/brand/', '/v2/']);
 const MOJIBAKE = /\uFFFD|u\{2014\}|镥|—\?/;
 
@@ -48,7 +50,13 @@ function main() {
   const pageSet = new Set(pagesArr.map((p) => (p.startsWith('/') ? p : '/' + p)));
 
   let locCount = 0;
-  for (const sm of SITEMAPS) {
+  const entityShards = readdirSync(DIST)
+    .filter((f) => ENTITY_SHARD_RE.test(f))
+    .sort();
+  if (entityShards.length === 0) {
+    errors.push('no sitemap-entity-<locale>.xml shards in dist — generate-sitemaps failed?');
+  }
+  for (const sm of [...entityShards, ...SITEMAPS]) {
     const file = path.join(DIST, sm);
     if (!existsSync(file)) {
       errors.push(`sitemap missing in dist: ${sm}`);
