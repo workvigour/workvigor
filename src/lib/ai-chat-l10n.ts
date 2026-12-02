@@ -23,6 +23,7 @@ export interface AiChatText {
   sources: string;
   error: string;
   networkError: string;
+  keywordNote: string;
   hints: AiChatHint[];
 }
 
@@ -38,6 +39,7 @@ export const AI_CHAT_EN: AiChatText = {
   sources: 'Sources:',
   error: "Sorry, I couldn't process that request.",
   networkError: 'Network error. Please try again.',
+  keywordNote: 'Answered by keyword search — AI answers are available for selected languages.',
   hints: [
     {
       label: 'Hi-vis for construction',

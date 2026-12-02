@@ -168,7 +168,46 @@ const META_KEY = 'ai/corpus-meta.json';
 const STATE_KEY = 'ai/reindex-state.json';
 const LOG_KEY = 'ai/reindex-log.json';
 const LOG_KEEP = 90;
-const LOCALES = ['en', 'fr', 'de', 'es', 'pt', 'it', 'ar', 'ru', 'pl', 'nl', 'sv', 'no', 'el', 'fi', 'da'];
+// The site's full language set — must stay in sync with LANGUAGES in
+// functions/_middleware.ts (default 'en' + 33 locales). Requests in any of
+// these locales resolve to their own corpus (keyword fallback) or Vectorize
+// index; anything else falls back to 'en'.
+const LOCALES = [
+  'en',
+  'fr',
+  'de',
+  'es',
+  'it',
+  'cs',
+  'sv',
+  'da',
+  'el',
+  'no',
+  'ru',
+  'nl',
+  'fi',
+  'pl',
+  'ar',
+  'pt',
+  'ja',
+  'bg',
+  'et',
+  'he',
+  'hr',
+  'hu',
+  'id',
+  'ko',
+  'lt',
+  'lv',
+  'ms',
+  'ro',
+  'sk',
+  'sl',
+  'sr',
+  'th',
+  'tl',
+  'tr',
+];
 const STOPWORDS = new Set([
   'the',
   'and',
