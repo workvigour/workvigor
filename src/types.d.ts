@@ -58,6 +58,7 @@ export interface ProductGalleryImage {
 export interface ProductPrice {
   amount?: string;
   currency?: string;
+  compareAt?: string;
   note?: string;
 }
 

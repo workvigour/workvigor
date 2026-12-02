@@ -64,6 +64,27 @@ const cleanPrice = (p) => {
   return m ? m[1].replace(/,/g, '') : null;
 };
 
+// The Wix price DOM sometimes mashes regular + sale prices into one string
+// ("$15.00 Regular Price$11.25Sale Price"). The sale price is the actual
+// selling price; the regular price becomes the compare-at price (audit §1.4:
+// the beanies sale price was silently dropped for the regular price).
+const parsePrice = (p) => {
+  if (!p) return { price: null, comparePrice: null };
+  const saleM = p.match(/\$([0-9][0-9,]*\.?\d*)[^$]*Sale Price/);
+  if (!saleM) return { price: cleanPrice(p), comparePrice: null };
+  const regM = p.match(/\$([0-9][0-9,]*\.?\d*)[^$]*Regular Price/);
+  return {
+    price: saleM[1].replace(/,/g, ''),
+    comparePrice: regM ? regM[1].replace(/,/g, '') : cleanPrice(p),
+  };
+};
+
+// SKU lives in the scrape as a DOM label ("SKU: 0024") — strip the label.
+const parseSku = (s) =>
+  String(s || '')
+    .replace(/^\s*SKU:\s*/i, '')
+    .trim() || null;
+
 const firstSentence = (t) => {
   if (!t) return '';
   const m = t.match(/^[^.!?]*[.!?]/);
@@ -454,7 +475,8 @@ const catalog = rawProducts.map((p) => {
   const slug = normalizeSlug(p.slug);
   const name = normalizeName(p.dom.name || slug);
   const category = assignCategory(slug, name);
-  const price = cleanPrice(p.dom.price);
+  const { price, comparePrice: saleCompare } = parsePrice(p.dom.price);
+  const sku = parseSku(p.dom.sku);
   const desc = normalizeText(p.dom.descriptionText || '').trim();
   const summary = firstSentence(desc) || `${name} from Workvigor.`;
   const productType = deriveProductType(name, desc);
@@ -469,8 +491,9 @@ const catalog = rawProducts.map((p) => {
     slug,
     name,
     category,
+    sku,
     price,
-    comparePrice: cleanPrice(p.dom.comparePrice),
+    comparePrice: saleCompare ?? cleanPrice(p.dom.comparePrice),
     desc,
     summary,
     productType,
@@ -577,6 +600,7 @@ const records = catalog.map((c) => {
   return `  {
     id: ${tsStr(c.slug)},
     name: ${tsStr(c.name)},
+    sku: ${tsStr(c.sku || '')},
     image: ${tsStr(c.localImages && c.localImages[0] ? c.localImages[0] : '')},
     gallery: ${JSON.stringify(c.localImages || [])},
     category: '${c.category}',
@@ -616,6 +640,7 @@ const productsTs = `export type ProductCategorySlug =
 export interface ProductRecord {
   id: string;
   name: string;
+  sku: string;
   image: string;
   gallery: string[];
   category: ProductCategorySlug;
@@ -703,7 +728,7 @@ for (const c of catalog) {
   const mdx = `---
 publishDate: 2026-11-28
 title: ${yamlStr(c.name)}
-summary: ${yamlStr(c.summary)}
+${c.sku ? `sku: ${yamlStr(c.sku)}\n` : ''}summary: ${yamlStr(c.summary)}
 description: ${yamlStr(c.desc || c.summary)}
 image: ${mainImg}
 ${gallery ? `gallery:\n${gallery}\n` : ''}category: ${c.category}
@@ -714,7 +739,7 @@ ${c.protection.length ? `protection:\n${yamlList(c.protection)}\n` : ''}${c.haza
   - ${yamlStr(label)}
 specs:
 ${specs}
-${c.price ? `price:\n  amount: '${c.price}'\n  currency: USD\n` : ''}inStock: true
+${c.price ? `price:\n  amount: '${c.price}'\n  currency: USD\n${c.comparePrice ? `  compareAt: '${c.comparePrice}'\n` : ''}` : ''}inStock: true
 featured: ${featured.has(c.slug)}
 metadata:
   title: ${yamlStr(`${c.name} — Workvigor ${label}`)}

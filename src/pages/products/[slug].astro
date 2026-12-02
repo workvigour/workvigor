@@ -114,7 +114,14 @@ const quickFacts: Array<{ label: string; value: string }> = [
   ...(rec?.fabric ? [{ label: 'Fabric', value: rec.fabric }] : []),
   ...(protectionLabels.length ? [{ label: 'Protection', value: protectionLabels.join(', ') }] : []),
   ...(product.price?.amount
-    ? [{ label: 'Price', value: `$${product.price.amount} ${product.price.currency || 'USD'}` }]
+    ? [
+        {
+          label: 'Price',
+          value: `$${product.price.amount} ${product.price.currency || 'USD'}${
+            product.price.compareAt ? ` (was $${product.price.compareAt})` : ''
+          }`,
+        },
+      ]
     : []),
   { label: 'Availability', value: product.inStock === false ? 'Made to order' : 'In stock' },
 ].filter((f) => f.value);

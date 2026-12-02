@@ -10,6 +10,7 @@ export type ProductCategorySlug =
 export interface ProductRecord {
   id: string;
   name: string;
+  sku: string;
   image: string;
   gallery: string[];
   category: ProductCategorySlug;
@@ -40,6 +41,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-women-s-fr-cp-lab-coat',
     name: 'Workvigor Women\'s FR/CP Lab Coat',
+    sku: '',
     image: '/images/workvigor/products/workvigor-women-s-fr-cp-lab-coat-1.webp',
     gallery: ["/images/workvigor/products/workvigor-women-s-fr-cp-lab-coat-1.webp","/images/workvigor/products/workvigor-women-s-fr-cp-lab-coat-2.webp","/images/workvigor/products/workvigor-women-s-fr-cp-lab-coat-3.webp"],
     category: 'flame-resistance',
@@ -68,6 +70,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-shacket-wmp1',
     name: 'Workvigor Men Shacket-WMP1',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-shacket-wmp1-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-shacket-wmp1-1.webp","/images/workvigor/products/workvigor-men-shacket-wmp1-2.webp","/images/workvigor/products/workvigor-men-shacket-wmp1-3.webp","/images/workvigor/products/workvigor-men-shacket-wmp1-4.webp"],
     category: 'men',
@@ -96,6 +99,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-women-sun-hoodie-wwh1',
     name: 'Workvigor Women Sun Hoodie-WWH1',
+    sku: '',
     image: '/images/workvigor/products/workvigor-women-sun-hoodie-wwh1-1.webp',
     gallery: ["/images/workvigor/products/workvigor-women-sun-hoodie-wwh1-1.webp","/images/workvigor/products/workvigor-women-sun-hoodie-wwh1-2.webp","/images/workvigor/products/workvigor-women-sun-hoodie-wwh1-3.webp"],
     category: 'women',
@@ -124,6 +128,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-balaclava-with-face-mask',
     name: 'Workvigor Balaclava with Face Mask',
+    sku: '',
     image: '/images/workvigor/products/workvigor-balaclava-with-face-mask-1.webp',
     gallery: ["/images/workvigor/products/workvigor-balaclava-with-face-mask-1.webp","/images/workvigor/products/workvigor-balaclava-with-face-mask-2.webp","/images/workvigor/products/workvigor-balaclava-with-face-mask-3.webp","/images/workvigor/products/workvigor-balaclava-with-face-mask-4.webp"],
     category: 'flame-resistance',
@@ -152,6 +157,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-women-s-fr-lab-coat-with-knit-cuffs',
     name: 'Workvigor Women\'s FR Lab Coat with Knit Cuffs',
+    sku: '',
     image: '/images/workvigor/products/workvigor-women-s-fr-lab-coat-with-knit-cuffs-1.webp',
     gallery: ["/images/workvigor/products/workvigor-women-s-fr-lab-coat-with-knit-cuffs-1.webp","/images/workvigor/products/workvigor-women-s-fr-lab-coat-with-knit-cuffs-2.webp","/images/workvigor/products/workvigor-women-s-fr-lab-coat-with-knit-cuffs-3.webp","/images/workvigor/products/workvigor-women-s-fr-lab-coat-with-knit-cuffs-4.webp"],
     category: 'flame-resistance',
@@ -180,6 +186,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-poly-cotton-standard-bib-apron',
     name: 'Workvigor Poly-Cotton Standard Bib Apron',
+    sku: '',
     image: '/images/workvigor/products/workvigor-poly-cotton-standard-bib-apron-1.webp',
     gallery: ["/images/workvigor/products/workvigor-poly-cotton-standard-bib-apron-1.webp","/images/workvigor/products/workvigor-poly-cotton-standard-bib-apron-2.webp","/images/workvigor/products/workvigor-poly-cotton-standard-bib-apron-3.webp","/images/workvigor/products/workvigor-poly-cotton-standard-bib-apron-4.webp","/images/workvigor/products/workvigor-poly-cotton-standard-bib-apron-5.webp"],
     category: 'chefwear',
@@ -208,6 +215,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-pants-wmp1',
     name: 'Workvigor Men Pants-WMP1',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-pants-wmp1-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-pants-wmp1-1.webp","/images/workvigor/products/workvigor-men-pants-wmp1-2.webp","/images/workvigor/products/workvigor-men-pants-wmp1-3.webp","/images/workvigor/products/workvigor-men-pants-wmp1-4.webp","/images/workvigor/products/workvigor-men-pants-wmp1-5.webp"],
     category: 'men',
@@ -236,6 +244,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-harness-zip-up-hoodie-wmh2',
     name: 'Workvigor Men Harness Zip Up Hoodie-WMH2',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-harness-zip-up-hoodie-wmh2-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-harness-zip-up-hoodie-wmh2-1.webp","/images/workvigor/products/workvigor-men-harness-zip-up-hoodie-wmh2-2.webp","/images/workvigor/products/workvigor-men-harness-zip-up-hoodie-wmh2-3.webp","/images/workvigor/products/workvigor-men-harness-zip-up-hoodie-wmh2-4.webp"],
     category: 'men',
@@ -264,6 +273,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-hats-1',
     name: 'Workvigor Cap & Trucker Hat - I',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-hats-1-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-hats-1-1.webp","/images/workvigor/products/workvigor-men-hats-1-2.webp"],
     category: 'accessories',
@@ -292,6 +302,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-women-overalls-with-knee-pads-wwo1',
     name: 'Workvigor Women Overalls with Knee Pads-WWO1',
+    sku: '',
     image: '/images/workvigor/products/workvigor-women-overalls-with-knee-pads-wwo1-1.webp',
     gallery: ["/images/workvigor/products/workvigor-women-overalls-with-knee-pads-wwo1-1.webp","/images/workvigor/products/workvigor-women-overalls-with-knee-pads-wwo1-2.webp","/images/workvigor/products/workvigor-women-overalls-with-knee-pads-wwo1-3.webp","/images/workvigor/products/workvigor-women-overalls-with-knee-pads-wwo1-4.webp","/images/workvigor/products/workvigor-women-overalls-with-knee-pads-wwo1-5.webp"],
     category: 'women',
@@ -320,6 +331,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-s-fr-knit-henley',
     name: 'Workvigor Men\'s FR Knit Henley',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-s-fr-knit-henley-1.webp","/images/workvigor/products/workvigor-men-s-fr-knit-henley-2.webp","/images/workvigor/products/workvigor-men-s-fr-knit-henley-3.webp","/images/workvigor/products/workvigor-men-s-fr-knit-henley-4.webp","/images/workvigor/products/workvigor-men-s-fr-knit-henley-5.webp","/images/workvigor/products/workvigor-men-s-fr-knit-henley-6.webp"],
     category: 'flame-resistance',
@@ -348,6 +360,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workstyle-waist-apron-with-squared-corners',
     name: 'Workvigor Waist Apron with Squared Corners',
+    sku: '',
     image: '/images/workvigor/products/workstyle-waist-apron-with-squared-corners-1.webp',
     gallery: ["/images/workvigor/products/workstyle-waist-apron-with-squared-corners-1.webp"],
     category: 'chefwear',
@@ -376,6 +389,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-women-short-sleeve-t-shirt-wwst1',
     name: 'Workvigor Women Short Sleeve T-Shirt-WWST1',
+    sku: '',
     image: '/images/workvigor/products/workvigor-women-short-sleeve-t-shirt-wwst1-1.webp',
     gallery: ["/images/workvigor/products/workvigor-women-short-sleeve-t-shirt-wwst1-1.webp","/images/workvigor/products/workvigor-women-short-sleeve-t-shirt-wwst1-2.webp","/images/workvigor/products/workvigor-women-short-sleeve-t-shirt-wwst1-3.webp","/images/workvigor/products/workvigor-women-short-sleeve-t-shirt-wwst1-4.webp","/images/workvigor/products/workvigor-women-short-sleeve-t-shirt-wwst1-5.webp"],
     category: 'women',
@@ -404,6 +418,7 @@ export const products: ProductRecord[] = [
   {
     id: 'gl1016',
     name: 'GL1016',
+    sku: '',
     image: '/images/workvigor/products/gl1016-1.webp',
     gallery: ["/images/workvigor/products/gl1016-1.webp","/images/workvigor/products/gl1016-2.webp","/images/workvigor/products/gl1016-3.webp"],
     category: 'accessories',
@@ -432,6 +447,7 @@ export const products: ProductRecord[] = [
   {
     id: 'men-s-long-sleeve-work-shirt',
     name: 'Workvigor Men\'s FR long sleeve work shirt',
+    sku: 'LS9089',
     image: '/images/workvigor/products/men-s-long-sleeve-work-shirt-1.webp',
     gallery: ["/images/workvigor/products/men-s-long-sleeve-work-shirt-1.webp","/images/workvigor/products/men-s-long-sleeve-work-shirt-2.webp","/images/workvigor/products/men-s-long-sleeve-work-shirt-3.webp","/images/workvigor/products/men-s-long-sleeve-work-shirt-4.webp","/images/workvigor/products/men-s-long-sleeve-work-shirt-5.webp","/images/workvigor/products/men-s-long-sleeve-work-shirt-6.webp","/images/workvigor/products/men-s-long-sleeve-work-shirt-7.webp","/images/workvigor/products/men-s-long-sleeve-work-shirt-8.webp"],
     category: 'flame-resistance',
@@ -460,6 +476,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-half-zip-pullover-wmp1',
     name: 'Workvigor Men Half-zip Pullover-WMP1',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-half-zip-pullover-wmp1-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-half-zip-pullover-wmp1-1.webp","/images/workvigor/products/workvigor-men-half-zip-pullover-wmp1-2.webp","/images/workvigor/products/workvigor-men-half-zip-pullover-wmp1-3.webp"],
     category: 'men',
@@ -488,6 +505,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-boxer-shorts-wmbs1',
     name: 'Workvigor Men Boxer Shorts-WMBS1',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-boxer-shorts-wmbs1-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-boxer-shorts-wmbs1-1.webp","/images/workvigor/products/workvigor-men-boxer-shorts-wmbs1-2.webp"],
     category: 'men',
@@ -516,6 +534,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-wind-jacket-wmj4',
     name: 'Workvigor Men Wind Jacket-WMJ4',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-wind-jacket-wmj4-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-wind-jacket-wmj4-1.webp","/images/workvigor/products/workvigor-men-wind-jacket-wmj4-2.webp","/images/workvigor/products/workvigor-men-wind-jacket-wmj4-3.webp","/images/workvigor/products/workvigor-men-wind-jacket-wmj4-4.webp"],
     category: 'men',
@@ -544,6 +563,7 @@ export const products: ProductRecord[] = [
   {
     id: 'gl1014',
     name: 'GL1014',
+    sku: '',
     image: '/images/workvigor/products/gl1014-1.webp',
     gallery: ["/images/workvigor/products/gl1014-1.webp","/images/workvigor/products/gl1014-2.webp","/images/workvigor/products/gl1014-3.webp","/images/workvigor/products/gl1014-4.webp"],
     category: 'accessories',
@@ -572,6 +592,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-vest-hi-vis',
     name: 'Workvigor Men Vest- Hi Vis',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-vest-hi-vis-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-vest-hi-vis-1.webp"],
     category: 'high-visibility',
@@ -600,6 +621,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-shorts-wms2',
     name: 'Workvigor Men Shorts-WMS2',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-shorts-wms2-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-shorts-wms2-1.webp","/images/workvigor/products/workvigor-men-shorts-wms2-2.webp","/images/workvigor/products/workvigor-men-shorts-wms2-3.webp","/images/workvigor/products/workvigor-men-shorts-wms2-4.webp","/images/workvigor/products/workvigor-men-shorts-wms2-5.webp"],
     category: 'men',
@@ -628,6 +650,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-s-fr-lab-coat-with-knit-cuffs',
     name: 'Workvigor Men\'s FR Lab Coat with Knit Cuffs',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-s-fr-lab-coat-with-knit-cuffs-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-s-fr-lab-coat-with-knit-cuffs-1.webp","/images/workvigor/products/workvigor-men-s-fr-lab-coat-with-knit-cuffs-2.webp","/images/workvigor/products/workvigor-men-s-fr-lab-coat-with-knit-cuffs-3.webp","/images/workvigor/products/workvigor-men-s-fr-lab-coat-with-knit-cuffs-4.webp"],
     category: 'flame-resistance',
@@ -656,6 +679,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-women-shorts-wws1',
     name: 'Workvigor Women Shorts-WWS1',
+    sku: '',
     image: '/images/workvigor/products/workvigor-women-shorts-wws1-1.webp',
     gallery: ["/images/workvigor/products/workvigor-women-shorts-wws1-1.webp","/images/workvigor/products/workvigor-women-shorts-wws1-2.webp"],
     category: 'women',
@@ -684,6 +708,7 @@ export const products: ProductRecord[] = [
   {
     id: 'men-s-airflow-cook-shirt-with-oilblok',
     name: 'Men\'s Airflow Cook Shirt with OilBlok',
+    sku: '',
     image: '/images/workvigor/products/men-s-airflow-cook-shirt-with-oilblok-1.webp',
     gallery: ["/images/workvigor/products/men-s-airflow-cook-shirt-with-oilblok-1.webp","/images/workvigor/products/men-s-airflow-cook-shirt-with-oilblok-2.webp","/images/workvigor/products/men-s-airflow-cook-shirt-with-oilblok-3.webp","/images/workvigor/products/men-s-airflow-cook-shirt-with-oilblok-4.webp","/images/workvigor/products/men-s-airflow-cook-shirt-with-oilblok-5.webp"],
     category: 'chefwear',
@@ -712,6 +737,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-fancy-shirt',
     name: 'Workvigor Men Fancy Shirt',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-fancy-shirt-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-fancy-shirt-1.webp","/images/workvigor/products/workvigor-men-fancy-shirt-2.webp","/images/workvigor/products/workvigor-men-fancy-shirt-3.webp"],
     category: 'men',
@@ -740,6 +766,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-women-socks',
     name: 'Workvigor Women Socks',
+    sku: '',
     image: '/images/workvigor/products/workvigor-women-socks-1.webp',
     gallery: ["/images/workvigor/products/workvigor-women-socks-1.webp","/images/workvigor/products/workvigor-women-socks-2.webp"],
     category: 'women',
@@ -768,6 +795,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-neckerchief',
     name: 'Workvigor Neckerchief',
+    sku: '',
     image: '/images/workvigor/products/workvigor-neckerchief-1.webp',
     gallery: ["/images/workvigor/products/workvigor-neckerchief-1.webp","/images/workvigor/products/workvigor-neckerchief-2.webp","/images/workvigor/products/workvigor-neckerchief-3.webp"],
     category: 'chefwear',
@@ -796,6 +824,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-medical-and-nursing-snap-front-scrub-jacket',
     name: 'Workvigor Medical and Nursing Snap-Front Scrub Jacket',
+    sku: '',
     image: '/images/workvigor/products/workvigor-medical-and-nursing-snap-front-scrub-jacket-1.webp',
     gallery: ["/images/workvigor/products/workvigor-medical-and-nursing-snap-front-scrub-jacket-1.webp","/images/workvigor/products/workvigor-medical-and-nursing-snap-front-scrub-jacket-2.webp","/images/workvigor/products/workvigor-medical-and-nursing-snap-front-scrub-jacket-3.webp","/images/workvigor/products/workvigor-medical-and-nursing-snap-front-scrub-jacket-4.webp","/images/workvigor/products/workvigor-medical-and-nursing-snap-front-scrub-jacket-5.webp","/images/workvigor/products/workvigor-medical-and-nursing-snap-front-scrub-jacket-6.webp","/images/workvigor/products/workvigor-medical-and-nursing-snap-front-scrub-jacket-7.webp","/images/workvigor/products/workvigor-medical-and-nursing-snap-front-scrub-jacket-8.webp","/images/workvigor/products/workvigor-medical-and-nursing-snap-front-scrub-jacket-9.webp","/images/workvigor/products/workvigor-medical-and-nursing-snap-front-scrub-jacket-10.webp","/images/workvigor/products/workvigor-medical-and-nursing-snap-front-scrub-jacket-11.webp"],
     category: 'medical-wear',
@@ -824,6 +853,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-women-s-curvy-fit-jean-with-stretch',
     name: 'Workvigor Women\'s Curvy Fit Jean with Stretch',
+    sku: '',
     image: '/images/workvigor/products/workvigor-women-s-curvy-fit-jean-with-stretch-1.webp',
     gallery: ["/images/workvigor/products/workvigor-women-s-curvy-fit-jean-with-stretch-1.webp","/images/workvigor/products/workvigor-women-s-curvy-fit-jean-with-stretch-2.webp","/images/workvigor/products/workvigor-women-s-curvy-fit-jean-with-stretch-3.webp","/images/workvigor/products/workvigor-women-s-curvy-fit-jean-with-stretch-4.webp"],
     category: 'women',
@@ -852,6 +882,7 @@ export const products: ProductRecord[] = [
   {
     id: 'men-s-rain-forest-rain-pants',
     name: 'Men\'s rain forest rain pants',
+    sku: 'RP8003',
     image: '/images/workvigor/products/men-s-rain-forest-rain-pants-1.webp',
     gallery: ["/images/workvigor/products/men-s-rain-forest-rain-pants-1.webp"],
     category: 'men',
@@ -880,6 +911,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-molten-metal-work-coat',
     name: 'Workvigor Molten Metal Work Coat',
+    sku: '',
     image: '/images/workvigor/products/workvigor-molten-metal-work-coat-1.webp',
     gallery: ["/images/workvigor/products/workvigor-molten-metal-work-coat-1.webp","/images/workvigor/products/workvigor-molten-metal-work-coat-2.webp"],
     category: 'flame-resistance',
@@ -908,6 +940,7 @@ export const products: ProductRecord[] = [
   {
     id: 'women-s-airflow-cook-shirt-with-oilblok',
     name: 'Women\'s Airflow Cook Shirt with OilBlok',
+    sku: '',
     image: '/images/workvigor/products/women-s-airflow-cook-shirt-with-oilblok-1.webp',
     gallery: ["/images/workvigor/products/women-s-airflow-cook-shirt-with-oilblok-1.webp","/images/workvigor/products/women-s-airflow-cook-shirt-with-oilblok-2.webp","/images/workvigor/products/women-s-airflow-cook-shirt-with-oilblok-3.webp","/images/workvigor/products/women-s-airflow-cook-shirt-with-oilblok-4.webp","/images/workvigor/products/women-s-airflow-cook-shirt-with-oilblok-5.webp"],
     category: 'chefwear',
@@ -936,6 +969,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-4-pcs-hospital-bed-sheets-set',
     name: 'Workvigor 4 Pcs Hospital Bed Sheets Set',
+    sku: '',
     image: '/images/workvigor/products/workvigor-4-pcs-hospital-bed-sheets-set-1.webp',
     gallery: ["/images/workvigor/products/workvigor-4-pcs-hospital-bed-sheets-set-1.webp","/images/workvigor/products/workvigor-4-pcs-hospital-bed-sheets-set-2.webp","/images/workvigor/products/workvigor-4-pcs-hospital-bed-sheets-set-3.webp","/images/workvigor/products/workvigor-4-pcs-hospital-bed-sheets-set-4.webp","/images/workvigor/products/workvigor-4-pcs-hospital-bed-sheets-set-5.webp","/images/workvigor/products/workvigor-4-pcs-hospital-bed-sheets-set-6.webp","/images/workvigor/products/workvigor-4-pcs-hospital-bed-sheets-set-7.webp"],
     category: 'medical-wear',
@@ -964,6 +998,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-hoodie-and-vest',
     name: 'Workvigor Men Hoodie and Vest',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-hoodie-and-vest-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-hoodie-and-vest-1.webp","/images/workvigor/products/workvigor-men-hoodie-and-vest-2.webp","/images/workvigor/products/workvigor-men-hoodie-and-vest-3.webp","/images/workvigor/products/workvigor-men-hoodie-and-vest-4.webp","/images/workvigor/products/workvigor-men-hoodie-and-vest-5.webp","/images/workvigor/products/workvigor-men-hoodie-and-vest-6.webp"],
     category: 'men',
@@ -992,6 +1027,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-vest-wmv2',
     name: 'Workvigor Men Vest-WMV2',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-vest-wmv2-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-vest-wmv2-1.webp","/images/workvigor/products/workvigor-men-vest-wmv2-2.webp","/images/workvigor/products/workvigor-men-vest-wmv2-3.webp"],
     category: 'men',
@@ -1020,6 +1056,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-unisex-v-neck-nursing-scrubs-set-medical-workwear-set-top-and-pan',
     name: 'Workvigor Unisex V Neck Nursing Scrub Medical Workwear',
+    sku: '',
     image: '/images/workvigor/products/workvigor-unisex-v-neck-nursing-scrubs-set-medical-workwear-set-top-and-pan-1.webp',
     gallery: ["/images/workvigor/products/workvigor-unisex-v-neck-nursing-scrubs-set-medical-workwear-set-top-and-pan-1.webp","/images/workvigor/products/workvigor-unisex-v-neck-nursing-scrubs-set-medical-workwear-set-top-and-pan-2.webp","/images/workvigor/products/workvigor-unisex-v-neck-nursing-scrubs-set-medical-workwear-set-top-and-pan-3.webp","/images/workvigor/products/workvigor-unisex-v-neck-nursing-scrubs-set-medical-workwear-set-top-and-pan-4.webp","/images/workvigor/products/workvigor-unisex-v-neck-nursing-scrubs-set-medical-workwear-set-top-and-pan-5.webp","/images/workvigor/products/workvigor-unisex-v-neck-nursing-scrubs-set-medical-workwear-set-top-and-pan-6.webp","/images/workvigor/products/workvigor-unisex-v-neck-nursing-scrubs-set-medical-workwear-set-top-and-pan-7.webp","/images/workvigor/products/workvigor-unisex-v-neck-nursing-scrubs-set-medical-workwear-set-top-and-pan-8.webp","/images/workvigor/products/workvigor-unisex-v-neck-nursing-scrubs-set-medical-workwear-set-top-and-pan-9.webp"],
     category: 'medical-wear',
@@ -1048,6 +1085,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-women-half-zip-pullover-wwp1',
     name: 'Workvigor Women Half-zip Pullover-WWP1',
+    sku: '',
     image: '/images/workvigor/products/workvigor-women-half-zip-pullover-wwp1-1.webp',
     gallery: ["/images/workvigor/products/workvigor-women-half-zip-pullover-wwp1-1.webp","/images/workvigor/products/workvigor-women-half-zip-pullover-wwp1-2.webp","/images/workvigor/products/workvigor-women-half-zip-pullover-wwp1-3.webp","/images/workvigor/products/workvigor-women-half-zip-pullover-wwp1-4.webp"],
     category: 'women',
@@ -1076,6 +1114,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-fr-hood-with-protective-shield',
     name: 'Workvigor FR Hood with Protective Shield',
+    sku: '',
     image: '/images/workvigor/products/workvigor-fr-hood-with-protective-shield-1.webp',
     gallery: ["/images/workvigor/products/workvigor-fr-hood-with-protective-shield-1.webp","/images/workvigor/products/workvigor-fr-hood-with-protective-shield-2.webp"],
     category: 'flame-resistance',
@@ -1104,6 +1143,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-medical-and-nursing-one-pocket-scrub-top',
     name: 'Workvigor Medical and Nursing One-Pocket Scrub Top',
+    sku: '',
     image: '/images/workvigor/products/workvigor-medical-and-nursing-one-pocket-scrub-top-1.webp',
     gallery: ["/images/workvigor/products/workvigor-medical-and-nursing-one-pocket-scrub-top-1.webp","/images/workvigor/products/workvigor-medical-and-nursing-one-pocket-scrub-top-2.webp","/images/workvigor/products/workvigor-medical-and-nursing-one-pocket-scrub-top-3.webp","/images/workvigor/products/workvigor-medical-and-nursing-one-pocket-scrub-top-4.webp","/images/workvigor/products/workvigor-medical-and-nursing-one-pocket-scrub-top-5.webp","/images/workvigor/products/workvigor-medical-and-nursing-one-pocket-scrub-top-6.webp","/images/workvigor/products/workvigor-medical-and-nursing-one-pocket-scrub-top-7.webp","/images/workvigor/products/workvigor-medical-and-nursing-one-pocket-scrub-top-8.webp"],
     category: 'medical-wear',
@@ -1132,6 +1172,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-women-long-sleeve-shirt-wwls1',
     name: 'Workvigor Women Long Sleeve Shirt-WWLS1',
+    sku: '',
     image: '/images/workvigor/products/workvigor-women-long-sleeve-shirt-wwls1-1.webp',
     gallery: ["/images/workvigor/products/workvigor-women-long-sleeve-shirt-wwls1-1.webp","/images/workvigor/products/workvigor-women-long-sleeve-shirt-wwls1-2.webp","/images/workvigor/products/workvigor-women-long-sleeve-shirt-wwls1-3.webp","/images/workvigor/products/workvigor-women-long-sleeve-shirt-wwls1-4.webp"],
     category: 'women',
@@ -1160,6 +1201,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-women-overalls-with-knee-pads-wwo2',
     name: 'Workvigor Women Overalls with Knee Pads-WWO2',
+    sku: '',
     image: '/images/workvigor/products/workvigor-women-overalls-with-knee-pads-wwo2-1.webp',
     gallery: ["/images/workvigor/products/workvigor-women-overalls-with-knee-pads-wwo2-1.webp","/images/workvigor/products/workvigor-women-overalls-with-knee-pads-wwo2-2.webp","/images/workvigor/products/workvigor-women-overalls-with-knee-pads-wwo2-3.webp","/images/workvigor/products/workvigor-women-overalls-with-knee-pads-wwo2-4.webp","/images/workvigor/products/workvigor-women-overalls-with-knee-pads-wwo2-5.webp"],
     category: 'women',
@@ -1188,6 +1230,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-women-hoodie-hi-vis',
     name: 'Workvigor Women Hoodie- Hi Vis',
+    sku: '',
     image: '/images/workvigor/products/workvigor-women-hoodie-hi-vis-1.webp',
     gallery: ["/images/workvigor/products/workvigor-women-hoodie-hi-vis-1.webp","/images/workvigor/products/workvigor-women-hoodie-hi-vis-2.webp"],
     category: 'high-visibility',
@@ -1216,6 +1259,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-s-relaxed-excel-fr-jean',
     name: 'Workvigor Men\'s Relaxed Excel FR Jean',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-s-relaxed-excel-fr-jean-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-s-relaxed-excel-fr-jean-1.webp","/images/workvigor/products/workvigor-men-s-relaxed-excel-fr-jean-2.webp","/images/workvigor/products/workvigor-men-s-relaxed-excel-fr-jean-3.webp","/images/workvigor/products/workvigor-men-s-relaxed-excel-fr-jean-4.webp","/images/workvigor/products/workvigor-men-s-relaxed-excel-fr-jean-5.webp","/images/workvigor/products/workvigor-men-s-relaxed-excel-fr-jean-6.webp","/images/workvigor/products/workvigor-men-s-relaxed-excel-fr-jean-7.webp","/images/workvigor/products/workvigor-men-s-relaxed-excel-fr-jean-8.webp"],
     category: 'flame-resistance',
@@ -1244,6 +1288,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-unisex-classic-long-sleeve-chef-coats',
     name: 'Workvigor Unisex Classic Long-Sleeve Chef Coats with OilBlok',
+    sku: '',
     image: '/images/workvigor/products/workvigor-unisex-classic-long-sleeve-chef-coats-1.webp',
     gallery: ["/images/workvigor/products/workvigor-unisex-classic-long-sleeve-chef-coats-1.webp","/images/workvigor/products/workvigor-unisex-classic-long-sleeve-chef-coats-2.webp","/images/workvigor/products/workvigor-unisex-classic-long-sleeve-chef-coats-3.webp","/images/workvigor/products/workvigor-unisex-classic-long-sleeve-chef-coats-4.webp","/images/workvigor/products/workvigor-unisex-classic-long-sleeve-chef-coats-5.webp","/images/workvigor/products/workvigor-unisex-classic-long-sleeve-chef-coats-6.webp"],
     category: 'chefwear',
@@ -1272,6 +1317,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-women-work-hoodie-wwh2',
     name: 'Workvigor Women Work Hoodie-WWH2',
+    sku: '',
     image: '/images/workvigor/products/workvigor-women-work-hoodie-wwh2-1.webp',
     gallery: ["/images/workvigor/products/workvigor-women-work-hoodie-wwh2-1.webp","/images/workvigor/products/workvigor-women-work-hoodie-wwh2-2.webp","/images/workvigor/products/workvigor-women-work-hoodie-wwh2-3.webp","/images/workvigor/products/workvigor-women-work-hoodie-wwh2-4.webp","/images/workvigor/products/workvigor-women-work-hoodie-wwh2-5.webp"],
     category: 'women',
@@ -1300,6 +1346,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-short-sleeve-t-shirt-wmst1',
     name: 'Workvigor Men Short Sleeve T-Shirt-WMST1',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-short-sleeve-t-shirt-wmst1-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-short-sleeve-t-shirt-wmst1-1.webp","/images/workvigor/products/workvigor-men-short-sleeve-t-shirt-wmst1-2.webp","/images/workvigor/products/workvigor-men-short-sleeve-t-shirt-wmst1-3.webp","/images/workvigor/products/workvigor-men-short-sleeve-t-shirt-wmst1-4.webp","/images/workvigor/products/workvigor-men-short-sleeve-t-shirt-wmst1-5.webp","/images/workvigor/products/workvigor-men-short-sleeve-t-shirt-wmst1-6.webp","/images/workvigor/products/workvigor-men-short-sleeve-t-shirt-wmst1-7.webp"],
     category: 'men',
@@ -1328,6 +1375,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-wind-jacket-wmj1',
     name: 'Workvigor Men Wind Jacket-WMJ1',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-wind-jacket-wmj1-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-wind-jacket-wmj1-1.webp","/images/workvigor/products/workvigor-men-wind-jacket-wmj1-2.webp","/images/workvigor/products/workvigor-men-wind-jacket-wmj1-3.webp","/images/workvigor/products/workvigor-men-wind-jacket-wmj1-4.webp"],
     category: 'men',
@@ -1356,6 +1404,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-short-sleeve-t-shirt-wmst2',
     name: 'Workvigor Men Short Sleeve T-Shirt-WMST2',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-short-sleeve-t-shirt-wmst2-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-short-sleeve-t-shirt-wmst2-1.webp","/images/workvigor/products/workvigor-men-short-sleeve-t-shirt-wmst2-2.webp","/images/workvigor/products/workvigor-men-short-sleeve-t-shirt-wmst2-3.webp","/images/workvigor/products/workvigor-men-short-sleeve-t-shirt-wmst2-4.webp"],
     category: 'men',
@@ -1384,6 +1433,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-women-short-sleeve-t-shirt-wwst2',
     name: 'Workvigor Women Short Sleeve T-Shirt-WWST2',
+    sku: '',
     image: '/images/workvigor/products/workvigor-women-short-sleeve-t-shirt-wwst2-1.webp',
     gallery: ["/images/workvigor/products/workvigor-women-short-sleeve-t-shirt-wwst2-1.webp","/images/workvigor/products/workvigor-women-short-sleeve-t-shirt-wwst2-2.webp","/images/workvigor/products/workvigor-women-short-sleeve-t-shirt-wwst2-3.webp","/images/workvigor/products/workvigor-women-short-sleeve-t-shirt-wwst2-4.webp"],
     category: 'women',
@@ -1412,6 +1462,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-socks',
     name: 'Workvigor Men Socks',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-socks-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-socks-1.webp","/images/workvigor/products/workvigor-men-socks-2.webp"],
     category: 'men',
@@ -1440,6 +1491,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-long-sleeve-t-shirt-wmlt1',
     name: 'Workvigor Men Long Sleeve T-Shirt-WMLT1',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-long-sleeve-t-shirt-wmlt1-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-long-sleeve-t-shirt-wmlt1-1.webp","/images/workvigor/products/workvigor-men-long-sleeve-t-shirt-wmlt1-2.webp","/images/workvigor/products/workvigor-men-long-sleeve-t-shirt-wmlt1-3.webp","/images/workvigor/products/workvigor-men-long-sleeve-t-shirt-wmlt1-4.webp","/images/workvigor/products/workvigor-men-long-sleeve-t-shirt-wmlt1-5.webp"],
     category: 'men',
@@ -1468,6 +1520,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-unisex-classic-short-sleeve-chef-coats',
     name: 'Workvigor Unisex Classic Short-Sleeve Chef Coats with OilBlok',
+    sku: '',
     image: '/images/workvigor/products/workvigor-unisex-classic-short-sleeve-chef-coats-1.webp',
     gallery: ["/images/workvigor/products/workvigor-unisex-classic-short-sleeve-chef-coats-1.webp","/images/workvigor/products/workvigor-unisex-classic-short-sleeve-chef-coats-2.webp","/images/workvigor/products/workvigor-unisex-classic-short-sleeve-chef-coats-3.webp","/images/workvigor/products/workvigor-unisex-classic-short-sleeve-chef-coats-4.webp","/images/workvigor/products/workvigor-unisex-classic-short-sleeve-chef-coats-5.webp","/images/workvigor/products/workvigor-unisex-classic-short-sleeve-chef-coats-6.webp","/images/workvigor/products/workvigor-unisex-classic-short-sleeve-chef-coats-7.webp"],
     category: 'chefwear',
@@ -1496,6 +1549,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-fr-face-covering',
     name: 'Workvigor FR Face Covering',
+    sku: '',
     image: '/images/workvigor/products/workvigor-fr-face-covering-1.webp',
     gallery: ["/images/workvigor/products/workvigor-fr-face-covering-1.webp","/images/workvigor/products/workvigor-fr-face-covering-2.webp","/images/workvigor/products/workvigor-fr-face-covering-3.webp","/images/workvigor/products/workvigor-fr-face-covering-4.webp"],
     category: 'flame-resistance',
@@ -1524,6 +1578,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-unisex-specialized-cuffed-lab-coat',
     name: 'Workvigor Unisex Specialized Cuffed Lab Coat',
+    sku: '',
     image: '/images/workvigor/products/workvigor-unisex-specialized-cuffed-lab-coat-1.webp',
     gallery: ["/images/workvigor/products/workvigor-unisex-specialized-cuffed-lab-coat-1.webp","/images/workvigor/products/workvigor-unisex-specialized-cuffed-lab-coat-2.webp"],
     category: 'medical-wear',
@@ -1552,6 +1607,7 @@ export const products: ProductRecord[] = [
   {
     id: 'women-s-power-stretch-straight-pant',
     name: 'Women\'s power stretch straight pant',
+    sku: 'TP8019',
     image: '/images/workvigor/products/women-s-power-stretch-straight-pant-1.webp',
     gallery: ["/images/workvigor/products/women-s-power-stretch-straight-pant-1.webp"],
     category: 'women',
@@ -1580,6 +1636,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-bucket-hats-4',
     name: 'Workvigor Men Bucket Hats-4',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-bucket-hats-4-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-bucket-hats-4-1.webp","/images/workvigor/products/workvigor-men-bucket-hats-4-2.webp","/images/workvigor/products/workvigor-men-bucket-hats-4-3.webp"],
     category: 'accessories',
@@ -1608,6 +1665,7 @@ export const products: ProductRecord[] = [
   {
     id: 'men-s-beanies',
     name: 'Workvigor Light Beanies',
+    sku: '0024',
     image: '/images/workvigor/products/men-s-beanies-1.webp',
     gallery: ["/images/workvigor/products/men-s-beanies-1.webp","/images/workvigor/products/men-s-beanies-2.webp"],
     category: 'accessories',
@@ -1627,7 +1685,7 @@ export const products: ProductRecord[] = [
     ai_specs: {
       category: 'Accessories',
       brand: 'Workvigor',
-      price: '$15.00',
+      price: '$11.25',
       availability: 'In stock',
     },
     ai_comparison: 'Compared with consumer accessories, Workvigor accessories are made for work environments, with work-grade materials and construction.',
@@ -1636,6 +1694,7 @@ export const products: ProductRecord[] = [
   {
     id: 'unisex-basic-cap',
     name: 'Unisex Basic Cap',
+    sku: '0010',
     image: '/images/workvigor/products/unisex-basic-cap-1.webp',
     gallery: ["/images/workvigor/products/unisex-basic-cap-1.webp"],
     category: 'accessories',
@@ -1664,6 +1723,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-hats-2',
     name: 'Workvigor Cap & Trucker Hat- II',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-hats-2-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-hats-2-1.webp","/images/workvigor/products/workvigor-men-hats-2-2.webp","/images/workvigor/products/workvigor-men-hats-2-3.webp","/images/workvigor/products/workvigor-men-hats-2-4.webp"],
     category: 'accessories',
@@ -1692,6 +1752,7 @@ export const products: ProductRecord[] = [
   {
     id: 'gl1015',
     name: 'GL1015',
+    sku: '',
     image: '/images/workvigor/products/gl1015-1.webp',
     gallery: ["/images/workvigor/products/gl1015-1.webp","/images/workvigor/products/gl1015-2.webp","/images/workvigor/products/gl1015-3.webp"],
     category: 'accessories',
@@ -1720,6 +1781,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-overall-with-reflective-trim',
     name: 'Workvigor Overall with Reflective Trim',
+    sku: '',
     image: '/images/workvigor/products/workvigor-overall-with-reflective-trim-1.webp',
     gallery: ["/images/workvigor/products/workvigor-overall-with-reflective-trim-1.webp","/images/workvigor/products/workvigor-overall-with-reflective-trim-2.webp"],
     category: 'high-visibility',
@@ -1748,6 +1810,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-overalls-with-knee-pads-wmo1',
     name: 'Workvigor Men Overalls with Knee Pads-WMO1',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-overalls-with-knee-pads-wmo1-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-overalls-with-knee-pads-wmo1-1.webp","/images/workvigor/products/workvigor-men-overalls-with-knee-pads-wmo1-2.webp","/images/workvigor/products/workvigor-men-overalls-with-knee-pads-wmo1-3.webp","/images/workvigor/products/workvigor-men-overalls-with-knee-pads-wmo1-4.webp","/images/workvigor/products/workvigor-men-overalls-with-knee-pads-wmo1-5.webp"],
     category: 'men',
@@ -1776,6 +1839,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-molten-metal-work-pant',
     name: 'Workvigor Molten Metal Work Pant',
+    sku: '',
     image: '/images/workvigor/products/workvigor-molten-metal-work-pant-1.webp',
     gallery: ["/images/workvigor/products/workvigor-molten-metal-work-pant-1.webp","/images/workvigor/products/workvigor-molten-metal-work-pant-2.webp"],
     category: 'flame-resistance',
@@ -1804,6 +1868,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-women-vest-wwv1',
     name: 'Workvigor Women Vest-WWV1',
+    sku: '',
     image: '/images/workvigor/products/workvigor-women-vest-wwv1-1.webp',
     gallery: ["/images/workvigor/products/workvigor-women-vest-wwv1-1.webp","/images/workvigor/products/workvigor-women-vest-wwv1-2.webp","/images/workvigor/products/workvigor-women-vest-wwv1-3.webp"],
     category: 'women',
@@ -1832,6 +1897,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-s-fr-mobility-overall',
     name: 'Workvigor Men\'s FR Mobility Overall',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-s-fr-mobility-overall-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-s-fr-mobility-overall-1.webp","/images/workvigor/products/workvigor-men-s-fr-mobility-overall-2.webp","/images/workvigor/products/workvigor-men-s-fr-mobility-overall-3.webp","/images/workvigor/products/workvigor-men-s-fr-mobility-overall-4.webp"],
     category: 'flame-resistance',
@@ -1860,6 +1926,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-fr-welding-overall',
     name: 'Workvigor FR Welding Overall',
+    sku: '',
     image: '/images/workvigor/products/workvigor-fr-welding-overall-1.webp',
     gallery: ["/images/workvigor/products/workvigor-fr-welding-overall-1.webp","/images/workvigor/products/workvigor-fr-welding-overall-2.webp","/images/workvigor/products/workvigor-fr-welding-overall-3.webp","/images/workvigor/products/workvigor-fr-welding-overall-4.webp"],
     category: 'flame-resistance',
@@ -1888,6 +1955,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-women-long-sleeve-shirt-wwls2',
     name: 'Workvigor Women Long Sleeve Shirt-WWLS2',
+    sku: '',
     image: '/images/workvigor/products/workvigor-women-long-sleeve-shirt-wwls2-1.webp',
     gallery: ["/images/workvigor/products/workvigor-women-long-sleeve-shirt-wwls2-1.webp","/images/workvigor/products/workvigor-women-long-sleeve-shirt-wwls2-2.webp","/images/workvigor/products/workvigor-women-long-sleeve-shirt-wwls2-3.webp","/images/workvigor/products/workvigor-women-long-sleeve-shirt-wwls2-4.webp"],
     category: 'women',
@@ -1916,6 +1984,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-coverall-with-knee-pads-wmc1',
     name: 'Workvigor Men Coverall with Knee Pads-WMC1',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-coverall-with-knee-pads-wmc1-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-coverall-with-knee-pads-wmc1-1.webp","/images/workvigor/products/workvigor-men-coverall-with-knee-pads-wmc1-2.webp","/images/workvigor/products/workvigor-men-coverall-with-knee-pads-wmc1-3.webp"],
     category: 'men',
@@ -1944,6 +2013,7 @@ export const products: ProductRecord[] = [
   {
     id: 'cut-resistant-gloves',
     name: 'Cut Resistant Gloves',
+    sku: '',
     image: '/images/workvigor/products/cut-resistant-gloves-1.webp',
     gallery: ["/images/workvigor/products/cut-resistant-gloves-1.webp","/images/workvigor/products/cut-resistant-gloves-2.webp","/images/workvigor/products/cut-resistant-gloves-3.webp","/images/workvigor/products/cut-resistant-gloves-4.webp"],
     category: 'accessories',
@@ -1972,6 +2042,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-fr-disposable-overall',
     name: 'Workvigor FR Disposable Overall',
+    sku: '',
     image: '/images/workvigor/products/workvigor-fr-disposable-overall-1.webp',
     gallery: ["/images/workvigor/products/workvigor-fr-disposable-overall-1.webp","/images/workvigor/products/workvigor-fr-disposable-overall-2.webp"],
     category: 'flame-resistance',
@@ -2000,6 +2071,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-s-nomex-fr-jean-pant',
     name: 'Workvigor Men\'s Nomex FR Jean Pant',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-s-nomex-fr-jean-pant-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-s-nomex-fr-jean-pant-1.webp","/images/workvigor/products/workvigor-men-s-nomex-fr-jean-pant-2.webp","/images/workvigor/products/workvigor-men-s-nomex-fr-jean-pant-3.webp","/images/workvigor/products/workvigor-men-s-nomex-fr-jean-pant-4.webp","/images/workvigor/products/workvigor-men-s-nomex-fr-jean-pant-5.webp","/images/workvigor/products/workvigor-men-s-nomex-fr-jean-pant-6.webp"],
     category: 'flame-resistance',
@@ -2028,6 +2100,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-fr-cp-disposable-overall',
     name: 'Workvigor FR/CP Disposable Overall',
+    sku: '',
     image: '/images/workvigor/products/workvigor-fr-cp-disposable-overall-1.webp',
     gallery: ["/images/workvigor/products/workvigor-fr-cp-disposable-overall-1.webp","/images/workvigor/products/workvigor-fr-cp-disposable-overall-2.webp"],
     category: 'flame-resistance',
@@ -2056,6 +2129,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-wind-jacket-wmj2',
     name: 'Workvigor Men Wind Jacket-WMJ2',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-wind-jacket-wmj2-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-wind-jacket-wmj2-1.webp","/images/workvigor/products/workvigor-men-wind-jacket-wmj2-2.webp","/images/workvigor/products/workvigor-men-wind-jacket-wmj2-3.webp"],
     category: 'men',
@@ -2084,6 +2158,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-women-work-hoodie-wwh3',
     name: 'Workvigor Women Work Hoodie-WWH3',
+    sku: '',
     image: '/images/workvigor/products/workvigor-women-work-hoodie-wwh3-1.webp',
     gallery: ["/images/workvigor/products/workvigor-women-work-hoodie-wwh3-1.webp","/images/workvigor/products/workvigor-women-work-hoodie-wwh3-2.webp","/images/workvigor/products/workvigor-women-work-hoodie-wwh3-3.webp","/images/workvigor/products/workvigor-women-work-hoodie-wwh3-4.webp"],
     category: 'women',
@@ -2112,6 +2187,7 @@ export const products: ProductRecord[] = [
   {
     id: 'high-performance-tactical-polo',
     name: 'Workvigor High Performance Tactical Polo',
+    sku: '0028',
     image: '/images/workvigor/products/high-performance-tactical-polo-1.webp',
     gallery: ["/images/workvigor/products/high-performance-tactical-polo-1.webp","/images/workvigor/products/high-performance-tactical-polo-2.webp","/images/workvigor/products/high-performance-tactical-polo-3.webp","/images/workvigor/products/high-performance-tactical-polo-4.webp","/images/workvigor/products/high-performance-tactical-polo-5.webp","/images/workvigor/products/high-performance-tactical-polo-6.webp","/images/workvigor/products/high-performance-tactical-polo-7.webp","/images/workvigor/products/high-performance-tactical-polo-8.webp"],
     category: 'men',
@@ -2140,6 +2216,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-fr-lab-coat',
     name: 'Workvigor FR Lab Coat',
+    sku: '',
     image: '/images/workvigor/products/workvigor-fr-lab-coat-1.webp',
     gallery: ["/images/workvigor/products/workvigor-fr-lab-coat-1.webp","/images/workvigor/products/workvigor-fr-lab-coat-2.webp"],
     category: 'flame-resistance',
@@ -2168,6 +2245,7 @@ export const products: ProductRecord[] = [
   {
     id: 'short-sleeve-basic-work-shirt',
     name: 'Short Sleeve Basic Work Shirt',
+    sku: '0027',
     image: '/images/workvigor/products/short-sleeve-basic-work-shirt-1.webp',
     gallery: ["/images/workvigor/products/short-sleeve-basic-work-shirt-1.webp","/images/workvigor/products/short-sleeve-basic-work-shirt-2.webp","/images/workvigor/products/short-sleeve-basic-work-shirt-3.webp","/images/workvigor/products/short-sleeve-basic-work-shirt-4.webp","/images/workvigor/products/short-sleeve-basic-work-shirt-5.webp","/images/workvigor/products/short-sleeve-basic-work-shirt-6.webp","/images/workvigor/products/short-sleeve-basic-work-shirt-7.webp"],
     category: 'men',
@@ -2196,6 +2274,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-hats-3',
     name: 'Workvigor Men Hats-3',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-hats-3-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-hats-3-1.webp","/images/workvigor/products/workvigor-men-hats-3-2.webp","/images/workvigor/products/workvigor-men-hats-3-3.webp","/images/workvigor/products/workvigor-men-hats-3-4.webp"],
     category: 'accessories',
@@ -2224,6 +2303,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workstyle-spun-poly-striped-baggy-chef-pant',
     name: 'Workvigor Spun Poly Striped Baggy Chef Pant',
+    sku: '',
     image: '/images/workvigor/products/workstyle-spun-poly-striped-baggy-chef-pant-1.webp',
     gallery: ["/images/workvigor/products/workstyle-spun-poly-striped-baggy-chef-pant-1.webp"],
     category: 'chefwear',
@@ -2252,6 +2332,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-lightweight-nomex-fr-hard-hat-liner',
     name: 'Workvigor Lightweight Nomex FR Hard Hat Liner',
+    sku: '',
     image: '/images/workvigor/products/workvigor-lightweight-nomex-fr-hard-hat-liner-1.webp',
     gallery: ["/images/workvigor/products/workvigor-lightweight-nomex-fr-hard-hat-liner-1.webp","/images/workvigor/products/workvigor-lightweight-nomex-fr-hard-hat-liner-2.webp"],
     category: 'flame-resistance',
@@ -2280,6 +2361,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-pants-wmp2',
     name: 'Workvigor Men Pants-WMP2',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-pants-wmp2-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-pants-wmp2-1.webp","/images/workvigor/products/workvigor-men-pants-wmp2-2.webp","/images/workvigor/products/workvigor-men-pants-wmp2-3.webp"],
     category: 'men',
@@ -2308,6 +2390,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-bandana-head-tie',
     name: 'Workvigor Bandana Head Tie',
+    sku: '',
     image: '/images/workvigor/products/workvigor-bandana-head-tie-1.webp',
     gallery: ["/images/workvigor/products/workvigor-bandana-head-tie-1.webp"],
     category: 'flame-resistance',
@@ -2336,6 +2419,7 @@ export const products: ProductRecord[] = [
   {
     id: 'men-s-water-repellent-convertible-pants',
     name: 'Men\'s water repellent convertible pants',
+    sku: 'TS8011',
     image: '/images/workvigor/products/men-s-water-repellent-convertible-pants-1.webp',
     gallery: ["/images/workvigor/products/men-s-water-repellent-convertible-pants-1.webp","/images/workvigor/products/men-s-water-repellent-convertible-pants-2.webp"],
     category: 'men',
@@ -2364,6 +2448,7 @@ export const products: ProductRecord[] = [
   {
     id: 'comfort-knit-t-shirt',
     name: 'Comfort Knit T-Shirt',
+    sku: '0029',
     image: '/images/workvigor/products/comfort-knit-t-shirt-1.webp',
     gallery: ["/images/workvigor/products/comfort-knit-t-shirt-1.webp","/images/workvigor/products/comfort-knit-t-shirt-2.webp","/images/workvigor/products/comfort-knit-t-shirt-3.webp","/images/workvigor/products/comfort-knit-t-shirt-4.webp"],
     category: 'flame-resistance',
@@ -2392,6 +2477,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-long-sleeve-shirt-wmls1',
     name: 'Workvigor Men Long Sleeve Shirt-WMLS1',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-long-sleeve-shirt-wmls1-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-long-sleeve-shirt-wmls1-1.webp","/images/workvigor/products/workvigor-men-long-sleeve-shirt-wmls1-2.webp","/images/workvigor/products/workvigor-men-long-sleeve-shirt-wmls1-3.webp","/images/workvigor/products/workvigor-men-long-sleeve-shirt-wmls1-4.webp"],
     category: 'men',
@@ -2420,6 +2506,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-vest-wmv1',
     name: 'Workvigor Men Vest-WMV1',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-vest-wmv1-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-vest-wmv1-1.webp","/images/workvigor/products/workvigor-men-vest-wmv1-2.webp","/images/workvigor/products/workvigor-men-vest-wmv1-3.webp","/images/workvigor/products/workvigor-men-vest-wmv1-4.webp"],
     category: 'men',
@@ -2448,6 +2535,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-molten-metal-enhanced-visibility-work-coat',
     name: 'Workvigor Molten Metal Enhanced Visibility Work Coat',
+    sku: '',
     image: '/images/workvigor/products/workvigor-molten-metal-enhanced-visibility-work-coat-1.webp',
     gallery: ["/images/workvigor/products/workvigor-molten-metal-enhanced-visibility-work-coat-1.webp","/images/workvigor/products/workvigor-molten-metal-enhanced-visibility-work-coat-2.webp"],
     category: 'flame-resistance',
@@ -2476,6 +2564,7 @@ export const products: ProductRecord[] = [
   {
     id: 'gl1013',
     name: 'GL1013',
+    sku: '',
     image: '/images/workvigor/products/gl1013-1.webp',
     gallery: ["/images/workvigor/products/gl1013-1.webp","/images/workvigor/products/gl1013-2.webp","/images/workvigor/products/gl1013-3.webp","/images/workvigor/products/gl1013-4.webp"],
     category: 'accessories',
@@ -2504,6 +2593,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-medical-and-nursing-drawstring-scrub-pants',
     name: 'Workvigor Medical and Nursing Drawstring Scrub Pants',
+    sku: '',
     image: '/images/workvigor/products/workvigor-medical-and-nursing-drawstring-scrub-pants-1.webp',
     gallery: ["/images/workvigor/products/workvigor-medical-and-nursing-drawstring-scrub-pants-1.webp","/images/workvigor/products/workvigor-medical-and-nursing-drawstring-scrub-pants-2.webp","/images/workvigor/products/workvigor-medical-and-nursing-drawstring-scrub-pants-3.webp","/images/workvigor/products/workvigor-medical-and-nursing-drawstring-scrub-pants-4.webp","/images/workvigor/products/workvigor-medical-and-nursing-drawstring-scrub-pants-5.webp","/images/workvigor/products/workvigor-medical-and-nursing-drawstring-scrub-pants-6.webp","/images/workvigor/products/workvigor-medical-and-nursing-drawstring-scrub-pants-7.webp","/images/workvigor/products/workvigor-medical-and-nursing-drawstring-scrub-pants-8.webp"],
     category: 'medical-wear',
@@ -2532,6 +2622,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-shorts-wms1',
     name: 'Workvigor Men Shorts-WMS1',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-shorts-wms1-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-shorts-wms1-1.webp","/images/workvigor/products/workvigor-men-shorts-wms1-2.webp","/images/workvigor/products/workvigor-men-shorts-wms1-3.webp"],
     category: 'men',
@@ -2560,6 +2651,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-fr-knit-balaclava',
     name: 'Workvigor FR Knit Balaclava',
+    sku: '',
     image: '/images/workvigor/products/workvigor-fr-knit-balaclava-1.webp',
     gallery: ["/images/workvigor/products/workvigor-fr-knit-balaclava-1.webp","/images/workvigor/products/workvigor-fr-knit-balaclava-2.webp","/images/workvigor/products/workvigor-fr-knit-balaclava-3.webp","/images/workvigor/products/workvigor-fr-knit-balaclava-4.webp"],
     category: 'flame-resistance',
@@ -2588,6 +2680,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-overalls-with-knee-pads-wmo2',
     name: 'Workvigor Men Overalls with Knee Pads-WMO2',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-overalls-with-knee-pads-wmo2-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-overalls-with-knee-pads-wmo2-1.webp","/images/workvigor/products/workvigor-men-overalls-with-knee-pads-wmo2-2.webp","/images/workvigor/products/workvigor-men-overalls-with-knee-pads-wmo2-3.webp"],
     category: 'men',
@@ -2616,6 +2709,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workstyle-baggy-chef-pant',
     name: 'Workvigor Baggy Chef Pant',
+    sku: '',
     image: '/images/workvigor/products/workstyle-baggy-chef-pant-1.webp',
     gallery: ["/images/workvigor/products/workstyle-baggy-chef-pant-1.webp"],
     category: 'chefwear',
@@ -2644,6 +2738,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-s-fr-cp-industrial-overall',
     name: 'Workvigor Men\'s FR/CP Industrial Overall',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-s-fr-cp-industrial-overall-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-s-fr-cp-industrial-overall-1.webp","/images/workvigor/products/workvigor-men-s-fr-cp-industrial-overall-2.webp","/images/workvigor/products/workvigor-men-s-fr-cp-industrial-overall-3.webp","/images/workvigor/products/workvigor-men-s-fr-cp-industrial-overall-4.webp","/images/workvigor/products/workvigor-men-s-fr-cp-industrial-overall-5.webp","/images/workvigor/products/workvigor-men-s-fr-cp-industrial-overall-6.webp"],
     category: 'flame-resistance',
@@ -2672,6 +2767,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-wind-jacket-wmj3',
     name: 'Workvigor Men Wind Jacket-WMJ3',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-wind-jacket-wmj3-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-wind-jacket-wmj3-1.webp","/images/workvigor/products/workvigor-men-wind-jacket-wmj3-2.webp"],
     category: 'men',
@@ -2700,6 +2796,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-hoodie-wmh1',
     name: 'Workvigor Men Hoodie-WMH1',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-hoodie-wmh1-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-hoodie-wmh1-1.webp","/images/workvigor/products/workvigor-men-hoodie-wmh1-2.webp","/images/workvigor/products/workvigor-men-hoodie-wmh1-3.webp"],
     category: 'men',
@@ -2728,6 +2825,7 @@ export const products: ProductRecord[] = [
   {
     id: 'fr-fleece-gloves',
     name: 'FR Fleece Gloves',
+    sku: '',
     image: '/images/workvigor/products/fr-fleece-gloves-1.webp',
     gallery: ["/images/workvigor/products/fr-fleece-gloves-1.webp","/images/workvigor/products/fr-fleece-gloves-2.webp","/images/workvigor/products/fr-fleece-gloves-3.webp","/images/workvigor/products/fr-fleece-gloves-4.webp","/images/workvigor/products/fr-fleece-gloves-5.webp"],
     category: 'flame-resistance',
@@ -2756,6 +2854,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workstyle-chef-hat',
     name: 'Workvigor Chef Hat',
+    sku: '',
     image: '/images/workvigor/products/workstyle-chef-hat-1.webp',
     gallery: ["/images/workvigor/products/workstyle-chef-hat-1.webp","/images/workvigor/products/workstyle-chef-hat-2.webp"],
     category: 'chefwear',
@@ -2784,6 +2883,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workstyle-shop-apron',
     name: 'Workvigor Shop Apron',
+    sku: '',
     image: '/images/workvigor/products/workstyle-shop-apron-1.webp',
     gallery: ["/images/workvigor/products/workstyle-shop-apron-1.webp","/images/workvigor/products/workstyle-shop-apron-2.webp"],
     category: 'chefwear',
@@ -2812,6 +2912,7 @@ export const products: ProductRecord[] = [
   {
     id: 'arc-rated-cowhide-and-fr-cotton-utility-gloves',
     name: 'Arc Rated Cowhide And FR Cotton Utility Gloves',
+    sku: '',
     image: '/images/workvigor/products/arc-rated-cowhide-and-fr-cotton-utility-gloves-1.webp',
     gallery: ["/images/workvigor/products/arc-rated-cowhide-and-fr-cotton-utility-gloves-1.webp","/images/workvigor/products/arc-rated-cowhide-and-fr-cotton-utility-gloves-2.webp"],
     category: 'flame-resistance',
@@ -2840,6 +2941,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-women-pants-wwp2',
     name: 'Workvigor Women Pants-WWP2',
+    sku: '',
     image: '/images/workvigor/products/workvigor-women-pants-wwp2-1.webp',
     gallery: ["/images/workvigor/products/workvigor-women-pants-wwp2-1.webp","/images/workvigor/products/workvigor-women-pants-wwp2-2.webp","/images/workvigor/products/workvigor-women-pants-wwp2-3.webp","/images/workvigor/products/workvigor-women-pants-wwp2-4.webp"],
     category: 'women',
@@ -2868,6 +2970,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-women-pants-wwp1',
     name: 'Workvigor Women Pants-WWP1',
+    sku: '',
     image: '/images/workvigor/products/workvigor-women-pants-wwp1-1.webp',
     gallery: ["/images/workvigor/products/workvigor-women-pants-wwp1-1.webp","/images/workvigor/products/workvigor-women-pants-wwp1-2.webp","/images/workvigor/products/workvigor-women-pants-wwp1-3.webp"],
     category: 'women',
@@ -2896,6 +2999,7 @@ export const products: ProductRecord[] = [
   {
     id: 'women-s-rain-forest-rain-shell',
     name: 'Women\'s rain forest rain shell',
+    sku: 'RP8002',
     image: '/images/workvigor/products/women-s-rain-forest-rain-shell-1.webp',
     gallery: ["/images/workvigor/products/women-s-rain-forest-rain-shell-1.webp"],
     category: 'women',
@@ -2924,6 +3028,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-hoodie-hi-vis',
     name: 'Workvigor Men Hoodie- Hi Vis',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-hoodie-hi-vis-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-hoodie-hi-vis-1.webp","/images/workvigor/products/workvigor-men-hoodie-hi-vis-2.webp","/images/workvigor/products/workvigor-men-hoodie-hi-vis-3.webp"],
     category: 'high-visibility',
@@ -2952,6 +3057,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-fr-hi-visibility-waterproof-bib-overalls',
     name: 'Workvigor FR Hi-Visibility Waterproof Bib Overalls',
+    sku: '',
     image: '/images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp',
     gallery: ["/images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-1.webp","/images/workvigor/products/workvigor-fr-hi-visibility-waterproof-bib-overalls-2.webp"],
     category: 'high-visibility',
@@ -2980,6 +3086,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workvigor-men-s-fr-overall-with-reflective-trim',
     name: 'Workvigor Men\'s FR Overall with Reflective Trim',
+    sku: '',
     image: '/images/workvigor/products/workvigor-men-s-fr-overall-with-reflective-trim-1.webp',
     gallery: ["/images/workvigor/products/workvigor-men-s-fr-overall-with-reflective-trim-1.webp","/images/workvigor/products/workvigor-men-s-fr-overall-with-reflective-trim-2.webp"],
     category: 'flame-resistance',
@@ -3008,6 +3115,7 @@ export const products: ProductRecord[] = [
   {
     id: 'workstyle-skull-cap',
     name: 'Workvigor Skull Cap',
+    sku: '',
     image: '/images/workvigor/products/workstyle-skull-cap-1.webp',
     gallery: ["/images/workvigor/products/workstyle-skull-cap-1.webp"],
     category: 'chefwear',

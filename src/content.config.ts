@@ -298,6 +298,7 @@ const productPriceSchema = z
   .object({
     amount: z.string().optional(),
     currency: z.string().optional(),
+    compareAt: z.string().optional(),
     note: z.string().optional(),
   })
   .optional();

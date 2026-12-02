@@ -64,6 +64,7 @@ if (issues.length) {
 const normArr = (a) => [...(a || [])].slice().sort().join('|');
 const FIELD_CHECKS = [
   ['category', (fm, r) => [fm.category || '', r.category || '']],
+  ['sku', (fm, r) => [fm.sku || '', r.sku || '']],
   ['productType', (fm, r) => [fm.productType || '', r.productType || '']],
   ['gender', (fm, r) => [fm.gender || 'unisex', r.gender || 'unisex']],
   ['fabric', (fm, r) => [fm.fabric || '', r.fabric || '']],
